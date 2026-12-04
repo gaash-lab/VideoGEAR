@@ -49,8 +49,8 @@ enhancer:
 
 ## Media providers
 
-No provider media is in this repository; `get_videogear.py` downloads each file from its provider (Pexels and
-Pixabay files are requested through their official APIs with your own key). Each file keeps its provider licence, listed per file in
+The media are in the Hugging Face dataset `GAASH-Lab/VideoGEAR`; `get_videogear.py` can also download each file from its
+provider (Pexels and Pixabay files are requested through their official APIs with your own key). Each file keeps its provider licence, listed per file in
 `data/intake/assets.jsonl` (`provider`, `creator`, `license`, `license_url`):
 
 | Provider | Files | Licence |

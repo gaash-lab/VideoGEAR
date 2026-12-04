@@ -1,7 +1,7 @@
 """Build the VideoGEAR benchmark media in this folder and verify every file.
 
-VideoGEAR does not redistribute media (provider terms). This script downloads each provider
-original, checks it against its recorded SHA-256 (where recorded), applies the recorded recipe (a 5.0625 s window
+The media are also in the Hugging Face dataset GAASH-Lab/VideoGEAR (README: Get the data); files already
+present and exact are kept. Otherwise this script downloads each provider original, checks it against its recorded SHA-256 (where recorded), applies the recorded recipe (a 5.0625 s window
 for a source video, a crop, resize or format conversion for a reference image) and writes the
 file at the path that `data/intake/index.jsonl` names.
 

@@ -2,10 +2,10 @@
 """D290.4 A6, CPU diagnostic: does an editor keep the source, or draw the video again? SSIM and PSNR of each output against
 its source on TVE and TAE Identity, where the right output is the source itself. Both are read at 16 fps, first 81 frames,
 640x360; a model that keeps the source closely scores near 1. Not a score of record. Writes
-artifacts/judge_v2/analysis/a6_ssim.json (the r of the supplement, Sec. E). It reads the model outputs and the
-source windows, which the package does not ship. From the project root:
+artifacts/judge_v2/analysis/a6_ssim.json (448 judge) or, with JUDGE_VARIANT=g896, a6_ssim_g896.json (judge of record,
+the r of the supplement). From the project root:
 
-    python -B -X utf8 pipeline/judge/a6_ssim.py
+    JUDGE_VARIANT=g896 python -B -X utf8 pipeline/judge/a6_ssim.py
 """
 import collections
 import glob
@@ -19,7 +19,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-VARIANT = ''  # the judge of record
+VARIANT = os.environ.get('JUDGE_VARIANT', '')  # D302, as failure_analyses.py: "g896" reads judge_results_g896 (record since D312) and writes a6_ssim_g896.json
 JUDGE = ROOT / ('judge_results_' + VARIANT if VARIANT else 'judge_results')
 OUT = ROOT / ('artifacts/judge_v2/analysis/a6_ssim' + ('_' + VARIANT if VARIANT else '') + '.json')
 READ = 'fps=16,scale=640:360,trim=end_frame=81,setpts=PTS-STARTPTS'
@@ -40,6 +40,8 @@ def main():
     for root in glob.glob(str(ROOT / 'artifacts/collected/*/*/outputs')):
         for p in Path(root).glob('*.mp4'):
             names[p.name].append(p)
+    for p in (ROOT / 'outputs/main').glob('*/*.mp4'):  # Hugging Face layout, named by call id
+        names[p.stem].append(p)
     units, missing = [], []
     for model, tag in MODELS.items():
         scenes = {i['item']: i['reported']['scene'] for i in json.loads((JUDGE / model / 'scores.json').read_text(encoding='utf8'))['items']}
@@ -47,7 +49,7 @@ def main():
             for c in json.loads(Path(plan).read_text(encoding='utf8'))['calls']:
                 if c['model'] != model or not re.match(r'(TVE|TAE)-Identity', c['item']):
                     continue
-                hit = [p for p in names.get(Path(c['video']).name, []) if hashlib.sha256(p.read_bytes()).hexdigest() == c['video_sha256']]
+                hit = [p for p in names.get(Path(c['video']).name, []) + names.get(c['call_id'], []) if hashlib.sha256(p.read_bytes()).hexdigest() == c['video_sha256']]
                 if not hit:
                     missing.append(c['call_id'])
                     continue
