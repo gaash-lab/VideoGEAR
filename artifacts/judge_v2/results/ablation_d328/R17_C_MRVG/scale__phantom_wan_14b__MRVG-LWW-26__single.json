@@ -1,0 +1,378 @@
+{
+ "call": {
+  "call_id": "scale__phantom_wan_14b__MRVG-LWW-26__single",
+  "arm": "scale",
+  "model": "phantom_wan_14b",
+  "item": "MRVG-LWW-26",
+  "path_key": "single",
+  "task": "MRVG",
+  "video": "/home/user/videogear-models/phantom-wan-14b/outputs/ablation_d328_scale_MRVG-LWW-26_None_seed0000.mp4",
+  "video_sha256": "2170209dc82273501d894439233f6e451a95a33055641d1976fcbe4c6fa8b31d",
+  "source": null,
+  "references": [
+   {
+    "slug": "white_teapot_beside_a_cup",
+    "path": "/home/user/videogear/data/batches/batch_026/input/MRVG/MRVG-LWW-26/white_teapot_beside_a_cup/image.jpg",
+    "sha256": "8da3e2bcfd4f0e733df849f8ca1ddf6480667d73f7b81a5a1b8fa8c9ae161c32",
+    "label": "reference image 1"
+   },
+   {
+    "slug": "two_women_at_a_table_of_glass_domes",
+    "path": "/home/user/videogear/data/batches/batch_026/input/MRVG/MRVG-LWW-26/two_women_at_a_table_of_glass_domes/image.jpg",
+    "sha256": "bc22ee9eddc11fb8f6c090efa4ef82e3789fe552f38520128822387c7fa5a11b",
+    "label": "reference image 2"
+   }
+  ]
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-22T21:19:26Z",
+ "template": "stage1_template_v6",
+ "thinking": {
+  "enable_thinking": false
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "2170209dc82273501d894439233f6e451a95a33055641d1976fcbe4c6fa8b31d",
+   "native_frames": 81,
+   "native_fps": 16.0,
+   "native_width": 832,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "793d8b66d47be4248d75b429d31834251ee5cfc31cfabfa3ee70caa84570a1b2",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "73c4fb235d89d84986ce5bf5a34a35db6af73152589eaf702daf8619b7091c13",
+     "index": 4,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "7c8326f7bb3067bf37777c90d1c362e82325253091c0783677803b86470f73b7",
+     "index": 8,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "6bb067f766e3575a4737e9807d184f80cc3c777923af833be448eeca2dc083f4",
+     "index": 12,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "ea5acd3881cd60b9820049160518cfab4d898b1a8b52aafb8370eb310f69b3a7",
+     "index": 16,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "e363c4b81e6c60484bf15737c59ee37b8ade358d57f3b07ee2498f0604cf4b9c",
+     "index": 20,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "f5e7a0d9d40661b66c5401b1f3c30d64652af4554dc7b347f0f562005f750542",
+     "index": 24,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c47900131e5c5d9f68de5b9f71041140c3ede0e0875e1127b6d6bc1ca93234c0",
+     "index": 28,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "8b43d99602b7a94097d310a76bf18f0b0ed129f4e13d7c7697fb9dc31b086db9",
+     "index": 32,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "8efe823c5b8f281ae549cd1f095dc29f5c2ec5baa6ca18a8aa9c407153c0fdce",
+     "index": 36,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "31c950edcf9035991876d53956ab5410373a2dd79795220d5d582437df3d7241",
+     "index": 40,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "09e3cef8588267997b1071a75231ea3e484d575f38bf0a49b426ce9a48479a23",
+     "index": 44,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b03eba37fabe2fd9454dc0739d247f3f25dc899d6ccba33cb0bc6b4a22219ace",
+     "index": 48,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5605f65eebc4f28e87c7fd4d0e55286d42c67d756896ae04f04f1c7a8857401e",
+     "index": 52,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4432477396f658ad37681634fe18dc896fb57d5e96d8b7a411a20fc854ba60e0",
+     "index": 56,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "e200978d1875566ed21543583f7a573050520f7993284a87650bdf5527c1330d",
+     "index": 60,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "06e8726d5006152315659a5641d9293a84db47c7e6064a48b03907b0d0f1a3c1",
+     "index": 64,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c38f993fa85703c6608b93b9cd6ef266b6032e396f2dfa5df056985ae82230ca",
+     "index": 68,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "39f699dbb28f66d060bbf3e2d378e198aafa09ca82064941750caddc14c5305f",
+     "index": 72,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "6c33ee38fcf6ec617a3c45481e9bd744bbb03f592ed2cfe90e5894562db7fffd",
+     "index": 76,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "fbf18715917f19ebad668d9b34e9efd261f8bf8187f951941cc5037d8504f472",
+     "index": 80,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "793d8b66d47be4248d75b429d31834251ee5cfc31cfabfa3ee70caa84570a1b2",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "fbf18715917f19ebad668d9b34e9efd261f8bf8187f951941cc5037d8504f472",
+     "index": 80,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "d878695bb10c33c4a9f01d2cbae3036edeacb36a09279f055f8160d767448cc5",
+    "label": "reference image 1",
+    "file_sha256": "8da3e2bcfd4f0e733df849f8ca1ddf6480667d73f7b81a5a1b8fa8c9ae161c32",
+    "slug": "white_teapot_beside_a_cup"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "f8458e8bce51bd82c71195eb14dc65c0296363320db50a33b01e9bf4b53a71f2",
+    "label": "reference image 2",
+    "file_sha256": "bc22ee9eddc11fb8f6c090efa4ef82e3789fe552f38520128822387c7fa5a11b",
+    "slug": "two_women_at_a_table_of_glass_domes"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "key": "q01",
+   "qid": "start:held"
+  },
+  {
+   "key": "q02",
+   "qid": "final:held"
+  },
+  {
+   "key": "q03",
+   "qid": "event:one"
+  },
+  {
+   "key": "q04",
+   "qid": "event:two"
+  },
+  {
+   "key": "q05",
+   "qid": "order"
+  },
+  {
+   "key": "q06",
+   "qid": "stmt:scene"
+  },
+  {
+   "key": "q07",
+   "qid": "stmt:mug"
+  },
+  {
+   "key": "q08",
+   "qid": "stmt:cut"
+  },
+  {
+   "key": "q09",
+   "qid": "stmt:ref1"
+  },
+  {
+   "key": "q10",
+   "qid": "stmt:ref2"
+  },
+  {
+   "key": "q11",
+   "qid": "stmt:extra"
+  },
+  {
+   "key": "q12",
+   "qid": "visual:distortion"
+  },
+  {
+   "key": "q13",
+   "qid": "visual:broken_frames"
+  },
+  {
+   "key": "q14",
+   "qid": "visual:morph"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 0,
+   "raw": "{\"q01\": \"A\", \"q02\": \"B\", \"q03\": \"A\", \"q04\": \"B\", \"q05\": \"A\", \"q06\": \"B\", \"q07\": \"B\", \"q08\": \"A\", \"q09\": \"A\", \"q10\": \"B\", \"q11\": \"B\", \"q12\": \"A\", \"q13\": \"A\", \"q14\": \"A\"}",
+   "finish_reason": "stop",
+   "prompt_tokens": 12853,
+   "output_tokens": 113,
+   "seconds": 2.85
+  }
+ ],
+ "answers": {
+  "start:held": "nothing",
+  "final:held": "the red enamel mug, with no teapot",
+  "event:one": "yes",
+  "event:two": "no",
+  "order": "The woman with long straight hair picks up the red mug and holds it in both hands in front of her apron.",
+  "stmt:scene": "no",
+  "stmt:mug": "no",
+  "stmt:cut": "yes",
+  "stmt:ref1": "yes",
+  "stmt:ref2": "no",
+  "stmt:extra": "no",
+  "visual:distortion": "none",
+  "visual:broken_frames": "none",
+  "visual:morph": "none"
+ },
+ "seconds": {
+  "decode": 0.3,
+  "judge": 2.85,
+  "total": 3.16
+ },
+ "gpu_free_gib": {
+  "before": 52.75,
+  "after": 52.75
+ },
+ "ram_reserve_gib": {
+  "before": 101.13,
+  "after": 101.12921142578125
+ },
+ "health": [
+  [
+   1795382364.0,
+   "62",
+   "1770 MHz",
+   "301.50 W",
+   "0x0000000000000004\n43",
+   "1785 MHz",
+   "90.49 W",
+   "0x0000000000000000"
+  ],
+  [
+   1795382366.1,
+   "66",
+   "1485 MHz",
+   "395.93 W",
+   "0x0000000000000004\n43",
+   "1785 MHz",
+   "90.42 W",
+   "0x0000000000000000"
+  ]
+ ]
+}

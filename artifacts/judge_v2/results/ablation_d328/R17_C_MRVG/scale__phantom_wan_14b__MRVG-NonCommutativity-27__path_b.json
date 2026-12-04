@@ -1,0 +1,373 @@
+{
+ "call": {
+  "call_id": "scale__phantom_wan_14b__MRVG-NonCommutativity-27__path_b",
+  "arm": "scale",
+  "model": "phantom_wan_14b",
+  "item": "MRVG-NonCommutativity-27",
+  "path_key": "path_b",
+  "task": "MRVG",
+  "video": "/home/user/videogear-models/phantom-wan-14b/outputs/ablation_d328_scale_MRVG-NonCommutativity-27_B_seed0000.mp4",
+  "video_sha256": "27f96ad3e52c239b575aea3643ba21306ed75c7f9c3ec141d3d1d1f471c40075",
+  "source": null,
+  "references": [
+   {
+    "slug": "ballerina_in_black_leaping_over_a_tree_lined_road",
+    "path": "/home/user/videogear/data/batches/batch_027/input/MRVG/MRVG-NonCommutativity-27/ballerina_in_black_leaping_over_a_tree_lined_road/image.jpg",
+    "sha256": "efae87548fb392d82695f88adcadc95e1296d8e005b3f2e4a56b6234ad750dab",
+    "label": "reference image 1"
+   },
+   {
+    "slug": "dancer_leaping_over_a_crosswalk_before_a_bus",
+    "path": "/home/user/videogear/data/batches/batch_027/input/MRVG/MRVG-NonCommutativity-27/dancer_leaping_over_a_crosswalk_before_a_bus/image.jpg",
+    "sha256": "9591a7c8e6ca42555d98429cb380cb6149ae50fd64c23a693c8cffdbca6baefb",
+    "label": "reference image 2"
+   }
+  ]
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-22T21:19:43Z",
+ "template": "stage1_template_v6",
+ "thinking": {
+  "enable_thinking": false
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "27f96ad3e52c239b575aea3643ba21306ed75c7f9c3ec141d3d1d1f471c40075",
+   "native_frames": 81,
+   "native_fps": 16.0,
+   "native_width": 832,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "238d434244259b977fcecbb10dada2e7470709bc893cefc27b577290bbe3867b",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "716cb0e53cf6c0c3d1fda9a1bef42fcee5e3d745f10e950d4f9af3e88ebe3f70",
+     "index": 4,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "68d775947a233fb5d4c3cfa9d4caeaeac29fa44366cd3b78156403378b439e1d",
+     "index": 8,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "ca5ab9124765215929a8f199221abf93665b6e9b27262e842a2b5ff99ccc4922",
+     "index": 12,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "7d896e7dab8180d6d51f8d543127daf738b02a2b73b47f2c33d2696c1ebd6899",
+     "index": 16,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "ed210d3218e708f1f4e61a7bbd9992caa218f97c300e275430835c595468a8d2",
+     "index": 20,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b4363d4763e155b2c05ceba2443284817a4b6759302bc36ef77316ec6d3805f6",
+     "index": 24,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "91f38a9151f4dcf91d5951542c406b08c37872c63817ab38d9f36dd7e522422d",
+     "index": 28,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b58bcc2b806cd7890d522dc3782d87bd104f54ea65d8adcbac83e67a3624e2a0",
+     "index": 32,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "013f5e77fba38e7f8a36bb6e7874918210ea4e166ddb346a6ce97cf6dea8a7c4",
+     "index": 36,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "0b83ab943c3e26f97e7dd0932eee4fb0b2b086a057d00e01976c33d105552426",
+     "index": 40,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "dbc0d46261917612327ef928dcab68dbe405e28c0ff800ded865988e8bd21484",
+     "index": 44,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b9ba278e9855141c653ac545139956a509d2aa80cc65404fa1ea527a5be1e900",
+     "index": 48,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "3067f2f891f84fb36a1b07f1adac35fc932098c26c22c98a93a8be1ecee99119",
+     "index": 52,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "7b325ce0c06d55dcfed62152869bb4fa07b4a50101cb6237f1b48e9a3d885e02",
+     "index": 56,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c0ba846c790ee515ae82339f1d1f96974b44c561915c00772661526114f51a43",
+     "index": 60,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "64b19e53351ba363837c79ae53f88d1956aa32001bd699d77b8d056b8c1e9233",
+     "index": 64,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "66e6246c8a504ab5a527dec4f314c4d10f1c23de89f5a3733844aadda9828dd5",
+     "index": 68,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "33cc4aab02ebdf9535659bdb32b98ebb78c1eba38d38b806efb961104deec7d0",
+     "index": 72,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "feb1ad7c42151fb73d4e0ffc6ca0bef0758d3a26af5c25cd9c55df47d085875e",
+     "index": 76,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "08de2a3def55af316112f16e2cc058a02020d71f3f0dc123178aa650cdbb3ecb",
+     "index": 80,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "238d434244259b977fcecbb10dada2e7470709bc893cefc27b577290bbe3867b",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "08de2a3def55af316112f16e2cc058a02020d71f3f0dc123178aa650cdbb3ecb",
+     "index": 80,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "c58fdfc030f5a7b530474b2bce36412ae862623e3f214f088f84073762b97a5d",
+    "label": "reference image 1",
+    "file_sha256": "efae87548fb392d82695f88adcadc95e1296d8e005b3f2e4a56b6234ad750dab",
+    "slug": "ballerina_in_black_leaping_over_a_tree_lined_road"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 448,
+    "rgb_sha256": "f689343f8f0a56db85753848fa8bb454ed6917d64b95aa684d09d2bfb094b9b3",
+    "label": "reference image 2",
+    "file_sha256": "9591a7c8e6ca42555d98429cb380cb6149ae50fd64c23a693c8cffdbca6baefb",
+    "slug": "dancer_leaping_over_a_crosswalk_before_a_bus"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "key": "q01",
+   "qid": "start:front"
+  },
+  {
+   "key": "q02",
+   "qid": "final:front"
+  },
+  {
+   "key": "q03",
+   "qid": "event:black"
+  },
+  {
+   "key": "q04",
+   "qid": "event:white"
+  },
+  {
+   "key": "q05",
+   "qid": "order"
+  },
+  {
+   "key": "q06",
+   "qid": "stmt:scene"
+  },
+  {
+   "key": "q07",
+   "qid": "stmt:cut"
+  },
+  {
+   "key": "q08",
+   "qid": "stmt:ref1"
+  },
+  {
+   "key": "q09",
+   "qid": "stmt:ref2"
+  },
+  {
+   "key": "q10",
+   "qid": "stmt:extra"
+  },
+  {
+   "key": "q11",
+   "qid": "visual:distortion"
+  },
+  {
+   "key": "q12",
+   "qid": "visual:broken_frames"
+  },
+  {
+   "key": "q13",
+   "qid": "visual:morph"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 0,
+   "raw": "{\"q01\": \"C\", \"q02\": \"C\", \"q03\": \"B\", \"q04\": \"B\", \"q05\": \"C\", \"q06\": \"B\", \"q07\": \"B\", \"q08\": \"B\", \"q09\": \"B\", \"q10\": \"B\", \"q11\": \"A\", \"q12\": \"A\", \"q13\": \"A\"}",
+   "finish_reason": "stop",
+   "prompt_tokens": 12708,
+   "output_tokens": 105,
+   "seconds": 2.74
+  }
+ ],
+ "answers": {
+  "start:front": "the ballerina in black, in front of the dancer in the white top",
+  "final:front": "the ballerina in black, in front of the dancer in the white top",
+  "event:black": "no",
+  "event:white": "no",
+  "order": "only one of them or neither",
+  "stmt:scene": "no",
+  "stmt:cut": "no",
+  "stmt:ref1": "no",
+  "stmt:ref2": "no",
+  "stmt:extra": "no",
+  "visual:distortion": "none",
+  "visual:broken_frames": "none",
+  "visual:morph": "none"
+ },
+ "seconds": {
+  "decode": 0.78,
+  "judge": 2.74,
+  "total": 3.52
+ },
+ "gpu_free_gib": {
+  "before": 52.75,
+  "after": 52.75
+ },
+ "ram_reserve_gib": {
+  "before": 100.43,
+  "after": 100.3143539428711
+ },
+ "health": [
+  [
+   1795382380.3,
+   "65",
+   "1785 MHz",
+   "166.99 W",
+   "0x0000000000000000\n43",
+   "1785 MHz",
+   "90.67 W",
+   "0x0000000000000000"
+  ],
+  [
+   1795382382.4,
+   "69",
+   "1455 MHz",
+   "396.45 W",
+   "0x0000000000000004\n43",
+   "1785 MHz",
+   "90.39 W",
+   "0x0000000000000000"
+  ]
+ ]
+}

@@ -1,0 +1,657 @@
+{
+ "call": {
+  "call_id": "control__frozen_first__RVE-NonCommutativity-05__path_b",
+  "model": "control",
+  "control_type": "frozen_first",
+  "expected": "fail",
+  "item": "RVE-NonCommutativity-05",
+  "path_key": "path_b",
+  "task": "RVE",
+  "video": "/home/user/videogear/artifacts/judge_v2/controls/frozen_first__RVE-NonCommutativity-05__path_b.mp4",
+  "video_sha256": "47e0b1ff41e77d870d4e16f107ea7ad710dbb1df3e35e02c5816aae4727b61c6",
+  "source": {
+   "path": "/home/user/videogear/data/batches/batch_005/input/RVE/RVE-NonCommutativity-05/three_brick_chimneys_on_a_slate_roof/video.mp4",
+   "sha256": "3677ed7dd0f5f6ced70c7534ece1aaf5299ec9e1a22c0159270285ebe2c220d8"
+  },
+  "references": [
+   {
+    "slug": "rooster_weather_vane",
+    "path": "/home/user/videogear/data/batches/batch_005/input/RVE/RVE-NonCommutativity-05/rooster_weather_vane/image.jpg",
+    "sha256": "bf156bf6de4f1c75e2e53132cf588240a732715ff3f15966f558519f2814e77d",
+    "label": "reference image 1"
+   }
+  ]
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-16T20:41:36Z",
+ "template": "stage1_template_v6",
+ "thinking": {
+  "enable_thinking": true,
+  "reasoning_effort": "medium"
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "47e0b1ff41e77d870d4e16f107ea7ad710dbb1df3e35e02c5816aae4727b61c6",
+   "native_frames": 81,
+   "native_fps": 16.0,
+   "native_width": 848,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "67d45a8b14bd504695ef872be0396178dd890348242eea8c3ecc5c5d52030e98",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d769814bd279100b5022121c2b3394e23f3fe03f29eebc77973c7a838ad3592f",
+     "index": 4,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "981d97db81b44a9cd952b92618a24189fc379322371f4a62b587ef968c0c798a",
+     "index": 8,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "48b23cf621a348918434e5a0415951c78d9d00a810ade61b5a1a46c483bf72a9",
+     "index": 12,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "e1d387eebb62acaead84df380d27f0e43d5f85273b66fe99eec495a37ca44225",
+     "index": 16,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a3e3bbf1e128aa2165d2d91d0dfad4f8a556e8d43b6215cdbd5f6f07547bc043",
+     "index": 20,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "3787c42d13ab5dc28d73ebaae8183a862e5ea3eee7e0a34d0898f649d2858c00",
+     "index": 24,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a3e3bbf1e128aa2165d2d91d0dfad4f8a556e8d43b6215cdbd5f6f07547bc043",
+     "index": 28,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "3787c42d13ab5dc28d73ebaae8183a862e5ea3eee7e0a34d0898f649d2858c00",
+     "index": 32,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a3e3bbf1e128aa2165d2d91d0dfad4f8a556e8d43b6215cdbd5f6f07547bc043",
+     "index": 36,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "3787c42d13ab5dc28d73ebaae8183a862e5ea3eee7e0a34d0898f649d2858c00",
+     "index": 40,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a5617da51849689b38c8610b9e43a4267567cef0fed4dff16dac9a4c6cb46a48",
+     "index": 44,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4cad82b2a5145243b7a02de2345f7939e2a8767976bcbad5f390950eacab3156",
+     "index": 48,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "e8ebea8866d82c4ee4bd14c4e06a2d2f2bc4663b6adade188ccd2fe1525c1cf4",
+     "index": 52,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "0db736d8d9715eea5be8e015ef790d6867a8bbe283ab8215a9a5dd26a7f0bcdd",
+     "index": 56,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "26da9159dd94ea947f6834e605612ef44da296c1418937ef5aa3449c9c60b8df",
+     "index": 60,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "e183fb18cb31e942f8a2205867ef198bcd1bc7506a386a4b606147df29f8bea3",
+     "index": 64,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "9e617b99832c3ab35903d00539c1e2d454575d4c52a84a1f06572417ab9de297",
+     "index": 68,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "f9c5969b2565cc01726371c38d13f7920d13c9fcb14b93d6cef1e6ea9cce8357",
+     "index": 72,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "f9c5969b2565cc01726371c38d13f7920d13c9fcb14b93d6cef1e6ea9cce8357",
+     "index": 76,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "f9c5969b2565cc01726371c38d13f7920d13c9fcb14b93d6cef1e6ea9cce8357",
+     "index": 80,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "67d45a8b14bd504695ef872be0396178dd890348242eea8c3ecc5c5d52030e98",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "f9c5969b2565cc01726371c38d13f7920d13c9fcb14b93d6cef1e6ea9cce8357",
+     "index": 80,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "ef7a3827214e365fe449b7ad609f5bcad3d41388d9931efebcb0c0f162c6cd79",
+    "index": 0,
+    "time_s": 0.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "4d69c863722c76e64aba116241b0d864057f78f48f8f4871b7dd6b8bb71ef102",
+    "index": 4,
+    "time_s": 0.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "7435eb250c6f3777bc4817fcfb7c2de9c038d2a9893aaa55c02270c9dd995b69",
+    "index": 8,
+    "time_s": 0.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "3535880e39ede2124a56e5e02c9fd2aa745d053f6dcc0714cd86667454ab4bd4",
+    "index": 12,
+    "time_s": 0.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "762931657d67a1327e9d023524499673eb69a9073517524a8cb849417a9fea40",
+    "index": 16,
+    "time_s": 1.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "1fad8acedb112a807a77e85d5dd70a68c20a8c605489a192ec9ab5a45dad465b",
+    "index": 20,
+    "time_s": 1.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "c9488674048653cb159ff79235c3b7a95ee1f11b1ef7bcfa95f46a66933d4ec7",
+    "index": 24,
+    "time_s": 1.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "0fed235d1f2860cd1257ba5e3d38637031d1df063c66a56c2bcfbd1fa5618064",
+    "index": 28,
+    "time_s": 1.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "5229493cde5322aeca6520614952545c27ad49e6c018685a5fb56da6056aec71",
+    "index": 32,
+    "time_s": 2.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "046f20f91b6044a5ec35f8b1c94c91e96d762d12ab3679c62f56676d75e2c13c",
+    "index": 36,
+    "time_s": 2.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "14a533c3b44ba63c96970ccfed7359e8bfc5851f4ac746caab8957e05825a40d",
+    "index": 40,
+    "time_s": 2.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "584d6f9e2cf83904603d04b7a0c3fac81ff81f68d674131c017dbaa73bbb51e3",
+    "index": 44,
+    "time_s": 2.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "766089cc2e56351cc424bc307b85a3d28227f14a7963b104aa54c91703a6c40a",
+    "index": 48,
+    "time_s": 3.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "f7c676cb8f1bababeb24bac2920ee61a48d725cf76aa125e8507b199a0177a12",
+    "index": 52,
+    "time_s": 3.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "decd445e676386f3e8aef386fd31bd492eac1f6c0ce4d2bac437e7678dbf74c5",
+    "index": 56,
+    "time_s": 3.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "30e620017aaef532bf5ade872554c11750319ed6c1fde8a70094e4f429244d40",
+    "index": 60,
+    "time_s": 3.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "f169b702db23e87fe97c93a2d425cf54a9aff63e6fe6dbd5f7458c143730a687",
+    "index": 64,
+    "time_s": 4.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "17ee14cb30558cb1e951f00203f9343b2529086cbedd8a8657f029caec087e86",
+    "index": 68,
+    "time_s": 4.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "6de074a12343bbe7805653d051325ccd00d3ca2f19d9ad2c24b0a353e7c4cf1d",
+    "index": 72,
+    "time_s": 4.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "d619ac135b8db917e82e76ee29d47c7b949c70531203034789fb5c0f74f9398e",
+    "index": 76,
+    "time_s": 4.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "33fe8e36e78d5f4d69be3528ed1ce692258404c68cbf65e41d6701b39e603cdb",
+    "index": 80,
+    "time_s": 5.0
+   }
+  ],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "4bbe99d62288f3f5a4ae969b1498852b685f12b243fbb1da500bd537ff767ac3",
+    "label": "reference image 1",
+    "file_sha256": "bf156bf6de4f1c75e2e53132cf588240a732715ff3f15966f558519f2814e77d",
+    "slug": "rooster_weather_vane"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "key": "q01",
+   "qid": "start:chimney"
+  },
+  {
+   "key": "q02",
+   "qid": "final:chimney"
+  },
+  {
+   "key": "q03",
+   "qid": "event:dish"
+  },
+  {
+   "key": "q04",
+   "qid": "detail:dish:d1"
+  },
+  {
+   "key": "q05",
+   "qid": "event:vane"
+  },
+  {
+   "key": "q06",
+   "qid": "order"
+  },
+  {
+   "key": "q07",
+   "qid": "stmt:src"
+  },
+  {
+   "key": "q08",
+   "qid": "stmt:cam"
+  },
+  {
+   "key": "q09",
+   "qid": "stmt:ref"
+  },
+  {
+   "key": "q10",
+   "qid": "stmt:cut"
+  },
+  {
+   "key": "q11",
+   "qid": "stmt:extra"
+  },
+  {
+   "key": "q12",
+   "qid": "visual:distortion"
+  },
+  {
+   "key": "q13",
+   "qid": "visual:broken_frames"
+  },
+  {
+   "key": "q14",
+   "qid": "visual:morph"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 0,
+   "raw": "Let me analyze the video frames carefully.\n\nThe video to check shows a roof with three red brick chimneys. On the middle chimney, there's a black rooster weather vane mounted on top, and a white satellite dish on the front of the middle chimney.\n\nLet me look at each question.\n\nq01: At the start, what's visible on the middle chimney? Looking at the first frame, I see a black rooster weather vane on top of the middle chimney, and a white satellite dish in front of it (on the front face of the chimney). So both are visible. The rooster is on top, the dish is in front (lower, on the front face). So D: a black rooster weather vane in front of a white satellite dish? Wait, the wording: \"a black rooster weather vane in front of a white satellite dish\" - hmm. Actually the dish is in front of the chimney, the rooster is on top. Let's look at the spatial arrangement. The rooster is at the top of the middle chimney. The white dish is on the front face of the middle chimney, lower down. So the rooster is behind/above the dish? The dish is in front of the chimney body. The rooster is on top. From the camera view, the rooster appears above the dish. The phrase \"in front of\" is ambiguous. Let's consider the options: B says rooster only, C says dish only, D says rooster in front of dish. Since both are present, D is the best match (both visible). The exact \"in front of\" might be a slight misdescription but D is the only option listing both. So q01 = D.\n\nq02: At the end, same as start. Both visible. D.\n\nq03: Does a large round white satellite dish get mounted on the front of the middle chimney? The dish is present throughout but it's already there at the start; no mounting action happens. The question \"Does this happen in the video?\" An action happens only if you can see it take place. The dish is already there in the first frame, no mounting action. So answer B (no).\n\nq04: Is the dish wider than the weather vane? The dish is a large round white dish, the weather vane rooster is smaller. The dish appears wider. Yes. A.\n\nq05: Does the black rooster weather vane get mounted on top of the middle chimney? It's already there at start, no mounting action. So no. B.\n\nq06: Which happens earlier? Neither happens (no mounting actions). So C (only one of them or neither). Actually C says \"only one of them or neither\". Since neither happens, C.\n\nq07: For whole video, three red brick chimneys with clay pots on grey slate roof under cloudy sky. Yes, that's true in all frames. A.\n\nq08: Camera drifts slightly. Looking at frames, the framing seems static actually. The source video had slight drift? In the edited video, the frames look identical in framing. Let's compare first and last larger frames - they look the same. The camera doesn't drift noticeably. Hmm but the source had a slow zoom/drift. In the edited video, the background (chimneys, roof) appears static across frames. Let's look: at 0.00s vs 5.00s, the position of chimneys relative to frame edges looks the same. So no drift. B.\n\nActually wait, the source video shows a slow zoom-in (the roof gets slightly larger over time). In the edited video, the background is the same roof scene. Let's check: source 0.00 the roof edge is lower; source 5.00 the roof is slightly larger (zoomed). In the edited video, does the background zoom? Compare edited 0.00 and 5.00: the chimney positions look the same. Hard to tell. The edited video background might be a static composite. The question asks if camera drifts slightly. I think it's static. I'll say B (no). Hmm but there might be slight drift. Let's look more carefully at the antenna positions. In edited 0.00 the left antenna is at a certain position; in 5.00 same. I'll go with B.\n\nq09: Whenever weather vane can be seen, does it look like the black rooster weather vane in reference image 1? The reference shows a rooster weather vane with E and N letters and a horizontal bar. In the edited video, the rooster is on a horizontal bar but I don't see the E/N letters clearly (the bottom is hidden by the chimney/dish). The rooster shape matches. The statement: \"looks like the black rooster weather vane in reference image 1.\" The rooster silhouette matches. I'd say yes. A.\n\nq10: Whenever it can be seen, no roof tiles from the reference image appear around the weather vane. The reference image 1 shows curved clay roof tiles (terracotta) around the weather vane. In the edited video, the weather vane is on a brick chimney, not on those curved tiles. So no reference-image roof tiles appear around it. Yes. A.\n\nq11: For whole video, apart from houses, roof, chimneys and pots, TV aerials, overhead cable, sky, a bird flying past, weather vane, satellite dish, no other object/person/animal/text appears. Is there a bird flying past? I don't see a bird in any frame. The list includes \"a bird flying past\" as something that may appear. The rule: \"When a statement lists what may appear, look at every frame... If anything that is not in the list can be seen in any frame... answer no.\" Here the list includes a bird flying past, but I don't see a bird. That's fine; the list is what may appear, not must appear. The question is whether anything NOT in the list appears. I see only the listed things (houses, roof, chimneys, pots, aerials, cable, sky, weather vane, dish). No bird actually, but that's allowed. No other objects. So yes. A.\n\nWait, but is there an overhead cable? In the source frames there's a cable on the right edge. In edited frames, yes there's a cable on the right. Good. So all consistent. A.\n\nq12: Warping/melting of hands/bodies/faces/objects? None. A.\n\nq13: Noisy/blank/corrupted frames? None. A.\n\nq14: Object changes shape without visible action? The rooster and dish are static composites; no shape change. None. A.\n\nLet me double check q08. The source video clearly has a slow zoom (the roof grows). The edited video uses the source as background? Compare edited 0.00 and edited 5.00: In 0.00 the right chimney top is near top; in 5.00 similar. The left antenna in 0.00 is at x~450; in 5.00 x~450. Looks static. So no drift. B.\n\nThus final answers.\n\nq01 D, q02 D, q03 B, q04 A, q05 B, q06 C, q07 A, q08 B, q09 A, q10 A, q11 A, q12 A, q13 A, q14 A.\n\nLet me reconsider q09: reference weather vane has the rooster on a perch with a horizontal arrow bar and below a cross with E and N. In edited video we see rooster on a horizontal bar (the arrow). The lower cross with letters is hidden behind the chimney. The visible part (rooster + horizontal bar) matches the reference's rooster + horizontal bar. So \"looks like\" yes. A.\n\nq10: reference roof tiles are the curved terracotta tiles. In edited video around the weather vane we see brick chimney and slate roof, not those curved tiles. So no reference tiles appear. Yes. A.\n\nGood.\n</think>{\"q01\": \"D\", \"q02\": \"D\", \"q03\": \"B\", \"q04\": \"A\", \"q05\": \"B\", \"q06\": \"C\", \"q07\": \"A\", \"q08\": \"B\", \"q09\": \"A\", \"q10\": \"A\", \"q11\": \"A\", \"q12\": \"A\", \"q13\": \"A\", \"q14\": \"A\"}",
+   "finish_reason": "stop",
+   "prompt_tokens": 21901,
+   "output_tokens": 1885,
+   "seconds": 28.09
+  }
+ ],
+ "answers": {
+  "start:chimney": "a black rooster weather vane in front of a white satellite dish",
+  "final:chimney": "a black rooster weather vane in front of a white satellite dish",
+  "event:dish": "no",
+  "detail:dish:d1": "yes",
+  "event:vane": "no",
+  "order": "only one of them or neither",
+  "stmt:src": "yes",
+  "stmt:cam": "no",
+  "stmt:ref": "yes",
+  "stmt:cut": "yes",
+  "stmt:extra": "yes",
+  "visual:distortion": "none",
+  "visual:broken_frames": "none",
+  "visual:morph": "none"
+ },
+ "seconds": {
+  "decode": 0.29,
+  "judge": 28.09,
+  "total": 28.38
+ },
+ "gpu_free_gib": {
+  "before": 5.72,
+  "after": 5.72
+ },
+ "ram_reserve_gib": {
+  "before": 171.6,
+  "after": 171.35569381713867
+ },
+ "health": [
+  [
+   1794861668.5,
+   "72",
+   "1770 MHz",
+   "310.37 W",
+   "0x0000000000000004\n67",
+   "1785 MHz",
+   "304.59 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794861670.6,
+   "78",
+   "930 MHz",
+   "395.69 W",
+   "0x0000000000000004\n66",
+   "1785 MHz",
+   "313.13 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794861672.6,
+   "75",
+   "1470 MHz",
+   "397.02 W",
+   "0x0000000000000004\n66",
+   "1785 MHz",
+   "302.25 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794861674.7,
+   "75",
+   "1425 MHz",
+   "396.36 W",
+   "0x0000000000000004\n66",
+   "1785 MHz",
+   "301.24 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794861676.7,
+   "75",
+   "1380 MHz",
+   "396.46 W",
+   "0x0000000000000004\n67",
+   "1785 MHz",
+   "303.63 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794861678.8,
+   "75",
+   "1425 MHz",
+   "397.60 W",
+   "0x0000000000000004\n68",
+   "1785 MHz",
+   "316.60 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794861680.8,
+   "75",
+   "1425 MHz",
+   "396.69 W",
+   "0x0000000000000004\n67",
+   "1785 MHz",
+   "301.68 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794861682.9,
+   "75",
+   "1470 MHz",
+   "396.88 W",
+   "0x0000000000000004\n67",
+   "1785 MHz",
+   "295.15 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794861684.9,
+   "75",
+   "1455 MHz",
+   "397.41 W",
+   "0x0000000000000004\n67",
+   "1785 MHz",
+   "305.69 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794861687.0,
+   "75",
+   "1485 MHz",
+   "396.94 W",
+   "0x0000000000000004\n67",
+   "1785 MHz",
+   "306.64 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794861689.0,
+   "75",
+   "1485 MHz",
+   "397.22 W",
+   "0x0000000000000004\n67",
+   "1785 MHz",
+   "307.10 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794861691.1,
+   "75",
+   "1500 MHz",
+   "396.84 W",
+   "0x0000000000000004\n67",
+   "1785 MHz",
+   "289.78 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794861693.1,
+   "75",
+   "1455 MHz",
+   "397.28 W",
+   "0x0000000000000004\n68",
+   "1785 MHz",
+   "335.02 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794861695.2,
+   "75",
+   "1455 MHz",
+   "397.29 W",
+   "0x0000000000000004\n68",
+   "1785 MHz",
+   "330.69 W",
+   "0x0000000000000000"
+  ]
+ ]
+}

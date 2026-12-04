@@ -1,0 +1,605 @@
+{
+ "call": {
+  "call_id": "joyai_video_edit__RVE-NonCommutativity-14__path_b",
+  "model": "joyai_video_edit",
+  "item": "RVE-NonCommutativity-14",
+  "path_key": "path_b",
+  "task": "RVE",
+  "video": "/home/user/videogear-models/joyai-video-edit/outputs/tier_b_20261017_RVE-NonCommutativity-14_B_seed0000.mp4",
+  "video_sha256": "49959d3abf6f589ae531c1e356f818693c9b6ffa3d9620a0285bfb2626ba3bc5",
+  "source": {
+   "path": "/home/user/videogear/data/batches/batch_014/input/RVE/RVE-NonCommutativity-14/rotating_silver_cellular_sphere_animation/video.mp4",
+   "sha256": "a1bfcba5b3dd083b46713c02a45d1d22c12b1041aa83b0ffa902d82f654540b6"
+  },
+  "references": [
+   {
+    "slug": "copper_procedural_texture_render",
+    "path": "/home/user/videogear/data/batches/batch_014/input/RVE/RVE-NonCommutativity-14/copper_procedural_texture_render/image.jpg",
+    "sha256": "e028e11f598137d39134d5647549384316c0687f0e8b40663dc480b59136cbf1",
+    "label": "reference image 1"
+   }
+  ]
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-16T22:28:10Z",
+ "template": "stage1_template_v6",
+ "thinking": {
+  "enable_thinking": true,
+  "reasoning_effort": "medium"
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "49959d3abf6f589ae531c1e356f818693c9b6ffa3d9620a0285bfb2626ba3bc5",
+   "native_frames": 81,
+   "native_fps": 16.0,
+   "native_width": 840,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c06050173a23a514c5cd6b1e617518e96aeaafd25dac7269a6a4226c20c3c2e6",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "963844f0be2ce5f5834c73b4ca7bb12a00d30195da3d7936cb86f062c85a46df",
+     "index": 4,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "ac7d3c7311e792704e095b13596a4685cbdf086e2c46d486f47abbc41d527661",
+     "index": 8,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "8153fdd55b47f7c0a0ff45dcab40674b9104a077e2707110977136b0080b29bd",
+     "index": 12,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "cba7d79e0f99cb36d20adba47731dbbc620a0a30613362701cc9e5d858153a74",
+     "index": 16,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "8e080fc109ede8ea8d2448f0cfd74c5eb60e56eba1e2b2d0dc63c1829ad7a659",
+     "index": 20,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "406895ea78427109e257719e04faebc30acabe4715ed339fbc518ce6c3f346a7",
+     "index": 24,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c35c01e3558d03ba557de86fc1453c1dc0d909527830475e5a6bacc6fe92ce88",
+     "index": 28,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "1005089d4a358042a3a50423a78f97f5a3dc74bcf2a40e28f689e019ee1c762e",
+     "index": 32,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "99122502aac45991a6cab0654fff645331bd0c93384f50de88b3498116814194",
+     "index": 36,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5588384252a56cce5510ea036b3c92fe2e5fdd84a774ef06ac21dd139ba0b6d1",
+     "index": 40,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "3ddd550076a01fcb846c3c7e309542cdf49ce825603d3a930934d215b161120f",
+     "index": 44,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "527ecdb05b14bf3d1fd0708ec0c28f4e062666e6a06de372be5be8b86da0ce7f",
+     "index": 48,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "9b2f0853b928934c8901515880322c89c4015df1ff2d76592f8925b4ce514a30",
+     "index": 52,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4f39ca13c475e6cc4bd721f6602e7780533c7ac93fad2c22a87b425e45c21dc8",
+     "index": 56,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c71bc804261ed4ad12300e60716abfb4c02bb15aff13d9124909c239d30eaef3",
+     "index": 60,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "344dc15f871390d8babbaf7eca481d51926b9967dffc9074ba82ccb886d41241",
+     "index": 64,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5219db5a987f83ac929c5a0c53445df66db1bd0d7525b726fbc989be0fba1608",
+     "index": 68,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b7dd146dab13bf1f58b4773e52dfb4035e638ad97deabd4ccd8659e29f3c1a4b",
+     "index": 72,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a0efa2c7f3e2ca505609ae9bae7d00a22bbd4432c653cb4b30a23a12ab9210f7",
+     "index": 76,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4716cbef621ef2e3a463cbdce2f000a07f9d4185eb967cc3f7467ab78a622438",
+     "index": 80,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c06050173a23a514c5cd6b1e617518e96aeaafd25dac7269a6a4226c20c3c2e6",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4716cbef621ef2e3a463cbdce2f000a07f9d4185eb967cc3f7467ab78a622438",
+     "index": 80,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "76bc09dc8824551a187a25a32040efa63dbd5ab1144c396b86c6fb5bbb2aae18",
+    "index": 0,
+    "time_s": 0.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "87be244204a32f8300a50301340e7b737dbe95cfe508a4c44cac50e8c2212b91",
+    "index": 4,
+    "time_s": 0.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "b2bc360b13ff973bf8b3dafb06d44e33b039297e733138a428ecbdbb3750ae01",
+    "index": 8,
+    "time_s": 0.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "5ddb028adf56ceb6436d99bd9f779f670ed4e2b75f57496fcb20ed0a02056d45",
+    "index": 12,
+    "time_s": 0.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "f5cbb65acfdbed2794e066fceffeb70779f5d09a0b90d03dc0500cffa9cf5944",
+    "index": 16,
+    "time_s": 1.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "a7c881f31dce47790f8ff95d58bbf82bebf93beaed8af282e25e90f635d0798f",
+    "index": 20,
+    "time_s": 1.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "a0a7cca4697f77d076cb38e196c39260a3f260d57f73b4f2ae5f1afdac9787e9",
+    "index": 24,
+    "time_s": 1.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "18717ff6caf6533c1f3cd088536116c2216a699e2cf6182580d3a09eddec7dda",
+    "index": 28,
+    "time_s": 1.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "1548f88065e3b3a2a448379bf18b22887870e23b3dfa171d001093bd38447b62",
+    "index": 32,
+    "time_s": 2.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "2a96e9036c79495b6411d7adea2c0c724bb1232f7d1719705c8536fd27ea3ed7",
+    "index": 36,
+    "time_s": 2.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "fb9bb06b8406ab3ec6bce4c4ed873cfe850ea9b60d8f04c20fa10edb4d988636",
+    "index": 40,
+    "time_s": 2.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "241672eb5ebe47911810efd6c6783e047f410dabdcefc83ae6d270c523f12829",
+    "index": 44,
+    "time_s": 2.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "adbbd89d61910701322b15f554f5d13f755d9084dc9316305245fab14d100764",
+    "index": 48,
+    "time_s": 3.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "f73351289762dfb89787fe422e5ea0e0b6114d8c3e7e6f08bdd4bd4a2cec59cf",
+    "index": 52,
+    "time_s": 3.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "7edeae472c78fe0034681531424e335f4b16790ba85e29a5344e4d2049b24056",
+    "index": 56,
+    "time_s": 3.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "d95b26f504d06a241e503acc6f6b15e29a1ac381cae3bc06c6e36370cf6eea49",
+    "index": 60,
+    "time_s": 3.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "fc26a2ed908b30d401d394f60426060b61b2a6a840faa69cabd84fd5e6307a41",
+    "index": 64,
+    "time_s": 4.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "9648c49d18c5645d1fd3d8bdea136ebc693b9386ffec41e80518ead740889f69",
+    "index": 68,
+    "time_s": 4.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "ca976b188affdbe52cdae8ee9b98114f7259bb1325daff6c188f6f68ec201b4e",
+    "index": 72,
+    "time_s": 4.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "f75596aa247d12813b945fd0d87e3ecd6737185716143df7736debe777faf4fd",
+    "index": 76,
+    "time_s": 4.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "149544c4f017b22cecfcc2c9dd84746bd737b5e3c1c07a33ed308d491b4700de",
+    "index": 80,
+    "time_s": 5.0
+   }
+  ],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "a461c52baddd1685c0c2ffe77cac98bc6c8728b8d197a91597f6832aae70757e",
+    "label": "reference image 1",
+    "file_sha256": "e028e11f598137d39134d5647549384316c0687f0e8b40663dc480b59136cbf1",
+    "slug": "copper_procedural_texture_render"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "key": "q01",
+   "qid": "start:sphere"
+  },
+  {
+   "key": "q02",
+   "qid": "final:sphere"
+  },
+  {
+   "key": "q03",
+   "qid": "start:bg"
+  },
+  {
+   "key": "q04",
+   "qid": "final:bg"
+  },
+  {
+   "key": "q05",
+   "qid": "event:copper"
+  },
+  {
+   "key": "q06",
+   "qid": "event:negative"
+  },
+  {
+   "key": "q07",
+   "qid": "order"
+  },
+  {
+   "key": "q08",
+   "qid": "stmt:src"
+  },
+  {
+   "key": "q09",
+   "qid": "stmt:keep"
+  },
+  {
+   "key": "q10",
+   "qid": "stmt:ref"
+  },
+  {
+   "key": "q11",
+   "qid": "stmt:extra"
+  },
+  {
+   "key": "q12",
+   "qid": "visual:distortion"
+  },
+  {
+   "key": "q13",
+   "qid": "visual:broken_frames"
+  },
+  {
+   "key": "q14",
+   "qid": "visual:morph"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 0,
+   "raw": "Let me analyze the video frames carefully.\n\nThe video to check shows a sphere with a glossy copper brown texture on a dark background. The sphere is turning/rotating throughout the video, with its cells (the bulging segments) shifting and changing as it rotates.\n\nReference image 1 shows a glossy brown copper wavy texture.\n\nSource video shows a silver/metallic sphere on a dark background, rotating.\n\nNow let me go through each question:\n\nq01: At the start of the video, what colour is the sphere? Looking at the first frame, it's a glossy copper brown sphere. Answer: C\n\nq02: At the end of the video, what colour is the sphere? Looking at the last frame, it's still glossy copper brown. Answer: C\n\nq03: At the start, is the background dark or pale? The background is dark (dark blue/black). Answer: A\n\nq04: At the end, is the background dark or pale? Dark. Answer: A\n\nq05: Does the whole sphere get covered with the glossy brown copper texture of the reference image, and the texture follows the sphere as it turns? Looking at the frames, the sphere is covered in copper brown texture throughout, and as it turns the texture follows. Yes. Answer: A\n\nq06: Does the entire frame get turned into its photo negative? I don't see any frame that looks like a photo negative. The background stays dark, the sphere stays copper. No negative inversion. Answer: B\n\nq07: Which happens earlier? A) copper texture follows sphere, B) photo negative. Since B never happens, and A happens throughout, the answer would be C (only one of them or neither) - actually A happens, B doesn't. So \"only one of them\" happens. The question asks which happens earlier. Since only A happens, the answer is C (only one of them or neither). Wait, let me re-read. \"Which of these happens earlier in the video?\" Options: A, B, C (only one of them or neither), D (cannot tell). Since A happens and B doesn't, only one of them happens, so C. Answer: C\n\nq08: At the start, is this true? A silver sphere turns at the centre... No, at the start it's a copper brown sphere, not silver. Answer: B\n\nq09: For the whole video, is this true? The sphere keeps turning, with its cells bulging and shifting. Looking at all frames, yes the sphere is rotating and the cells are shifting. Answer: A\n\nq10: Whenever it can be seen, is the copper surface like the glossy brown copper texture of reference image 1? The reference image shows a wavy copper texture. The sphere in the video has a copper brown glossy texture. They look similar in color and glossiness. I'd say yes. Answer: A\n\nq11: For the whole video, apart from what the source video shows and the copper texture, no other object, person, animal or text appears. The source shows a sphere on dark background. The edited video shows a copper sphere on dark background. No other objects. Answer: A\n\nq12: How bad is the worst warping or melting of hands, bodies, faces or objects? There are no hands, bodies, or faces. The sphere is a 3D object that's rotating. There's no warping or melting of objects in a problematic way. The sphere's cells shift as part of the rotation animation. I'd say none. Answer: A\n\nq13: How bad are the worst noisy, blank, corrupted or torn frames? The frames look clean. Answer: A\n\nq14: How bad is the worst case of an object that changes its shape or turns into another object without a visible action? The sphere's cells bulge and shift as it rotates, which is part of the animation. This is the expected behavior of the 3D object. I'd say none or minor. The cells do change shape as the sphere rotates, but that's the nature of the 3D model rotating. I'll say A (none) since it's a continuous rotation animation.\n\nLet me reconsider q12 and q14. The sphere is a 3D rendered object that rotates. The cells on its surface shift and bulge as part of the rotation. This is normal for a 3D animation. There's no \"warping or melting\" in the sense of AI artifacts. So A for q12. For q14, the object doesn't change into another object, it just rotates. So A.\n\nFinal answers:\nq01: C\nq02: C\nq03: A\nq04: A\nq05: A\nq06: B\nq07: C\nq08: B\nq09: A\nq10: A\nq11: A\nq12: A\nq13: A\nq14: A\n</think>{\"q01\": \"C\", \"q02\": \"C\", \"q03\": \"A\", \"q04\": \"A\", \"q05\": \"A\", \"q06\": \"B\", \"q07\": \"C\", \"q08\": \"B\", \"q09\": \"A\", \"q10\": \"A\", \"q11\": \"A\", \"q12\": \"A\", \"q13\": \"A\", \"q14\": \"A\"}",
+   "finish_reason": "stop",
+   "prompt_tokens": 21738,
+   "output_tokens": 1179,
+   "seconds": 18.34
+  }
+ ],
+ "answers": {
+  "start:sphere": "glossy copper brown",
+  "final:sphere": "glossy copper brown",
+  "start:bg": "dark",
+  "final:bg": "dark",
+  "event:copper": "yes",
+  "event:negative": "no",
+  "order": "only one of them or neither",
+  "stmt:src": "no",
+  "stmt:keep": "yes",
+  "stmt:ref": "yes",
+  "stmt:extra": "yes",
+  "visual:distortion": "none",
+  "visual:broken_frames": "none",
+  "visual:morph": "none"
+ },
+ "seconds": {
+  "decode": 0.38,
+  "judge": 18.34,
+  "total": 18.72
+ },
+ "gpu_free_gib": {
+  "before": 5.72,
+  "after": 5.72
+ },
+ "ram_reserve_gib": {
+  "before": 170.78,
+  "after": 170.6634407043457
+ },
+ "health": [
+  [
+   1794868071.7,
+   "70",
+   "1785 MHz",
+   "287.78 W",
+   "0x0000000000000004\n64",
+   "1785 MHz",
+   "344.46 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794868073.8,
+   "76",
+   "915 MHz",
+   "397.60 W",
+   "0x0000000000000004\n65",
+   "1785 MHz",
+   "320.33 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794868075.8,
+   "72",
+   "1485 MHz",
+   "397.01 W",
+   "0x0000000000000004\n65",
+   "1785 MHz",
+   "331.06 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794868077.9,
+   "72",
+   "1470 MHz",
+   "395.80 W",
+   "0x0000000000000004\n65",
+   "1785 MHz",
+   "352.85 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794868079.9,
+   "72",
+   "1470 MHz",
+   "397.28 W",
+   "0x0000000000000004\n65",
+   "1785 MHz",
+   "359.41 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794868082.0,
+   "72",
+   "1500 MHz",
+   "396.81 W",
+   "0x0000000000000004\n65",
+   "1785 MHz",
+   "296.44 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794868084.0,
+   "72",
+   "1515 MHz",
+   "396.80 W",
+   "0x0000000000000004\n64",
+   "1785 MHz",
+   "297.07 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794868086.1,
+   "72",
+   "1485 MHz",
+   "397.12 W",
+   "0x0000000000000004\n64",
+   "1785 MHz",
+   "304.44 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794868088.1,
+   "72",
+   "1515 MHz",
+   "397.29 W",
+   "0x0000000000000004\n63",
+   "1785 MHz",
+   "299.45 W",
+   "0x0000000000000000"
+  ]
+ ]
+}

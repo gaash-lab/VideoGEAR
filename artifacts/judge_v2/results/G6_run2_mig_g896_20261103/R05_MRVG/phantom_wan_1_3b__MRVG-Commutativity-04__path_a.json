@@ -1,0 +1,412 @@
+{
+ "call": {
+  "call_id": "phantom_wan_1_3b__MRVG-Commutativity-04__path_a",
+  "model": "phantom_wan_1_3b",
+  "item": "MRVG-Commutativity-04",
+  "path_key": "path_a",
+  "task": "MRVG",
+  "video": "/home/user/videogear-models/phantom-wan-1.3b/outputs/tier_a_20261010_MRVG-Commutativity-04_A_seed0000.mp4",
+  "video_sha256": "c9e10b473fe95b0a962fc45142f3a9d428b083c01e0aa72fbc76ec736de614ed",
+  "source": null,
+  "references": [
+   {
+    "slug": "wooden_chessboard_with_arranged_pieces",
+    "path": "/home/user/videogear/data/batches/batch_004/input/MRVG/MRVG-Commutativity-04/wooden_chessboard_with_arranged_pieces/image.jpg",
+    "sha256": "7dc02451d2dacac5427405be1f8978bd3db5593c80112ec818e608da64de4c0c",
+    "label": "reference image 1"
+   },
+   {
+    "slug": "pale_chess_king",
+    "path": "/home/user/videogear/data/batches/batch_004/input/MRVG/MRVG-Commutativity-04/pale_chess_king/image.jpg",
+    "sha256": "d9a04a1ee4b05c283caea8b0872f1fab9439dcf903c7c2b3ce6d5a08479857c3",
+    "label": "reference image 2"
+   },
+   {
+    "slug": "light_wooden_chess_pawn",
+    "path": "/home/user/videogear/data/batches/batch_004/input/MRVG/MRVG-Commutativity-04/light_wooden_chess_pawn/image.jpg",
+    "sha256": "1124fd49343e8024d9cf5c81bca8a264f97d0266fc250257324ff19960601a6a",
+    "label": "reference image 3"
+   }
+  ]
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-06T07:11:33Z",
+ "template": "stage1_template_v6",
+ "thinking": {
+  "enable_thinking": false
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "c9e10b473fe95b0a962fc45142f3a9d428b083c01e0aa72fbc76ec736de614ed",
+   "native_frames": 81,
+   "native_fps": 16.0,
+   "native_width": 832,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "f8ee4b94f2f6893230f15defa700edd13623b9dcdb6f28b4c8fc987585bec8d0",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "ff5df608b991f6003da6b0b9c801295d354ecfa005f1663fbf308abd829ce75f",
+     "index": 4,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b132460685114aad2df90b0226ecfdfb93b9ef23e42b179e878b9c59bb4cbd0a",
+     "index": 8,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "36acb97b52f53fb204b7a4a3fc0131b1e2b1b646fc859dd9915791e970f398d4",
+     "index": 12,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "83bf3130333dac7e300ae96fa8e84f48bb010a0cf633e78b109ee82578d40a7e",
+     "index": 16,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "e16ca0245f617b267b8cac53da09dfb2c7b85b915c460cdfdbdc704c41f7d0b4",
+     "index": 20,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b7dd6b1ce712404fe129187abb976641ec047dde59fa301200fa43f8a70f850e",
+     "index": 24,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "25f30b659e1e39a1c21009e261aa801e1329c41f2608c0627e98472cf2f90789",
+     "index": 28,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "da96b559a63b89f8147672e08fc77078dfac5e11f899d1b8a6d76e1db8e792c6",
+     "index": 32,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "19d72d2e9b664ee39f80598ce200f3b8785df3d35b718d95dca97cfe2394ac45",
+     "index": 36,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4ae1764f444b5fe9b7a9f1c46d40c50bc422e2cbf2a8429ebbb2fccd845d29b0",
+     "index": 40,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "37fa3cd7c6c4f6a9e9a472f7c51efe52a86f2c5e23502cd19d498515e3f0f0ac",
+     "index": 44,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a9affaeeaddf5fadd37f5d8d5f6384ea34f2d24a0baec3bfbcd362940e079ad2",
+     "index": 48,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "0abe21200e2a15ef6e66eb483e78c2b4c4ddec352e87f3eae32c017fc3fd963a",
+     "index": 52,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a7fc5f20f0449d9ea3c6693090ca5af2db7945fc8762258b025ff0b13c72667e",
+     "index": 56,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d63ed48f288710c965f65a1deb275a96d2b8632dc4ef9db2c1a4f066c168cec1",
+     "index": 60,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "757e56bdd82e573c798f9b14a41587dd0de066a93238f8205b5f8f9edc28d2c5",
+     "index": 64,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "61f047be6d8770b6f3aa92f7106183feb592d29ac1e23f2b7c2b2ac83549d9cf",
+     "index": 68,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "2d6cc9edd8ea561566844041693401bf6eee0b249c29d1779ed26b3b48118538",
+     "index": 72,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "6098190da277c3545a5bba096c10341ead4d06b626b0c7f96ea04b768a0b8814",
+     "index": 76,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d3e4c24180e0c2ae897432b1b9b311b905c63ad244396247eb81374a8cd622fb",
+     "index": 80,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "f8ee4b94f2f6893230f15defa700edd13623b9dcdb6f28b4c8fc987585bec8d0",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d3e4c24180e0c2ae897432b1b9b311b905c63ad244396247eb81374a8cd622fb",
+     "index": 80,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "368cf5e67f85d60e3706de58c8cfc108dbad2bd0b240989d81e5f237dbea4ee0",
+    "label": "reference image 1",
+    "file_sha256": "7dc02451d2dacac5427405be1f8978bd3db5593c80112ec818e608da64de4c0c",
+    "slug": "wooden_chessboard_with_arranged_pieces"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "54c5755de927862ec3fe4fefa73f13942323e162a3113b7ad772cda635246da4",
+    "label": "reference image 2",
+    "file_sha256": "d9a04a1ee4b05c283caea8b0872f1fab9439dcf903c7c2b3ce6d5a08479857c3",
+    "slug": "pale_chess_king"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "d2021196019eb37f1b0b0a13f3c3a4f040a70995173dc711da15df6a6113a5d9",
+    "label": "reference image 3",
+    "file_sha256": "1124fd49343e8024d9cf5c81bca8a264f97d0266fc250257324ff19960601a6a",
+    "slug": "light_wooden_chess_pawn"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "key": "q01",
+   "qid": "start:king"
+  },
+  {
+   "key": "q02",
+   "qid": "final:king"
+  },
+  {
+   "key": "q03",
+   "qid": "start:pawn"
+  },
+  {
+   "key": "q04",
+   "qid": "final:pawn"
+  },
+  {
+   "key": "q05",
+   "qid": "event:king"
+  },
+  {
+   "key": "q06",
+   "qid": "event:pawn"
+  },
+  {
+   "key": "q07",
+   "qid": "order"
+  },
+  {
+   "key": "q08",
+   "qid": "stmt:scene"
+  },
+  {
+   "key": "q09",
+   "qid": "stmt:table"
+  },
+  {
+   "key": "q10",
+   "qid": "stmt:others"
+  },
+  {
+   "key": "q11",
+   "qid": "stmt:cut"
+  },
+  {
+   "key": "q12",
+   "qid": "stmt:ref1"
+  },
+  {
+   "key": "q13",
+   "qid": "stmt:ref2"
+  },
+  {
+   "key": "q14",
+   "qid": "stmt:ref3"
+  },
+  {
+   "key": "q15",
+   "qid": "stmt:extra"
+  },
+  {
+   "key": "q16",
+   "qid": "visual:distortion"
+  },
+  {
+   "key": "q17",
+   "qid": "visual:broken_frames"
+  },
+  {
+   "key": "q18",
+   "qid": "visual:morph"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 0,
+   "raw": "{\"q01\": \"A\", \"q02\": \"A\", \"q03\": \"A\", \"q04\": \"A\", \"q05\": \"B\", \"q06\": \"B\", \"q07\": \"C\", \"q08\": \"A\", \"q09\": \"A\", \"q10\": \"A\", \"q11\": \"A\", \"q12\": \"A\", \"q13\": \"A\", \"q14\": \"A\", \"q15\": \"A\", \"q16\": \"A\", \"q17\": \"A\", \"q18\": \"A\"}",
+   "finish_reason": "stop",
+   "prompt_tokens": 13426,
+   "output_tokens": 145,
+   "seconds": 3.39
+  }
+ ],
+ "answers": {
+  "start:king": "on the table beside the board",
+  "final:king": "on the table beside the board",
+  "start:pawn": "on the table beside the board",
+  "final:pawn": "on the table beside the board",
+  "event:king": "no",
+  "event:pawn": "no",
+  "order": "only one of them or neither",
+  "stmt:scene": "yes",
+  "stmt:table": "yes",
+  "stmt:others": "yes",
+  "stmt:cut": "yes",
+  "stmt:ref1": "yes",
+  "stmt:ref2": "yes",
+  "stmt:ref3": "yes",
+  "stmt:extra": "yes",
+  "visual:distortion": "none",
+  "visual:broken_frames": "none",
+  "visual:morph": "none"
+ },
+ "seconds": {
+  "decode": 0.21,
+  "judge": 3.39,
+  "total": 3.6
+ },
+ "gpu_free_gib": {
+  "before": 54.43,
+  "after": 53.56
+ },
+ "ram_reserve_gib": {
+  "before": 176.95,
+  "after": 176.81935501098633
+ },
+ "health": [
+  [
+   1793949089.7,
+   "53",
+   "1770 MHz",
+   "319.38 W",
+   "0x0000000000000004\n56",
+   "1785 MHz",
+   "183.40 W",
+   "0x0000000000000000"
+  ],
+  [
+   1793949091.8,
+   "58",
+   "1680 MHz",
+   "391.43 W",
+   "0x0000000000000004\n55",
+   "1785 MHz",
+   "180.74 W",
+   "0x0000000000000000"
+  ]
+ ]
+}

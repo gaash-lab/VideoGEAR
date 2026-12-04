@@ -1,0 +1,683 @@
+{
+ "call": {
+  "call_id": "joyai_video_edit__TAE-Inverse-04__single",
+  "model": "joyai_video_edit",
+  "item": "TAE-Inverse-04",
+  "path_key": "single",
+  "task": "TAE",
+  "video": "/home/user/videogear-models/joyai-video-edit/outputs/tier_a_20261010_TAE-Inverse-04_single_seed0000.mp4",
+  "video_sha256": "1ac461b57c6c03a03ff9c5f89e06e4bd26e66fa5a6d07b46c3fd2ff802758eea",
+  "source": {
+   "path": "/home/user/videogear/data/batches/batch_004/input/TAE/TAE-Inverse-04/black_convertible_starting_to_close_its_roof/video.mp4",
+   "sha256": "1b6a047000fbd44d830076265d486291f8dcb59249807ce8e76d678116befef0"
+  },
+  "references": []
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-16T21:25:51Z",
+ "template": "stage1_template_v6",
+ "thinking": {
+  "enable_thinking": true,
+  "reasoning_effort": "medium"
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "1ac461b57c6c03a03ff9c5f89e06e4bd26e66fa5a6d07b46c3fd2ff802758eea",
+   "native_frames": 81,
+   "native_fps": 16.0,
+   "native_width": 840,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "7563808f94800749b9b7716381bbed67ac569438980b784e7d378305bc01be21",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "7fde8cf464eb44c76c9beaf288598dd95e89d53a8d8d3e9ee347101c877c5eec",
+     "index": 4,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "901e467c1759a73efbe4a13812537ec38f430ca0cfce27f4e464bc5ba443af6b",
+     "index": 8,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "dc6a1eefc10607ed8905cda1a9c4267b9bf7c5ca1c672ba6e01939c4e7c8a95f",
+     "index": 12,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "6b038db88ea815710bd769e863294b68fb16d441b44f73bc05308acbfe753af9",
+     "index": 16,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "66b631588cfca37cd71dbff33e7dc181883dcfea5e1d10f69ebfd86bd60faeec",
+     "index": 20,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "edbf2aa9682eb97d8813f7cf2cb33f9f63a9748804c546ea9e19f87d2dd48a89",
+     "index": 24,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a6477d81213cb3f29fb7c79dd19f665c50f3cd0748ffa84e5bd9c6ad0ae444e3",
+     "index": 28,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "8c878f51ce0e6564424c35eff54658d913528710e9d018836661bff8dd9b6c2f",
+     "index": 32,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "2eb9d945ce99abde2f6a567f30eb7b1c8b9fa4423b398df70eb8b4dc737b99fd",
+     "index": 36,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "ea48cd6354fb610208edb5e5cc1fc29ccfaebb331bd7e48822b65ce99d4d2655",
+     "index": 40,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "e2b276a1fc2d2bac7fbd15fa7588b6af98b2b1d04b3dbbc5a04026bec1d70441",
+     "index": 44,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "e014877a74ac1fdcc30c08d10dc80250c2c6cd6d2bdc1e3da9a2dd6a4a300d76",
+     "index": 48,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "1bd3170e017f56ba927efcdad8d8855986dc2d0b605f00b050722d6b8af51578",
+     "index": 52,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a61f6da23ac53ab3e595079688a1374f9576901d36b9448f3574305f9c831c0a",
+     "index": 56,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5dad10f9e2874395f97f722eb4eeb903d25347280e1fa7adb13c07c79d3f5bc2",
+     "index": 60,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "762d741d03ed37bcbdd498836f58166d88c77eb51dd641599e775fb9dd202aa4",
+     "index": 64,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4ae7f7488769328774d88c3861bbb31636b9da8185b43b180a7f1104cc30822c",
+     "index": 68,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5959b25159fae11d8e9d251b918e698e30657311a5af57538db6b08911def88a",
+     "index": 72,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "e91d4ef4142e1c8c9ab414b9882b5e4aa3bf822ed70a0a2923d1f04f99fe2555",
+     "index": 76,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "73f3aa440945cb10035e340597eaeeec431c0adf411838837d35ce6c18c6a38c",
+     "index": 80,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "7563808f94800749b9b7716381bbed67ac569438980b784e7d378305bc01be21",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "73f3aa440945cb10035e340597eaeeec431c0adf411838837d35ce6c18c6a38c",
+     "index": 80,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "5ab78e988cdae31b0885d46c979d803dfd935c3276429a24843007407b0ada29",
+    "index": 0,
+    "time_s": 0.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "35e00baee0867ed34d214c0f99454a083d8442595bf135447be7340eeb430766",
+    "index": 4,
+    "time_s": 0.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "b24f03c4b6bd3b16e165d9410d652828a1539da3dc7316c962381078cae3a642",
+    "index": 8,
+    "time_s": 0.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "085a0b0e8812fdc82de763c79b04d4f0ef1f3bd24513dbe8327834d60f02256e",
+    "index": 12,
+    "time_s": 0.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "3b21facff8da8963bc267c0181da585885ca0b9c9fe039cadd216641a273a9b2",
+    "index": 16,
+    "time_s": 1.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "383f6a21eab097cc9f9cf9d6567df3c4ca877bf59c48745ce20c975fe4fd788a",
+    "index": 20,
+    "time_s": 1.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "3a26f2f7de4ccbf58e8ef9ec9b16c1df845c77ef04dc21d14b548d2013093ebe",
+    "index": 24,
+    "time_s": 1.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "1cd9d4d4dfa79d868dd0d7c376afab35ce4f6e69222357f3297c5c1a35a059d3",
+    "index": 28,
+    "time_s": 1.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "31cbbf2fc05dbcd5604201ec65c22690a169c97d0e710f991b85e36d125a2e6d",
+    "index": 32,
+    "time_s": 2.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "3d5080508ff1bad518fc476f9939eb40121d8a600d09c45f1eb238c636c43ce4",
+    "index": 36,
+    "time_s": 2.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "4dd6f781d168efa5567a5bb69a3cbeff3841759b48bb2249c88eed9ab3f8e442",
+    "index": 40,
+    "time_s": 2.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "463aaee749e40b458520087e5bdc428780b81341cd83fcaf8ea77310b637357d",
+    "index": 44,
+    "time_s": 2.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "0c0111775d40bb0cc80a45773a0401b281248d3e7f8eea9eed4e7288d5ce539e",
+    "index": 48,
+    "time_s": 3.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "bff267d18f8859bb437735c9465a2b800e89bf83e6b64cc9ae25a4553f7510d4",
+    "index": 52,
+    "time_s": 3.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "d4fb019723d2e0d2d7889c1ec7911a24ddbcd9b0500f436579a5b7906659c3fc",
+    "index": 56,
+    "time_s": 3.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "1cfbb053d563b720c5d7a869e2dd7111d8a8b3b029f35c5825bfb1c70c9729f1",
+    "index": 60,
+    "time_s": 3.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "fbdda41262dc9852292d436b84b9a5b6702a76d12204afcdd4896667c0db2013",
+    "index": 64,
+    "time_s": 4.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "d9f4af1094283a873c52d5e35fe7243412776116b5f59a95cbbc618f7ee63e87",
+    "index": 68,
+    "time_s": 4.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "9cffd966d87f53d78f3efc4e8b1b8f9e570c0e368cca3df0f2b4b35c7255a699",
+    "index": 72,
+    "time_s": 4.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "c420cdc9086060f7dea557672525bab82adefcf7845d78b70a4d29f6e08eed10",
+    "index": 76,
+    "time_s": 4.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "1222ffd111159e33367ab3c37142aca0d32ec7563ff72f08607d84135097244b",
+    "index": 80,
+    "time_s": 5.0
+   }
+  ],
+  "references": []
+ },
+ "questions": [
+  {
+   "key": "q01",
+   "qid": "start:lid"
+  },
+  {
+   "key": "q02",
+   "qid": "final:lid"
+  },
+  {
+   "key": "q03",
+   "qid": "event:down"
+  },
+  {
+   "key": "q04",
+   "qid": "event:up"
+  },
+  {
+   "key": "q05",
+   "qid": "order"
+  },
+  {
+   "key": "q06",
+   "qid": "stmt:src"
+  },
+  {
+   "key": "q07",
+   "qid": "stmt:roof"
+  },
+  {
+   "key": "q08",
+   "qid": "stmt:extra"
+  },
+  {
+   "key": "q09",
+   "qid": "visual:distortion"
+  },
+  {
+   "key": "q10",
+   "qid": "visual:broken_frames"
+  },
+  {
+   "key": "q11",
+   "qid": "visual:morph"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 0,
+   "raw": "Let me analyze the video frames carefully.\n\nThe video to check shows a black convertible (BMW) with red seats parked on a lane, seen from behind. The rear deck lid (the boot lid / trunk lid) is the focus.\n\nLet me look at the frames of the video to check:\n\n[0.00 s]: The rear deck lid is standing high above the boot (open, lifted up). Actually it looks like it's in a high position, partly open. Let me look. The lid is up, angled. There's a red top edge visible.\n\n[0.25 s]: similar, lid high.\n\n[0.50 s]: lid high.\n\n[0.75 s]: lid high.\n\n[1.00 s]: lid high.\n\n[1.25 s]: lid high, more vertical.\n\n[1.50 s]: lid high.\n\n[1.75 s]: lid high, starting to tilt.\n\n[2.00 s]: lid tilting down.\n\n[2.25 s]: lid more horizontal.\n\n[2.50 s]: lid horizontal-ish, motion blur.\n\n[2.75 s]: lid lower, red underside visible.\n\n[3.00 s]: lid lower.\n\n[3.25 s]: lid lower, red underside.\n\n[3.50 s]: lid lower.\n\n[3.75 s]: lid lower.\n\n[4.00 s]: lid lower.\n\n[4.25 s]: lid lower, more horizontal.\n\n[4.50 s]: lid horizontal, motion blur.\n\n[4.75 s]: lid flat-ish on boot? The red part is horizontal at the back.\n\n[5.00 s]: lid flat on boot (closed), red edge horizontal.\n\nSo the video shows the deck lid swinging DOWN from a high position to flat/closed on the boot.\n\nWait, but the source video shows the opposite: the source starts with the lid closed (flat) and then it lifts up (opens). The edited video seems to be a reversed or different sequence. Let's compare.\n\nSource 0.00s: lid flat closed.\nSource 0.25s: lid slightly lifted.\n...\nSource 5.00s: lid high open.\n\nSo source shows lid opening (lifting up).\n\nThe video to check: at 0.00s the lid is high (open), and at 5.00s the lid is flat closed. So the edited video shows the lid closing (swinging down). This is essentially the reverse of the source, or a different clip.\n\nNow the questions:\n\nq01: At the start of the video: Where is the rear deck lid? At 0.00s it's standing high above the boot. So B.\n\nLet me double check the first frame larger: the lid is up, angled, with red top. Yes standing high above the boot. B.\n\nq02: At the end: lid flat and closed on boot. Last frame larger shows lid horizontal flat on boot with red edge. So A.\n\nq03: Does the deck lid swing down until flat closed? Yes, we see it go from high to flat. A.\n\nq04: Does the rear deck lid swing up until high? No, it goes down. B.\n\nq05: Which happens earlier? The swing down happens (the whole video). The swing up does not happen. So only one of them (the down). C.\n\nq06: At start, is it true: black open convertible with red seats parked on lane, seen from behind, as its rear deck lid starts to lift. At start the lid is high and then it goes down, not lift. So \"starts to lift\" is false. So B (no).\n\nWait, but at the very start, is the lid lifting or lowering? In the edited video, from 0.00 to 0.25 etc the lid stays high then begins to lower around 1.75-2.0. So it's not lifting. So the statement \"as its rear deck lid starts to lift\" is false. So B.\n\nq07: For whole video, roof stays folded away. The roof (the soft top) is folded away in all frames (it's a convertible with top down). Yes. A.\n\nq08: Apart from what source shows, no other object/person/animal/text appears. The source shows the car, lane, grass, fence, trees, sky, clouds. The edited video shows the same scene. No extra objects. So yes. A.\n\nBut wait, the edited video has some warping/melting artifacts (the lid shape changes weirdly, red parts appear). But those are part of the car's lid, not new objects. The question is about other object/person/animal/text. None appear. So A.\n\nq09: Worst warping/melting of hands, bodies, faces or objects. There's no hands/bodies/faces. Objects: the lid warps/melts a bit (the shape changes, red appears, motion blur). Is that \"warping or melting of objects\"? The lid's shape changes in a way that's a bit odd (the red top edge, the lid bending). I'd say minor to clear. Let's look: at 2.5s there's motion blur, at 2.75-3.5 the lid has a red underside and looks a bit melted/warped. The shape of the lid is somewhat distorted compared to source. I'd call it clear? Hmm.\n\nThe question asks \"How bad is the worst warping or melting of hands, bodies, faces or objects?\" Options none/minor/clear/severe/broken/cannot tell.\n\nThe lid does warp: in the edited video the lid's geometry is a bit off (the red part, the way it folds). But it's mostly a coherent lid moving. I'd say minor. Actually the red color on the lid is odd (in source the lid is black; in edited there's red on the lid top/underside). That's a color/shape change. But warping/melting specifically... The lid at 2.5s is blurred, at 4.5s blurred. The shape at 3.0-4.0 looks like the lid is bent with a red band. I think it's minor warping. Let's go B (minor).\n\nHmm but the red appearing on the lid is a notable artifact. But the question is about warping/melting of objects. The lid does change shape in a slightly unnatural way. I'll say minor.\n\nq10: Worst noisy/blank/corrupted/torn frames. There's motion blur at 2.5 and 4.5 but not corrupted/torn. I'd say none or minor. The frames look fine, just motion blur. I'll say A (none) or B (minor). Motion blur isn't corruption. I'll say A none.\n\nActually there's some blur but not \"noisy, blank, corrupted or torn\". So none. A.\n\nq11: Worst case of an object that changes its shape or turns into another object without visible action causing it. The lid changes shape (the red band appears, the lid bends) but it's being moved (the action of closing). Hmm. The red color appearing on the lid is a change without cause. But shape change? The lid's shape is consistent with closing. I think there's no object turning into another. The lid warps a little. I'd say minor or none. The red top edge in early frames vs red underside later is a color flip, not shape. I'll say B minor? Or A none?\n\nLet's think about q11 more carefully. \"an object that changes its shape or turns into another object without a visible action that causes it.\" The lid is being acted upon (closing), so shape changes are caused. The red color is a texture change not shape. I think none. But the warping in q09 we said minor. For q11, the lid doesn't turn into another object. So none. A.\n\nHmm but the lid's shape does look a bit melted in some frames (the way the red band and the lid bend). That could be considered shape change without cause. But it's part of the closing motion. I'll go with B minor to be safe? The instructions want consistency: if there's warping (q09 minor), then shape change (q11) might also be minor. But q11 specifically is \"changes its shape or turns into another object without a visible action that causes it.\" The closing action causes shape change. So no uncaused shape change. I'll say A none.\n\nLet me reconsider q09. The warping/melting: the lid in edited video has a red top in early frames that's not in source (source lid is all black). That's a color artifact, not warping. The shape of the lid is roughly correct. There's motion blur. I think warping is minor at most. I'll keep B.\n\nActually, look at frames 2.75-4.0: the lid has a big red horizontal band on its underside and the lid looks like it's bent into an L with red. In source, the lid underside is black. So the edited version added red and the shape is a bit off. This is warping/melting of the object (the lid). I'd call it clear? The red band is quite prominent and the lid shape is distorted. Hmm.\n\nLet's look at the larger last frame: the lid is flat with a red band on the left part (the rear edge). In source last frame (5.0s) the lid is high open, black. So the edited last frame shows lid closed with red edge. The red is the underside of the lid showing. That's plausible (the underside could be red? No, source underside is black). So it's an artifact.\n\nI think the warping is \"clear\" because the lid's appearance is noticeably off (red band, bent shape). But it's still recognizable as the lid. I'll go with C clear? Or B minor?\n\nThis is too detailed. Let's think about typical grading: minor = small distortions; clear = obvious. The red band and the bent lid are obvious. I'll say C clear for q09.\n\nHmm but the question lumps \"hands, bodies, faces or objects\". The object (lid) warps. The red band is a clear distortion. I'll go C.\n\nFor q11, the lid changes shape (bends, red band) \u2014 but is there a visible action causing it? The closing action is visible. So the shape change is caused. So q11 none. But the red band appearing is a texture change not shape. I'll say A none for q11.\n\nWait, but if the lid warps (q09 clear), that warping is a shape change. Is it caused by a visible action? The lid is moving (closing), so the shape change during motion is expected. The \"warping/melting\" is the unnatural part. For q11, \"changes its shape ... without a visible action that causes it\" \u2014 the closing is the action, so the shape change is caused. The melting/warping is the unnatural distortion but it's tied to the motion. I think q11 = none or minor. I'll say B minor to acknowledge the slight unnatural shape.\n\nHmm, I'm overthinking. Let's settle:\n\nq09: B (minor) \u2014 there is some warping/blur but not severe.\nq10: A (none) \u2014 no corrupted frames.\nq11: A (none) \u2014 no object turns into another; shape changes are due to the closing action.\n\nActually the red band is a clear visual artifact. But \"warping or melting\" specifically refers to geometry distortion. The lid geometry is mostly fine; the red is color. So warping minor. Good.\n\nLet me finalize:\n\nq01 B\nq02 A\nq03 A\nq04 B\nq05 C\nq06 B\nq07 A\nq08 A\nq09 B\nq10 A\nq11 A\n\nDouble check q06: \"as its rear deck lid starts to lift.\" At start the lid is high and then lowers. So it does not start to lift. So statement false \u2192 B.\n\nq05: only the down-swing happens, the up-swing does not. So \"only one of them\" \u2192 C.\n\nq08: no extra objects. The scene matches source. Yes A.\n\nI'm comfortable.\n</think>{\"q01\": \"B\", \"q02\": \"A\", \"q03\": \"A\", \"q04\": \"B\", \"q05\": \"C\", \"q06\": \"B\", \"q07\": \"A\", \"q08\": \"A\", \"q09\": \"B\", \"q10\": \"A\", \"q11\": \"A\"}",
+   "finish_reason": "stop",
+   "prompt_tokens": 21150,
+   "output_tokens": 2825,
+   "seconds": 40.52
+  }
+ ],
+ "answers": {
+  "start:lid": "standing high above the boot",
+  "final:lid": "flat and closed on the boot",
+  "event:down": "yes",
+  "event:up": "no",
+  "order": "only one of them or neither",
+  "stmt:src": "no",
+  "stmt:roof": "yes",
+  "stmt:extra": "yes",
+  "visual:distortion": "minor",
+  "visual:broken_frames": "none",
+  "visual:morph": "none"
+ },
+ "seconds": {
+  "decode": 0.37,
+  "judge": 40.52,
+  "total": 40.88
+ },
+ "gpu_free_gib": {
+  "before": 11.83,
+  "after": 6.78
+ },
+ "ram_reserve_gib": {
+  "before": 175.65,
+  "after": 174.90021133422852
+ },
+ "health": [
+  [
+   1794864310.5,
+   "44",
+   "1785 MHz",
+   "92.71 W",
+   "0x0000000000000000\n70",
+   "1785 MHz",
+   "324.01 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794864312.5,
+   "52",
+   "945 MHz",
+   "413.22 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "346.50 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794864314.6,
+   "51",
+   "1455 MHz",
+   "395.88 W",
+   "0x0000000000000004\n71",
+   "1785 MHz",
+   "339.83 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794864316.7,
+   "52",
+   "1560 MHz",
+   "397.20 W",
+   "0x0000000000000004\n71",
+   "1785 MHz",
+   "341.98 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794864318.7,
+   "54",
+   "1575 MHz",
+   "397.18 W",
+   "0x0000000000000004\n72",
+   "1785 MHz",
+   "337.41 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794864320.8,
+   "55",
+   "1575 MHz",
+   "396.57 W",
+   "0x0000000000000004\n72",
+   "1785 MHz",
+   "345.22 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794864322.8,
+   "56",
+   "1590 MHz",
+   "397.73 W",
+   "0x0000000000000004\n72",
+   "1785 MHz",
+   "341.48 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794864324.8,
+   "58",
+   "1605 MHz",
+   "396.94 W",
+   "0x0000000000000004\n72",
+   "1785 MHz",
+   "337.54 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794864326.9,
+   "59",
+   "1590 MHz",
+   "396.82 W",
+   "0x0000000000000004\n75",
+   "1785 MHz",
+   "363.06 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794864329.0,
+   "60",
+   "1545 MHz",
+   "397.10 W",
+   "0x0000000000000004\n73",
+   "1785 MHz",
+   "317.78 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794864331.0,
+   "61",
+   "1560 MHz",
+   "397.09 W",
+   "0x0000000000000004\n74",
+   "1785 MHz",
+   "314.61 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794864333.1,
+   "61",
+   "1590 MHz",
+   "397.25 W",
+   "0x0000000000000004\n72",
+   "1785 MHz",
+   "317.84 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794864335.1,
+   "62",
+   "1575 MHz",
+   "397.33 W",
+   "0x0000000000000004\n73",
+   "1785 MHz",
+   "317.97 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794864337.2,
+   "63",
+   "1605 MHz",
+   "397.07 W",
+   "0x0000000000000004\n71",
+   "1785 MHz",
+   "316.60 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794864339.2,
+   "63",
+   "1590 MHz",
+   "396.96 W",
+   "0x0000000000000004\n72",
+   "1785 MHz",
+   "315.95 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794864341.3,
+   "64",
+   "1560 MHz",
+   "397.15 W",
+   "0x0000000000000004\n71",
+   "1785 MHz",
+   "315.61 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794864343.3,
+   "64",
+   "1590 MHz",
+   "396.78 W",
+   "0x0000000000000004\n71",
+   "1785 MHz",
+   "312.19 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794864345.4,
+   "64",
+   "1575 MHz",
+   "396.35 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "306.14 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794864347.4,
+   "65",
+   "1575 MHz",
+   "396.71 W",
+   "0x0000000000000004\n71",
+   "1785 MHz",
+   "319.82 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794864349.5,
+   "65",
+   "1575 MHz",
+   "396.40 W",
+   "0x0000000000000004\n71",
+   "1785 MHz",
+   "317.00 W",
+   "0x0000000000000000"
+  ]
+ ]
+}

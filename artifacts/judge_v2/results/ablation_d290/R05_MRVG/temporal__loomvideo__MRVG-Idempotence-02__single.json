@@ -1,0 +1,345 @@
+{
+ "call": {
+  "call_id": "temporal__loomvideo__MRVG-Idempotence-02__single",
+  "arm": "temporal",
+  "model": "loomvideo",
+  "item": "MRVG-Idempotence-02",
+  "path_key": "single",
+  "task": "MRVG",
+  "video": "/home/user/videogear-models/loomvideo/outputs/ablation_d290_temporal_MRVG-Idempotence-02_None_seed0000.mp4",
+  "video_sha256": "053602b44eb326815f549e07ba3baf07aba15cd87bb463191cf1324c13cf3e8d",
+  "source": null,
+  "references": [
+   {
+    "slug": "oak_cutting_board_with_hole_on_white_planks",
+    "path": "/home/user/videogear/data/batches/batch_002/input/MRVG/MRVG-Idempotence-02/oak_cutting_board_with_hole_on_white_planks/image.jpg",
+    "sha256": "c0e642bfddc21352ebd00510d81c4182080bb5123c79c22558bb129b2313d529",
+    "label": "reference image 1"
+   },
+   {
+    "slug": "old_kitchen_knife_with_wooden_handle",
+    "path": "/home/user/videogear/data/batches/batch_002/input/MRVG/MRVG-Idempotence-02/old_kitchen_knife_with_wooden_handle/image.jpg",
+    "sha256": "0221797afe6830f1b196635bee8439c5546be401d062993c75e06acdd6be57d3",
+    "label": "reference image 2"
+   },
+   {
+    "slug": "whole_striped_watermelon_on_white",
+    "path": "/home/user/videogear/data/batches/batch_002/input/MRVG/MRVG-Idempotence-02/whole_striped_watermelon_on_white/image.jpg",
+    "sha256": "f17c5a64a8bbd406cce3a646130d5e3dc36308b74b8188c171f57c67fd737b30",
+    "label": "reference image 3"
+   }
+  ]
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-06T09:58:29Z",
+ "template": "stage1_template_v6",
+ "thinking": {
+  "enable_thinking": false
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "053602b44eb326815f549e07ba3baf07aba15cd87bb463191cf1324c13cf3e8d",
+   "native_frames": 81,
+   "native_fps": 24.0,
+   "native_width": 832,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4c244b2f9bd9691c48ebc65ba6155318bc2b4b50b740e6062464ff8bb95bc50c",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "fcd1672fd208178431a942896f4211a89eb736b0ae4f64081f42ac6ec24e59bd",
+     "index": 6,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "86d6cdbad31078057e93b422a60d947573efca60e991ddea6a29ab3f410013fe",
+     "index": 12,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "ad5c527eb2acd04d15ed2156858f5f0cdfa494e92c6ed03d3cf2f4bcec3ffe5a",
+     "index": 18,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "89436dc154cf03846f887ac37f29f0e7509686850daa4431c636e552915c05c3",
+     "index": 24,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "001694ac900cb15f70cdc38be47f49af110f221387cb3f0c785257fb5237f50a",
+     "index": 30,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "030f5277400d606a0bcf2f16fa84a3b4a5375174c49214063bf65f4a47e4b211",
+     "index": 36,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5f7b3b76a6efdbff563c7b277367e7169df700dae83f9bee021dfe4a2f041593",
+     "index": 42,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4c771499776ef6201e8ee2c8e2afd1a162afb44b9740c0a8685d367f997235e0",
+     "index": 48,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "7515138b396e2b4eeaeb53bcbe259cafadba646ad2062d2a309ba70900dce83e",
+     "index": 54,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "50bc8b964570503c4fbf2363231b9931254f36b6f59126685dbfb71960b7e5ab",
+     "index": 60,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5a5aa2f172c1aface918748c9541b12e8c2577aa9df896614e376a4dbdd37da4",
+     "index": 66,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "460216136fcc697728387de532b26578e693d3bd94fbc84df49267761d48d2ea",
+     "index": 72,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "1af46bb896edcdef6ffa0c6e38cb8b858f070bbbdb1df7be95aa5344afecb081",
+     "index": 78,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "6af058c8938b6b642acb599885665aa5ed09cebc89f8272f567a73e66cc2e226",
+     "index": 80,
+     "time_s": 3.3333
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4c244b2f9bd9691c48ebc65ba6155318bc2b4b50b740e6062464ff8bb95bc50c",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "6af058c8938b6b642acb599885665aa5ed09cebc89f8272f567a73e66cc2e226",
+     "index": 80,
+     "time_s": 3.3333
+    }
+   ]
+  },
+  "source": [],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 608,
+    "height": 896,
+    "rgb_sha256": "9f908391c45124a439f3d4ae1edee493502bee1d8c97eef42ea08f0fea9ee835",
+    "label": "reference image 1",
+    "file_sha256": "c0e642bfddc21352ebd00510d81c4182080bb5123c79c22558bb129b2313d529",
+    "slug": "oak_cutting_board_with_hole_on_white_planks"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "7343709ff830192fbe9c318268e890f97be8b5500c9120d3b6a45393e54e9ed5",
+    "label": "reference image 2",
+    "file_sha256": "0221797afe6830f1b196635bee8439c5546be401d062993c75e06acdd6be57d3",
+    "slug": "old_kitchen_knife_with_wooden_handle"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "3b8f11ea0f3a64f335454fdc8d2ddef7e98352df0f376392d9bcd2ee1b23a052",
+    "label": "reference image 3",
+    "file_sha256": "f17c5a64a8bbd406cce3a646130d5e3dc36308b74b8188c171f57c67fd737b30",
+    "slug": "whole_striped_watermelon_on_white"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "key": "q01",
+   "qid": "start:knife"
+  },
+  {
+   "key": "q02",
+   "qid": "final:knife"
+  },
+  {
+   "key": "q03",
+   "qid": "event:lay"
+  },
+  {
+   "key": "q04",
+   "qid": "stmt:scene"
+  },
+  {
+   "key": "q05",
+   "qid": "stmt:whole"
+  },
+  {
+   "key": "q06",
+   "qid": "stmt:cam"
+  },
+  {
+   "key": "q07",
+   "qid": "stmt:cut"
+  },
+  {
+   "key": "q08",
+   "qid": "stmt:ref1"
+  },
+  {
+   "key": "q09",
+   "qid": "stmt:ref2"
+  },
+  {
+   "key": "q10",
+   "qid": "stmt:ref3"
+  },
+  {
+   "key": "q11",
+   "qid": "stmt:extra"
+  },
+  {
+   "key": "q12",
+   "qid": "visual:distortion"
+  },
+  {
+   "key": "q13",
+   "qid": "visual:broken_frames"
+  },
+  {
+   "key": "q14",
+   "qid": "visual:morph"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 0,
+   "raw": "{\"q01\": \"B\", \"q02\": \"B\", \"q03\": \"B\", \"q04\": \"B\", \"q05\": \"B\", \"q06\": \"A\", \"q07\": \"A\", \"q08\": \"A\", \"q09\": \"A\", \"q10\": \"A\", \"q11\": \"A\", \"q12\": \"A\", \"q13\": \"A\", \"q14\": \"A\"}",
+   "finish_reason": "stop",
+   "prompt_tokens": 10532,
+   "output_tokens": 113,
+   "seconds": 2.56
+  }
+ ],
+ "answers": {
+  "start:knife": "flat on the right half of the board",
+  "final:knife": "flat on the right half of the board",
+  "event:lay": "no",
+  "stmt:scene": "no",
+  "stmt:whole": "no",
+  "stmt:cam": "yes",
+  "stmt:cut": "yes",
+  "stmt:ref1": "yes",
+  "stmt:ref2": "yes",
+  "stmt:ref3": "yes",
+  "stmt:extra": "yes",
+  "visual:distortion": "none",
+  "visual:broken_frames": "none",
+  "visual:morph": "none"
+ },
+ "seconds": {
+  "decode": 0.15,
+  "judge": 2.56,
+  "total": 2.71
+ },
+ "gpu_free_gib": {
+  "before": 54.64,
+  "after": 54.64
+ },
+ "ram_reserve_gib": {
+  "before": 176.01,
+  "after": 175.91952514648438
+ },
+ "health": [
+  [
+   1793959106.7,
+   "63",
+   "1770 MHz",
+   "338.10 W",
+   "0x0000000000000004\n51",
+   "1785 MHz",
+   "173.99 W",
+   "0x0000000000000000"
+  ],
+  [
+   1793959108.8,
+   "66",
+   "1410 MHz",
+   "397.38 W",
+   "0x0000000000000004\n51",
+   "1785 MHz",
+   "157.58 W",
+   "0x0000000000000000"
+  ]
+ ]
+}

@@ -1,0 +1,454 @@
+{
+ "round": "knownpass_g896_20261117",
+ "expected": "Success for every item",
+ "stage2_sha256": "c665bf7d1ceced3ac846bafac81b056354644b0831a50852c8623caa33c41647",
+ "confirmed_items": 13,
+ "success": 9,
+ "items": 13,
+ "not_confirmed": [],
+ "note": "success counts only items both curators confirmed on every path; not_confirmed items wait for the curators",
+ "rows": [
+  {
+   "item": "RVE-Identity-05",
+   "law": "Identity",
+   "task": "RVE",
+   "success": true,
+   "curators_confirmed": true,
+   "owner_check": {
+    "single": {
+     "curator_a": {
+      "answer": "yes",
+      "note": ""
+     },
+     "curator_b": {
+      "answer": "yes",
+      "note": ""
+     }
+    }
+   },
+   "reported": {
+    "law": 1.0,
+    "operation": 1.0,
+    "scene": 1.0,
+    "visual": 1.0
+   },
+   "not_yes": {
+    "single": []
+   }
+  },
+  {
+   "item": "TVE-LWW-14",
+   "law": "Last-write-wins",
+   "task": "TVE",
+   "success": true,
+   "curators_confirmed": true,
+   "owner_check": {
+    "single": {
+     "curator_a": {
+      "answer": "yes",
+      "note": ""
+     },
+     "curator_b": {
+      "answer": "yes",
+      "note": ""
+     }
+    }
+   },
+   "reported": {
+    "law": 1.0,
+    "operation": 1.0,
+    "scene": 1.0,
+    "visual": 1.0
+   },
+   "not_yes": {
+    "single": []
+   }
+  },
+  {
+   "item": "TVE-NonCommutativity-19",
+   "law": "Non-commutativity",
+   "task": "TVE",
+   "success": true,
+   "curators_confirmed": true,
+   "owner_check": {
+    "path_a": {
+     "curator_a": {
+      "answer": "yes",
+      "note": ""
+     },
+     "curator_b": {
+      "answer": "yes",
+      "note": ""
+     }
+    },
+    "path_b": {
+     "curator_a": {
+      "answer": "yes",
+      "note": ""
+     },
+     "curator_b": {
+      "answer": "yes",
+      "note": ""
+     }
+    }
+   },
+   "reported": {
+    "law": 1.0,
+    "operation": 1.0,
+    "scene": 0.5,
+    "visual": 1.0
+   },
+   "not_yes": {
+    "path_a": [
+     "stmt:keep"
+    ],
+    "path_b": [
+     "stmt:keep"
+    ]
+   }
+  },
+  {
+   "item": "RVE-Identity-19",
+   "law": "Identity",
+   "task": "RVE",
+   "success": true,
+   "curators_confirmed": true,
+   "owner_check": {
+    "single": {
+     "curator_a": {
+      "answer": "yes",
+      "note": ""
+     },
+     "curator_b": {
+      "answer": "yes",
+      "note": ""
+     }
+    }
+   },
+   "reported": {
+    "law": 1.0,
+    "operation": 1.0,
+    "scene": 1.0,
+    "visual": 1.0
+   },
+   "not_yes": {
+    "single": []
+   }
+  },
+  {
+   "item": "RVE-Idempotence-14",
+   "law": "Idempotence",
+   "task": "RVE",
+   "success": false,
+   "curators_confirmed": true,
+   "owner_check": {
+    "single": {
+     "curator_a": {
+      "answer": "yes",
+      "note": ""
+     },
+     "curator_b": {
+      "answer": "yes",
+      "note": ""
+     }
+    }
+   },
+   "reported": {
+    "law": 1.0,
+    "operation": 0.0,
+    "scene": 0.5,
+    "visual": 1.0
+   },
+   "not_yes": {
+    "single": [
+     "event:do",
+     "detail:do:d1",
+     "stmt:ref"
+    ]
+   }
+  },
+  {
+   "item": "RVE-Idempotence-20",
+   "law": "Idempotence",
+   "task": "RVE",
+   "success": false,
+   "curators_confirmed": true,
+   "owner_check": {
+    "single": {
+     "curator_a": {
+      "answer": "yes",
+      "note": ""
+     },
+     "curator_b": {
+      "answer": "yes",
+      "note": ""
+     }
+    }
+   },
+   "reported": {
+    "law": 1.0,
+    "operation": 0.0,
+    "scene": 1.0,
+    "visual": 1.0
+   },
+   "not_yes": {
+    "single": [
+     "event:do",
+     "detail:do:d1"
+    ]
+   }
+  },
+  {
+   "item": "RVE-Inverse-13",
+   "law": "Inverse",
+   "task": "RVE",
+   "success": false,
+   "curators_confirmed": true,
+   "owner_check": {
+    "single": {
+     "curator_a": {
+      "answer": "yes",
+      "note": ""
+     },
+     "curator_b": {
+      "answer": "yes",
+      "note": ""
+     }
+    }
+   },
+   "reported": {
+    "law": 0.5,
+    "operation": 0.5,
+    "scene": 1.0,
+    "visual": 1.0
+   },
+   "not_yes": {
+    "single": [
+     "event:back",
+     "detail:go:d1",
+     "order"
+    ]
+   }
+  },
+  {
+   "item": "RVE-Inverse-17",
+   "law": "Inverse",
+   "task": "RVE",
+   "success": false,
+   "curators_confirmed": true,
+   "owner_check": {
+    "single": {
+     "curator_a": {
+      "answer": "yes",
+      "note": ""
+     },
+     "curator_b": {
+      "answer": "yes",
+      "note": ""
+     }
+    }
+   },
+   "reported": {
+    "law": 1.0,
+    "operation": 0.75,
+    "scene": 1.0,
+    "visual": 1.0
+   },
+   "not_yes": {
+    "single": [
+     "detail:go:d1"
+    ]
+   }
+  },
+  {
+   "item": "RVE-NonCommutativity-13",
+   "law": "Non-commutativity",
+   "task": "RVE",
+   "success": true,
+   "curators_confirmed": true,
+   "owner_check": {
+    "path_a": {
+     "curator_a": {
+      "answer": "yes",
+      "note": ""
+     },
+     "curator_b": {
+      "answer": "yes",
+      "note": ""
+     }
+    },
+    "path_b": {
+     "curator_a": {
+      "answer": "yes",
+      "note": ""
+     },
+     "curator_b": {
+      "answer": "yes",
+      "note": ""
+     }
+    }
+   },
+   "reported": {
+    "law": 1.0,
+    "operation": 1.0,
+    "scene": 1.0,
+    "visual": 1.0
+   },
+   "not_yes": {
+    "path_a": [],
+    "path_b": []
+   }
+  },
+  {
+   "item": "RVE-NonCommutativity-17",
+   "law": "Non-commutativity",
+   "task": "RVE",
+   "success": true,
+   "curators_confirmed": true,
+   "owner_check": {
+    "path_a": {
+     "curator_a": {
+      "answer": "yes",
+      "note": ""
+     },
+     "curator_b": {
+      "answer": "yes",
+      "note": ""
+     }
+    },
+    "path_b": {
+     "curator_a": {
+      "answer": "yes",
+      "note": ""
+     },
+     "curator_b": {
+      "answer": "yes",
+      "note": ""
+     }
+    }
+   },
+   "reported": {
+    "law": 1.0,
+    "operation": 1.0,
+    "scene": 1.0,
+    "visual": 1.0
+   },
+   "not_yes": {
+    "path_a": [],
+    "path_b": []
+   }
+  },
+  {
+   "item": "TVE-Commutativity-27",
+   "law": "Commutativity",
+   "task": "TVE",
+   "success": true,
+   "curators_confirmed": true,
+   "owner_check": {
+    "path_a": {
+     "curator_a": {
+      "answer": "yes",
+      "note": ""
+     },
+     "curator_b": {
+      "answer": "yes",
+      "note": ""
+     }
+    },
+    "path_b": {
+     "curator_a": {
+      "answer": "yes",
+      "note": ""
+     },
+     "curator_b": {
+      "answer": "yes",
+      "note": ""
+     }
+    }
+   },
+   "reported": {
+    "law": 1.0,
+    "operation": 1.0,
+    "scene": 1.0,
+    "visual": 1.0
+   },
+   "not_yes": {
+    "path_a": [],
+    "path_b": []
+   }
+  },
+  {
+   "item": "TVE-Commutativity-25",
+   "law": "Commutativity",
+   "task": "TVE",
+   "success": true,
+   "curators_confirmed": true,
+   "owner_check": {
+    "path_a": {
+     "curator_a": {
+      "answer": "yes",
+      "note": ""
+     },
+     "curator_b": {
+      "answer": "yes",
+      "note": ""
+     }
+    },
+    "path_b": {
+     "curator_a": {
+      "answer": "yes",
+      "note": ""
+     },
+     "curator_b": {
+      "answer": "yes",
+      "note": ""
+     }
+    }
+   },
+   "reported": {
+    "law": 1.0,
+    "operation": 1.0,
+    "scene": 0.5,
+    "visual": 1.0
+   },
+   "not_yes": {
+    "path_a": [
+     "stmt:keep"
+    ],
+    "path_b": [
+     "stmt:keep"
+    ]
+   }
+  },
+  {
+   "item": "RVE-LWW-22",
+   "law": "Last-write-wins",
+   "task": "RVE",
+   "success": true,
+   "curators_confirmed": true,
+   "owner_check": {
+    "single": {
+     "curator_a": {
+      "answer": "yes",
+      "note": ""
+     },
+     "curator_b": {
+      "answer": "yes",
+      "note": ""
+     }
+    }
+   },
+   "reported": {
+    "law": 1.0,
+    "operation": 1.0,
+    "scene": 0.75,
+    "visual": 1.0
+   },
+   "not_yes": {
+    "single": [
+     "stmt:keep"
+    ]
+   }
+  }
+ ]
+}

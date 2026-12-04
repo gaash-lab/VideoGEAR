@@ -1,0 +1,545 @@
+{
+ "call": {
+  "call_id": "chain_second__joyai_video_edit__RVE-Commutativity-02__path_b",
+  "arm": "chain_second",
+  "model": "joyai_video_edit",
+  "item": "RVE-Commutativity-02",
+  "path_key": "path_b",
+  "task": "RVE",
+  "video": "/home/user/videogear-models/joyai-video-edit/outputs/ablation_d290_chain_second_RVE-Commutativity-02_B_seed0000.mp4",
+  "video_sha256": "178bc42814b636709eb784f516c31647bee0bc5a768706e0e06d12f4b7ebd23f",
+  "source": {
+   "path": "/home/user/videogear/data/batches/batch_002/input/RVE/RVE-Commutativity-02/white_room_with_round_table_and_pink_chairs/video.mp4",
+   "sha256": "8db2759bf3854cae9576a344ff7521b07f9c345619bef35293f9407d015b703a"
+  },
+  "references": [
+   {
+    "slug": "round_wall_clock_with_mustard_rim",
+    "path": "/home/user/videogear/data/batches/batch_002/input/RVE/RVE-Commutativity-02/round_wall_clock_with_mustard_rim/image.jpg",
+    "sha256": "6ae8840af5b0a2b1b50da2c85bbe0026bbf790dbcd6201b63cd8d0d856ea7fcd",
+    "label": "reference image 1"
+   }
+  ]
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-06T10:10:16Z",
+ "template": "stage1_template_v6",
+ "thinking": {
+  "enable_thinking": false
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "178bc42814b636709eb784f516c31647bee0bc5a768706e0e06d12f4b7ebd23f",
+   "native_frames": 81,
+   "native_fps": 16.0,
+   "native_width": 840,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "328e2f41183d141dfd8fbc6739989ecf7a3aece1959b6641a92fe4d3329e06c6",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "746ff6ab3c1cddd21bb09e858129fe14c40674993a6dc4e703de2ffffe3b90c1",
+     "index": 4,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "db66ddcfe69c6c88122a9a033f288d2df9096eb081a327b41f41e246e5291283",
+     "index": 8,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "774c195ea09de7338dde0e9f6a6292e3cb00ad351bbbf6ae5631369ee5df954f",
+     "index": 12,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "82741d19c257c3d6db30a88a82d433182b548ded676b05c87296da673eed86e7",
+     "index": 16,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "576bcc98502f1a1c9770687550735c91cec4c9f11050a83d3a63f61d0ada9a33",
+     "index": 20,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5c6ed5a6a1b4cd814cbc196fc279fe98ab2966b290299da4074dafa8ab697ae7",
+     "index": 24,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5446cdd457639472a239458584221374aa9968504bedd7198ca9aa5c2d9029b5",
+     "index": 28,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "f425ba315e5b51e89d4c2ba7848ed92c2977daa37baf65fb8613719c09e26b95",
+     "index": 32,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "cf170a47e48aa5c0ea8ada09ee1b044ea81c07d9ef4821701b08fb03277789cf",
+     "index": 36,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "62141108f480ceb7e86f4e1b4eedb1dd04deca118082afe1e054d268835b9e68",
+     "index": 40,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "57027dd661d4a60ffb359215e2182f04ead5787377a7a5db35883c2c1b4a098e",
+     "index": 44,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b85b5b92cef597dda1b9f867b3c289051b7ac5e62e5838b3ebe46646602391ce",
+     "index": 48,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "7afdc1e338e7eb2e9d1333ecd88dcbd1201124ba7ef7d582bc6f0fe77dfa94ee",
+     "index": 52,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b24aa8c29e4950675066af9f59f3cbfd4a0aff7258ae4dccddc4413989373213",
+     "index": 56,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "3b3cd5c239fcb3b4236f3cabe4b447013a95cebcf54bd32dcbf92b32ef343256",
+     "index": 60,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "539ab49ffe01683d8d6e705e832e446798f1273b28593d77bcff36fe3bcf08c5",
+     "index": 64,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "ed9b32476d4d1bf1fae759b7b13f96ddff01292d267a08710603f621d3eca0f8",
+     "index": 68,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "635a6ead8ea55b0430a7e53d1c6a48dc83d18f827882d977eebbcefb9e1a3333",
+     "index": 72,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "00a4f1427dc4c7001392449957f88d6699f3d6d6bf440d660b4546aa9cabf3af",
+     "index": 76,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "1f7ed45e902632a0906d37ddc26d447ec2886ddb7cbddbf115171ad83122313c",
+     "index": 80,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "328e2f41183d141dfd8fbc6739989ecf7a3aece1959b6641a92fe4d3329e06c6",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "1f7ed45e902632a0906d37ddc26d447ec2886ddb7cbddbf115171ad83122313c",
+     "index": 80,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "6d7078a0859eb60ab673c8ff57b5b7bed3ee4d90eafc5d61d178448116b952be",
+    "index": 0,
+    "time_s": 0.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "723f87f1401177b54faf62622226bc51cad84948eeb4ba12e5e211c8dcce9b2a",
+    "index": 4,
+    "time_s": 0.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "c4465f4b5a42fefb686fe357b0d5f46bec906373e659a29adad8c286daaee2bd",
+    "index": 8,
+    "time_s": 0.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "d691d2b52defdc8117ac0dc11205f075f3e2f8e2f10ec2496033088edd99d5c7",
+    "index": 12,
+    "time_s": 0.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "184289690c2918edf09f203ac5b81958d5735b8f29fe62fe7f21caa8f9e1b02b",
+    "index": 16,
+    "time_s": 1.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "c088b1ae1659f96a7ce01178e03c044dfefc59cd42787dbf5461bebead4f8a69",
+    "index": 20,
+    "time_s": 1.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "2ec2ae772ee2391735d5097bb753ba47085e1bc100fdad3927efb2bde1f40a91",
+    "index": 24,
+    "time_s": 1.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "eca68ba594f4bf46a8117415858f7ea970fffcf0c62b1ae75ac97b576beb871e",
+    "index": 28,
+    "time_s": 1.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "a2ee2013a6adae47c3745f88bb034ffaed05e565b3a2b17f9b35116178a8bb0c",
+    "index": 32,
+    "time_s": 2.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "0de7bc11ce79b4a46531aa4dade15456213a984b10b5b7979700d7bb07b0ce26",
+    "index": 36,
+    "time_s": 2.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "b4fb12fe3a2788d8da336c3d8799141bd86bf6283727566a061329d5b4eb0b9b",
+    "index": 40,
+    "time_s": 2.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "a168279065071e43f1e2095e911f092f65923351ea2688c8b237a2958f3246e0",
+    "index": 44,
+    "time_s": 2.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "cb91c9318f90f23fb005f95db4ba97b00afc5d1fd7fe5e251c6f85a0cb62ab5e",
+    "index": 48,
+    "time_s": 3.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "b353329b1e3d562a0d88a4b6c2ae76d813bb8fc00468586545267ce3ed12647e",
+    "index": 52,
+    "time_s": 3.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "de1d5aeb65fe46c51916441993d1110b019293d36077d9a85a2c448a3217ef7b",
+    "index": 56,
+    "time_s": 3.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "1b3468ba9b0a2ae6d62571beecd8e58e4348c36e4d0430627b20c8f74ef65024",
+    "index": 60,
+    "time_s": 3.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "366d798400263a0958c797b53e8843698de0888c869b76f28a9e27e873cedc48",
+    "index": 64,
+    "time_s": 4.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "f1db76c97daec8e85ee46969d76c9296b1cb726734b64af28e03ed80fb1a54d6",
+    "index": 68,
+    "time_s": 4.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "27259904712fe01dc2897b8fb0a698a25246c8bfad036316a4914cc18e95d07a",
+    "index": 72,
+    "time_s": 4.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "ccb0abab7760d48dad5b1931099732508f80b1e35c3a25589c13a7d0c81d38c9",
+    "index": 76,
+    "time_s": 4.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "0ae092d01817b4dffacb939bdb196c9eaed9456da5e9a654eb146aeda6331f9a",
+    "index": 80,
+    "time_s": 5.0
+   }
+  ],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 672,
+    "height": 896,
+    "rgb_sha256": "29313d192e87c4548aa8cecc2618a2d9aa660daa30b2502cff43cec3d83fbbb7",
+    "label": "reference image 1",
+    "file_sha256": "6ae8840af5b0a2b1b50da2c85bbe0026bbf790dbcd6201b63cd8d0d856ea7fcd",
+    "slug": "round_wall_clock_with_mustard_rim"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "key": "q01",
+   "qid": "start:wall"
+  },
+  {
+   "key": "q02",
+   "qid": "final:wall"
+  },
+  {
+   "key": "q03",
+   "qid": "start:chair"
+  },
+  {
+   "key": "q04",
+   "qid": "final:chair"
+  },
+  {
+   "key": "q05",
+   "qid": "event:clock"
+  },
+  {
+   "key": "q06",
+   "qid": "detail:clock:d1"
+  },
+  {
+   "key": "q07",
+   "qid": "event:cushion"
+  },
+  {
+   "key": "q08",
+   "qid": "order"
+  },
+  {
+   "key": "q09",
+   "qid": "stmt:src"
+  },
+  {
+   "key": "q10",
+   "qid": "stmt:cam"
+  },
+  {
+   "key": "q11",
+   "qid": "stmt:keep"
+  },
+  {
+   "key": "q12",
+   "qid": "stmt:ref"
+  },
+  {
+   "key": "q13",
+   "qid": "stmt:extra"
+  },
+  {
+   "key": "q14",
+   "qid": "visual:distortion"
+  },
+  {
+   "key": "q15",
+   "qid": "visual:broken_frames"
+  },
+  {
+   "key": "q16",
+   "qid": "visual:morph"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 0,
+   "raw": "{\"q01\": \"B\", \"q02\": \"B\", \"q03\": \"B\", \"q04\": \"B\", \"q05\": \"B\", \"q06\": \"A\", \"q07\": \"B\", \"q08\": \"C\", \"q09\": \"A\", \"q10\": \"A\", \"q11\": \"A\", \"q12\": \"A\", \"q13\": \"A\", \"q14\": \"A\", \"q15\": \"A\", \"q16\": \"A\"}",
+   "finish_reason": "stop",
+   "prompt_tokens": 22013,
+   "output_tokens": 129,
+   "seconds": 4.09
+  }
+ ],
+ "answers": {
+  "start:wall": "a round wall clock with a mustard yellow rim",
+  "final:wall": "a round wall clock with a mustard yellow rim",
+  "start:chair": "a plain bright yellow cushion",
+  "final:chair": "a plain bright yellow cushion",
+  "event:clock": "no",
+  "detail:clock:d1": "yes",
+  "event:cushion": "no",
+  "order": "only one of them or neither",
+  "stmt:src": "yes",
+  "stmt:cam": "yes",
+  "stmt:keep": "yes",
+  "stmt:ref": "yes",
+  "stmt:extra": "yes",
+  "visual:distortion": "none",
+  "visual:broken_frames": "none",
+  "visual:morph": "none"
+ },
+ "seconds": {
+  "decode": 0.29,
+  "judge": 4.09,
+  "total": 4.38
+ },
+ "gpu_free_gib": {
+  "before": 53.5,
+  "after": 53.5
+ },
+ "ram_reserve_gib": {
+  "before": 176.79,
+  "after": 176.40387725830078
+ },
+ "health": [
+  [
+   1793959812.3,
+   "54",
+   "1785 MHz",
+   "294.30 W",
+   "0x0000000000000000\n56",
+   "1785 MHz",
+   "173.37 W",
+   "0x0000000000000000"
+  ],
+  [
+   1793959814.3,
+   "62",
+   "1065 MHz",
+   "395.80 W",
+   "0x0000000000000004\n54",
+   "1785 MHz",
+   "112.03 W",
+   "0x0000000000000000"
+  ]
+ ]
+}

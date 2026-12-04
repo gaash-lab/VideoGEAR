@@ -1,0 +1,408 @@
+{
+ "call": {
+  "call_id": "scale__wan2_1_vace_14b__MRVG-Inverse-22__single",
+  "arm": "scale",
+  "model": "wan2_1_vace_14b",
+  "item": "MRVG-Inverse-22",
+  "path_key": "single",
+  "task": "MRVG",
+  "video": "/home/user/videogear-models/wan2.1-vace-14b/outputs/ablation_d328_scale_MRVG-Inverse-22_None_seed0000.mp4",
+  "video_sha256": "3ac7ed7b1c00d5e1983dd2acd60c8061009b95a0753fbd57a558a696a70c211f",
+  "source": null,
+  "references": [
+   {
+    "slug": "pink_and_chocolate_frosted_doughnuts_on_wooden_board",
+    "path": "/home/user/videogear/data/batches/batch_022/input/MRVG/MRVG-Inverse-22/pink_and_chocolate_frosted_doughnuts_on_wooden_board/image.jpg",
+    "sha256": "609ac6136972eeecd9568b419e3bb84abc8e0dc9988697262255c6684430e4b8",
+    "label": "reference image 1"
+   },
+   {
+    "slug": "whole_bright_yellow_lemon_citrus_fruit",
+    "path": "/home/user/videogear/data/batches/batch_022/input/MRVG/MRVG-Inverse-22/whole_bright_yellow_lemon_citrus_fruit/image.jpg",
+    "sha256": "402209001c08fb7e6fb151028635ce0827bb0792ee909aab99e08189490220e0",
+    "label": "reference image 2"
+   },
+   {
+    "slug": "ripe_green_avocado_sliced_in_half",
+    "path": "/home/user/videogear/data/batches/batch_022/input/MRVG/MRVG-Inverse-22/ripe_green_avocado_sliced_in_half/image.jpg",
+    "sha256": "3c74454cebc2b4164d05ae1cccc2baa087623b96d85e59168f6c35cf97a34936",
+    "label": "reference image 3"
+   }
+  ]
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-23T12:40:49Z",
+ "template": "stage1_template_v6",
+ "thinking": {
+  "enable_thinking": false
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "3ac7ed7b1c00d5e1983dd2acd60c8061009b95a0753fbd57a558a696a70c211f",
+   "native_frames": 81,
+   "native_fps": 16.0,
+   "native_width": 832,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "290d8d47036aff05c6cf91b13b207c63a13fdb873ee7658497900d5830158f40",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "cebe3e0393e4b071861646929759b23de65ac7285a4c2f03da9af28747c57570",
+     "index": 4,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "6badebb72e30e35eeabeaed095467c24110a5a21fd4e702a75a6883ac69f3d9d",
+     "index": 8,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "23b7ec5027d2b27aea00dcc52a7d01ceeb8892c67f0a05de8158ca8d34c6c84b",
+     "index": 12,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "3a07bfd17a22645495b180b2893daa73a283e2f6cd822409eca2fb7b037ed6dd",
+     "index": 16,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "cf5844759af19f11fc1872abe9c89f88f6b73fb3c34c8acc42deb564c7b9da9b",
+     "index": 20,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a65149934b97a3cb10935418fb314b58c596b11e1fb093bd76219d73ebd22db4",
+     "index": 24,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c6e20979b2318ec97114217b66492bdb6a8b25ca831ffac11d002c0f32323456",
+     "index": 28,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "50b7fb72d5bf2d64e65afae46794eaa619dbf83741fc5fb08d7fffe16159b076",
+     "index": 32,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a3e275d9ab1b464d9a4fc30a640d6665dd56fd99d1da4833b77c1fa0e8f4957b",
+     "index": 36,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "f93e99c55da63d144cd860ccf64079782a7955945dbfa536e69b20c2a184fec9",
+     "index": 40,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "e1a633a9b3be88bd2ce9f0929cbc4790ad69f4369768a2e65266e2eaf0b2ef48",
+     "index": 44,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c8c4ff9af02e6b9b00a53fde45cd718af58be41babf396fe1c63a6b2f81ebfe5",
+     "index": 48,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "6f3aec96869955667925ecf7fa93c363e9a293879a8ebe7e37ce0d04058db2c7",
+     "index": 52,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "30d6d0382e76dcf7356c54b0f5ee4075665959cc296f2f2faa2c71b620b58cd2",
+     "index": 56,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "365b759a067efd90ab068ad4c0e95e47fc25c579f042adb3ac17eab10129e9ed",
+     "index": 60,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "62b279f44811eeff627fe80932dc7e90eadd8e8d4c269eb3ce7126a79bad6e8d",
+     "index": 64,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "eea83ca775e453b7406142fd40df1e61df140a375294333d3a3c93d40b4dc303",
+     "index": 68,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "ac8102d38223d25677d76bbb9bb769fccc9a0fc4f926661e3ec45bae6eaab47a",
+     "index": 72,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "551a4b951dcfee3bf0c024c44b49148e21317bcd590fa1c18e7fabd3a7d7e90a",
+     "index": 76,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "73d89ca52032d932ecbcae915cc4543f7e1004143f13186f358722075b24a886",
+     "index": 80,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "290d8d47036aff05c6cf91b13b207c63a13fdb873ee7658497900d5830158f40",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "73d89ca52032d932ecbcae915cc4543f7e1004143f13186f358722075b24a886",
+     "index": 80,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "5b05abcff8c12c684510ef00654ea37935f2709fac5b4ff945e678fc6d108fab",
+    "label": "reference image 1",
+    "file_sha256": "609ac6136972eeecd9568b419e3bb84abc8e0dc9988697262255c6684430e4b8",
+    "slug": "pink_and_chocolate_frosted_doughnuts_on_wooden_board"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "2fc2487d4b275a145f91f25721430cebfdd99f4bc72fadc9d046df3c24bb4e31",
+    "label": "reference image 2",
+    "file_sha256": "402209001c08fb7e6fb151028635ce0827bb0792ee909aab99e08189490220e0",
+    "slug": "whole_bright_yellow_lemon_citrus_fruit"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 704,
+    "rgb_sha256": "41fed6131d6191cf026661c1111627743c2a4b3b6991e1df5b53948dda592241",
+    "label": "reference image 3",
+    "file_sha256": "3c74454cebc2b4164d05ae1cccc2baa087623b96d85e59168f6c35cf97a34936",
+    "slug": "ripe_green_avocado_sliced_in_half"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "key": "q01",
+   "qid": "start:row"
+  },
+  {
+   "key": "q02",
+   "qid": "final:row"
+  },
+  {
+   "key": "q03",
+   "qid": "event:back"
+  },
+  {
+   "key": "q04",
+   "qid": "event:go"
+  },
+  {
+   "key": "q05",
+   "qid": "order"
+  },
+  {
+   "key": "q06",
+   "qid": "stmt:scene"
+  },
+  {
+   "key": "q07",
+   "qid": "stmt:cam"
+  },
+  {
+   "key": "q08",
+   "qid": "stmt:keep"
+  },
+  {
+   "key": "q09",
+   "qid": "stmt:hands"
+  },
+  {
+   "key": "q10",
+   "qid": "stmt:cut"
+  },
+  {
+   "key": "q11",
+   "qid": "stmt:ref1"
+  },
+  {
+   "key": "q12",
+   "qid": "stmt:ref2"
+  },
+  {
+   "key": "q13",
+   "qid": "stmt:ref3"
+  },
+  {
+   "key": "q14",
+   "qid": "stmt:extra"
+  },
+  {
+   "key": "q15",
+   "qid": "visual:distortion"
+  },
+  {
+   "key": "q16",
+   "qid": "visual:broken_frames"
+  },
+  {
+   "key": "q17",
+   "qid": "visual:morph"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 0,
+   "raw": "{\"q01\": \"A\", \"q02\": \"C\", \"q03\": \"B\", \"q04\": \"A\", \"q05\": \"B\", \"q06\": \"A\", \"q07\": \"A\", \"q08\": \"B\", \"q09\": \"A\", \"q10\": \"B\", \"q11\": \"A\", \"q12\": \"A\", \"q13\": \"A\", \"q14\": \"B\", \"q15\": \"A\", \"q16\": \"A\", \"q17\": \"A\"}",
+   "finish_reason": "stop",
+   "prompt_tokens": 13554,
+   "output_tokens": 137,
+   "seconds": 3.26
+  }
+ ],
+ "answers": {
+  "start:row": "the doughnut on the left, the lemon in the centre",
+  "final:row": "something else",
+  "event:back": "no",
+  "event:go": "yes",
+  "order": "Two hands lift the doughnut and the lemon and swap their places.",
+  "stmt:scene": "yes",
+  "stmt:cam": "yes",
+  "stmt:keep": "no",
+  "stmt:hands": "yes",
+  "stmt:cut": "no",
+  "stmt:ref1": "yes",
+  "stmt:ref2": "yes",
+  "stmt:ref3": "yes",
+  "stmt:extra": "no",
+  "visual:distortion": "none",
+  "visual:broken_frames": "none",
+  "visual:morph": "none"
+ },
+ "seconds": {
+  "decode": 0.39,
+  "judge": 3.26,
+  "total": 3.65
+ },
+ "gpu_free_gib": {
+  "before": 53.63,
+  "after": 52.75
+ },
+ "ram_reserve_gib": {
+  "before": 164.97,
+  "after": 164.83928680419922
+ },
+ "health": [
+  [
+   1795437645.8,
+   "61",
+   "1785 MHz",
+   "279.94 W",
+   "0x0000000000000000\n67",
+   "1785 MHz",
+   "270.27 W",
+   "0x0000000000000000"
+  ],
+  [
+   1795437647.9,
+   "65",
+   "1545 MHz",
+   "393.44 W",
+   "0x0000000000000004\n67",
+   "1785 MHz",
+   "272.99 W",
+   "0x0000000000000000"
+  ]
+ ]
+}

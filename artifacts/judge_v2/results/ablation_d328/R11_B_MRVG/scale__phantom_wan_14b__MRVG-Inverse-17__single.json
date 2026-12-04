@@ -1,0 +1,388 @@
+{
+ "call": {
+  "call_id": "scale__phantom_wan_14b__MRVG-Inverse-17__single",
+  "arm": "scale",
+  "model": "phantom_wan_14b",
+  "item": "MRVG-Inverse-17",
+  "path_key": "single",
+  "task": "MRVG",
+  "video": "/home/user/videogear-models/phantom-wan-14b/outputs/ablation_d328_scale_MRVG-Inverse-17_None_seed0000.mp4",
+  "video_sha256": "c56b4e43cf967b7fced34d7a238409d384115c526bc32b9626f2395f0eff2c13",
+  "source": null,
+  "references": [
+   {
+    "slug": "glass_petri_dish_with_water_drops",
+    "path": "/home/user/videogear/data/batches/batch_017/input/MRVG/MRVG-Inverse-17/glass_petri_dish_with_water_drops/image.jpg",
+    "sha256": "7515e936546cab5e2bd2501295ae13016ed6fe68dfab0bec0d6f5a1435badb21",
+    "label": "reference image 1"
+   },
+   {
+    "slug": "grey_beach_pebbles_on_sand",
+    "path": "/home/user/videogear/data/batches/batch_017/input/MRVG/MRVG-Inverse-17/grey_beach_pebbles_on_sand/image.jpg",
+    "sha256": "74e019a2828ccba73f75c29f6aeaf911057a973eeb5c14820007e71b72437790",
+    "label": "reference image 2"
+   },
+   {
+    "slug": "natural_sea_sponge",
+    "path": "/home/user/videogear/data/batches/batch_017/input/MRVG/MRVG-Inverse-17/natural_sea_sponge/image.jpg",
+    "sha256": "78383f75d4c6ce5c71a0f6106346bf2681032bd77609d7029b538262bff86b07",
+    "label": "reference image 3"
+   }
+  ]
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-21T20:30:03Z",
+ "template": "stage1_template_v6",
+ "thinking": {
+  "enable_thinking": false
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "c56b4e43cf967b7fced34d7a238409d384115c526bc32b9626f2395f0eff2c13",
+   "native_frames": 81,
+   "native_fps": 16.0,
+   "native_width": 832,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "6d996201fd6edd971b07079c18d307a2d9d3507f8827f53194ac774e6c57f604",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4db01424cf3b130b39d8975464431afe7d81c060ad828def8210cce0c135456e",
+     "index": 4,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4e7782387c674684432b93301af1c5c4873972e1f8abaf54fd50cd8e188ca3c6",
+     "index": 8,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5a7c397e0bdb36e4e77ecdba910b1b650bf1fdaac0f0d9c5fe6bc15e6602d987",
+     "index": 12,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "fbdc03edfc0e7884779a0b575d7670e4d017b5ae59e7d624b8deb21b176f4ca2",
+     "index": 16,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "6cc339264d52db66d03b960ea527b8b53501fb656559068c15ebe3b1a9aa80e8",
+     "index": 20,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a17505467f0713075733c808539491578178dca4db867f86919870057736a061",
+     "index": 24,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "8aed45e5c43df43bcb23d46ca719792ab4b07d97bb7efbc158edd97e155a4696",
+     "index": 28,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "19ad95b2a0cfcef47a4cde5e6b38476bb257f84cf1d7b4a8cd790b586f70187c",
+     "index": 32,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "0ba6a0a9fc4f9f97e73c5ffc8d85569175854feb2075f6708ab8a605886649a8",
+     "index": 36,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b7105f20d57937270514dc76a4f665d57cec901ae0f636b0faf434cfa924cf9a",
+     "index": 40,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5b6a936232688bf8cf5bcfdc47f7c7e9f3b95dc34a42a935b096e94ad2d7e527",
+     "index": 44,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "dfac0999be4339ab5fbec27a4849c0477de9df760ed67a7b07f4fc3f49abd12b",
+     "index": 48,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "6096996d6e7b9ffa61c8b6834b673f9a5a0264c0c045759ee31b6fc19f2589c0",
+     "index": 52,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "658030f7cadcd593b168405efb5301864d22e0053315aead5f857f02db1a99d6",
+     "index": 56,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "77913edc990ed0f948f7bec7b08b5a6388663557a363d0db8646ba5c11f921d6",
+     "index": 60,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "ef906281acef5be53e91488dcd3311aba555108ecdc301148c553760fb6cf065",
+     "index": 64,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "1c63da9df9ea304a07d0bb6679bf5779825d96fd44deb642ce6e1eb80e7053eb",
+     "index": 68,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "0393711b9d3fa6468748813e1fd22d6768b6621e3bd234491c8437a9d857d751",
+     "index": 72,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "877286e3b37c31ce4f0ecca7ee59e5fdf258deec090df218ac2270f09982f2f1",
+     "index": 76,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "cf992f4fe0b5d60f5fb0324f5aae49a9c27783738036054668407365018661b3",
+     "index": 80,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "6d996201fd6edd971b07079c18d307a2d9d3507f8827f53194ac774e6c57f604",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "cf992f4fe0b5d60f5fb0324f5aae49a9c27783738036054668407365018661b3",
+     "index": 80,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "133208dc8b8d24f251c93c7eb8b3e2d4122135d8cf5c76fc313cde963810f737",
+    "label": "reference image 1",
+    "file_sha256": "7515e936546cab5e2bd2501295ae13016ed6fe68dfab0bec0d6f5a1435badb21",
+    "slug": "glass_petri_dish_with_water_drops"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "b69fcfa6501b10e34ec8904504084c22eae0dda1c8e1d302dbe084ef77066623",
+    "label": "reference image 2",
+    "file_sha256": "74e019a2828ccba73f75c29f6aeaf911057a973eeb5c14820007e71b72437790",
+    "slug": "grey_beach_pebbles_on_sand"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 800,
+    "rgb_sha256": "9a28dd1f0e4fc9d4f0c341f5a2bf55471f0af32b56cbb17f01d2d9feae687be2",
+    "label": "reference image 3",
+    "file_sha256": "78383f75d4c6ce5c71a0f6106346bf2681032bd77609d7029b538262bff86b07",
+    "slug": "natural_sea_sponge"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "key": "q01",
+   "qid": "start:pebble"
+  },
+  {
+   "key": "q02",
+   "qid": "final:pebble"
+  },
+  {
+   "key": "q03",
+   "qid": "event:back"
+  },
+  {
+   "key": "q04",
+   "qid": "event:go"
+  },
+  {
+   "key": "q05",
+   "qid": "order"
+  },
+  {
+   "key": "q06",
+   "qid": "stmt:scene"
+  },
+  {
+   "key": "q07",
+   "qid": "stmt:ref1"
+  },
+  {
+   "key": "q08",
+   "qid": "stmt:ref2"
+  },
+  {
+   "key": "q09",
+   "qid": "stmt:ref3"
+  },
+  {
+   "key": "q10",
+   "qid": "stmt:extra"
+  },
+  {
+   "key": "q11",
+   "qid": "visual:distortion"
+  },
+  {
+   "key": "q12",
+   "qid": "visual:broken_frames"
+  },
+  {
+   "key": "q13",
+   "qid": "visual:morph"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 0,
+   "raw": "{\"q01\": \"A\", \"q02\": \"C\", \"q03\": \"B\", \"q04\": \"B\", \"q05\": \"C\", \"q06\": \"A\", \"q07\": \"A\", \"q08\": \"A\", \"q09\": \"A\", \"q10\": \"A\", \"q11\": \"A\", \"q12\": \"A\", \"q13\": \"A\"}",
+   "finish_reason": "stop",
+   "prompt_tokens": 13412,
+   "output_tokens": 105,
+   "seconds": 2.85
+  }
+ ],
+ "answers": {
+  "start:pebble": "on the table on the right",
+  "final:pebble": "something else",
+  "event:back": "no",
+  "event:go": "no",
+  "order": "only one of them or neither",
+  "stmt:scene": "yes",
+  "stmt:ref1": "yes",
+  "stmt:ref2": "yes",
+  "stmt:ref3": "yes",
+  "stmt:extra": "yes",
+  "visual:distortion": "none",
+  "visual:broken_frames": "none",
+  "visual:morph": "none"
+ },
+ "seconds": {
+  "decode": 0.43,
+  "judge": 2.85,
+  "total": 3.28
+ },
+ "gpu_free_gib": {
+  "before": 54.37,
+  "after": 54.37
+ },
+ "ram_reserve_gib": {
+  "before": 102.47,
+  "after": 102.30285263061523
+ },
+ "health": [
+  [
+   1795293000.4,
+   "54",
+   "1785 MHz",
+   "266.06 W",
+   "0x0000000000000000\n67",
+   "1785 MHz",
+   "202.52 W",
+   "0x0000000000000000"
+  ],
+  [
+   1795293002.5,
+   "59",
+   "1650 MHz",
+   "392.11 W",
+   "0x0000000000000004\n67",
+   "1785 MHz",
+   "205.17 W",
+   "0x0000000000000000"
+  ]
+ ]
+}

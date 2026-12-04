@@ -1,0 +1,1441 @@
+{
+ "status": "judge numbers, no human labels; never in the scores of record",
+ "left_out": {
+  "temporal Inverse or no changed element": 42,
+  "first_step no-op first step": 5
+ },
+ "kinds": {
+  "chain, first call wrong": {
+   "second reading True": 19,
+   "second reading False": 79
+  },
+  "chain, first call right": {
+   "second reading True": 36,
+   "second reading False": 22
+  },
+  "all": {
+   "base skill missing": 136,
+   "second step leaked": 7,
+   "second step asked": 247,
+   "kept": 103,
+   "static": 30,
+   "composition failure": 20
+  },
+  "model:joyai_video_edit": {
+   "base skill missing": 34,
+   "second step leaked": 0,
+   "second step asked": 70,
+   "kept": 29,
+   "static": 16,
+   "composition failure": 3
+  },
+  "law:Non-commutativity": {
+   "base skill missing": 52,
+   "second step leaked": 2,
+   "second step asked": 79,
+   "composition failure": 8,
+   "kept": 19
+  },
+  "law:Idempotence": {
+   "base skill missing": 15,
+   "kept": 26,
+   "static": 1
+  },
+  "law:Last-write-wins": {
+   "static": 13,
+   "second step leaked": 0,
+   "second step asked": 42,
+   "kept": 10,
+   "base skill missing": 15,
+   "composition failure": 4
+  },
+  "model:loomvideo": {
+   "static": 10,
+   "second step leaked": 2,
+   "second step asked": 59,
+   "base skill missing": 35,
+   "kept": 19,
+   "composition failure": 5
+  },
+  "law:Commutativity": {
+   "static": 7,
+   "second step leaked": 3,
+   "second step asked": 84,
+   "base skill missing": 33,
+   "kept": 41,
+   "composition failure": 3
+  },
+  "model:ltx_2_5": {
+   "base skill missing": 18,
+   "second step leaked": 5,
+   "second step asked": 72,
+   "kept": 52,
+   "composition failure": 12,
+   "static": 2
+  },
+  "law:Inverse": {
+   "base skill missing": 21,
+   "second step leaked": 2,
+   "second step asked": 42,
+   "kept": 7,
+   "composition failure": 5,
+   "static": 9
+  },
+  "model:sana_streaming": {
+   "base skill missing": 49,
+   "second step leaked": 0,
+   "second step asked": 46,
+   "kept": 3,
+   "static": 2
+  },
+  "chain Inverse": {
+   "first call changed: True": 5,
+   "first call did not change: not counted": 14,
+   "first call changed: False": 7
+  }
+ },
+ "tests": {
+  "first_step|end_state": {
+   "paths": 289,
+   "arm": 0.5294,
+   "base": 0.4118,
+   "items": 130,
+   "diff": 0.1176,
+   "ci": [
+    0.0632,
+    0.1767
+   ],
+   "p_two_sided": 0.0,
+   "per_model": {
+    "joyai_video_edit": {
+     "items": 60,
+     "diff": 0.1951,
+     "ci": [
+      0.0988,
+      0.3014
+     ]
+    },
+    "loomvideo": {
+     "items": 50,
+     "diff": 0.1594,
+     "ci": [
+      0.029,
+      0.2903
+     ]
+    },
+    "ltx_2_5": {
+     "items": 60,
+     "diff": 0.0714,
+     "ci": [
+      -0.0366,
+      0.1807
+     ]
+    },
+    "sana_streaming": {
+     "items": 40,
+     "diff": 0.0185,
+     "ci": [
+      -0.0392,
+      0.0877
+     ]
+    }
+   },
+   "p_holm": 0
+  },
+  "temporal|end_state": {
+   "paths": 294,
+   "arm": 0.4184,
+   "base": 0.4354,
+   "items": 130,
+   "diff": -0.017,
+   "ci": [
+    -0.064,
+    0.0297
+   ],
+   "p_two_sided": 0.516,
+   "per_model": {
+    "joyai_video_edit": {
+     "items": 60,
+     "diff": -0.0595,
+     "ci": [
+      -0.1724,
+      0.0465
+     ]
+    },
+    "loomvideo": {
+     "items": 50,
+     "diff": -0.0571,
+     "ci": [
+      -0.1739,
+      0.0606
+     ]
+    },
+    "ltx_2_5": {
+     "items": 60,
+     "diff": 0.0595,
+     "ci": [
+      -0.0349,
+      0.1519
+     ]
+    },
+    "sana_streaming": {
+     "items": 40,
+     "diff": -0.0179,
+     "ci": [
+      -0.082,
+      0.0377
+     ]
+    }
+   },
+   "p_holm": 0.516
+  },
+  "chain_second|end_state": {
+   "paths": 156,
+   "arm": 0.3526,
+   "base": 0.3013,
+   "items": 48,
+   "diff": 0.0513,
+   "ci": [
+    -0.0187,
+    0.1227
+   ],
+   "p_two_sided": 0.165,
+   "per_model": {
+    "joyai_video_edit": {
+     "items": 48,
+     "diff": 0.1667,
+     "ci": [
+      0.0294,
+      0.3
+     ]
+    },
+    "loomvideo": {
+     "items": 24,
+     "diff": -0.0833,
+     "ci": [
+      -0.25,
+      0.075
+     ]
+    },
+    "sana_streaming": {
+     "items": 32,
+     "diff": -0.0208,
+     "ci": [
+      -0.0652,
+      0.0
+     ]
+    }
+   },
+   "p_holm": 0.33
+  },
+  "first_step|step_seen": {
+   "paths": 287,
+   "arm": 0.3345,
+   "base": 0.2857,
+   "items": 130,
+   "diff": 0.0488,
+   "ci": [
+    0.0108,
+    0.087
+   ],
+   "p_two_sided": 0.0154,
+   "per_model": {
+    "joyai_video_edit": {
+     "items": 60,
+     "diff": 0.037,
+     "ci": [
+      -0.025,
+      0.1026
+     ]
+    },
+    "loomvideo": {
+     "items": 50,
+     "diff": 0.0588,
+     "ci": [
+      -0.0299,
+      0.1493
+     ]
+    },
+    "ltx_2_5": {
+     "items": 60,
+     "diff": 0.0833,
+     "ci": [
+      -0.0127,
+      0.1852
+     ]
+    },
+    "sana_streaming": {
+     "items": 40,
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "p_holm": 0.0308
+  },
+  "temporal|step_seen": {
+   "paths": 294,
+   "arm": 0.1973,
+   "base": 0.1837,
+   "items": 130,
+   "diff": 0.0136,
+   "ci": [
+    -0.02,
+    0.0458
+   ],
+   "p_two_sided": 0.4646,
+   "per_model": {
+    "joyai_video_edit": {
+     "items": 60,
+     "diff": 0.0119,
+     "ci": [
+      0.0,
+      0.038
+     ]
+    },
+    "loomvideo": {
+     "items": 50,
+     "diff": 0.0143,
+     "ci": [
+      0.0,
+      0.0448
+     ]
+    },
+    "ltx_2_5": {
+     "items": 60,
+     "diff": 0.0357,
+     "ci": [
+      -0.0723,
+      0.1412
+     ]
+    },
+    "sana_streaming": {
+     "items": 40,
+     "diff": -0.0179,
+     "ci": [
+      -0.0577,
+      0.0
+     ]
+    }
+   },
+   "p_holm": 0.4646
+  },
+  "temporal|start_final": {
+   "paths": 252,
+   "arm": 0.1706,
+   "base": 0.1349,
+   "items": 104,
+   "diff": 0.0357,
+   "ci": [
+    0.0,
+    0.0726
+   ],
+   "p_two_sided": 0.0558,
+   "per_model": {
+    "joyai_video_edit": {
+     "items": 48,
+     "diff": -0.0278,
+     "ci": [
+      -0.0714,
+      0.0
+     ]
+    },
+    "loomvideo": {
+     "items": 40,
+     "diff": 0.0333,
+     "ci": [
+      -0.0312,
+      0.1017
+     ]
+    },
+    "ltx_2_5": {
+     "items": 48,
+     "diff": 0.125,
+     "ci": [
+      0.0278,
+      0.2254
+     ]
+    },
+    "sana_streaming": {
+     "items": 32,
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "p_holm": 0.0558
+  },
+  "first_step|scene": {
+   "paths": 289,
+   "arm": 0.7924,
+   "base": 0.7785,
+   "items": 130,
+   "diff": 0.0138,
+   "ci": [
+    -0.0263,
+    0.0552
+   ],
+   "p_two_sided": 0.553,
+   "per_model": {
+    "joyai_video_edit": {
+     "items": 60,
+     "diff": 0.0122,
+     "ci": [
+      -0.0649,
+      0.093
+     ]
+    },
+    "loomvideo": {
+     "items": 50,
+     "diff": -0.0145,
+     "ci": [
+      -0.1029,
+      0.0694
+     ]
+    },
+    "ltx_2_5": {
+     "items": 60,
+     "diff": 0.0595,
+     "ci": [
+      -0.0238,
+      0.1429
+     ]
+    },
+    "sana_streaming": {
+     "items": 40,
+     "diff": -0.0185,
+     "ci": [
+      -0.1176,
+      0.0741
+     ]
+    }
+   },
+   "p_holm": 0.553
+  }
+ },
+ "seeds": {
+  "rate": {},
+  "agreement": {
+   "final_right|seed0|seed1": {
+    "paths": 336,
+    "agree": 0.8214
+   },
+   "final_right|seed0|seed2": {
+    "paths": 336,
+    "agree": 0.8304
+   },
+   "final_right|seed1|seed2": {
+    "paths": 336,
+    "agree": 0.8542
+   },
+   "steps_seen|seed0|seed1": {
+    "paths": 294,
+    "agree": 0.9184
+   },
+   "steps_seen|seed0|seed2": {
+    "paths": 294,
+    "agree": 0.9116
+   },
+   "steps_seen|seed1|seed2": {
+    "paths": 294,
+    "agree": 0.932
+   }
+  },
+  "floor": {
+   "final_right": {
+    "paths": 672,
+    "arm": 0.5015,
+    "base": 0.4792,
+    "items": 156,
+    "diff": 0.0223,
+    "ci": [
+     -0.0174,
+     0.063
+    ],
+    "p_two_sided": 0.2758,
+    "per_model": {
+     "joyai_video_edit": {
+      "items": 72,
+      "diff": -0.0052,
+      "ci": [
+       -0.0753,
+       0.0606
+      ]
+     },
+     "loomvideo": {
+      "items": 60,
+      "diff": 0.0187,
+      "ci": [
+       -0.1062,
+       0.1437
+      ]
+     },
+     "ltx_2_5": {
+      "items": 72,
+      "diff": 0.0677,
+      "ci": [
+       0.0,
+       0.1383
+      ]
+     },
+     "sana_streaming": {
+      "items": 48,
+      "diff": 0.0,
+      "ci": [
+       -0.0645,
+       0.0606
+      ]
+     }
+    }
+   },
+   "steps_seen": {
+    "paths": 588,
+    "arm": 0.1803,
+    "base": 0.1837,
+    "items": 130,
+    "diff": -0.0034,
+    "ci": [
+     -0.034,
+     0.026
+    ],
+    "p_two_sided": 0.8606,
+    "per_model": {
+     "joyai_video_edit": {
+      "items": 60,
+      "diff": 0.0238,
+      "ci": [
+       -0.0062,
+       0.0633
+      ]
+     },
+     "loomvideo": {
+      "items": 50,
+      "diff": -0.0143,
+      "ci": [
+       -0.0658,
+       0.0299
+      ]
+     },
+     "ltx_2_5": {
+      "items": 60,
+      "diff": -0.0119,
+      "ci": [
+       -0.0941,
+       0.0723
+      ]
+     },
+     "sana_streaming": {
+      "items": 40,
+      "diff": -0.0179,
+      "ci": [
+       -0.0577,
+       0.0
+      ]
+     }
+    }
+   }
+  },
+  "by_model_task": {
+   "seed0": {
+    "joyai_video_edit|RVE": {
+     "items": 24,
+     "success": 0.0417,
+     "overall": 0.2292
+    },
+    "joyai_video_edit|TAE": {
+     "items": 24,
+     "success": 0.0417,
+     "overall": 0.2018
+    },
+    "joyai_video_edit|TVE": {
+     "items": 24,
+     "success": 0.125,
+     "overall": 0.2435
+    },
+    "loomvideo|MRVG": {
+     "items": 12,
+     "success": 0.0,
+     "overall": 0.1901
+    },
+    "loomvideo|RVE": {
+     "items": 12,
+     "success": 0.0,
+     "overall": 0.2604
+    },
+    "loomvideo|T2V": {
+     "items": 12,
+     "success": 0.1667,
+     "overall": 0.2969
+    },
+    "loomvideo|TAE": {
+     "items": 12,
+     "success": 0.0833,
+     "overall": 0.224
+    },
+    "loomvideo|TVE": {
+     "items": 12,
+     "success": 0.1667,
+     "overall": 0.2969
+    },
+    "ltx_2_5|T2V": {
+     "items": 72,
+     "success": 0.2778,
+     "overall": 0.5495
+    },
+    "sana_streaming|TAE": {
+     "items": 24,
+     "success": 0.0417,
+     "overall": 0.1693
+    },
+    "sana_streaming|TVE": {
+     "items": 24,
+     "success": 0.0,
+     "overall": 0.125
+    }
+   },
+   "seed0_lane": {
+    "joyai_video_edit|RVE": {
+     "items": 24,
+     "success": 0.0417,
+     "overall": 0.2292
+    },
+    "joyai_video_edit|TAE": {
+     "items": 24,
+     "success": 0.0417,
+     "overall": 0.2018
+    },
+    "joyai_video_edit|TVE": {
+     "items": 24,
+     "success": 0.125,
+     "overall": 0.2435
+    },
+    "loomvideo|MRVG": {
+     "items": 12,
+     "success": 0.0,
+     "overall": 0.1901
+    },
+    "loomvideo|RVE": {
+     "items": 12,
+     "success": 0.0,
+     "overall": 0.2604
+    },
+    "loomvideo|T2V": {
+     "items": 12,
+     "success": 0.1667,
+     "overall": 0.2969
+    },
+    "loomvideo|TAE": {
+     "items": 12,
+     "success": 0.0833,
+     "overall": 0.224
+    },
+    "loomvideo|TVE": {
+     "items": 12,
+     "success": 0.1667,
+     "overall": 0.2969
+    },
+    "sana_streaming|TAE": {
+     "items": 24,
+     "success": 0.0417,
+     "overall": 0.1693
+    },
+    "sana_streaming|TVE": {
+     "items": 24,
+     "success": 0.0,
+     "overall": 0.125
+    }
+   },
+   "seed0_repeat": {
+    "ltx_2_5|T2V": {
+     "items": 72,
+     "success": 0.2778,
+     "overall": 0.5469
+    }
+   },
+   "seed1": {
+    "joyai_video_edit|RVE": {
+     "items": 24,
+     "success": 0.0,
+     "overall": 0.181
+    },
+    "joyai_video_edit|TAE": {
+     "items": 24,
+     "success": 0.0417,
+     "overall": 0.2188
+    },
+    "joyai_video_edit|TVE": {
+     "items": 24,
+     "success": 0.1667,
+     "overall": 0.2708
+    },
+    "loomvideo|MRVG": {
+     "items": 12,
+     "success": 0.0,
+     "overall": 0.2135
+    },
+    "loomvideo|RVE": {
+     "items": 12,
+     "success": 0.0,
+     "overall": 0.1771
+    },
+    "loomvideo|T2V": {
+     "items": 12,
+     "success": 0.1667,
+     "overall": 0.2708
+    },
+    "loomvideo|TAE": {
+     "items": 12,
+     "success": 0.0833,
+     "overall": 0.2135
+    },
+    "loomvideo|TVE": {
+     "items": 12,
+     "success": 0.0833,
+     "overall": 0.224
+    },
+    "ltx_2_5|T2V": {
+     "items": 72,
+     "success": 0.3056,
+     "overall": 0.5608
+    },
+    "sana_streaming|TAE": {
+     "items": 24,
+     "success": 0.0417,
+     "overall": 0.1484
+    },
+    "sana_streaming|TVE": {
+     "items": 24,
+     "success": 0.0,
+     "overall": 0.0964
+    }
+   },
+   "seed2": {
+    "joyai_video_edit|RVE": {
+     "items": 24,
+     "success": 0.0417,
+     "overall": 0.2956
+    },
+    "joyai_video_edit|TAE": {
+     "items": 24,
+     "success": 0.0833,
+     "overall": 0.2109
+    },
+    "joyai_video_edit|TVE": {
+     "items": 24,
+     "success": 0.2083,
+     "overall": 0.306
+    },
+    "loomvideo|MRVG": {
+     "items": 12,
+     "success": 0.1667,
+     "overall": 0.3255
+    },
+    "loomvideo|RVE": {
+     "items": 12,
+     "success": 0.0,
+     "overall": 0.2083
+    },
+    "loomvideo|T2V": {
+     "items": 12,
+     "success": 0.1667,
+     "overall": 0.3854
+    },
+    "loomvideo|TAE": {
+     "items": 12,
+     "success": 0.0833,
+     "overall": 0.2188
+    },
+    "loomvideo|TVE": {
+     "items": 12,
+     "success": 0.0833,
+     "overall": 0.2083
+    },
+    "ltx_2_5|T2V": {
+     "items": 72,
+     "success": 0.2917,
+     "overall": 0.5703
+    },
+    "sana_streaming|TAE": {
+     "items": 24,
+     "success": 0.0417,
+     "overall": 0.1615
+    },
+    "sana_streaming|TVE": {
+     "items": 24,
+     "success": 0.0,
+     "overall": 0.1016
+    }
+   }
+  },
+  "order_shared_items": {
+   "seed0|T2V": {
+    "items": 12,
+    "overall": {
+     "loomvideo": 0.2969,
+     "ltx_2_5": 0.6562
+    }
+   },
+   "seed0|TAE": {
+    "items": 12,
+    "overall": {
+     "joyai_video_edit": 0.2422,
+     "loomvideo": 0.224,
+     "sana_streaming": 0.2031
+    }
+   },
+   "seed0|TVE": {
+    "items": 12,
+    "overall": {
+     "joyai_video_edit": 0.2995,
+     "loomvideo": 0.2969,
+     "sana_streaming": 0.151
+    }
+   },
+   "seed0|RVE": {
+    "items": 12,
+    "overall": {
+     "joyai_video_edit": 0.263,
+     "loomvideo": 0.2604
+    }
+   },
+   "seed0_lane|RVE": {
+    "items": 12,
+    "overall": {
+     "joyai_video_edit": 0.263,
+     "loomvideo": 0.2604
+    }
+   },
+   "seed0_lane|TAE": {
+    "items": 12,
+    "overall": {
+     "joyai_video_edit": 0.2422,
+     "loomvideo": 0.224,
+     "sana_streaming": 0.2031
+    }
+   },
+   "seed0_lane|TVE": {
+    "items": 12,
+    "overall": {
+     "joyai_video_edit": 0.2995,
+     "loomvideo": 0.2969,
+     "sana_streaming": 0.151
+    }
+   },
+   "seed1|RVE": {
+    "items": 12,
+    "overall": {
+     "joyai_video_edit": 0.1875,
+     "loomvideo": 0.1771
+    }
+   },
+   "seed1|TAE": {
+    "items": 12,
+    "overall": {
+     "joyai_video_edit": 0.2682,
+     "loomvideo": 0.2135,
+     "sana_streaming": 0.1719
+    }
+   },
+   "seed1|TVE": {
+    "items": 12,
+    "overall": {
+     "joyai_video_edit": 0.3385,
+     "loomvideo": 0.224,
+     "sana_streaming": 0.0833
+    }
+   },
+   "seed1|T2V": {
+    "items": 12,
+    "overall": {
+     "loomvideo": 0.2708,
+     "ltx_2_5": 0.7031
+    }
+   },
+   "seed2|RVE": {
+    "items": 12,
+    "overall": {
+     "joyai_video_edit": 0.3281,
+     "loomvideo": 0.2083
+    }
+   },
+   "seed2|TAE": {
+    "items": 12,
+    "overall": {
+     "joyai_video_edit": 0.2214,
+     "loomvideo": 0.2188,
+     "sana_streaming": 0.2031
+    }
+   },
+   "seed2|TVE": {
+    "items": 12,
+    "overall": {
+     "joyai_video_edit": 0.3307,
+     "loomvideo": 0.2083,
+     "sana_streaming": 0.0938
+    }
+   },
+   "seed2|T2V": {
+    "items": 12,
+    "overall": {
+     "loomvideo": 0.3854,
+     "ltx_2_5": 0.849
+    }
+   }
+  },
+  "host_change": {
+   "final_right|seed0_repeat": {
+    "paths": 96,
+    "arm": 0.6354,
+    "base": 0.6875,
+    "items": 72,
+    "diff": -0.0521,
+    "ci": [
+     -0.1443,
+     0.0417
+    ],
+    "p_two_sided": 0.3094,
+    "per_model": {
+     "ltx_2_5": {
+      "items": 72,
+      "diff": -0.0521,
+      "ci": [
+       -0.1443,
+       0.0417
+      ]
+     }
+    }
+   },
+   "final_right|seed0_lane": {
+    "paths": 240,
+    "arm": 0.4167,
+    "base": 0.4167,
+    "items": 96,
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "p_two_sided": 1,
+    "per_model": {
+     "joyai_video_edit": {
+      "items": 72,
+      "diff": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "loomvideo": {
+      "items": 60,
+      "diff": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "sana_streaming": {
+      "items": 48,
+      "diff": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    }
+   },
+   "steps_seen|seed0_repeat": {
+    "paths": 84,
+    "arm": 0.5238,
+    "base": 0.5238,
+    "items": 60,
+    "diff": 0.0,
+    "ci": [
+     -0.0976,
+     0.0976
+    ],
+    "p_two_sided": 1,
+    "per_model": {
+     "ltx_2_5": {
+      "items": 60,
+      "diff": 0.0,
+      "ci": [
+       -0.0976,
+       0.0976
+      ]
+     }
+    }
+   },
+   "steps_seen|seed0_lane": {
+    "paths": 210,
+    "arm": 0.0476,
+    "base": 0.0476,
+    "items": 80,
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "p_two_sided": 1,
+    "per_model": {
+     "joyai_video_edit": {
+      "items": 60,
+      "diff": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "loomvideo": {
+      "items": 50,
+      "diff": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "sana_streaming": {
+      "items": 40,
+      "diff": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    }
+   }
+  }
+ },
+ "changed_verdict_sample": {
+  "chain_second": [
+   [
+    "joyai_video_edit",
+    "TAE-Commutativity-24",
+    "path_a",
+    true,
+    false
+   ],
+   [
+    "joyai_video_edit",
+    "TVE-LWW-29",
+    "single",
+    true,
+    false
+   ],
+   [
+    "joyai_video_edit",
+    "TVE-LWW-01",
+    "single",
+    true,
+    false
+   ],
+   [
+    "loomvideo",
+    "RVE-NonCommutativity-04",
+    "path_a",
+    false,
+    true
+   ],
+   [
+    "joyai_video_edit",
+    "RVE-Idempotence-24",
+    "single",
+    false,
+    true
+   ],
+   [
+    "joyai_video_edit",
+    "RVE-NonCommutativity-15",
+    "path_b",
+    false,
+    true
+   ],
+   [
+    "joyai_video_edit",
+    "TAE-NonCommutativity-28",
+    "path_b",
+    true,
+    false
+   ],
+   [
+    "loomvideo",
+    "TVE-Commutativity-26",
+    "path_a",
+    false,
+    true
+   ],
+   [
+    "joyai_video_edit",
+    "TAE-Idempotence-25",
+    "single",
+    false,
+    true
+   ],
+   [
+    "loomvideo",
+    "TAE-LWW-17",
+    "single",
+    false,
+    true
+   ],
+   [
+    "joyai_video_edit",
+    "TAE-Commutativity-25",
+    "path_a",
+    true,
+    false
+   ],
+   [
+    "joyai_video_edit",
+    "RVE-Commutativity-06",
+    "path_a",
+    true,
+    false
+   ],
+   [
+    "joyai_video_edit",
+    "TVE-Commutativity-15",
+    "path_b",
+    true,
+    false
+   ],
+   [
+    "joyai_video_edit",
+    "TVE-LWW-03",
+    "single",
+    false,
+    true
+   ],
+   [
+    "joyai_video_edit",
+    "RVE-Commutativity-06",
+    "path_b",
+    false,
+    true
+   ],
+   [
+    "joyai_video_edit",
+    "RVE-Idempotence-08",
+    "single",
+    false,
+    true
+   ],
+   [
+    "joyai_video_edit",
+    "RVE-NonCommutativity-04",
+    "path_b",
+    true,
+    false
+   ],
+   [
+    "joyai_video_edit",
+    "TAE-LWW-20",
+    "single",
+    true,
+    false
+   ],
+   [
+    "joyai_video_edit",
+    "TAE-NonCommutativity-27",
+    "path_b",
+    true,
+    false
+   ],
+   [
+    "joyai_video_edit",
+    "RVE-NonCommutativity-04",
+    "path_a",
+    true,
+    false
+   ]
+  ],
+  "first_step": [
+   [
+    "ltx_2_5",
+    "T2V-NonCommutativity-08",
+    "path_b",
+    true,
+    false
+   ],
+   [
+    "joyai_video_edit",
+    "TVE-LWW-15",
+    "single",
+    true,
+    false
+   ],
+   [
+    "sana_streaming",
+    "TAE-Inverse-03",
+    "single",
+    false,
+    true
+   ],
+   [
+    "loomvideo",
+    "TVE-Inverse-23",
+    "single",
+    true,
+    false
+   ],
+   [
+    "joyai_video_edit",
+    "TAE-LWW-04",
+    "single",
+    true,
+    false
+   ],
+   [
+    "loomvideo",
+    "MRVG-NonCommutativity-15",
+    "path_a",
+    true,
+    false
+   ],
+   [
+    "loomvideo",
+    "RVE-Commutativity-20",
+    "path_b",
+    true,
+    false
+   ],
+   [
+    "loomvideo",
+    "T2V-NonCommutativity-29",
+    "path_b",
+    false,
+    true
+   ],
+   [
+    "ltx_2_5",
+    "T2V-Inverse-02",
+    "single",
+    false,
+    true
+   ],
+   [
+    "loomvideo",
+    "MRVG-NonCommutativity-09",
+    "path_a",
+    true,
+    false
+   ],
+   [
+    "ltx_2_5",
+    "T2V-Inverse-03",
+    "single",
+    false,
+    true
+   ],
+   [
+    "ltx_2_5",
+    "T2V-Commutativity-14",
+    "path_b",
+    false,
+    true
+   ],
+   [
+    "loomvideo",
+    "T2V-Commutativity-06",
+    "path_a",
+    false,
+    true
+   ],
+   [
+    "loomvideo",
+    "RVE-LWW-24",
+    "single",
+    true,
+    false
+   ],
+   [
+    "joyai_video_edit",
+    "RVE-LWW-10",
+    "single",
+    true,
+    false
+   ],
+   [
+    "ltx_2_5",
+    "T2V-NonCommutativity-30",
+    "path_b",
+    true,
+    false
+   ],
+   [
+    "joyai_video_edit",
+    "TAE-Commutativity-17",
+    "path_b",
+    true,
+    false
+   ],
+   [
+    "joyai_video_edit",
+    "TAE-Inverse-05",
+    "single",
+    true,
+    false
+   ],
+   [
+    "joyai_video_edit",
+    "TVE-Inverse-23",
+    "single",
+    true,
+    false
+   ],
+   [
+    "loomvideo",
+    "T2V-LWW-23",
+    "single",
+    true,
+    false
+   ]
+  ],
+  "temporal": [
+   [
+    "loomvideo",
+    "MRVG-NonCommutativity-15",
+    "path_a",
+    false,
+    true
+   ],
+   [
+    "ltx_2_5",
+    "T2V-Idempotence-22",
+    "single",
+    true,
+    false
+   ],
+   [
+    "ltx_2_5",
+    "T2V-Idempotence-19",
+    "single",
+    false,
+    true
+   ],
+   [
+    "ltx_2_5",
+    "T2V-Idempotence-05",
+    "single",
+    true,
+    false
+   ],
+   [
+    "ltx_2_5",
+    "T2V-Idempotence-20",
+    "single",
+    true,
+    false
+   ],
+   [
+    "ltx_2_5",
+    "T2V-LWW-14",
+    "single",
+    true,
+    false
+   ],
+   [
+    "joyai_video_edit",
+    "TAE-NonCommutativity-16",
+    "path_a",
+    false,
+    true
+   ],
+   [
+    "ltx_2_5",
+    "T2V-Commutativity-06",
+    "path_b",
+    true,
+    false
+   ],
+   [
+    "ltx_2_5",
+    "T2V-Commutativity-18",
+    "path_b",
+    false,
+    true
+   ],
+   [
+    "ltx_2_5",
+    "T2V-Commutativity-25",
+    "path_b",
+    false,
+    true
+   ],
+   [
+    "ltx_2_5",
+    "T2V-Commutativity-25",
+    "path_a",
+    true,
+    false
+   ],
+   [
+    "loomvideo",
+    "T2V-Idempotence-23",
+    "single",
+    true,
+    false
+   ],
+   [
+    "ltx_2_5",
+    "T2V-Commutativity-14",
+    "path_a",
+    true,
+    false
+   ],
+   [
+    "ltx_2_5",
+    "T2V-Commutativity-29",
+    "path_b",
+    true,
+    false
+   ],
+   [
+    "ltx_2_5",
+    "T2V-NonCommutativity-05",
+    "path_b",
+    true,
+    false
+   ],
+   [
+    "ltx_2_5",
+    "T2V-NonCommutativity-10",
+    "path_b",
+    false,
+    true
+   ],
+   [
+    "loomvideo",
+    "T2V-Commutativity-28",
+    "path_b",
+    true,
+    false
+   ],
+   [
+    "ltx_2_5",
+    "T2V-NonCommutativity-30",
+    "path_a",
+    true,
+    false
+   ],
+   [
+    "ltx_2_5",
+    "T2V-Commutativity-17",
+    "path_a",
+    true,
+    false
+   ],
+   [
+    "ltx_2_5",
+    "T2V-NonCommutativity-01",
+    "path_a",
+    true,
+    false
+   ]
+  ]
+ },
+ "problems": []
+}

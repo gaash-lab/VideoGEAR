@@ -1,0 +1,292 @@
+{
+ "call": {
+  "call_id": "dq__bernini_r_1_3b__MRVG-Inverse-18__single",
+  "model": "bernini_r_1_3b",
+  "item": "MRVG-Inverse-18",
+  "path_key": "single",
+  "task": "MRVG",
+  "video": "/home/user/videogear-models/bernini-r-1.3b/outputs/tier_b_20261017_MRVG-Inverse-18_single_seed0000.mp4",
+  "video_sha256": "301602ff6e4384702d99bfc8dd6645ded343553461fe2e735f77b89d6cb85917",
+  "source": null,
+  "references": [
+   {
+    "slug": "crowded_hair_care_product_shelves",
+    "path": "/home/user/videogear/data/batches/batch_018/input/MRVG/MRVG-Inverse-18/crowded_hair_care_product_shelves/image.jpg",
+    "sha256": "0aa5407528045270ff3705ef211e64f2d569234fcafa9ae0dbb5e61299414b2c",
+    "label": "reference image 1"
+   },
+   {
+    "slug": "green_serum_bottle_with_dropper_in_hands",
+    "path": "/home/user/videogear/data/batches/batch_018/input/MRVG/MRVG-Inverse-18/green_serum_bottle_with_dropper_in_hands/image.jpg",
+    "sha256": "a3c28bd3f0207f824e6359a306fbe991da07d85c96eabd5a14f64a4642164c53",
+    "label": "reference image 2"
+   },
+   {
+    "slug": "four_clear_acrylic_sheets_with_props",
+    "path": "/home/user/videogear/data/batches/batch_018/input/MRVG/MRVG-Inverse-18/four_clear_acrylic_sheets_with_props/image.jpg",
+    "sha256": "72e99559cebd4278c92620fe93f893317d5421966303c1001c20e0743ea7d027",
+    "label": "reference image 3"
+   }
+  ],
+  "prompt": "Render a video. Use one reference image each for the crowded hair-care product shelves, the green serum bottle with a dropper in hands, and the four clear acrylic sheets with props, taking the white shelves full of bottles, tubes and boxes as the backdrop; only the open green glass serum bottle, without the dropper, the hands and the white sleeve; and only the round pink dish with white specks, without the silver ring in it, the acrylic sheets, the scissors, the wooden ring holder, the ribbon and the lavender. Construct the starting scene in a close view of a dark wooden table in front of the shelves: the pink dish lies at the left end of the table, the green serum bottle stands at the right end, and the middle of the table is empty. First, a hand lifts the green bottle and stands it in the middle of the pink dish. Then, the hand lifts the green bottle out of the dish and stands it back at the right end of the table, so that the table looks exactly as at the start."
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-05T18:18:44Z",
+ "template": "direct_question_v2",
+ "question": "Does this video follow the instruction \"Render a video. Use one reference image each for the crowded hair-care product shelves, the green serum bottle with a dropper in hands, and the four clear acrylic sheets with props, taking the white shelves full of bottles, tubes and boxes as the backdrop; only the open green glass serum bottle, without the dropper, the hands and the white sleeve; and only the round pink dish with white specks, without the silver ring in it, the acrylic sheets, the scissors, the wooden ring holder, the ribbon and the lavender. Construct the starting scene in a close view of a dark wooden table in front of the shelves: the pink dish lies at the left end of the table, the green serum bottle stands at the right end, and the middle of the table is empty. First, a hand lifts the green bottle and stands it in the middle of the pink dish. Then, the hand lifts the green bottle out of the dish and stands it back at the right end of the table, so that the table looks exactly as at the start.\"? Please answer yes or no.",
+ "thinking": {
+  "enable_thinking": false
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "301602ff6e4384702d99bfc8dd6645ded343553461fe2e735f77b89d6cb85917",
+   "native_frames": 81,
+   "native_fps": 16.0,
+   "native_width": 848,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "f1f57a45b826faed954682c996889ec199b15b102e589b5a9878c8c50b5aa083",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "6bbe67f40587c97b92d8e7ae96c2acd8e8867978d61e94361c6e6ed3e1a97d5e",
+     "index": 4,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d19219fb13f422a8b787b7f0592609c380f17258fcfec42ffc1b1e01875f1e53",
+     "index": 8,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "56f34e8b731c6495b3b14acb3005d39f74ef6ec3f1278005f78c8a0153f7ce62",
+     "index": 12,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "79e1554b2b82130d97c8ab62b7b9c00d346ba2592e49b35575a3c840e802b550",
+     "index": 16,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "ccd2de15c9bebafb37e27d8e42e9c116e7fc4237ff23dc51b592e391253bb72a",
+     "index": 20,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "579dc7a734412109e190eb93d179224639b50c1385b59a2179cf75d91f80b6af",
+     "index": 24,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "ba0f6abf4fe50b7b239917e9f9008b53c2639f665695556f4e818ae2cff81c65",
+     "index": 28,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "970eaa6ce7f375fca31385c70bd309a1bbb3c9b540eeca321d3c741294b82343",
+     "index": 32,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "27a35eba9143ef0da47b41e394857b7e1910b2dbbd473673d026b72fa2988ba4",
+     "index": 36,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "3bc442e4afa70aad59715d58f3c7eac6dfdf17ff0e2e9626c44f9ff97ea0ad3c",
+     "index": 40,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a643a8c8d61ba95d6446cee965806c4ac715297fa5650f1c68a866430065259c",
+     "index": 44,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "9e4601b7775a632e5f7497e11ded5333667a104f6a31be2fb82537722103736c",
+     "index": 48,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "81d1ca4016108b9a4eb66ddc2008328f5bbd4219b15900874244c07cd7792cf7",
+     "index": 52,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "2eed7662d8d650c5f2430157e9bd99f013a69b954687154630bec82899c53e83",
+     "index": 56,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b332ca5ddee9eb2f1530bfdfef4a9fd52b64abd5d93f629849f6249b876a34ce",
+     "index": 60,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d4f6dbb0aadf1bddb169bd1f92fac98df906282ef326999f1c927f94be2f059c",
+     "index": 64,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d7b203499d075e5acb5bca45a1a3dd6d47097043df47a96df37f880f133ba480",
+     "index": 68,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "dc7f3e29f13fea660a414a84bd35881471388a84c5f343cf27cee9a446cdcc66",
+     "index": 72,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d46f6bc329f4669a5e636c3ae9dc5061b510b5ae8d92b4a84608ba19544426b2",
+     "index": 76,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "62cd8e80697dca3ad543903ff48d7fe3e9ac4b672161419db627ce4b2ecdce0a",
+     "index": 80,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "f1f57a45b826faed954682c996889ec199b15b102e589b5a9878c8c50b5aa083",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "62cd8e80697dca3ad543903ff48d7fe3e9ac4b672161419db627ce4b2ecdce0a",
+     "index": 80,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "e6699b0fe6fc849265e831ac893f1161f8d787c60f9b496b7272a6e5a5fc866d",
+    "label": "reference image 1",
+    "file_sha256": "0aa5407528045270ff3705ef211e64f2d569234fcafa9ae0dbb5e61299414b2c",
+    "slug": "crowded_hair_care_product_shelves"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "545cea76311a29fefac7c651d94e197e5f3e9bdb25870b22c780d7754d50c1d8",
+    "label": "reference image 2",
+    "file_sha256": "a3c28bd3f0207f824e6359a306fbe991da07d85c96eabd5a14f64a4642164c53",
+    "slug": "green_serum_bottle_with_dropper_in_hands"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "9c387eb1b50cd121fe994650c23871e255df01b477e33d4aec00a78b6f8c912d",
+    "label": "reference image 3",
+    "file_sha256": "72e99559cebd4278c92620fe93f893317d5421966303c1001c20e0743ea7d027",
+    "slug": "four_clear_acrylic_sheets_with_props"
+   }
+  ]
+ },
+ "prompt_tokens": 12408,
+ "answers": {
+  "text": "No",
+  "logprobs": {
+   "Yes": -3.4122281074523926,
+   "No": -0.03722801059484482,
+   "yes": -11.287227630615234,
+   "no": -9.287227630615234
+  },
+  "p_yes": 0.03296766298611931,
+  "pass": false
+ },
+ "error": null,
+ "seconds": {
+  "judge": 1.4,
+  "total": 2.03
+ }
+}

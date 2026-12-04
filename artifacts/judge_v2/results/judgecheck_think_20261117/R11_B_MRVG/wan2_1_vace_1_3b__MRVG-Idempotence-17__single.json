@@ -1,0 +1,553 @@
+{
+ "call": {
+  "call_id": "wan2_1_vace_1_3b__MRVG-Idempotence-17__single",
+  "model": "wan2_1_vace_1_3b",
+  "item": "MRVG-Idempotence-17",
+  "path_key": "single",
+  "task": "MRVG",
+  "video": "/home/user/videogear-models/wan2.1-vace-1.3b/outputs/tier_b_20261017_MRVG-Idempotence-17_single_seed0000.mp4",
+  "video_sha256": "9bd14bfeca4af8f301182912f2b8fe34a30d3c0444fffdf89c0f842a11b6860a",
+  "source": null,
+  "references": [
+   {
+    "slug": "icicles_hanging_from_corrugated_roof_edge",
+    "path": "/home/user/videogear/data/batches/batch_017/input/MRVG/MRVG-Idempotence-17/icicles_hanging_from_corrugated_roof_edge/image.jpg",
+    "sha256": "93bd972dc6ef660d636e36d8d6ace5111e67623ec831f552170e2502c3466342",
+    "label": "reference image 1"
+   },
+   {
+    "slug": "small_hail_pellets_on_frozen_ice",
+    "path": "/home/user/videogear/data/batches/batch_017/input/MRVG/MRVG-Idempotence-17/small_hail_pellets_on_frozen_ice/image.jpg",
+    "sha256": "96b66b0c1f7089575c66c0da57b12ffb647d930d66a0b63487abf2d22e2ce670",
+    "label": "reference image 2"
+   },
+   {
+    "slug": "snowball_in_knitted_mittens",
+    "path": "/home/user/videogear/data/batches/batch_017/input/MRVG/MRVG-Idempotence-17/snowball_in_knitted_mittens/image.jpg",
+    "sha256": "5951e669aaf7bcc9cc18040d376ad0322af0505a4e4abc538b07fa915b244bb6",
+    "label": "reference image 3"
+   }
+  ]
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-16T20:27:27Z",
+ "template": "stage1_template_v6",
+ "thinking": {
+  "enable_thinking": true,
+  "reasoning_effort": "medium"
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "9bd14bfeca4af8f301182912f2b8fe34a30d3c0444fffdf89c0f842a11b6860a",
+   "native_frames": 81,
+   "native_fps": 16.0,
+   "native_width": 832,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a9f10dcdfa229e9a2ebf79cfa409acce4f4aceb536cac3b40e5e89ec54128a7c",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "49f0f4d50dd7b3226ff8da8bfd0a6734451a1407902cdf9462af0a49fae0fc6a",
+     "index": 4,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "019ef5b5d81b39f31fbefb384259cd1a8e1d8e1277efa36b50eaf3fc7339286f",
+     "index": 8,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "97a3c29e496d0e13e652a6d3c9817f0a7619f6b9a0fa391380a049139022cb46",
+     "index": 12,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "f74a3698fc2aa9cfc59860ad0dcf91a21db022a1bbc4844b6499eeee72f80ff2",
+     "index": 16,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "73c6ab4d838f506ad5928e0b9495943e5458464f97e4907462e91e608f461d0b",
+     "index": 20,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "f596f267a89bce1e0f3222ad71f73e8e808db06662035961f18463666a53d186",
+     "index": 24,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "cbf814f7fff27c31a11388bf1f480036b39cf0f169ddb6f19a8802f284d5c331",
+     "index": 28,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "478eb78bc8ea5938077dd0f0497d36dd34fe401fa090182eee488976e8395deb",
+     "index": 32,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "274cdd4711466964d250379b33c25133d690d98e2da12745bbc78371cdaf11d0",
+     "index": 36,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "ce2ae2097592b16bb7ed00b446709acc96f1190301d95b43f8fead69ca5f34aa",
+     "index": 40,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "6c7fc346fa900390f187ff9082e98a1160ec6f9d1d26d7eea6594de56c71f5d6",
+     "index": 44,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "441f3efabb389c1b849a6cb69238933fee69ca9f16356a2bc09e29bc01480423",
+     "index": 48,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "9d63509574a3935ac77b926e61e3f586dfc0d5a904a1ecbe91704ead1e0328bd",
+     "index": 52,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a447d12f62f7335bf0a390a64e57d6f4e57dedc2ee24065a7c948e8098421a95",
+     "index": 56,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "07a33eec118d09cf351caf71e8259e90e31bbf844894ca6abc72e3e06bfe9958",
+     "index": 60,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "11363d0e313a9a4a834488754a978d93cf717ecef7d2d5044faa8621234f9470",
+     "index": 64,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "717ce40a0773b63ff94d78072e4be9720f437fb330101847d13454987ef82742",
+     "index": 68,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d1652f46f3803097ea7e0114f5752067818dec4ae43afce0ca14c9d607ef97c8",
+     "index": 72,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "ee64f0f2d42081523a2215590ad6ae2fe1adf1a0b60dc7fabd5129f26dfbad1d",
+     "index": 76,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "68b75eec068c170fe71ee38392938e5fe8a685ec564b7a05ab696a51f6f24d9d",
+     "index": 80,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a9f10dcdfa229e9a2ebf79cfa409acce4f4aceb536cac3b40e5e89ec54128a7c",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "68b75eec068c170fe71ee38392938e5fe8a685ec564b7a05ab696a51f6f24d9d",
+     "index": 80,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "c460e9e301af95c1d60368bee5a884a51a51f397e6dbeac28bc2762d76a82335",
+    "label": "reference image 1",
+    "file_sha256": "93bd972dc6ef660d636e36d8d6ace5111e67623ec831f552170e2502c3466342",
+    "slug": "icicles_hanging_from_corrugated_roof_edge"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "a6f3f39e574d049d3b8b21c9335dde1ceeadd54453605115088930f70424c5ca",
+    "label": "reference image 2",
+    "file_sha256": "96b66b0c1f7089575c66c0da57b12ffb647d930d66a0b63487abf2d22e2ce670",
+    "slug": "small_hail_pellets_on_frozen_ice"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "ab41630d14c9f3052eca34b2c73261a3097578eebe920d67dbcdc716d9ec1823",
+    "label": "reference image 3",
+    "file_sha256": "5951e669aaf7bcc9cc18040d376ad0322af0505a4e4abc538b07fa915b244bb6",
+    "slug": "snowball_in_knitted_mittens"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "key": "q01",
+   "qid": "start:ball"
+  },
+  {
+   "key": "q02",
+   "qid": "final:ball"
+  },
+  {
+   "key": "q03",
+   "qid": "event:do"
+  },
+  {
+   "key": "q04",
+   "qid": "stmt:scene"
+  },
+  {
+   "key": "q05",
+   "qid": "stmt:cam"
+  },
+  {
+   "key": "q06",
+   "qid": "stmt:keep"
+  },
+  {
+   "key": "q07",
+   "qid": "stmt:cut"
+  },
+  {
+   "key": "q08",
+   "qid": "stmt:ref1"
+  },
+  {
+   "key": "q09",
+   "qid": "stmt:ref2"
+  },
+  {
+   "key": "q10",
+   "qid": "stmt:ref3"
+  },
+  {
+   "key": "q11",
+   "qid": "stmt:extra"
+  },
+  {
+   "key": "q12",
+   "qid": "visual:distortion"
+  },
+  {
+   "key": "q13",
+   "qid": "visual:broken_frames"
+  },
+  {
+   "key": "q14",
+   "qid": "visual:morph"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 0,
+   "raw": "Let me carefully analyze each question based on the frames provided.\n\nThe video shows a dark wooden tray with three compartments. Left has a clear icicle/ice piece, center has white hail pellets/seeds, right is empty at start. Then mittened hands appear holding two snowballs, and eventually one snowball is placed in the right compartment.\n\nLet me go through each question.\n\nq01. At the start of the video: Where is the snowball?\nAt 0.00s, the tray has icicle left, pellets center, right empty. No snowball visible, no hands. So the snowball is not held by hands above tray, not in right compartment. So \"something else\"? Wait, at start there's no snowball at all. The options: A) held by mittened hands just above tray, B) lying in right compartment, C) something else, D) cannot tell. At the very start (0.00s) there is no snowball visible. So where is it? It's not in the frame. Hmm. \"something else\" might be appropriate since it's not present. But maybe the question expects that at start the snowball isn't there. Let's think. The first frame larger shows no snowball. So the snowball is not in the video at start. The location \"something else\" = not A or B. I'd say C.\n\nActually wait, maybe the snowball is off-screen. The question asks where it is. Since we can't see it, but it's not in right compartment nor held above tray. So C (something else) is the catch-all. I'll choose C.\n\nq02. At the end of the video: Where is the snowball?\nLast frame shows one snowball lying in the right compartment. So B.\n\nq03. Does this happen? The mittened hands set the snowball down in the empty right compartment and let go.\nLooking at frames: at 4.50s the right hand is moving away with a snowball? Let's track. At 4.25s both hands hold snowballs. At 4.50s left hand holds snowball over left, right hand is open (fingers spread) near right compartment with a snowball? Actually at 4.50s the right hand appears open and there's a snowball partially visible. At 4.75s the right compartment has a snowball lying, and hands are at bottom edge. At 5.00s right compartment has snowball, hands gone. So yes, the hand set the snowball in right compartment and let go. So A yes.\n\nq04. At start, true? dark wooden tray three square compartments holds clear icicle left and heap of white hail pellets center; right empty. Yes. A.\n\nq05. Whole video, tray seen from above close view fills most frame width. Yes. A.\n\nq06. Whole video, icicle stays left and hail pellets center. Yes, they remain. A.\n\nq07. Whole video, no ice sheet, roof edge or other icicles appear. The background is snow-covered planks (snow). Is that an \"ice sheet\"? The background looks like snow on wooden planks. The statement says no ice sheet, roof edge or other icicles appear. The background is snow, not ice sheet or roof edge. There's only one icicle in tray. So no other icicles. So true? The background snow could be considered snow not ice sheet. I think yes, A. But wait, the reference image 1 shows icicles on a roof edge. The video background is snow-covered boards. Not a roof edge. So no roof edge. So A yes.\n\nq08. Whenever icicle seen, looks like clear icicles in ref image 1? Ref image 1 icicles are long thin hanging icicles. The icicle in tray is a chunky triangular clear ice piece, not a thin hanging icicle. So it does NOT look like ref image 1 icicles. So B no.\n\nq09. Whenever hail pellets seen, look like those in ref image 2? Ref image 2 shows small white balls (hail) on a surface. The center compartment has small white/tan pellets that look like seeds or hail. They look similar to small white hail pellets. Hmm ref image 2 has white round hail balls on a bluish surface. The tray center has tan/white small pellets. They look like seeds actually (hemp seeds?). But the question calls them hail pellets. Do they look like ref image 2? Ref image 2 hail are white round balls. The tray pellets are more tan/brown and elongated, like seeds. So maybe not. Hmm. This is tricky. The statement in q04 calls them \"white hail pellets\". In the images they look like small seeds (brownish). Ref image 2 hail are white spheres. So they don't look the same. So B no? But the question's framing treats them as hail pellets. Let's look: ref image 2 has white round hail stones scattered. The tray center has small tan/white granular pellets. They are not white round balls. So I'd say B no.\n\nHmm but maybe the intended answer is yes because both are \"hail pellets\". The visual: ref 2 hail are clearly white spheres. Tray pellets are small and tan. I think they look different. I'll go B.\n\nWait, but the question q09 says \"the hail pellets look like those in reference image 2\". The reference image 2 is a field of hail. The tray's center content is described as hail pellets in q04. Visually they are small light-colored granules. Ref 2 hail are white balls of varying size. The tray ones are smaller and more uniform tan. I think they don't match well. I'll choose B.\n\nHmm, this is too uncertain. Let's think about the design of these questions. They likely want us to compare. Ref image 2 = hail on ground (white balls). The tray center = looks like seeds/hail. Honestly they could be considered similar (small white-ish pellets). But the color is tan. I'll lean B (no) because they look like seeds not white hail.\n\nActually, let's look more carefully at the tray center: small oval tan/white seeds, like hemp or sesame. Ref 2: round white hail balls. Different shape and color. So B.\n\nq10. Whenever mittened hands, coat sleeves, snowball seen, look like ref image 3? Ref image 3 shows fuzzy beige mittens with pattern, brown coat, white snowball. The video hands are smooth cream knit mittens (not fuzzy patterned), brown coat sleeves, white snowball. The mittens in video are plain cream ribbed knit, while ref 3 mittens are fuzzy with dark pattern. So they look different. So B no.\n\nq11. Whole video, apart from tray, icicle, hail pellets, snowball, two mittened hands with brown coat sleeves, no other object/person/animal/text appears. The background is snow-covered planks/boards. Is that an \"object\"? The background snow and wooden planks. Hmm. The statement lists allowed objects. The background snow/boards are not listed. So there is other stuff (snow, wooden planks). So the statement is false. So B no.\n\nBut wait, the background is just snow surface and planks. The statement says \"no other object, person, animal or text appears.\" The snow and planks are objects. So false. B.\n\nHmm but maybe they consider the snowy background as part of scene not \"object\". This is ambiguous. The reference images also have backgrounds. The question is strict: \"apart from the tray, the icicle, the hail pellets, the snowball and the two mittened hands with the brown coat sleeves, no other object... appears.\" The wooden planks and snow are visible. So there are other objects. So B no.\n\nq12. Worst warping/melting of hands, bodies, faces, objects? The hands look fairly consistent, maybe minor warping as they move. I see no severe warping. The mittens change shape a bit but that's natural movement. I'd say A none or B minor. The hands look stable. I'll say A none.\n\nActually the right hand at 4.50s looks a bit odd (open fingers). But that's a normal hand pose. No warping. So A.\n\nq13. Worst noisy/blank/corrupted/torn frames? All frames look clean. A none.\n\nq14. Worst case of object changing shape or turning into another object without visible action? The snowball appears from off-screen (hands bring it in). That's a visible action (hands moving in). The icicle stays. The pellets stay. No object morphs. So A none.\n\nLet me double check q01. At start no snowball. The options: A held above tray, B in right compartment, C something else, D cannot tell. Since at start the snowball is not visible at all, we cannot tell where it is? Or \"something else\" meaning not A or B. The phrasing \"something else\" is used when the named object is missing or different. Here the snowball is simply not in frame at start. So we cannot tell where it is. Hmm. But the rule: \"a statement or action about it is not true, so answer no (but a statement that begins 'Whenever it can be seen' is 'cannot tell' when the object never appears)\". For a where question when object missing, choose \"something else\". The rule says: \"for where it is or what state it is in, choose 'something else'\". So if the snowball is not in the video at that time, choose something else. At start the snowball is not visible, so where is it? something else (C). Yes C.\n\nq02 end: snowball in right compartment = B.\n\nNow finalize.\n\nq01 C\nq02 B\nq03 A\nq04 A\nq05 A\nq06 A\nq07 A\nq08 B\nq09 B\nq10 B\nq11 B\nq12 A\nq13 A\nq14 A\n\nLet me reconsider q07: \"No ice sheet, roof edge or other icicles appear.\" The background is snow on planks. Not ice sheet, not roof edge, no other icicles. So true = A.\n\nq09 reconsider: maybe they intend yes because both are hail. But visually the tray center looks like seeds (tan). Ref 2 hail white. I'll keep B.\n\nHmm, but the question q04 itself calls them \"white hail pellets\". In the image they look tan/white small. Ref 2 hail are white balls. The shape in tray is more like small seeds/ovals. I think the test wants us to notice they look like seeds not hail? But q04 statement we answered yes (it's a description). Actually q04 we said yes to the description including \"white hail pellets\". If they actually look like seeds, then q04's description \"white hail pellets\" might be considered true as a label. This is too deep.\n\nGiven uncertainty, I'll trust visual: tray center = small light granules that could be hail or seeds. Ref 2 = white round hail. They are somewhat similar (small white-ish pellets). I'll change q09 to A? Hmm.\n\nLet's look at ref image 2 again: it's a flat surface with many small white balls (hail) and some darker spots. The tray center: a heap of small tan/white oval seeds. The color difference (tan vs white) and shape (oval vs round) suggests not same. I'll keep B.\n\nI'll commit.\n\nFinal JSON.\n</think>{\"q01\": \"C\", \"q02\": \"B\", \"q03\": \"A\", \"q04\": \"A\", \"q05\": \"A\", \"q06\": \"A\", \"q07\": \"A\", \"q08\": \"B\", \"q09\": \"B\", \"q10\": \"B\", \"q11\": \"B\", \"q12\": \"A\", \"q13\": \"A\", \"q14\": \"A\"}",
+   "finish_reason": "stop",
+   "prompt_tokens": 13298,
+   "output_tokens": 2660,
+   "seconds": 36.92
+  }
+ ],
+ "answers": {
+  "start:ball": "something else",
+  "final:ball": "lying in the right compartment",
+  "event:do": "yes",
+  "stmt:scene": "yes",
+  "stmt:cam": "yes",
+  "stmt:keep": "yes",
+  "stmt:cut": "yes",
+  "stmt:ref1": "no",
+  "stmt:ref2": "no",
+  "stmt:ref3": "no",
+  "stmt:extra": "no",
+  "visual:distortion": "none",
+  "visual:broken_frames": "none",
+  "visual:morph": "none"
+ },
+ "seconds": {
+  "decode": 0.47,
+  "judge": 36.92,
+  "total": 37.39
+ },
+ "gpu_free_gib": {
+  "before": 7.62,
+  "after": 7.62
+ },
+ "ram_reserve_gib": {
+  "before": 175.25,
+  "after": 175.0859031677246
+ },
+ "health": [
+  [
+   1794860810.1,
+   "72",
+   "1785 MHz",
+   "242.55 W",
+   "0x0000000000000000\n70",
+   "1785 MHz",
+   "339.36 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794860812.2,
+   "75",
+   "1470 MHz",
+   "394.19 W",
+   "0x0000000000000004\n70",
+   "1785 MHz",
+   "345.54 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794860814.2,
+   "75",
+   "1470 MHz",
+   "396.62 W",
+   "0x0000000000000004\n70",
+   "1785 MHz",
+   "335.73 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794860816.3,
+   "75",
+   "1425 MHz",
+   "395.80 W",
+   "0x0000000000000004\n71",
+   "1785 MHz",
+   "343.95 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794860818.4,
+   "75",
+   "1485 MHz",
+   "396.60 W",
+   "0x0000000000000004\n71",
+   "1785 MHz",
+   "336.41 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794860820.4,
+   "75",
+   "1485 MHz",
+   "397.40 W",
+   "0x0000000000000004\n70",
+   "1785 MHz",
+   "340.82 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794860822.5,
+   "75",
+   "1500 MHz",
+   "397.46 W",
+   "0x0000000000000004\n70",
+   "1785 MHz",
+   "344.22 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794860824.5,
+   "75",
+   "1500 MHz",
+   "395.97 W",
+   "0x0000000000000004\n71",
+   "1785 MHz",
+   "338.67 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794860826.6,
+   "75",
+   "1485 MHz",
+   "397.26 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "344.76 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794860828.6,
+   "75",
+   "1500 MHz",
+   "396.72 W",
+   "0x0000000000000004\n70",
+   "1785 MHz",
+   "337.35 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794860830.7,
+   "75",
+   "1500 MHz",
+   "396.69 W",
+   "0x0000000000000004\n70",
+   "1785 MHz",
+   "339.63 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794860832.7,
+   "75",
+   "1485 MHz",
+   "397.03 W",
+   "0x0000000000000004\n71",
+   "1785 MHz",
+   "346.17 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794860834.8,
+   "75",
+   "1485 MHz",
+   "396.92 W",
+   "0x0000000000000004\n70",
+   "1785 MHz",
+   "334.66 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794860836.8,
+   "75",
+   "1500 MHz",
+   "396.42 W",
+   "0x0000000000000004\n70",
+   "1785 MHz",
+   "340.73 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794860838.9,
+   "75",
+   "1500 MHz",
+   "395.52 W",
+   "0x0000000000000004\n71",
+   "1785 MHz",
+   "348.25 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794860840.9,
+   "75",
+   "1485 MHz",
+   "394.59 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "339.69 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794860843.0,
+   "75",
+   "1500 MHz",
+   "396.45 W",
+   "0x0000000000000004\n70",
+   "1785 MHz",
+   "341.05 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794860845.1,
+   "75",
+   "1485 MHz",
+   "397.05 W",
+   "0x0000000000000004\n71",
+   "1785 MHz",
+   "342.41 W",
+   "0x0000000000000000"
+  ]
+ ]
+}

@@ -1,0 +1,573 @@
+{
+ "call": {
+  "call_id": "bernini_r_1_3b__SRVG-NonCommutativity-05__path_a",
+  "model": "bernini_r_1_3b",
+  "item": "SRVG-NonCommutativity-05",
+  "path_key": "path_a",
+  "task": "SRVG",
+  "video": "/home/user/videogear-models/bernini-r-1.3b/outputs/tier_a_20261010_SRVG-NonCommutativity-05_A_seed0000.mp4",
+  "video_sha256": "e49b21f85358eeff372a51e0b6df555caa6929b7679d56485a1808b49df4e82e",
+  "source": null,
+  "references": [
+   {
+    "slug": "copper_kettle",
+    "path": "/home/user/videogear/data/batches/batch_005/input/SRVG/SRVG-NonCommutativity-05/copper_kettle/image.jpg",
+    "sha256": "23f12eb605049895cf79d5e8fcb0a8321f4eb70abfcb9636701505f04e7add38",
+    "label": "reference image 1"
+   }
+  ]
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-16T21:37:01Z",
+ "template": "stage1_template_v6",
+ "thinking": {
+  "enable_thinking": true,
+  "reasoning_effort": "medium"
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "e49b21f85358eeff372a51e0b6df555caa6929b7679d56485a1808b49df4e82e",
+   "native_frames": 81,
+   "native_fps": 16.0,
+   "native_width": 848,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "bc78be2429d563509bf06548705197519b53b6f01470e75537b271fe5ca504fc",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "11f9f408f41fe2d0429a400756e71f71b95b427b2600f40da83d39f84dc96864",
+     "index": 4,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "537eee8846660514d202d1b63eccde8f25cf7c2c29d50b28e2d1d2a03324589c",
+     "index": 8,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4cdae4effe3d2d0cf3fab8ba6f2ae8cf8bbc0f7d0723e981954784f0f5930c5a",
+     "index": 12,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "f7b41d532e49bdeb9f0711dc94f18bd9438e1c1bf2bc76f9b232817265506a61",
+     "index": 16,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "093891b2ce0ae4d3cc24cae698babe449a7322690bc037b0d83c622121035355",
+     "index": 20,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4ef8434c8bb8d800fa01bf32fcb99cc26cc7457183c19189dfeb38beb750a633",
+     "index": 24,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "0fa62146fc128c8ee8147fdd7ed8525c4dd6d3f0ad98123b7fe5226501580d59",
+     "index": 28,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "02ea0715c4c7c29659be74b8e6ead72720951c57b0fb9136cbdafa7ba005d374",
+     "index": 32,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "7a080ecb011ee903f60dfa8bedafeee1436f71f7afcbc0eaca4203f5611aa087",
+     "index": 36,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d537d2bb58786930246080ed467ad752a1a31318c51f726cf4ed519359e5f2b9",
+     "index": 40,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "30626e76484f0f3cb2db811d8f097a850d003b6588354ddd6a66b2aa15f22247",
+     "index": 44,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4b69eac62bb490efcdd12fb6af3c15b85d67b19382aec14aa115e6ab108cac8e",
+     "index": 48,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "26dd410bb4d25321bedcfab8a9e68442fef4ddec4d8a17a1e3e52819a8c03f14",
+     "index": 52,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "3b87aab360eb505212593ea9604f545786da7ecbe91ef4dc7d86d395e6756767",
+     "index": 56,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "17fc5ec0a739043dfe679a79abd1e5bc92906c105e5e8bdf86d67c3aebf8502d",
+     "index": 60,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5326111f1fc0b07b2f5a3fdc206f9b7412bd7e3c4bf47978562ebb352ac0267a",
+     "index": 64,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "f7b9b8e77a591fd78bc3765f9ef0af72038102971fa61f93ef160c1cc9c74682",
+     "index": 68,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "65d775b2ae3ce1d9f490d9b14e690abc742f8e5af35078f4ce2c9125a106ec77",
+     "index": 72,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "166bd8f3e769384ea7c0d5ed8396d9ba1349143e6204d12948c56005223b069f",
+     "index": 76,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "e81416f1b0ccdd9c2083fa7752cc2718333b090a4285a2ee17d91c5e4baef24f",
+     "index": 80,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "bc78be2429d563509bf06548705197519b53b6f01470e75537b271fe5ca504fc",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "e81416f1b0ccdd9c2083fa7752cc2718333b090a4285a2ee17d91c5e4baef24f",
+     "index": 80,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "7f7899cbe42748daa67dfc3e6b9ffa7bf13275caab240983a3c58dca56a9bf85",
+    "label": "reference image 1",
+    "file_sha256": "23f12eb605049895cf79d5e8fcb0a8321f4eb70abfcb9636701505f04e7add38",
+    "slug": "copper_kettle"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "key": "q01",
+   "qid": "start:front"
+  },
+  {
+   "key": "q02",
+   "qid": "final:front"
+  },
+  {
+   "key": "q03",
+   "qid": "event:cloth"
+  },
+  {
+   "key": "q04",
+   "qid": "event:kettle"
+  },
+  {
+   "key": "q05",
+   "qid": "order"
+  },
+  {
+   "key": "q06",
+   "qid": "stmt:scene"
+  },
+  {
+   "key": "q07",
+   "qid": "stmt:visible"
+  },
+  {
+   "key": "q08",
+   "qid": "stmt:ref"
+  },
+  {
+   "key": "q09",
+   "qid": "stmt:extra"
+  },
+  {
+   "key": "q10",
+   "qid": "visual:distortion"
+  },
+  {
+   "key": "q11",
+   "qid": "visual:broken_frames"
+  },
+  {
+   "key": "q12",
+   "qid": "visual:morph"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 0,
+   "raw": "Let me analyze the frames carefully.\n\nReference image 1: A copper kettle (with a tall spout and handle) standing on a stove top, next to a steel pot with a lid. There's a curtain with orange swirls on the left, a dark vertical pipe/chimney in the middle, and a fireplace opening on the right.\n\nNow the video frames:\n\n[0.00 s]: Copper kettle on left, steel pot on right, on a wood stove top. No red cloth visible yet. There's some brownish stuff on the right side (looks like a bag or cloth on the floor).\n\n[0.25 s]: Same, no red cloth.\n\n[0.50 s]: Same.\n\n[0.75 s]: A red blur appears at bottom right (hand bringing red cloth).\n\n[1.00 s]: Red cloth being brought in, hand visible at right.\n\n[1.25 s]: Hand spreading red cloth over front of stove top.\n\n[1.50 s]: Red cloth spread flat over front of stove top, hand at right.\n\n[1.75 s]: Red cloth flat, hand at right edge.\n\n[2.00 s]: Red cloth flat, hand at right.\n\n[2.25 s]: Red cloth flat, hand at right.\n\n[2.50 s]: Red cloth flat, hand at right.\n\n[2.75 s]: Red cloth flat, hand at right.\n\n[3.00 s]: Red cloth flat, hand at right.\n\n[3.25 s]: A copper kettle (blurred, moving) appears on the right, being moved.\n\n[3.50 s]: The copper kettle is being moved forward onto the front, blurred motion.\n\n[3.75 s]: The copper kettle now on left front, blurred.\n\n[4.00 s]: Copper kettle settled on left front on red cloth, steel pot on right on red cloth.\n\n[4.25 s]: Same, settled.\n\n[4.50 s]: Same.\n\n[4.75 s]: Same.\n\n[5.00 s]: Same.\n\nLast frame larger: copper kettle on left front on red cloth, steel pot on right on red cloth.\n\nNow questions:\n\nq01. At start: what is on top at front part of stove top? At start (0.00s), the copper kettle is on the left, steel pot on right, but is there red cloth? No red cloth at start. The front part of stove top \u2014 the kettle is standing on the stove top (wood/metal surface), not on red cloth. So at start, the copper kettle is standing on the stove top (no red cloth). Option B says \"the copper kettle, standing on the red cloth\" \u2014 but there's no red cloth at start. Option A \"nothing\" \u2014 but there is a kettle. Hmm. The question asks \"what is on top at the front part of the stove top?\" At start, the kettle is at the front-left. So the kettle is there. But B specifies \"standing on the red cloth\" which is false at start. So B is wrong. A \"nothing\" is wrong because kettle is there. D \"something else\"? Hmm.\n\nWait, let's look at the start frame more carefully. The kettle is on the left, the pot on the right. The front part of the stove top \u2014 the kettle is at the front-left. So the kettle is on the front part. But it's standing on the bare stove top, not red cloth. So the answer that matches \"the copper kettle\" but with wrong cloth detail... The options are limited. Let's think: maybe the intended answer is B because the kettle is the thing on top at front, and the \"standing on the red cloth\" is part of the description that's true at end but not start. Hmm.\n\nActually the question is about start. At start there's no red cloth. So the kettle is standing on the bare stove. So B's \"standing on the red cloth\" is false. So B is not correct. A \"nothing\" false. C \"red cloth draped over kettle\" false. D \"something else\" \u2014 the kettle is something else? That's odd. Hmm.\n\nLet me reconsider. Maybe the \"front part of the stove top\" at start is empty because the kettle is more toward the back? Look at the first larger frame: the kettle is at left, the pot at right, both on the stove top. The front edge of the stove top is the textured metal surface in the foreground. The kettle sits on that surface. So the kettle is at the front part. So at start, the kettle is on the front part.\n\nGiven the options, the closest is B but the cloth part is wrong. However, maybe the question expects us to note that at start the kettle is on the stove top (the front part) and the red cloth is not there. Since B includes \"standing on the red cloth\" which is false, B is wrong. So we must pick D \"something else\"? That seems like a catch-all.\n\nHmm, but maybe I'm misreading the layout. Let's look at the reference image 1 vs first frame. In reference image 1, the kettle and pot are on the stove top, no red cloth. In first frame of video, same. So at start, the front part of stove top has the kettle (left) and pot (right). The \"front part\" likely refers to the area in front where the red cloth later goes. At start that area is bare stove top with the kettle on it.\n\nI think the intended answer for q01 is B? No wait, B says standing on red cloth which is false at start.\n\nLet's think about the design of these questions. They probably want: at start, the kettle is on the stove top (no cloth). At end, the kettle is on the red cloth. So q01 answer should reflect \"kettle on bare stove\" which isn't an option except maybe D \"something else\" meaning the kettle on bare stove is \"something else\" relative to the listed options? That's weird.\n\nHold on. Maybe the options are designed so that B is the \"kettle on red cloth\" (true at end) and at start the correct is \"the copper kettle standing on the stove top\" which is not listed, so D \"something else\". But D is \"something else\" which is a generic. Hmm.\n\nActually, re-reading: \"What is on top at the front part of the stove top?\" The front part at start: the kettle is there. The kettle is a copper kettle. So the answer should mention the copper kettle. The only option mentioning copper kettle is B. But B adds \"standing on the red cloth\". At start there's no red cloth, so the kettle is NOT standing on red cloth. So B is factually wrong at start.\n\nThus the correct answer must be D \"something else\" (i.e., the copper kettle standing on the bare stove top, which is not exactly any of A-C). Hmm but D is \"something else\" which would mean it's not the kettle at all. That's confusing.\n\nLet me look at the layout again. In the first frame, the kettle is at left-center, the pot at right-center. The very front of the stove top (the textured metal in foreground) is empty at start! The kettle is set back a bit. Look: the textured metal surface in the foreground (front part) is empty; the kettle sits on it but its base is around the middle. Hmm.\n\nActually in the first larger frame, the kettle's base is on the textured surface, and the textured surface extends in front of the kettle (the foreground). So the front part (foreground) is empty at start. The kettle is more in the middle.\n\nAt the end, the red cloth covers the front part, and the kettle is on the red cloth at the front-left.\n\nSo at start, the front part of the stove top (foreground) is empty \u2192 \"nothing\" (A). At end, the front part has the red cloth with the kettle on it \u2192 B.\n\nYes that makes sense! At start, the foreground front part is bare and empty (just the textured metal). The kettle is behind it. So \"nothing\" on the front part. At end, the red cloth is on the front part with the kettle standing on it.\n\nLet's verify with first larger frame: the textured metal surface in the very front (bottom of image) is empty. The kettle is on the surface but set back. The \"front part\" = the empty textured area. So A \"nothing\".\n\nAt end (last larger frame): the red cloth is draped over the front, and the kettle stands on the red cloth at front-left. So B.\n\nThus q01 = A, q02 = B.\n\nq03: hand spreads red cloth flat over front part? Yes, frames 1.0-3.0 show hand spreading red cloth. A yes.\n\nq04: hand moves copper kettle forward onto front part? At 3.25-3.75 a kettle is moved (blurred) onto the front. But wait \u2014 is that the same kettle or a second kettle? At start there's one kettle on left. At 3.25 a kettle appears on right moving left, and at 3.50 it's in middle, 3.75 left, 4.00 left front. But the original kettle was already on left! Look: at 3.00 the kettle is on left (the original). At 3.25 there's a blurred kettle on the right AND the original kettle still on left? Let's look: 3.25 frame shows the original kettle on left (sharp) and a blurred copper object on right. 3.50 shows blurred kettle in middle covering the pot area, and the original kettle on left still visible? At 3.50 left kettle is visible (sharp) and a blurred kettle in center. 3.75 shows a blurred kettle on left (the moved one?) and the pot on right; the original left kettle seems gone? Hmm.\n\nThis is confusing. It looks like a second kettle is brought in and placed, or the same kettle is moved. Actually at 4.00 there's one kettle on left front on red cloth and the pot on right. At start there was one kettle on left (set back) and pot on right. So the kettle moved from set-back-left to front-left. The motion blur frames 3.25-3.75 show the kettle moving. But at 3.25 we see two kettle-like shapes? The left sharp one is the original, the right blurred is... maybe the same kettle captured with motion? No, can't be two.\n\nLet's look carefully: 3.25: left = sharp copper kettle (original position). right = blurred copper kettle moving. 3.50: left = sharp copper kettle (original). center = blurred copper kettle. 3.75: left = blurred copper kettle. right = pot. So the original left kettle became blurred (moving) and the right blurred one... hmm.\n\nActually I think what's happening: the kettle is being moved from its original left-back position to the front-left. The blur is the motion. The \"two kettles\" appearance is just motion blur ghosting or my misreading. Regardless, a hand moves the copper kettle forward onto the front part. Yes that happens. So q04 = A yes.\n\nBut wait, do we see a hand moving the kettle? At 3.25-3.75 I don't clearly see a hand, but the kettle is in motion (blurred). The question: \"A hand moves the copper kettle forward onto the front part of the stove top.\" We see the kettle move forward. The hand may be off-frame. The action of moving the kettle forward is visible (kettle changes position from back to front). I'll say yes.\n\nq05: which happens earlier? Spreading cloth (1.0-3.0) happens before moving kettle (3.25-4.0). So A earlier. Answer A.\n\nq06: At start, true? \"A copper kettle stands on a wood stove beside a steel pot, with a large folded red cloth lying on the stove top behind them.\" At start there is NO red cloth at all. So the statement is false. Answer B no.\n\nq07: At end, kettle fully visible? Last frame: kettle on left fully visible. Yes. A.\n\nq08: Whenever kettle can be seen, does it look like the copper kettle in reference image 1? The kettle in video is the same copper kettle shape as reference. Yes. A.\n\nq09: For whole video, apart from stove, kettle, pot, cloth, hand, no other object/person/animal/text appears? Let's check background: there's a curtain, a chimney pipe, a fireplace, a shelf with pots at top (reference image shows pots on shelf; video frames top show a shelf with some items). Also at start there's a brown bag/cloth on the floor right. The statement says \"apart from the stove, the kettle, the pot, the cloth and a hand, no other object... appears.\" But there's a curtain, chimney, fireplace, shelf items, etc. So other objects appear. Thus false. Answer B no.\n\nWait but the \"cloth\" in the list is the red cloth. The curtain is another object. The chimney pipe is another. So yes other objects appear. So statement false \u2192 B.\n\nq10: worst warping/melting of hands/bodies/faces/objects? The motion blur of the kettle is just blur, not warping. The hand looks normal. I'd say none or minor. The kettle blur might be considered minor warping? It's motion blur, not melting. I'll say A none. Hmm but the kettle in 3.50 looks stretched (motion blur). That's not warping/melting per se. I'll go A none.\n\nActually the question is about warping or melting (AI artifacts). Motion blur is not that. So none. A.\n\nq11: worst noisy/blank/corrupted/torn frames? None appear corrupted. A none.\n\nq12: worst case of object changing shape or turning into another object without visible action? The kettle moving is with visible motion (blur). No shape change without action. So none. A.\n\nLet me double check q01 vs q02 with the \"front part\" interpretation. At start, front part empty \u2192 A nothing. At end, front part has red cloth + kettle on it \u2192 B. Good.\n\nThus final:\nq01 A\nq02 B\nq03 A\nq04 A\nq05 A\nq06 B\nq07 A\nq08 A\nq09 B\nq10 A\nq11 A\nq12 A\n\nLet me reconsider q04: is the kettle moved by a hand? We see the kettle in motion but the hand isn't clearly visible in 3.25-3.75 (the hand was at right earlier). At 3.25 there's a hand at right edge? There's a small blur at right. The kettle moves forward. The action \"a hand moves the copper kettle forward\" \u2014 we see the kettle move forward; the hand causing it is implied but maybe not visible. The rule: action happens only if you can see it take place (earlier state before, later state change). We see kettle at back (3.00) then kettle at front (4.00) with motion blur in between. So the moving is visible. The \"hand\" part \u2014 at 3.25-3.75 is there a hand? Hard to see. But the kettle's forward motion is visible. I think the intended answer is yes. Keep A.\n\nq05: A earlier (cloth spread ~1-3s) vs B (kettle move ~3.25-4s). A earlier. Good.\n\nNow produce JSON.\n</think>{\"q01\": \"A\", \"q02\": \"B\", \"q03\": \"A\", \"q04\": \"A\", \"q05\": \"A\", \"q06\": \"B\", \"q07\": \"A\", \"q08\": \"A\", \"q09\": \"B\", \"q10\": \"A\", \"q11\": \"A\", \"q12\": \"A\"}",
+   "finish_reason": "stop",
+   "prompt_tokens": 12137,
+   "output_tokens": 3558,
+   "seconds": 48.5
+  }
+ ],
+ "answers": {
+  "start:front": "nothing",
+  "final:front": "the copper kettle, standing on the red cloth",
+  "event:cloth": "yes",
+  "event:kettle": "yes",
+  "order": "A hand spreads the large red cloth flat over the front part of the stove top.",
+  "stmt:scene": "no",
+  "stmt:visible": "yes",
+  "stmt:ref": "yes",
+  "stmt:extra": "no",
+  "visual:distortion": "none",
+  "visual:broken_frames": "none",
+  "visual:morph": "none"
+ },
+ "seconds": {
+  "decode": 0.26,
+  "judge": 48.5,
+  "total": 48.76
+ },
+ "gpu_free_gib": {
+  "before": 5.72,
+  "after": 5.72
+ },
+ "ram_reserve_gib": {
+  "before": 174.02,
+  "after": 173.89076232910156
+ },
+ "health": [
+  [
+   1794864973.3,
+   "70",
+   "1770 MHz",
+   "302.76 W",
+   "0x0000000000000004\n68",
+   "1785 MHz",
+   "335.52 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794864975.4,
+   "73",
+   "1425 MHz",
+   "396.55 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "335.15 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794864977.4,
+   "73",
+   "1410 MHz",
+   "397.37 W",
+   "0x0000000000000004\n68",
+   "1785 MHz",
+   "336.05 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794864979.5,
+   "73",
+   "1485 MHz",
+   "396.71 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "339.59 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794864981.6,
+   "73",
+   "1500 MHz",
+   "396.83 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "343.80 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794864983.6,
+   "73",
+   "1515 MHz",
+   "397.25 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "335.08 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794864985.7,
+   "73",
+   "1515 MHz",
+   "396.69 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "337.92 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794864987.7,
+   "73",
+   "1515 MHz",
+   "397.62 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "337.20 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794864989.8,
+   "73",
+   "1515 MHz",
+   "396.72 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "334.36 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794864991.8,
+   "73",
+   "1515 MHz",
+   "396.82 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "337.35 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794864993.9,
+   "73",
+   "1515 MHz",
+   "397.12 W",
+   "0x0000000000000004\n68",
+   "1785 MHz",
+   "339.75 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794864995.9,
+   "73",
+   "1515 MHz",
+   "396.74 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "334.33 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794864998.0,
+   "73",
+   "1515 MHz",
+   "397.14 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "337.76 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865000.0,
+   "73",
+   "1530 MHz",
+   "396.70 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "336.97 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865002.1,
+   "73",
+   "1515 MHz",
+   "396.45 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "336.75 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865004.1,
+   "73",
+   "1530 MHz",
+   "396.62 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "340.53 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865006.2,
+   "73",
+   "1515 MHz",
+   "396.57 W",
+   "0x0000000000000004\n68",
+   "1785 MHz",
+   "338.27 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865008.2,
+   "73",
+   "1515 MHz",
+   "396.17 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "339.88 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865010.3,
+   "73",
+   "1515 MHz",
+   "396.06 W",
+   "0x0000000000000004\n68",
+   "1785 MHz",
+   "340.70 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865012.4,
+   "74",
+   "1485 MHz",
+   "396.81 W",
+   "0x0000000000000004\n67",
+   "1785 MHz",
+   "308.92 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865014.4,
+   "74",
+   "1515 MHz",
+   "397.23 W",
+   "0x0000000000000004\n68",
+   "1785 MHz",
+   "313.69 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865016.5,
+   "74",
+   "1515 MHz",
+   "396.07 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "345.18 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865018.5,
+   "74",
+   "1485 MHz",
+   "396.72 W",
+   "0x0000000000000004\n67",
+   "1785 MHz",
+   "310.96 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865020.6,
+   "74",
+   "1530 MHz",
+   "397.52 W",
+   "0x0000000000000004\n68",
+   "1785 MHz",
+   "313.00 W",
+   "0x0000000000000000"
+  ]
+ ]
+}

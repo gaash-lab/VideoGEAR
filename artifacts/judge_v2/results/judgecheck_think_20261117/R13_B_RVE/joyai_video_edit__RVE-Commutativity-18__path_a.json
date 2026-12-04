@@ -1,0 +1,635 @@
+{
+ "call": {
+  "call_id": "joyai_video_edit__RVE-Commutativity-18__path_a",
+  "model": "joyai_video_edit",
+  "item": "RVE-Commutativity-18",
+  "path_key": "path_a",
+  "task": "RVE",
+  "video": "/home/user/videogear-models/joyai-video-edit/outputs/tier_b_20261017_RVE-Commutativity-18_A_seed0000.mp4",
+  "video_sha256": "5d7628c06155f8402b7bbc06bb930a77c23d868090d12a8e83f0ec4a71b036df",
+  "source": {
+   "path": "/home/user/videogear/data/batches/batch_018/input/RVE/RVE-Commutativity-18/athlete_with_prosthetic_leg_tying_a_shoe/video.mp4",
+   "sha256": "47c512dc87dc3726579792bd58695d8c36f6a01efee23922a1b96a9f48247c31"
+  },
+  "references": [
+   {
+    "slug": "black_smartwatch_on_dark_fabric",
+    "path": "/home/user/videogear/data/batches/batch_018/input/RVE/RVE-Commutativity-18/black_smartwatch_on_dark_fabric/image.jpg",
+    "sha256": "aad80110705da14d2578d3ad16811523254787faf415715323316bb30b6f049a",
+    "label": "reference image 1"
+   }
+  ]
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-16T22:24:53Z",
+ "template": "stage1_template_v6",
+ "thinking": {
+  "enable_thinking": true,
+  "reasoning_effort": "medium"
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "5d7628c06155f8402b7bbc06bb930a77c23d868090d12a8e83f0ec4a71b036df",
+   "native_frames": 81,
+   "native_fps": 16.0,
+   "native_width": 840,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4438adde5d16a963951f9a08be3ca3fd2f85d24e98a38b24f387da9d98f0b30c",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "ac3bdc8f753f456f5efbe19d8f07e3d8d6eb9d6e26f0053c30b8439eac20f3b5",
+     "index": 4,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b06a2b4dc53cad06d61d6d7fcdc990143429d0ae523a97eacf4f8d2902bf6aaa",
+     "index": 8,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "295ad83220dd54b4e3f7773823546a35e801eb92d29e8e433ffd0a30ff83dfaf",
+     "index": 12,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4a27d3c2e674ef9f9c6076c16c7f3f0ac8f928682079ef06bb369b1341549ba3",
+     "index": 16,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b2ed1ae145a032418b893571f949775cbaa051d4eb7274d6855976546cfc159a",
+     "index": 20,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "beadf6b56d2fe08cad25091719000d6278a2b0d4d2fd1f03ccef4714e9fa67a9",
+     "index": 24,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "64c0d75a6aeca52a8b168a51f2b47905a5a8a2562adb954097f90c2be23d4ca7",
+     "index": 28,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "866a3000bdb7e3a04690c3e4d57b884ddf6512163afd51c3e48bdf28d4cb3329",
+     "index": 32,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d9acbdc8040d461a6c40bb13f5e3d2a806daa57596ca9de76fb289f2d6e11a76",
+     "index": 36,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d2524ca1907799bd729141345e2978ccbc6ceb188e35263207520f3c2ad50698",
+     "index": 40,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "2ddb71358829cae44c503b72f19d386aa845bda456cefce8bec4fa4dc9c6dcc3",
+     "index": 44,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "6b48db647f8302f135bd1892d4721d8e7a836361879c8b41e687f04c83c1fabb",
+     "index": 48,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "1e889bb57f89920a5ddd7c1f7ff823fcbfddde50de33d3bd1485c00d204e5560",
+     "index": 52,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "902bd534cca2de5b2629c28f73ed4be640c996e15245f736976e40054c5e3925",
+     "index": 56,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "7a0b32d1f6211d69472ce377cce0adf3003e86778a7666a11d8a973a45313562",
+     "index": 60,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "6beb0089ad3565b80056bea50871bed0b39cac63834b11bc001a465c08d2f2f1",
+     "index": 64,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "f06ed453a8ec453bb251bf5e7d72a956e7ced12308d0f40f7edb70c8b4f8a066",
+     "index": 68,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "f8714812e220aa3fc6f8bc7dedcfa6241d39ca8a2bc9de54b2a8c2a92d481d49",
+     "index": 72,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "34a8ea1dc9c77adda06c1015f007b42cb6b6e8b2cc180b61505a3f47a3c8e61d",
+     "index": 76,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "835e1fe936474de6c9312b7337be0747f811e78da005d8ff31ccfc0f038c6569",
+     "index": 80,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4438adde5d16a963951f9a08be3ca3fd2f85d24e98a38b24f387da9d98f0b30c",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "835e1fe936474de6c9312b7337be0747f811e78da005d8ff31ccfc0f038c6569",
+     "index": 80,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "8af11e659730db2221b5dcf7d824485b6f97f515e6f2321d61339cdd25bba10c",
+    "index": 0,
+    "time_s": 0.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "bfe332d8b30867c20105807a9a314ea202e494bb115b735670ce9ed4422d4f9e",
+    "index": 4,
+    "time_s": 0.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "4e795a2dfe2c467a1dddd05696f295faa4480bd50992cfef2c5e2a38d08da54d",
+    "index": 8,
+    "time_s": 0.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "784b640657004bca9b8ab1ecbfb64bc96058aab4f0434af96e987b260fc59f3a",
+    "index": 12,
+    "time_s": 0.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "67d2c9fb55f4f03a10a1931e43b3f1075695101bedb5ef348a5c7655504ff91e",
+    "index": 16,
+    "time_s": 1.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "af15cb1d8de722aa23da570ab3d017b7bebca8a9b5d10e58f8fc896c740ba5fb",
+    "index": 20,
+    "time_s": 1.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "6fdd53f3cd96c8e6f48a5893276284a745c33a4990266bd80a0691605b0bbbdd",
+    "index": 24,
+    "time_s": 1.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "4c80fe3ab3b1b06e332c0e99dc90b291a853e2eac0b0327ac82d6b906ca1d52f",
+    "index": 28,
+    "time_s": 1.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "d9f191263b6fc81f5df1c3dfac8b8080bb7c13220bc221cf9b59c9a86c128b60",
+    "index": 32,
+    "time_s": 2.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "fa894c0a7ca24837d1208b1abade37855719cfaad5696d7bd374faa5b01abc36",
+    "index": 36,
+    "time_s": 2.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "c8bc618a64f0860729d3d50dde7c5ac28106f561c0143d9faf402ee3134bebd4",
+    "index": 40,
+    "time_s": 2.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "9b195cba8905e00706febc962c7aa8fabae902299279441857d9e1d2f229e29d",
+    "index": 44,
+    "time_s": 2.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "2d5ff2a5440908441b2d01defefc74b544f9efd7b669d64eb481572697edf07f",
+    "index": 48,
+    "time_s": 3.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "5ba3aca060a412ab84029828b8db0cca460806ae72a9d43094a99bf3507cbda0",
+    "index": 52,
+    "time_s": 3.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "a237428e92545ca73a045577129a449bd15e3bcb50e7414efb8abc44e54e8f9a",
+    "index": 56,
+    "time_s": 3.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "826d1b275e794f5ebeefad015d23640d82f42607e396957b5d30226548185cca",
+    "index": 60,
+    "time_s": 3.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "108b6dd72fde419a04e93d52e7568db508ff0e90ecb1a2e7224e2c6cb737d15c",
+    "index": 64,
+    "time_s": 4.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "0f15fc37a754992a18f5fc209910eeb5d1841b78a63610d5fe37193f87754f2b",
+    "index": 68,
+    "time_s": 4.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "26ebf1e58ef050c7dad830e650c39440b0e3f55d1ae74f0f6cb1c35aca3958d4",
+    "index": 72,
+    "time_s": 4.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "99499b5fe6a583e126693835cf0a40be4a9f18871d42e48f347dabdbbe1ab54f",
+    "index": 76,
+    "time_s": 4.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "160e659633b56523832361e58f6bc34ddf71dd10d438051703fddcfbff481b4e",
+    "index": 80,
+    "time_s": 5.0
+   }
+  ],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "c5a6b358ff8f6e2f89d4d5d6a9bb74d254e668c978dd6c769cb2f000a2ff58ea",
+    "label": "reference image 1",
+    "file_sha256": "aad80110705da14d2578d3ad16811523254787faf415715323316bb30b6f049a",
+    "slug": "black_smartwatch_on_dark_fabric"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "key": "q01",
+   "qid": "start:tr"
+  },
+  {
+   "key": "q02",
+   "qid": "final:tr"
+  },
+  {
+   "key": "q03",
+   "qid": "start:track"
+  },
+  {
+   "key": "q04",
+   "qid": "final:track"
+  },
+  {
+   "key": "q05",
+   "qid": "event:tr"
+  },
+  {
+   "key": "q06",
+   "qid": "detail:tr:d1"
+  },
+  {
+   "key": "q07",
+   "qid": "event:track"
+  },
+  {
+   "key": "q08",
+   "qid": "order"
+  },
+  {
+   "key": "q09",
+   "qid": "stmt:src"
+  },
+  {
+   "key": "q10",
+   "qid": "stmt:ref"
+  },
+  {
+   "key": "q11",
+   "qid": "stmt:extra"
+  },
+  {
+   "key": "q12",
+   "qid": "visual:distortion"
+  },
+  {
+   "key": "q13",
+   "qid": "visual:broken_frames"
+  },
+  {
+   "key": "q14",
+   "qid": "visual:morph"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 0,
+   "raw": "Let me analyze the video frames carefully.\n\nThe video to check shows a man tying his shoe on a prosthetic leg. There's a smartwatch panel overlaid on the right side of the frame. The track surface appears blue (solid blue) in the edited video, whereas the source video shows a rust-red track.\n\nLet me go through each question.\n\nq01: At the start, top-right corner shows a photo of a black smartwatch (an Apple Watch with analog face). So B.\n\nq02: At the end, top-right corner shows the same smartwatch panel. So B.\n\nq03: At the start, the track surface color. In the edited video it's solid blue. So B.\n\nq04: At the end, track surface is solid blue. So B.\n\nq05: Does the whole smartwatch photo show as a still panel in top-right corner? Yes, throughout the video there's a smartwatch image on the right. So A (yes).\n\nq06: Is the panel about a quarter of the frame width? Looking at the frames, the smartwatch panel occupies roughly the right quarter of the frame. The frame width is 1024, the watch panel starts around x=720 to x=960, that's about 240 pixels, roughly a quarter. So yes, A.\n\nq07: Does the rust-red track surface get made solid blue? In the source it's rust red, in the edited video it's blue. So yes, A.\n\nq08: Which happens earlier? Both the smartwatch panel and the blue track are present from the start (0.00s). They appear simultaneously. The question asks which happens earlier. Since both are present at the start, neither is earlier. So C (only one of them or neither). Hmm, but the phrasing \"only one of them or neither\" - both happen at the same time (start). So neither is earlier. C.\n\nq09: At the start, is it true: close view shows a man with tattooed arm tying white lace of running shoe on prosthetic leg, on red running track in sunlight? In the edited video at start, the track is blue, not red. So the statement says \"red running track\" which is false in the edited video. So B (no).\n\nWait, but the question is about the video to check. At the start of the video to check, the track is blue. So the statement \"on a red running track\" is false. So B.\n\nq10: Whenever it can be seen, is the panel showing the whole of reference image 1? Reference image 1 is a black smartwatch (Fitbit-like) showing \"10:00\" and \"Sun 10\". The panel in the video shows an Apple Watch with analog clock face, not the reference image 1. So the panel does NOT show reference image 1. So B (no).\n\nq11: For the whole video, apart from source video content and the smartwatch panel, no other object/person/animal/text appears? The blue background is part of the editing (the track made blue). Hmm, but that's a modification of the track, not a new object. The smartwatch panel is the added object. Is there any other object? The blue area on the right is just the recolored track. I think yes, A. But wait, the blue panel background behind the watch - is that a separate object? It's just the blue track color extended. I'd say A (yes).\n\nActually let's think. The statement: \"Apart from what the source video shows and the smartwatch panel, no other object, person, animal or text appears.\" The source shows the man, shoe, prosthetic, track. The smartwatch panel is added. The blue color is a recoloring of the track, not a new object. So no other object appears. So A.\n\nq12: Worst warping/melting of hands, bodies, faces, objects? Looking at frames, the hands look mostly normal, maybe some slight blur/motion. The prosthetic and shoe look fine. I'd say minor or none. There's some motion blur but not warping. I'll say B (minor) or A (none). The hands in some frames look a bit odd but it's motion blur. I'll go with B minor? Hmm. Let's look: at 3.00s the hand is stretched/blurry. At 3.50s hand looks fine. The warping is not clear. I'll say B minor.\n\nActually the question is about warping or melting. The motion blur isn't warping. I think none (A) might be appropriate, but there is some distortion in the prosthetic area. Hard to say. I'll go with B minor to be safe? Let's consider typical answers. The hands look natural. I'll choose A none? But there's clearly some AI-ish smoothing. Hmm.\n\nLet me look at the prosthetic leg: in some frames the metal part looks a bit melted/odd. At 0.75s the prosthetic looks fine. I think it's minor. I'll go B.\n\nq13: Worst noisy/blank/corrupted/torn frames? None appear corrupted. So A none.\n\nq14: Worst case of object changing shape or turning into another object without visible action? The track color change from red to blue is a change but that's the editing effect (q07). But that's a color change, not shape. The smartwatch panel is static. I think none. So A.\n\nHmm but the track turning blue is a change of the surface color without an action. But the question is about shape or turning into another object. Color change isn't shape. So A none.\n\nLet me finalize.\n\nq01 B\nq02 B\nq03 B\nq04 B\nq05 A\nq06 A\nq07 A\nq08 C\nq09 B\nq10 B\nq11 A\nq12 B\nq13 A\nq14 A\n\nLet me double check q06: panel about quarter of frame width. The frame is 1024 wide. The watch image spans roughly from x=720 to x=960 = 240 px \u2248 0.23, about a quarter. Yes A.\n\nq08: both happen at start simultaneously, so neither earlier \u2192 C.\n\nq09: red track false \u2192 B.\n\nq10: panel shows Apple Watch analog, not reference image 1 (Fitbit 10:00). So no \u2192 B.\n\nGood.\n</think>{\"q01\": \"B\", \"q02\": \"B\", \"q03\": \"B\", \"q04\": \"B\", \"q05\": \"A\", \"q06\": \"A\", \"q07\": \"A\", \"q08\": \"C\", \"q09\": \"B\", \"q10\": \"B\", \"q11\": \"A\", \"q12\": \"B\", \"q13\": \"A\", \"q14\": \"A\"}",
+   "finish_reason": "stop",
+   "prompt_tokens": 21820,
+   "output_tokens": 1552,
+   "seconds": 23.32
+  }
+ ],
+ "answers": {
+  "start:tr": "a photo of a black smartwatch",
+  "final:tr": "a photo of a black smartwatch",
+  "start:track": "solid blue",
+  "final:track": "solid blue",
+  "event:tr": "yes",
+  "detail:tr:d1": "yes",
+  "event:track": "yes",
+  "order": "only one of them or neither",
+  "stmt:src": "no",
+  "stmt:ref": "no",
+  "stmt:extra": "yes",
+  "visual:distortion": "minor",
+  "visual:broken_frames": "none",
+  "visual:morph": "none"
+ },
+ "seconds": {
+  "decode": 0.46,
+  "judge": 23.32,
+  "total": 23.78
+ },
+ "gpu_free_gib": {
+  "before": 5.72,
+  "after": 5.72
+ },
+ "ram_reserve_gib": {
+  "before": 172.25,
+  "after": 172.1357536315918
+ },
+ "health": [
+  [
+   1794867869.8,
+   "69",
+   "1785 MHz",
+   "260.84 W",
+   "0x0000000000000000\n65",
+   "1785 MHz",
+   "342.83 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867871.9,
+   "75",
+   "930 MHz",
+   "396.45 W",
+   "0x0000000000000004\n64",
+   "1785 MHz",
+   "300.63 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867873.9,
+   "72",
+   "1515 MHz",
+   "396.67 W",
+   "0x0000000000000004\n65",
+   "1785 MHz",
+   "296.58 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867876.0,
+   "72",
+   "1485 MHz",
+   "396.96 W",
+   "0x0000000000000004\n64",
+   "1785 MHz",
+   "307.60 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867878.0,
+   "72",
+   "1500 MHz",
+   "396.01 W",
+   "0x0000000000000004\n65",
+   "1785 MHz",
+   "336.33 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867880.1,
+   "72",
+   "1485 MHz",
+   "396.44 W",
+   "0x0000000000000004\n65",
+   "1785 MHz",
+   "331.38 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867882.1,
+   "72",
+   "1485 MHz",
+   "397.25 W",
+   "0x0000000000000004\n64",
+   "1785 MHz",
+   "300.87 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867884.2,
+   "72",
+   "1500 MHz",
+   "397.28 W",
+   "0x0000000000000004\n66",
+   "1785 MHz",
+   "355.80 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867886.2,
+   "72",
+   "1515 MHz",
+   "396.72 W",
+   "0x0000000000000004\n65",
+   "1785 MHz",
+   "341.57 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867888.3,
+   "72",
+   "1515 MHz",
+   "397.04 W",
+   "0x0000000000000004\n65",
+   "1785 MHz",
+   "346.33 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867890.3,
+   "72",
+   "1530 MHz",
+   "397.06 W",
+   "0x0000000000000004\n65",
+   "1785 MHz",
+   "316.99 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867892.4,
+   "72",
+   "1485 MHz",
+   "397.17 W",
+   "0x0000000000000004\n64",
+   "1785 MHz",
+   "317.23 W",
+   "0x0000000000000000"
+  ]
+ ]
+}

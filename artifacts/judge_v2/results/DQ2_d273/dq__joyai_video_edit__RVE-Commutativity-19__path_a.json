@@ -1,0 +1,434 @@
+{
+ "call": {
+  "call_id": "dq__joyai_video_edit__RVE-Commutativity-19__path_a",
+  "model": "joyai_video_edit",
+  "item": "RVE-Commutativity-19",
+  "path_key": "path_a",
+  "task": "RVE",
+  "video": "/home/user/videogear-models/joyai-video-edit/outputs/tier_b_20261017_RVE-Commutativity-19_A_seed0000.mp4",
+  "video_sha256": "04075ef051431b7661f3952e8fc109503e3ad5ef6cef132b8b232f61602f367f",
+  "source": {
+   "path": "/home/user/videogear/data/batches/batch_019/input/RVE/RVE-Commutativity-19/low_waves_washing_over_dark_rocks/video.mp4",
+   "sha256": "46341ee6cd65d95ca21eeb1c9d9c4a27b7423f10f65fcd65d0d6829fb973854e"
+  },
+  "references": [
+   {
+    "slug": "yellow_brown_giant_kelp_underwater",
+    "path": "/home/user/videogear/data/batches/batch_019/input/RVE/RVE-Commutativity-19/yellow_brown_giant_kelp_underwater/image.jpg",
+    "sha256": "ea3d9118b0925953806889d5d68a88ae1b83530c3d49740836337c6453bcab8f",
+    "label": "reference image 1"
+   }
+  ],
+  "prompt": "Edit the source video. Use the giant kelp reference image, which shows a yellow-brown kelp plant in blue-green water. Use the source: a low, close view of small waves washing over dark wet rocks in bright low sunlight, with a dark out-of-focus shore along the top of the frame; keep the waves as filmed. First, lay the whole kelp reference image over the top-left corner of the frame as a solid panel, one quarter of the frame in width. Then, lay a solid panel of the same size over the top-right corner of the frame: a picture of a white measuring staff with black scale lines that stands in calm pale blue water."
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-05T18:20:03Z",
+ "template": "direct_question_v2",
+ "question": "Does this video follow the instruction \"Edit the source video. Use the giant kelp reference image, which shows a yellow-brown kelp plant in blue-green water. Use the source: a low, close view of small waves washing over dark wet rocks in bright low sunlight, with a dark out-of-focus shore along the top of the frame; keep the waves as filmed. First, lay the whole kelp reference image over the top-left corner of the frame as a solid panel, one quarter of the frame in width. Then, lay a solid panel of the same size over the top-right corner of the frame: a picture of a white measuring staff with black scale lines that stands in calm pale blue water.\"? Please answer yes or no.",
+ "thinking": {
+  "enable_thinking": false
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "04075ef051431b7661f3952e8fc109503e3ad5ef6cef132b8b232f61602f367f",
+   "native_frames": 81,
+   "native_fps": 16.0,
+   "native_width": 840,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "3f234e15be9d58e1112a0e14d97f4a24a028f759d23e4f7f7df8b0419d66505e",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "648f012e084eb9a94e0b9f9b6867111429a725906f1429bce953a5a1b2c25671",
+     "index": 4,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "0026b9a5b6ba92bf1f30000dceb09a565cf22c10ed9bf87be6c3fa9cb741650f",
+     "index": 8,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "6dab1d1dbe7c879aa0fd7082580f656d23e66190c00216c4d00192da018c39e7",
+     "index": 12,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "272e096c4cb51821adf7bac4cc24d499b27e20f75381546aa79c0164db8aaee9",
+     "index": 16,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "1376a8b37a84db07ca8d0918e6ee04a893f59e5fca2dd98670dac13027288433",
+     "index": 20,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a81c0705304e0c713f7ff69a008619794fa26732e91987a5ac29f4a61e9b95ee",
+     "index": 24,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4ea7183d4071f56c42733c4650ff3a6ae9c6a3318c8011176e5fba27fe646d97",
+     "index": 28,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c2677342f1e8b708d59df1a4a705e7571035b5e92d38caad5908a993e948a3f7",
+     "index": 32,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "43b5f3b6a25e97f82a264a23541e0c65e7d9989ede1636d777d400a970e21ecd",
+     "index": 36,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b98c21c30a1d928fe0e3810bbbde5bed4b5ccdf9ede1a10c8c853402ec366c54",
+     "index": 40,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "e9f0534b58fa940f331598592a6cd23fd4b313c58ebc77834f88fe807c2eaefd",
+     "index": 44,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "e09fafcd12a0f69a83606c1d1a32a4ec5c785027b0e5fbc527e57aa363a17299",
+     "index": 48,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "059765f80e44464c66a95bc813d77f26c2cf35ec8169e0f858b386bfe52a2cb5",
+     "index": 52,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "01e32e568db63154313fc568229ae4a667d6309aef40d24e5ed61aac53bcfcf5",
+     "index": 56,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "e4147fbf1e61d3343bd20a88e527d44e35d063be872eba592a442cb1d0fc0b81",
+     "index": 60,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b04ca03b9164b39f7d282dab7f6781a0dea0b9efd8e284db3fc95710e048ce1c",
+     "index": 64,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "9faba93f86c5ca44a567c9b6ca6dd92ccbc22fa4e3380902dcc9f4a43d99bb3a",
+     "index": 68,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5c87a56bef9491d249b8dee1c6a71f79b98ffb6526ec579a4b7dbe23f6cd02a1",
+     "index": 72,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "ca2c7be6bbc6f99e6e0b05a336ccf95b255d2eed8577b6046123f51c1de9766f",
+     "index": 76,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d98452995901d6a67fd4cdb5cb57b5a5485e1d565147e5096fa68d416802fd36",
+     "index": 80,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "3f234e15be9d58e1112a0e14d97f4a24a028f759d23e4f7f7df8b0419d66505e",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d98452995901d6a67fd4cdb5cb57b5a5485e1d565147e5096fa68d416802fd36",
+     "index": 80,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "a6d3573e5a07500061c03a53642b4ca5f9f14dabba1f8f4b1ffa3adfaee350a0",
+    "index": 0,
+    "time_s": 0.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "9bc770267da4150f744d020f08d209df7850378b7996a5e8f4a55d1a203649f5",
+    "index": 4,
+    "time_s": 0.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "8c019d3017d013b072bb779686a039aacd94c7f428fba3c8d95d7c9232e0289b",
+    "index": 8,
+    "time_s": 0.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "003d5100a834487cf06e5a054b9d44451308e85404b4a25472aa768c6fbf7741",
+    "index": 12,
+    "time_s": 0.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "7932a68fb607542dffd334ecbb2abca59b8d4ae5728ca93cfda4c009e889ee49",
+    "index": 16,
+    "time_s": 1.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "e16eb04badb0bb699e74aaf90ed09cb985125a68143623e3206994a2a494b4d7",
+    "index": 20,
+    "time_s": 1.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "a4c5e2e2e3c388f716d31af94205f58e6db668d90c2676ffcb8f715f4eb435f8",
+    "index": 24,
+    "time_s": 1.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "1e4cd418c04d384b520c1a44f432cf7bf197832102569c497be5792fef58468a",
+    "index": 28,
+    "time_s": 1.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "501b70916937b12a643cea25b49ac64eea7275eac20487929a035740860c6471",
+    "index": 32,
+    "time_s": 2.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "4b2d604086bcd87c64eee98860ba328520b96e0fe34babfe4978ae254cfe6163",
+    "index": 36,
+    "time_s": 2.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "f2d0102d123aad2de192008c60f66ee004fba513a2d5b2574fdd06eef0a64248",
+    "index": 40,
+    "time_s": 2.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "45dc9a9dcfc4385c9de1e77fe3606596263747ce586d4f25f14f5581d1ac6c14",
+    "index": 44,
+    "time_s": 2.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "91f4435bbb9c6de5a6570f4da8486bbd10b83496ee7129d3702ca372a9dc07c6",
+    "index": 48,
+    "time_s": 3.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "534ae49712be2092b15b01b79be8e8d853305ecf0794eeaf03c1e96dc63bf7ff",
+    "index": 52,
+    "time_s": 3.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "93b23d8e993e95944c6ff03b618cee93bc80a9e207049515c8abe93fd5bb3c40",
+    "index": 56,
+    "time_s": 3.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "4fc4ab8e8e6ca5f98ce2adeda9e702e6eeb190f955d50f3041eeef64771837b0",
+    "index": 60,
+    "time_s": 3.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "e7d779298028bc2307ee1f0dc84f8b457638d002b0ebda8edd67c79b2fe8bbb7",
+    "index": 64,
+    "time_s": 4.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "95ad8da8501043f196eafe2be83d0a5637d2a983c5df8c8b1de58d1b64769d8a",
+    "index": 68,
+    "time_s": 4.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "296b23c77e0645b359b4bbc9ae456023c59b630b3f14a42143f81a94df09f503",
+    "index": 72,
+    "time_s": 4.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "ea9aee5a702090f814e9a730ce1835dcc94c301bfc09dc80ee770f7eba48eaba",
+    "index": 76,
+    "time_s": 4.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "7950a7129806aae295c142c7f105438c88ec21c0b887c661412b78dd9a7f25c8",
+    "index": 80,
+    "time_s": 5.0
+   }
+  ],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 672,
+    "rgb_sha256": "7597205c9d6f3a708c76aaf8f936f9f5c46acf10baa22d7f8546a2064226a6c1",
+    "label": "reference image 1",
+    "file_sha256": "ea3d9118b0925953806889d5d68a88ae1b83530c3d49740836337c6453bcab8f",
+    "slug": "yellow_brown_giant_kelp_underwater"
+   }
+  ]
+ },
+ "prompt_tokens": 20946,
+ "answers": {
+  "text": "Yes",
+  "logprobs": {
+   "Yes": -0.08307599276304245,
+   "No": -2.583076000213623,
+   "yes": -7.958076000213623,
+   "no": -13.083075523376465
+  },
+  "p_yes": 0.9202812098508788,
+  "pass": true
+ },
+ "error": null,
+ "seconds": {
+  "judge": 2.51,
+  "total": 3.06
+ }
+}

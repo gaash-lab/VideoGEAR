@@ -1,0 +1,277 @@
+{
+ "call": {
+  "call_id": "dq__wan2_1_vace_1_3b__MRVG-NonCommutativity-05__path_b",
+  "model": "wan2_1_vace_1_3b",
+  "item": "MRVG-NonCommutativity-05",
+  "path_key": "path_b",
+  "task": "MRVG",
+  "video": "/home/user/videogear-models/wan2.1-vace-1.3b/outputs/d239_corrections_20261016_MRVG-NonCommutativity-05_B_seed0000.mp4",
+  "video_sha256": "a1f0086a000ea0573a8f17a15edb3d36f196e56f7c9bb60e278082c4c71e981b",
+  "source": null,
+  "references": [
+   {
+    "slug": "plain_white_t_shirt_on_hanger",
+    "path": "/home/user/videogear/data/batches/batch_005/input/MRVG/MRVG-NonCommutativity-05/plain_white_t_shirt_on_hanger/image.jpg",
+    "sha256": "ea6964b19f21eb34dde909b2c7dd1fce357e87b8bd6542ff2ad9794c13b2f4d4",
+    "label": "reference image 1"
+   },
+   {
+    "slug": "fabric_dye_bottles",
+    "path": "/home/user/videogear/data/batches/batch_005/input/MRVG/MRVG-NonCommutativity-05/fabric_dye_bottles/image.jpg",
+    "sha256": "31142808088b590206ea3ea67a7c850c315b29bf9acf6110f160160065e92163",
+    "label": "reference image 2"
+   }
+  ],
+  "prompt": "Render a video. Use one reference image each for the T-shirt and the dye bottles. Use this starting scene: a dark grey ironing board seen from above at a slant; the plain white T-shirt, shown whole, lies folded in half at the right end of the board, and one squeeze bottle of red dye with a red cap, from the bottles of the other reference image, stands at the left end; the middle of the board is empty. Leave out the hanger, the rail and the other dye bottles. First, a hand unfolds the T-shirt and spreads it flat across the middle of the board, covering whatever is there. Then, one hand sets the red dye bottle down on its side in the middle of the board, over whatever lies there."
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-05T18:14:25Z",
+ "template": "direct_question_v2",
+ "question": "Does this video follow the instruction \"Render a video. Use one reference image each for the T-shirt and the dye bottles. Use this starting scene: a dark grey ironing board seen from above at a slant; the plain white T-shirt, shown whole, lies folded in half at the right end of the board, and one squeeze bottle of red dye with a red cap, from the bottles of the other reference image, stands at the left end; the middle of the board is empty. Leave out the hanger, the rail and the other dye bottles. First, a hand unfolds the T-shirt and spreads it flat across the middle of the board, covering whatever is there. Then, one hand sets the red dye bottle down on its side in the middle of the board, over whatever lies there.\"? Please answer yes or no.",
+ "thinking": {
+  "enable_thinking": false
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "a1f0086a000ea0573a8f17a15edb3d36f196e56f7c9bb60e278082c4c71e981b",
+   "native_frames": 81,
+   "native_fps": 16.0,
+   "native_width": 832,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "047b260395e9cc783aec4ab3479857287876bf637c9235d6010771d936be0fa4",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "2b04cbddd690952fd17d0375fb9146c8ada8235fcaff1eab5f586155aa74e3b2",
+     "index": 4,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b5cad62552384367c3c2908bb9fc63d85041e3e4b0280095dc7e33984bedc960",
+     "index": 8,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "2510ced2701ad9b1acfaa1231ff0d8e7ea7700f2b6192a971bdb567e5ab6d7b7",
+     "index": 12,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "79e62b56b9634d1788024ea26e8dcf247c92cd2d891c3fe7cef5e9fae7eb81f2",
+     "index": 16,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "830f9ef85cb76db87c44a757d6fc0a1b070002489406ab3fab41278bd251cb8a",
+     "index": 20,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "639d0a8f6241f46727b4984b98a0655d817a7f251a8820648ee0313510563d30",
+     "index": 24,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "8e92a5cbfd2b3d5e2feb6e02d64b8e8e1382671f5cd61ba555cae8d1decf4b21",
+     "index": 28,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "55690d24dc7ade322cfe2c64284223cb39f054070aa75396aedca5ba435348b1",
+     "index": 32,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "047e790ad77998b2fc468babbd1b30fae73b8356ffb99129e38386b8e06cff87",
+     "index": 36,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "0a13b231f829bbdf5d850e1d4879c22160ea4d0caf3eea2154224e58f218e25b",
+     "index": 40,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "337b11d045bfd73e37ae5b8901e9f6050e912d01ea77f6e82e2c4ec47cc1b907",
+     "index": 44,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "1dc4b39bcb3d2718680fb396b1d2a3113e0c827e02f185d765110a2d8a181d4b",
+     "index": 48,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b7494c0f68341a2d160ae219ad15f4389ed65669041ade4b778b92e753beb909",
+     "index": 52,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a755c675fc7c90321aa897a63d757a7e3d930f85b9adb7b4c02703ffeb15b0c3",
+     "index": 56,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "30c950508f3781348bfbdf72831b37c5eb0d459b96ffab24a270dd54ad5711b1",
+     "index": 60,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4912dbf1f54895b813de6ceb60bf2d0cc041e5bbc5611e9c4ddd3fb68ec02106",
+     "index": 64,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d96f644dd27c246a9f1636589f39f478e172ff5aa6aab501552b447238521401",
+     "index": 68,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "9f112fd5ea0a5f95b519a972aca2bb922b55f34150cfb10fcab1d3c94dbc0ffb",
+     "index": 72,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "8961eb6945f9e8687318134d702ae90dcbc2b4e3de5fe661c7c7ee54da6f007c",
+     "index": 76,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "f02f2b6111ab7ec989ab908bd3c9efc3247202642a1ac9ba7797d62f8d3d1310",
+     "index": 80,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "047b260395e9cc783aec4ab3479857287876bf637c9235d6010771d936be0fa4",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "f02f2b6111ab7ec989ab908bd3c9efc3247202642a1ac9ba7797d62f8d3d1310",
+     "index": 80,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "c666c001daedc51cd9d81652cc93d5514cace98cec2d6bfc3d7d2d321b6b7ce6",
+    "label": "reference image 1",
+    "file_sha256": "ea6964b19f21eb34dde909b2c7dd1fce357e87b8bd6542ff2ad9794c13b2f4d4",
+    "slug": "plain_white_t_shirt_on_hanger"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "79b43523ae651c17e96310504bdb744db0a8e658836f17b1ebf80db7bc80ef40",
+    "label": "reference image 2",
+    "file_sha256": "31142808088b590206ea3ea67a7c850c315b29bf9acf6110f160160065e92163",
+    "slug": "fabric_dye_bottles"
+   }
+  ]
+ },
+ "prompt_tokens": 11813,
+ "answers": {
+  "text": "No",
+  "logprobs": {
+   "Yes": -6.62645959854126,
+   "No": -0.001459367573261261,
+   "yes": -14.376459121704102,
+   "no": -9.126459121704102
+  },
+  "p_yes": 0.0013248452768629489,
+  "pass": false
+ },
+ "error": null,
+ "seconds": {
+  "judge": 1.26,
+  "total": 1.42
+ }
+}

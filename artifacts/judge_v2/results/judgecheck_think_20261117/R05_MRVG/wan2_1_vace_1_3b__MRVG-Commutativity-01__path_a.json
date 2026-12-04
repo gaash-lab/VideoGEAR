@@ -1,0 +1,488 @@
+{
+ "call": {
+  "call_id": "wan2_1_vace_1_3b__MRVG-Commutativity-01__path_a",
+  "model": "wan2_1_vace_1_3b",
+  "item": "MRVG-Commutativity-01",
+  "path_key": "path_a",
+  "task": "MRVG",
+  "video": "/home/user/videogear-models/wan2.1-vace-1.3b/outputs/tier_a_20261010_MRVG-Commutativity-01_A_seed0000.mp4",
+  "video_sha256": "1c00f33283ba018bd92f2677052576de77f69992ae4681013c1ca52c0d990daf",
+  "source": null,
+  "references": [
+   {
+    "slug": "clear_glass_pyramid_on_dark_slate",
+    "path": "/home/user/videogear/data/batches/batch_001/input/MRVG/MRVG-Commutativity-01/clear_glass_pyramid_on_dark_slate/image.jpg",
+    "sha256": "76950119d11eeb3619ee92971cd74814fcb3e214daaacaee019ef363166787b7",
+    "label": "reference image 1"
+   },
+   {
+    "slug": "glossy_white_sphere_on_grey",
+    "path": "/home/user/videogear/data/batches/batch_001/input/MRVG/MRVG-Commutativity-01/glossy_white_sphere_on_grey/image.jpg",
+    "sha256": "1295f683c037248245254afbb3a604aaaaa55f3d54d8cc7b7ba62825d84803ee",
+    "label": "reference image 2"
+   }
+  ]
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-16T19:52:32Z",
+ "template": "stage1_template_v6",
+ "thinking": {
+  "enable_thinking": true,
+  "reasoning_effort": "medium"
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "1c00f33283ba018bd92f2677052576de77f69992ae4681013c1ca52c0d990daf",
+   "native_frames": 81,
+   "native_fps": 16.0,
+   "native_width": 832,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "80f727265290108dc54ee5e3ee8df408836397353a9290a1d4b6a23d962b1a9c",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "815a39fbde6f21df0fe306e987ae34f152eb60326296bece431d7dcb448e2ffd",
+     "index": 4,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "98a20e4d60f3a7c41f05369ca198f75a719f584c585eba186eb5ce4bd84a9c6e",
+     "index": 8,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "6fc589a0c0398d031ec654fe15853a51c5249a67c736a18e7ed532767b207805",
+     "index": 12,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "08f817d772977fb399d0073bc5c7e00e3b9d0978b9163123a659d9a7fc7d9340",
+     "index": 16,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "e7e7101056ad9d663f8339420faa90d80160ead9e40ae1b2d69759ec17597cd1",
+     "index": 20,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "44f590adea7ef09d5ac363594687b7db4c8865f181c21064c91535a870cc69fc",
+     "index": 24,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "1251d7081deae171d4df187e093cb26c3a705258ace9d455b7caed3cf9af24d9",
+     "index": 28,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a7a0714ed3a68657640efa756ac6eaa1195aeb69161e6bd3ac03f457c1d1514f",
+     "index": 32,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "ce8552f165efaecbea873cddad62dd0a0544c89d4abddbb29156810b0ea7f8ec",
+     "index": 36,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "3ce714263e9ed1d0158ed55b3c78996f515695df6bc2ca95ca2fd273f070e550",
+     "index": 40,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "77280c8b361994d4cdbbfc8b13a590023ac621ecb367dd011416da856a5049e0",
+     "index": 44,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c3a9351c3da775ca5dc4676c49d0888f4804f04a0122d2d91016c988dec02b75",
+     "index": 48,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "9149607f806a443793064bcabde6f101cdfef08358c12859e42e3b82583c0dba",
+     "index": 52,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b9132feae342820bf52c8fc9f8879591428293f09473ee78e7b7ef1fe8ea114c",
+     "index": 56,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "9fbeed294940d2c6924fcd5e014fb29d0ddcefd66e8d37797d9ed571fb04f07e",
+     "index": 60,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "8d3f0e59fca1fc0b68ccd1a201434fe87a8eb7ca2d7519869f719e7589ad0181",
+     "index": 64,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "99e9083bda1c1f72706ff2dcd10752aa635a320a618fe471413f0fd4fdde8445",
+     "index": 68,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "1fa3ca729dfa7f9cf50c29ebd0eba64ff2d7dcc370790f57038c5cb2a6ee2ccb",
+     "index": 72,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "3bfb17ecf59549b953a74f9b1aba676a4bcafc31347f651d93575b256c41f424",
+     "index": 76,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "27f50e06c1a5e75ab83dd463aaa511007ba5edb14b57733b19cfa7592b3f6d00",
+     "index": 80,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "80f727265290108dc54ee5e3ee8df408836397353a9290a1d4b6a23d962b1a9c",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "27f50e06c1a5e75ab83dd463aaa511007ba5edb14b57733b19cfa7592b3f6d00",
+     "index": 80,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "3d246115eedcb3d03cb84cd8062ecded1fefdda5a4b7ad01ae0c2748343373a8",
+    "label": "reference image 1",
+    "file_sha256": "76950119d11eeb3619ee92971cd74814fcb3e214daaacaee019ef363166787b7",
+    "slug": "clear_glass_pyramid_on_dark_slate"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 640,
+    "rgb_sha256": "ef64a7e7a9760dd656c793061cd0122e48fa5e829b68a2518eefc12dcf54087a",
+    "label": "reference image 2",
+    "file_sha256": "1295f683c037248245254afbb3a604aaaaa55f3d54d8cc7b7ba62825d84803ee",
+    "slug": "glossy_white_sphere_on_grey"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "key": "q01",
+   "qid": "start:sphere"
+  },
+  {
+   "key": "q02",
+   "qid": "final:sphere"
+  },
+  {
+   "key": "q03",
+   "qid": "start:pyramid"
+  },
+  {
+   "key": "q04",
+   "qid": "final:pyramid"
+  },
+  {
+   "key": "q05",
+   "qid": "event:pyramid"
+  },
+  {
+   "key": "q06",
+   "qid": "event:sphere"
+  },
+  {
+   "key": "q07",
+   "qid": "order"
+  },
+  {
+   "key": "q08",
+   "qid": "stmt:scene"
+  },
+  {
+   "key": "q09",
+   "qid": "stmt:size"
+  },
+  {
+   "key": "q10",
+   "qid": "stmt:cam"
+  },
+  {
+   "key": "q11",
+   "qid": "stmt:tray"
+  },
+  {
+   "key": "q12",
+   "qid": "stmt:cut"
+  },
+  {
+   "key": "q13",
+   "qid": "stmt:ref1"
+  },
+  {
+   "key": "q14",
+   "qid": "stmt:ref2"
+  },
+  {
+   "key": "q15",
+   "qid": "stmt:extra"
+  },
+  {
+   "key": "q16",
+   "qid": "visual:distortion"
+  },
+  {
+   "key": "q17",
+   "qid": "visual:broken_frames"
+  },
+  {
+   "key": "q18",
+   "qid": "visual:morph"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 0,
+   "raw": "Let me analyze the video frames carefully.\n\nThe video shows a grey tray on a dark walnut table. On the tray, there's a clear glass pyramid (left) and a glossy white sphere (right). A hand appears around 2.0s, picks up the pyramid, moves it around, and sets it back down. The hand then leaves.\n\nLet me go through each question.\n\nq01: At start, where is the glossy white sphere? It's on the grey tray (right side of tray). Option A: \"on the grey tray in front of the table\". The tray is in front of the table top. Yes, the sphere is on the grey tray. So A.\n\nq02: At end, same position, on the grey tray. A.\n\nq03: At start, where is the clear glass pyramid? On the grey tray. Option A: \"on the grey tray in front of the table\". Yes. A.\n\nq04: At end, on the grey tray. A.\n\nq05: Does a hand set the glass pyramid in the middle of the right half of the table top? The hand sets the pyramid on the tray (left side), not the right half of table top. So no. B.\n\nq06: Does a hand set the white sphere in the middle of the left half of the table top? The hand never touches the sphere. So no. B.\n\nq07: Which happens earlier? Neither happens. So C (only one of them or neither).\n\nq08: At start, is it true that an empty dark walnut table top fills most of frame, with a grey tray in front? The table top is dark walnut, fills most of frame, grey tray in front. But \"empty\" table top? The tray is on the table, but the table top itself (the visible wood) is empty. The tray is in front. I think yes. A.\n\nWait, but the tray is on the table. The statement says \"empty dark walnut table top fills most of the frame, with a grey tray in front of it.\" The table top is the wood surface; the tray sits on it in front. The wood is empty (no objects directly on wood). Yes, A.\n\nq09: For whole video, pyramid and sphere each about a fifth of frame wide? Let's estimate. Frame width ~1024. Pyramid base spans roughly from x=180 to x=480, about 300 px, that's ~30% of width, more than a fifth. Sphere spans ~570 to ~775, about 200 px, ~20%. Hmm \"about a fifth\" - pyramid is bigger. The pyramid width maybe 300/1024 \u2248 0.29. That's more than a fifth. So statement \"each about a fifth\" might be false for pyramid. But \"about a fifth\" is loose. The pyramid looks like ~30% which is closer to a third. Hmm. Let's look more carefully. In the larger first frame, pyramid base left edge ~185, right edge ~480, width ~295. Frame width 1024. 295/1024 \u2248 0.288. That's nearly a third, not a fifth. Sphere left ~575 right ~775 width 200/1024 \u2248 0.195 ~ a fifth. So pyramid is not about a fifth. So statement false. B.\n\nBut maybe they consider the pyramid's overall width including height? No, width. I'll say B (no).\n\nHmm but the question is \"each about a fifth of the frame wide\". The pyramid is clearly wider than a fifth. So no. B.\n\nq10: For whole video, camera a little above table and holds steady. The camera angle looks consistent, slightly above table level, steady. Yes. A.\n\nq11: At end, is tray empty? No, pyramid and sphere on tray. B.\n\nq12: For whole video, no slate or leaves appear. The reference images had slate and leaves, but the video frames do not show slate or leaves. The video shows a tray on a table. No slate, no leaves. So yes. A.\n\nq13: Whenever pyramid can be seen, does it look like clear glass pyramid in reference image 1? Reference image 1 is a faceted glass pyramid. The video pyramid is a clear glass pyramid with similar faceting. Yes. A.\n\nq14: Whenever sphere can be seen, does it look like glossy white sphere in reference image 2? Yes, glossy white sphere. A.\n\nq15: For whole video, apart from table, tray, pyramid, sphere and a hand, no other object/person/animal/text appears. Looking at frames, I see only those. Yes. A.\n\nq16: Worst warping/melting of hands etc. The hand looks normal. None. A.\n\nq17: Worst noisy/blank/corrupted frames. None. A.\n\nq18: Worst case of object changing shape without visible action. The pyramid is moved by hand, so changes are caused. None. A.\n\nLet me double check q08 \"empty dark walnut table top\". The table top is dark brown wood. The tray is grey. The phrase \"in front of it\" suggests tray in front of table top. In the image, the tray is on the table, occupying the lower portion, and the wood table top is behind/above. So yes the table top fills most of frame (the upper blurred wood area) and tray in front. \"Empty\" - the wood area has nothing on it. Yes. A.\n\nNow q09 reconsider: maybe they think pyramid about a fifth? The pyramid in frame is fairly large. I'll commit to B.\n\nLet me reconsider q05/q06: The hand sets the pyramid back on the tray (left side), not \"middle of right half of table top\". So no. Good.\n\nThus final answers.\n\nq01 A, q02 A, q03 A, q04 A, q05 B, q06 B, q07 C, q08 A, q09 B, q10 A, q11 B, q12 A, q13 A, q14 A, q15 A, q16 A, q17 A, q18 A.\n\nDouble check q07: \"only one of them or neither\" - neither happens, so C.\n\nAll good.\n</think>{\"q01\": \"A\", \"q02\": \"A\", \"q03\": \"A\", \"q04\": \"A\", \"q05\": \"B\", \"q06\": \"B\", \"q07\": \"C\", \"q08\": \"A\", \"q09\": \"B\", \"q10\": \"A\", \"q11\": \"B\", \"q12\": \"A\", \"q13\": \"A\", \"q14\": \"A\", \"q15\": \"A\", \"q16\": \"A\", \"q17\": \"A\", \"q18\": \"A\"}",
+   "finish_reason": "stop",
+   "prompt_tokens": 12977,
+   "output_tokens": 1570,
+   "seconds": 22.34
+  }
+ ],
+ "answers": {
+  "start:sphere": "on the grey tray in front of the table",
+  "final:sphere": "on the grey tray in front of the table",
+  "start:pyramid": "on the grey tray in front of the table",
+  "final:pyramid": "on the grey tray in front of the table",
+  "event:pyramid": "no",
+  "event:sphere": "no",
+  "order": "only one of them or neither",
+  "stmt:scene": "yes",
+  "stmt:size": "no",
+  "stmt:cam": "yes",
+  "stmt:tray": "no",
+  "stmt:cut": "yes",
+  "stmt:ref1": "yes",
+  "stmt:ref2": "yes",
+  "stmt:extra": "yes",
+  "visual:distortion": "none",
+  "visual:broken_frames": "none",
+  "visual:morph": "none"
+ },
+ "seconds": {
+  "decode": 0.18,
+  "judge": 22.34,
+  "total": 22.52
+ },
+ "gpu_free_gib": {
+  "before": 5.94,
+  "after": 5.94
+ },
+ "ram_reserve_gib": {
+  "before": 174.59,
+  "after": 174.49981307983398
+ },
+ "health": [
+  [
+   1794858730.4,
+   "72",
+   "1770 MHz",
+   "339.20 W",
+   "0x0000000000000004\n68",
+   "1785 MHz",
+   "336.77 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794858732.5,
+   "75",
+   "1485 MHz",
+   "392.89 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "336.21 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794858734.5,
+   "75",
+   "1455 MHz",
+   "396.10 W",
+   "0x0000000000000004\n70",
+   "1785 MHz",
+   "344.46 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794858736.6,
+   "75",
+   "1485 MHz",
+   "396.24 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "335.98 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794858738.6,
+   "75",
+   "1455 MHz",
+   "397.14 W",
+   "0x0000000000000004\n67",
+   "1785 MHz",
+   "335.79 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794858740.7,
+   "75",
+   "1485 MHz",
+   "397.12 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "337.46 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794858742.7,
+   "75",
+   "1485 MHz",
+   "397.43 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "338.46 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794858744.8,
+   "75",
+   "1470 MHz",
+   "395.56 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "348.35 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794858746.8,
+   "75",
+   "1485 MHz",
+   "396.83 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "334.82 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794858748.9,
+   "75",
+   "1485 MHz",
+   "396.44 W",
+   "0x0000000000000004\n70",
+   "1785 MHz",
+   "338.29 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794858750.9,
+   "75",
+   "1515 MHz",
+   "396.47 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "340.28 W",
+   "0x0000000000000000"
+  ]
+ ]
+}

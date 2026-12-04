@@ -1,0 +1,875 @@
+{
+ "decision": "D323",
+ "variant": "record",
+ "do_nothing_rules": {
+  "Identity": {
+   "mean": 1.0,
+   "values": {
+    "1.0": 180
+   }
+  },
+  "Idempotence": {
+   "mean": 0.5028,
+   "values": {
+    "0.5": 179,
+    "1.0": 1
+   }
+  },
+  "Inverse": {
+   "mean": 0.5,
+   "values": {
+    "0.5": 180
+   }
+  },
+  "Last-write-wins": {
+   "mean": 0.25,
+   "values": {
+    "0.25": 180
+   }
+  },
+  "Commutativity": {
+   "mean": 0.25,
+   "values": {
+    "0.25": 180
+   }
+  },
+  "Non-commutativity": {
+   "mean": 0.25,
+   "values": {
+    "0.25": 180
+   }
+  }
+ },
+ "controls": {
+  "do_nothing": {
+   "n": 20,
+   "equal": 17,
+   "lower": 3,
+   "higher": 0
+  },
+  "real_and_constructed": {
+   "n": 10,
+   "law_1": 9
+  },
+  "rows": [
+   {
+    "id": "noise__T2V-LWW-01",
+    "type": "noise",
+    "law": "Last-write-wins",
+    "judge_law": 0.0,
+    "do_nothing_law": 0.25
+   },
+   {
+    "id": "noise__SRVG-Commutativity-03",
+    "type": "noise",
+    "law": "Commutativity",
+    "judge_law": 0.0,
+    "do_nothing_law": 0.25
+   },
+   {
+    "id": "noise__TVE-Identity-02",
+    "type": "noise",
+    "law": "Identity",
+    "judge_law": 0.0,
+    "do_nothing_law": 1.0
+   },
+   {
+    "id": "noise__TAE-Inverse-09",
+    "type": "noise",
+    "law": "Inverse",
+    "judge_law": 0.0,
+    "do_nothing_law": 0.5
+   },
+   {
+    "id": "noise__MRVG-NonCommutativity-04",
+    "type": "noise",
+    "law": "Non-commutativity",
+    "judge_law": 0.0,
+    "do_nothing_law": 0.25
+   },
+   {
+    "id": "noise__RVE-Idempotence-02",
+    "type": "noise",
+    "law": "Idempotence",
+    "judge_law": 0.0,
+    "do_nothing_law": 0.5
+   },
+   {
+    "id": "mismatch__T2V-Inverse-03",
+    "type": "mismatch",
+    "law": "Inverse",
+    "judge_law": 0.0,
+    "do_nothing_law": 0.5
+   },
+   {
+    "id": "mismatch__SRVG-Inverse-10",
+    "type": "mismatch",
+    "law": "Inverse",
+    "judge_law": 0.0,
+    "do_nothing_law": 0.5
+   },
+   {
+    "id": "mismatch__MRVG-Inverse-05",
+    "type": "mismatch",
+    "law": "Inverse",
+    "judge_law": 0.0,
+    "do_nothing_law": 0.5
+   },
+   {
+    "id": "mismatch__TVE-Inverse-01",
+    "type": "mismatch",
+    "law": "Inverse",
+    "judge_law": 0.0,
+    "do_nothing_law": 0.5
+   },
+   {
+    "id": "mismatch__RVE-Inverse-04",
+    "type": "mismatch",
+    "law": "Inverse",
+    "judge_law": 0.0,
+    "do_nothing_law": 0.5
+   },
+   {
+    "id": "mismatch__TAE-Inverse-09",
+    "type": "mismatch",
+    "law": "Inverse",
+    "judge_law": 0.0,
+    "do_nothing_law": 0.5
+   },
+   {
+    "id": "source_copy__RVE-Commutativity-07",
+    "type": "source_copy",
+    "law": "Commutativity",
+    "judge_law": 0.25,
+    "do_nothing_law": 0.25
+   },
+   {
+    "id": "source_copy__RVE-Idempotence-02",
+    "type": "source_copy",
+    "law": "Idempotence",
+    "judge_law": 0.5,
+    "do_nothing_law": 0.5
+   },
+   {
+    "id": "source_copy__RVE-Identity-10",
+    "type": "source_copy",
+    "law": "Identity",
+    "judge_law": 0.0,
+    "do_nothing_law": 1.0
+   },
+   {
+    "id": "source_copy__RVE-Inverse-04",
+    "type": "source_copy",
+    "law": "Inverse",
+    "judge_law": 0.0,
+    "do_nothing_law": 0.5
+   },
+   {
+    "id": "source_copy__RVE-LWW-04",
+    "type": "source_copy",
+    "law": "Last-write-wins",
+    "judge_law": 0.25,
+    "do_nothing_law": 0.25
+   },
+   {
+    "id": "source_copy__RVE-NonCommutativity-05",
+    "type": "source_copy",
+    "law": "Non-commutativity",
+    "judge_law": 0.25,
+    "do_nothing_law": 0.25
+   },
+   {
+    "id": "source_copy__TAE-Commutativity-06",
+    "type": "source_copy",
+    "law": "Commutativity",
+    "judge_law": 0.25,
+    "do_nothing_law": 0.25
+   },
+   {
+    "id": "source_copy__TAE-Idempotence-07",
+    "type": "source_copy",
+    "law": "Idempotence",
+    "judge_law": 0.5,
+    "do_nothing_law": 0.5
+   },
+   {
+    "id": "source_copy__TAE-Identity-01",
+    "type": "source_copy",
+    "law": "Identity",
+    "judge_law": 1.0,
+    "do_nothing_law": 1.0
+   },
+   {
+    "id": "source_copy__TAE-Inverse-09",
+    "type": "source_copy",
+    "law": "Inverse",
+    "judge_law": 0.5,
+    "do_nothing_law": 0.5
+   },
+   {
+    "id": "source_copy__TAE-LWW-01",
+    "type": "source_copy",
+    "law": "Last-write-wins",
+    "judge_law": 0.25,
+    "do_nothing_law": 0.25
+   },
+   {
+    "id": "source_copy__TAE-NonCommutativity-03",
+    "type": "source_copy",
+    "law": "Non-commutativity",
+    "judge_law": 0.25,
+    "do_nothing_law": 0.25
+   },
+   {
+    "id": "source_copy__TVE-Commutativity-10",
+    "type": "source_copy",
+    "law": "Commutativity",
+    "judge_law": 0.25,
+    "do_nothing_law": 0.25
+   },
+   {
+    "id": "source_copy__TVE-Idempotence-02",
+    "type": "source_copy",
+    "law": "Idempotence",
+    "judge_law": 0.5,
+    "do_nothing_law": 0.5
+   },
+   {
+    "id": "source_copy__TVE-Identity-02",
+    "type": "source_copy",
+    "law": "Identity",
+    "judge_law": 1.0,
+    "do_nothing_law": 1.0
+   },
+   {
+    "id": "source_copy__TVE-Inverse-01",
+    "type": "source_copy",
+    "law": "Inverse",
+    "judge_law": 0.5,
+    "do_nothing_law": 0.5
+   },
+   {
+    "id": "source_copy__TVE-LWW-03",
+    "type": "source_copy",
+    "law": "Last-write-wins",
+    "judge_law": 0.25,
+    "do_nothing_law": 0.25
+   },
+   {
+    "id": "source_copy__TVE-NonCommutativity-05",
+    "type": "source_copy",
+    "law": "Non-commutativity",
+    "judge_law": 0.25,
+    "do_nothing_law": 0.25
+   },
+   {
+    "id": "frozen_first__T2V-Identity-04",
+    "type": "frozen_first",
+    "law": "Identity",
+    "judge_law": 1.0,
+    "do_nothing_law": 1.0
+   },
+   {
+    "id": "frozen_first__T2V-Commutativity-09",
+    "type": "frozen_first",
+    "law": "Commutativity",
+    "judge_law": 0.25,
+    "do_nothing_law": 0.25
+   },
+   {
+    "id": "frozen_first__SRVG-Idempotence-04",
+    "type": "frozen_first",
+    "law": "Idempotence",
+    "judge_law": 0.5,
+    "do_nothing_law": 0.5
+   },
+   {
+    "id": "frozen_first__MRVG-Inverse-05",
+    "type": "frozen_first",
+    "law": "Inverse",
+    "judge_law": 0.0,
+    "do_nothing_law": 0.5
+   },
+   {
+    "id": "frozen_first__TAE-LWW-01",
+    "type": "frozen_first",
+    "law": "Last-write-wins",
+    "judge_law": 0.0,
+    "do_nothing_law": 0.25
+   },
+   {
+    "id": "frozen_first__RVE-NonCommutativity-05",
+    "type": "frozen_first",
+    "law": "Non-commutativity",
+    "judge_law": 0.25,
+    "do_nothing_law": 0.25
+   },
+   {
+    "id": "constructed_pass__TVE-Commutativity-10",
+    "type": "constructed_pass",
+    "law": "Commutativity",
+    "judge_law": 1.0,
+    "do_nothing_law": 0.25
+   },
+   {
+    "id": "path_swap__TVE-Commutativity-10",
+    "type": "path_swap",
+    "law": "Commutativity",
+    "judge_law": 0.25,
+    "do_nothing_law": 0.25
+   },
+   {
+    "id": "hard_cut__TVE-Commutativity-10",
+    "type": "hard_cut",
+    "law": "Commutativity",
+    "judge_law": 0.5,
+    "do_nothing_law": 0.25
+   },
+   {
+    "id": "last_step_only__SRVG-LWW-09",
+    "type": "last_step_only",
+    "law": "Last-write-wins",
+    "judge_law": 0.5,
+    "do_nothing_law": 0.25
+   },
+   {
+    "id": "hard_cut__SRVG-LWW-09",
+    "type": "hard_cut",
+    "law": "Last-write-wins",
+    "judge_law": 0.5,
+    "do_nothing_law": 0.25
+   },
+   {
+    "id": "real_clip__T2V-Inverse-C1",
+    "type": "real_clip",
+    "law": "Inverse",
+    "judge_law": 1.0,
+    "do_nothing_law": 0.5
+   },
+   {
+    "id": "real_clip__T2V-Inverse-C2",
+    "type": "real_clip",
+    "law": "Inverse",
+    "judge_law": 1.0,
+    "do_nothing_law": 0.5
+   },
+   {
+    "id": "real_clip__T2V-Inverse-C3",
+    "type": "real_clip",
+    "law": "Inverse",
+    "judge_law": 1.0,
+    "do_nothing_law": 0.5
+   },
+   {
+    "id": "observability__T2V-Inverse-C3",
+    "type": "observability",
+    "law": "Inverse",
+    "judge_law": 0.5,
+    "do_nothing_law": 0.5
+   },
+   {
+    "id": "real_clip__T2V-Inverse-C4",
+    "type": "real_clip",
+    "law": "Inverse",
+    "judge_law": 1.0,
+    "do_nothing_law": 0.5
+   },
+   {
+    "id": "observability__T2V-Inverse-C4",
+    "type": "observability",
+    "law": "Inverse",
+    "judge_law": 1.0,
+    "do_nothing_law": 0.5
+   },
+   {
+    "id": "real_clip__T2V-Inverse-C5",
+    "type": "real_clip",
+    "law": "Inverse",
+    "judge_law": 1.0,
+    "do_nothing_law": 0.5
+   },
+   {
+    "id": "real_clip__T2V-Inverse-C6",
+    "type": "real_clip",
+    "law": "Inverse",
+    "judge_law": 0.5,
+    "do_nothing_law": 0.5
+   },
+   {
+    "id": "constructed_pass__T2V-NonCommutativity-C7",
+    "type": "constructed_pass",
+    "law": "Non-commutativity",
+    "judge_law": 1.0,
+    "do_nothing_law": 0.25
+   },
+   {
+    "id": "path_swap__T2V-NonCommutativity-C7",
+    "type": "path_swap",
+    "law": "Non-commutativity",
+    "judge_law": 0.25,
+    "do_nothing_law": 0.25
+   },
+   {
+    "id": "constructed_pass__T2V-LWW-C8",
+    "type": "constructed_pass",
+    "law": "Last-write-wins",
+    "judge_law": 1.0,
+    "do_nothing_law": 0.25
+   },
+   {
+    "id": "last_step_only__T2V-LWW-C8",
+    "type": "last_step_only",
+    "law": "Last-write-wins",
+    "judge_law": 0.5,
+    "do_nothing_law": 0.25
+   },
+   {
+    "id": "real_both_orders__T2V-Commutativity-C9",
+    "type": "real_both_orders",
+    "law": "Commutativity",
+    "judge_law": 1.0,
+    "do_nothing_law": 0.25
+   }
+  ]
+ },
+ "models": {
+  "bernini_r_1_3b": {
+   "Commutativity": {
+    "mean": 0.2444,
+    "above_do_nothing": -0.0056
+   },
+   "Idempotence": {
+    "mean": 0.5431,
+    "above_do_nothing": 0.0403
+   },
+   "Identity": {
+    "mean": 0.3333,
+    "above_do_nothing": -0.6667
+   },
+   "Inverse": {
+    "mean": 0.3153,
+    "above_do_nothing": -0.1847
+   },
+   "Last-write-wins": {
+    "mean": 0.2375,
+    "above_do_nothing": -0.0125
+   },
+   "Non-commutativity": {
+    "mean": 0.2583,
+    "above_do_nothing": 0.0083
+   }
+  },
+  "cosmos3_edge": {
+   "Commutativity": {
+    "mean": 0.2333,
+    "above_do_nothing": -0.0167
+   },
+   "Idempotence": {
+    "mean": 0.5333,
+    "above_do_nothing": 0.0305
+   },
+   "Identity": {
+    "mean": 0.1333,
+    "above_do_nothing": -0.8667
+   },
+   "Inverse": {
+    "mean": 0.2417,
+    "above_do_nothing": -0.2583
+   },
+   "Last-write-wins": {
+    "mean": 0.175,
+    "above_do_nothing": -0.075
+   },
+   "Non-commutativity": {
+    "mean": 0.25,
+    "above_do_nothing": 0.0
+   }
+  },
+  "joyai_video_edit": {
+   "Commutativity": {
+    "mean": 0.25,
+    "above_do_nothing": 0.0
+   },
+   "Idempotence": {
+    "mean": 0.4056,
+    "above_do_nothing": -0.0972
+   },
+   "Identity": {
+    "mean": 0.5667,
+    "above_do_nothing": -0.4333
+   },
+   "Inverse": {
+    "mean": 0.1861,
+    "above_do_nothing": -0.3139
+   },
+   "Last-write-wins": {
+    "mean": 0.175,
+    "above_do_nothing": -0.075
+   },
+   "Non-commutativity": {
+    "mean": 0.2361,
+    "above_do_nothing": -0.0139
+   }
+  },
+  "lance_3b": {
+   "Commutativity": {
+    "mean": 0.2611,
+    "above_do_nothing": 0.0111
+   },
+   "Idempotence": {
+    "mean": 0.4944,
+    "above_do_nothing": -0.0084
+   },
+   "Identity": {
+    "mean": 0.3,
+    "above_do_nothing": -0.7
+   },
+   "Inverse": {
+    "mean": 0.3556,
+    "above_do_nothing": -0.1444
+   },
+   "Last-write-wins": {
+    "mean": 0.2556,
+    "above_do_nothing": 0.0056
+   },
+   "Non-commutativity": {
+    "mean": 0.2278,
+    "above_do_nothing": -0.0222
+   }
+  },
+  "loomvideo": {
+   "Commutativity": {
+    "mean": 0.2433,
+    "above_do_nothing": -0.0067
+   },
+   "Idempotence": {
+    "mean": 0.4767,
+    "above_do_nothing": -0.0261
+   },
+   "Identity": {
+    "mean": 0.5933,
+    "above_do_nothing": -0.4067
+   },
+   "Inverse": {
+    "mean": 0.2317,
+    "above_do_nothing": -0.2683
+   },
+   "Last-write-wins": {
+    "mean": 0.1467,
+    "above_do_nothing": -0.1033
+   },
+   "Non-commutativity": {
+    "mean": 0.2317,
+    "above_do_nothing": -0.0183
+   }
+  },
+  "ltx_2_5": {
+   "Commutativity": {
+    "mean": 0.4583,
+    "above_do_nothing": 0.2083
+   },
+   "Idempotence": {
+    "mean": 0.7333,
+    "above_do_nothing": 0.2305
+   },
+   "Identity": {
+    "mean": 0.1,
+    "above_do_nothing": -0.9
+   },
+   "Inverse": {
+    "mean": 0.4833,
+    "above_do_nothing": -0.0167
+   },
+   "Last-write-wins": {
+    "mean": 0.375,
+    "above_do_nothing": 0.125
+   },
+   "Non-commutativity": {
+    "mean": 0.4083,
+    "above_do_nothing": 0.1583
+   }
+  },
+  "phantom_wan_1_3b": {
+   "Commutativity": {
+    "mean": 0.2167,
+    "above_do_nothing": -0.0333
+   },
+   "Idempotence": {
+    "mean": 0.4708,
+    "above_do_nothing": -0.032
+   },
+   "Identity": {
+    "mean": 0.5833,
+    "above_do_nothing": -0.4167
+   },
+   "Inverse": {
+    "mean": 0.3375,
+    "above_do_nothing": -0.1625
+   },
+   "Last-write-wins": {
+    "mean": 0.2542,
+    "above_do_nothing": 0.0042
+   },
+   "Non-commutativity": {
+    "mean": 0.2333,
+    "above_do_nothing": -0.0167
+   }
+  },
+  "sana_streaming": {
+   "Commutativity": {
+    "mean": 0.2417,
+    "above_do_nothing": -0.0083
+   },
+   "Idempotence": {
+    "mean": 0.4667,
+    "above_do_nothing": -0.0361
+   },
+   "Identity": {
+    "mean": 0.2667,
+    "above_do_nothing": -0.7333
+   },
+   "Inverse": {
+    "mean": 0.325,
+    "above_do_nothing": -0.175
+   },
+   "Last-write-wins": {
+    "mean": 0.1833,
+    "above_do_nothing": -0.0667
+   },
+   "Non-commutativity": {
+    "mean": 0.2333,
+    "above_do_nothing": -0.0167
+   }
+  },
+  "sana_video_2b": {
+   "Commutativity": {
+    "mean": 0.2417,
+    "above_do_nothing": -0.0083
+   },
+   "Idempotence": {
+    "mean": 0.4667,
+    "above_do_nothing": -0.0361
+   },
+   "Identity": {
+    "mean": 0.0333,
+    "above_do_nothing": -0.9667
+   },
+   "Inverse": {
+    "mean": 0.325,
+    "above_do_nothing": -0.175
+   },
+   "Last-write-wins": {
+    "mean": 0.2333,
+    "above_do_nothing": -0.0167
+   },
+   "Non-commutativity": {
+    "mean": 0.25,
+    "above_do_nothing": 0.0
+   }
+  },
+  "wan2_1_vace_1_3b": {
+   "Commutativity": {
+    "mean": 0.25,
+    "above_do_nothing": 0.0
+   },
+   "Idempotence": {
+    "mean": 0.5278,
+    "above_do_nothing": 0.025
+   },
+   "Identity": {
+    "mean": 0.7333,
+    "above_do_nothing": -0.2667
+   },
+   "Inverse": {
+    "mean": 0.2694,
+    "above_do_nothing": -0.2306
+   },
+   "Last-write-wins": {
+    "mean": 0.2528,
+    "above_do_nothing": 0.0028
+   },
+   "Non-commutativity": {
+    "mean": 0.2472,
+    "above_do_nothing": -0.0028
+   }
+  }
+ },
+ "max_above_do_nothing_outside_identity_except_ltx": 0.0403,
+ "human_means": {
+  "Identity": {
+   "mean": 0.8279,
+   "above_do_nothing": -0.1721
+  },
+  "Idempotence": {
+   "mean": 0.4499,
+   "above_do_nothing": -0.0529
+  },
+  "Inverse": {
+   "mean": 0.2367,
+   "above_do_nothing": -0.2633
+  },
+  "Last-write-wins": {
+   "mean": 0.2514,
+   "above_do_nothing": 0.0014
+  },
+  "Commutativity": {
+   "mean": 0.2235,
+   "above_do_nothing": -0.0265
+  },
+  "Non-commutativity": {
+   "mean": 0.192,
+   "above_do_nothing": -0.058
+  }
+ },
+ "judge": {
+  "every_step_seen_share": {
+   "Idempotence": 0.2074,
+   "Inverse": 0.0395,
+   "Last-write-wins": 0.0383,
+   "Commutativity": 0.0469,
+   "Non-commutativity": 0.0358
+  },
+  "law_holds_given_every_step_seen": {
+   "Idempotence": {
+    "n": 168,
+    "yes": 98,
+    "rate": 0.5833,
+    "ci": [
+     0.4936,
+     0.673
+    ],
+    "items": 80
+   },
+   "Inverse": {
+    "n": 32,
+    "yes": 22,
+    "rate": 0.6875,
+    "ci": [
+     0.4828,
+     0.8387
+    ],
+    "items": 21
+   },
+   "Last-write-wins": {
+    "n": 31,
+    "yes": 21,
+    "rate": 0.6774,
+    "ci": [
+     0.4828,
+     0.8387
+    ],
+    "items": 27
+   },
+   "Commutativity": {
+    "n": 38,
+    "yes": 8,
+    "rate": 0.2105,
+    "ci": [
+     0.0789,
+     0.3714
+    ],
+    "items": 30
+   },
+   "Non-commutativity": {
+    "n": 29,
+    "yes": 7,
+    "rate": 0.2414,
+    "ci": [
+     0.1034,
+     0.4
+    ],
+    "items": 25
+   }
+  },
+  "a_equals_b_all_pairs": {
+   "Commutativity": {
+    "n": 805,
+    "yes": 442,
+    "rate": 0.5491,
+    "ci": [
+     0.5075,
+     0.59
+    ],
+    "items": 180
+   },
+   "Non-commutativity": {
+    "n": 804,
+    "yes": 485,
+    "rate": 0.6032,
+    "ci": [
+     0.5598,
+     0.6442
+    ],
+    "items": 180
+   }
+  },
+  "a_equals_b_every_step_seen": {
+   "Commutativity": {
+    "n": 38,
+    "yes": 28,
+    "rate": 0.7368,
+    "ci": [
+     0.5897,
+     0.8611
+    ],
+    "items": 30
+   },
+   "Non-commutativity": {
+    "n": 29,
+    "yes": 10,
+    "rate": 0.3448,
+    "ci": [
+     0.1613,
+     0.5484
+    ],
+    "items": 25
+   }
+  },
+  "fisher_every_step_seen": 0.00253
+ },
+ "human_sample": {
+  "by_law": {
+   "Idempotence": {
+    "units": 38,
+    "every_step_seen": 6,
+    "law_holds_among_them": 1,
+    "judge_every_step_seen": 9,
+    "both": 4
+   },
+   "Inverse": {
+    "units": 38,
+    "every_step_seen": 0,
+    "law_holds_among_them": 0,
+    "judge_every_step_seen": 1,
+    "both": 0
+   },
+   "Commutativity": {
+    "units": 38,
+    "every_step_seen": 0,
+    "law_holds_among_them": 0,
+    "judge_every_step_seen": 2,
+    "both": 0
+   },
+   "Non-commutativity": {
+    "units": 38,
+    "every_step_seen": 2,
+    "law_holds_among_them": 1,
+    "judge_every_step_seen": 2,
+    "both": 1
+   },
+   "Last-write-wins": {
+    "units": 38,
+    "every_step_seen": 3,
+    "law_holds_among_them": 2,
+    "judge_every_step_seen": 1,
+    "both": 0
+   }
+  },
+  "total": {
+   "units": 190,
+   "every_step_seen": 11,
+   "judge_every_step_seen": 15,
+   "both": 5
+  }
+ }
+}

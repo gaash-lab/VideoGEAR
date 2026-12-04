@@ -1,0 +1,340 @@
+{
+ "call": {
+  "call_id": "first_step__loomvideo__MRVG-Inverse-17__single",
+  "arm": "first_step",
+  "model": "loomvideo",
+  "item": "MRVG-Inverse-17",
+  "path_key": "single",
+  "task": "MRVG",
+  "video": "/home/user/videogear-models/loomvideo/outputs/ablation_d290_first_step_MRVG-Inverse-17_None_seed0000.mp4",
+  "video_sha256": "e10bb2a8e7ea75ba4f14460baf31fe21ba046a1c9debdbe283a2381cd4950bf9",
+  "source": null,
+  "references": [
+   {
+    "slug": "glass_petri_dish_with_water_drops",
+    "path": "/home/user/videogear/data/batches/batch_017/input/MRVG/MRVG-Inverse-17/glass_petri_dish_with_water_drops/image.jpg",
+    "sha256": "7515e936546cab5e2bd2501295ae13016ed6fe68dfab0bec0d6f5a1435badb21",
+    "label": "reference image 1"
+   },
+   {
+    "slug": "grey_beach_pebbles_on_sand",
+    "path": "/home/user/videogear/data/batches/batch_017/input/MRVG/MRVG-Inverse-17/grey_beach_pebbles_on_sand/image.jpg",
+    "sha256": "74e019a2828ccba73f75c29f6aeaf911057a973eeb5c14820007e71b72437790",
+    "label": "reference image 2"
+   },
+   {
+    "slug": "natural_sea_sponge",
+    "path": "/home/user/videogear/data/batches/batch_017/input/MRVG/MRVG-Inverse-17/natural_sea_sponge/image.jpg",
+    "sha256": "78383f75d4c6ce5c71a0f6106346bf2681032bd77609d7029b538262bff86b07",
+    "label": "reference image 3"
+   }
+  ]
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-06T10:41:36Z",
+ "template": "stage1_template_v6",
+ "thinking": {
+  "enable_thinking": false
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "e10bb2a8e7ea75ba4f14460baf31fe21ba046a1c9debdbe283a2381cd4950bf9",
+   "native_frames": 81,
+   "native_fps": 24.0,
+   "native_width": 832,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c42c53279f33171f085a7bfb0027113a213a09ad0f70246c069f053799465b47",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c8acd6fdb6a3567fe686eb3547ecb4dba97dfd369615a83a4417319beefc1ac4",
+     "index": 6,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "488bb0e9b0682897a157cfe234da20320f441c673d4ae988bfd0b85b325b7ed7",
+     "index": 12,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "0c707ce465354c774479043117fb35022657ad7cfd4ae7e08d220fd816629336",
+     "index": 18,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "2279ebad5d625812b6c8ba2159d26b6d65541bcb3416b3ba2a983e6883df0d09",
+     "index": 24,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "2a73028c1041f5af023d3aa637cac149f4d6f5798c944ad6a4dfc9023af1ea45",
+     "index": 30,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "0bfceb2b1ae54fc5d1ab5e45d679976bf5a32b12dab1cf060f47b8a68983a6a8",
+     "index": 36,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a7fae82a406ba68253728afa2c89edc908066fa1e1e1ecf3f4b93f8da7394001",
+     "index": 42,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "10e2777157e689f13df97e5b386fb43b4de6b489745aeece3eb21a0e472bb24c",
+     "index": 48,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4b5eb3e4c54e0bf2017a99f85e9d34929a15f01e735572f122d7c38d3b7ddc52",
+     "index": 54,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "cbb216c2c0b4202a5c190363619e3da2804ac25c5df9d1704f5d62874a21dc4a",
+     "index": 60,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "6cbde1ac2a029d2fc066cb87c29ed2888fdd132968672a05fd6f74f0b138a3f1",
+     "index": 66,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "3b71f10d578a37a1891d730f589b864ef59bd4493f3e61eff5185df64032d64f",
+     "index": 72,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "82d85f2f350f30fe2d8eb66a5c29c6ce5699e47cd2a53aec01e2e79971e7c1a0",
+     "index": 78,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4a786b43ab36670558d48066e6a8ff36befc3515df38d78bc15691f7ec0ad32b",
+     "index": 80,
+     "time_s": 3.3333
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c42c53279f33171f085a7bfb0027113a213a09ad0f70246c069f053799465b47",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4a786b43ab36670558d48066e6a8ff36befc3515df38d78bc15691f7ec0ad32b",
+     "index": 80,
+     "time_s": 3.3333
+    }
+   ]
+  },
+  "source": [],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "133208dc8b8d24f251c93c7eb8b3e2d4122135d8cf5c76fc313cde963810f737",
+    "label": "reference image 1",
+    "file_sha256": "7515e936546cab5e2bd2501295ae13016ed6fe68dfab0bec0d6f5a1435badb21",
+    "slug": "glass_petri_dish_with_water_drops"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "b69fcfa6501b10e34ec8904504084c22eae0dda1c8e1d302dbe084ef77066623",
+    "label": "reference image 2",
+    "file_sha256": "74e019a2828ccba73f75c29f6aeaf911057a973eeb5c14820007e71b72437790",
+    "slug": "grey_beach_pebbles_on_sand"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 800,
+    "rgb_sha256": "9a28dd1f0e4fc9d4f0c341f5a2bf55471f0af32b56cbb17f01d2d9feae687be2",
+    "label": "reference image 3",
+    "file_sha256": "78383f75d4c6ce5c71a0f6106346bf2681032bd77609d7029b538262bff86b07",
+    "slug": "natural_sea_sponge"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "key": "q01",
+   "qid": "start:pebble"
+  },
+  {
+   "key": "q02",
+   "qid": "final:pebble"
+  },
+  {
+   "key": "q03",
+   "qid": "event:back"
+  },
+  {
+   "key": "q04",
+   "qid": "event:go"
+  },
+  {
+   "key": "q05",
+   "qid": "order"
+  },
+  {
+   "key": "q06",
+   "qid": "stmt:scene"
+  },
+  {
+   "key": "q07",
+   "qid": "stmt:ref1"
+  },
+  {
+   "key": "q08",
+   "qid": "stmt:ref2"
+  },
+  {
+   "key": "q09",
+   "qid": "stmt:ref3"
+  },
+  {
+   "key": "q10",
+   "qid": "stmt:extra"
+  },
+  {
+   "key": "q11",
+   "qid": "visual:distortion"
+  },
+  {
+   "key": "q12",
+   "qid": "visual:broken_frames"
+  },
+  {
+   "key": "q13",
+   "qid": "visual:morph"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 0,
+   "raw": "{\"q01\": \"C\", \"q02\": \"C\", \"q03\": \"B\", \"q04\": \"B\", \"q05\": \"C\", \"q06\": \"B\", \"q07\": \"B\", \"q08\": \"A\", \"q09\": \"A\", \"q10\": \"B\", \"q11\": \"A\", \"q12\": \"A\", \"q13\": \"A\"}",
+   "finish_reason": "stop",
+   "prompt_tokens": 10670,
+   "output_tokens": 105,
+   "seconds": 2.5
+  }
+ ],
+ "answers": {
+  "start:pebble": "something else",
+  "final:pebble": "something else",
+  "event:back": "no",
+  "event:go": "no",
+  "order": "only one of them or neither",
+  "stmt:scene": "no",
+  "stmt:ref1": "no",
+  "stmt:ref2": "yes",
+  "stmt:ref3": "yes",
+  "stmt:extra": "no",
+  "visual:distortion": "none",
+  "visual:broken_frames": "none",
+  "visual:morph": "none"
+ },
+ "seconds": {
+  "decode": 0.36,
+  "judge": 2.5,
+  "total": 2.86
+ },
+ "gpu_free_gib": {
+  "before": 55.27,
+  "after": 55.27
+ },
+ "ram_reserve_gib": {
+  "before": 177.12,
+  "after": 176.9813995361328
+ },
+ "health": [
+  [
+   1793961693.7,
+   "56",
+   "1785 MHz",
+   "277.12 W",
+   "0x0000000000000000\n56",
+   "1785 MHz",
+   "175.53 W",
+   "0x0000000000000000"
+  ],
+  [
+   1793961695.8,
+   "60",
+   "1425 MHz",
+   "394.28 W",
+   "0x0000000000000004\n57",
+   "1785 MHz",
+   "192.46 W",
+   "0x0000000000000000"
+  ]
+ ]
+}

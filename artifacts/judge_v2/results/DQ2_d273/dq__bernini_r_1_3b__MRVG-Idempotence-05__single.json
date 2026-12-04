@@ -1,0 +1,292 @@
+{
+ "call": {
+  "call_id": "dq__bernini_r_1_3b__MRVG-Idempotence-05__single",
+  "model": "bernini_r_1_3b",
+  "item": "MRVG-Idempotence-05",
+  "path_key": "single",
+  "task": "MRVG",
+  "video": "/home/user/videogear-models/bernini-r-1.3b/outputs/tier_a_20261010_MRVG-Idempotence-05_single_seed0000.mp4",
+  "video_sha256": "7fc0fc59e003216c169ec7bce298c04fbf3ff5421c1f778252ca43e524be958e",
+  "source": null,
+  "references": [
+   {
+    "slug": "small_brown_ink_bottle",
+    "path": "/home/user/videogear/data/batches/batch_005/input/MRVG/MRVG-Idempotence-05/small_brown_ink_bottle/image.jpg",
+    "sha256": "bf507700f163ef0998c8dd560b49e51c03ba123588fa281eb0a5968c72c9f9e3",
+    "label": "reference image 1"
+   },
+   {
+    "slug": "black_fountain_pen",
+    "path": "/home/user/videogear/data/batches/batch_005/input/MRVG/MRVG-Idempotence-05/black_fountain_pen/image.jpg",
+    "sha256": "ddc058edcb626ea6078aa0b096ae2ee351da60488746209243b915b7146de7ea",
+    "label": "reference image 2"
+   },
+   {
+    "slug": "creased_blotting_paper_sheet",
+    "path": "/home/user/videogear/data/batches/batch_005/input/MRVG/MRVG-Idempotence-05/creased_blotting_paper_sheet/image.jpg",
+    "sha256": "ab2a17c2bb566c4c98798b3dc56b6a4cc032aaedbcf2e1d39e6315a1b8b1fdff",
+    "label": "reference image 3"
+   }
+  ],
+  "prompt": "Render a video. Use one reference image each for the small brown ink bottle, the fountain pen, and the creased blotting-paper sheet; from the ink reference take only the brown glass bottle with its black cap, without the second bottle, the loose nibs, the wax-seal stamps and the handwritten page around it, and show the fountain pen whole (the image cuts off its barrel), without the dark paper under it. Start by placing the three objects on a writing desk: the creased blotting paper in the centre, the ink bottle at its upper right, and the fountain pen with its gold nib, black grip and wooden barrel lying at an angle on the desk to the left of the paper. First, a hand lays the pen horizontally across the centre of the blotting paper. Then, the hand does it again: it lays the same pen horizontally across the centre of the paper."
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-05T18:15:36Z",
+ "template": "direct_question_v2",
+ "question": "Does this video follow the instruction \"Render a video. Use one reference image each for the small brown ink bottle, the fountain pen, and the creased blotting-paper sheet; from the ink reference take only the brown glass bottle with its black cap, without the second bottle, the loose nibs, the wax-seal stamps and the handwritten page around it, and show the fountain pen whole (the image cuts off its barrel), without the dark paper under it. Start by placing the three objects on a writing desk: the creased blotting paper in the centre, the ink bottle at its upper right, and the fountain pen with its gold nib, black grip and wooden barrel lying at an angle on the desk to the left of the paper. First, a hand lays the pen horizontally across the centre of the blotting paper. Then, the hand does it again: it lays the same pen horizontally across the centre of the paper.\"? Please answer yes or no.",
+ "thinking": {
+  "enable_thinking": false
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "7fc0fc59e003216c169ec7bce298c04fbf3ff5421c1f778252ca43e524be958e",
+   "native_frames": 81,
+   "native_fps": 16.0,
+   "native_width": 848,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d5c500d28e2fe368bd5ed0e37d249d91cd46011535724d53f95d6fd7e30a58cb",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "ad4597bb757c319f9e895d30a6825a8a77d4d9c6455b534a0cd9be8837380f41",
+     "index": 4,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "77dab79c32b677e2af855c636887653c638fcb3968699d7a54269137514922b3",
+     "index": 8,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "edc96462c21875be734b76830ae698e22c7f11c6aa3d495952f12741c9a8d281",
+     "index": 12,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "ebb237019d444a9dc09e7ab1753f45c0e2cb7bdbaaba348feac3d6c42a40fa7d",
+     "index": 16,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "f9c323d5f6a96b76c732de942d00ce31d579ab727d0cda54d5a93fea6ee315e4",
+     "index": 20,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "531a1e8a1c90c08233a8a0a2f216f1346249e949fc019318ff35985ed42eed1f",
+     "index": 24,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "f2309c8f8a585fb4c821f8eeb0c36613357d65db190a85b93f539d7dc05ca70d",
+     "index": 28,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d755d17ebaf8a4cb39367d772e9268188395061db1130dfed0b7d709c2c7b049",
+     "index": 32,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5ff50266848a2f1260b5ecc336b34ef56398b1c6da3b4a343347a23f3f243243",
+     "index": 36,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "30e02f54153e0b0ed0cba796ff0b51f3030d7585500fcd461b7606f0c380c782",
+     "index": 40,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "6b48fc206774cd6d0a73e276253b447c9e15449293b291342db55a296ace3ca3",
+     "index": 44,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "727fdff394d2a47672890971b31431154e4228cb32dd15da8c9db0d828a2a17f",
+     "index": 48,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "bffce3d6bf9efa6011d9043e7bfa390c683e14e10d8406b8be55f0e0fbfce82b",
+     "index": 52,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "6a98f4ebd89a1fd2356b25a56bfd8bdadfc5037b0019abc3058eebdabb5c292f",
+     "index": 56,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "1b622f336fea3183800d36cee2c18df77dfe8450c76a7c5b414fdeb8df350a11",
+     "index": 60,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "3548c8f22c6a8690bc96bec198fe38453c721b3387ad38ffeefb21e6978fe2f1",
+     "index": 64,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "47b85d33806dcb5db6a85f607888d6651438d8f556d0761c4b6e9ed8f0dbcafc",
+     "index": 68,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "57890ded97db703e697c7c63424407e52ec7b0de3e81fb0a8e0a5969dcf207d0",
+     "index": 72,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "fd71e55d347a909c1c4a176a2068ec51eb105a333f43815ba2635acd42b63218",
+     "index": 76,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "469ebe1d1967cab9e10a1f237e393df769df7d6b569b81695e4649ad7b5428f7",
+     "index": 80,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d5c500d28e2fe368bd5ed0e37d249d91cd46011535724d53f95d6fd7e30a58cb",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "469ebe1d1967cab9e10a1f237e393df769df7d6b569b81695e4649ad7b5428f7",
+     "index": 80,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "053910448963607f480188163d9726a4cefc7a60a62799b0464ad13ae9f29136",
+    "label": "reference image 1",
+    "file_sha256": "bf507700f163ef0998c8dd560b49e51c03ba123588fa281eb0a5968c72c9f9e3",
+    "slug": "small_brown_ink_bottle"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 672,
+    "rgb_sha256": "1c251d40ebce66a8ed82fbb51d875979836577357c268d9706741adb9ce1eba3",
+    "label": "reference image 2",
+    "file_sha256": "ddc058edcb626ea6078aa0b096ae2ee351da60488746209243b915b7146de7ea",
+    "slug": "black_fountain_pen"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "73d953c536a3a9025b6b6d94ad1f3408bd218ea2cec39c091bdc3fddce1e2759",
+    "label": "reference image 3",
+    "file_sha256": "ab2a17c2bb566c4c98798b3dc56b6a4cc032aaedbcf2e1d39e6315a1b8b1fdff",
+    "slug": "creased_blotting_paper_sheet"
+   }
+  ]
+ },
+ "prompt_tokens": 12434,
+ "answers": {
+  "text": "No",
+  "logprobs": {
+   "Yes": -8.250519752502441,
+   "No": -0.000519617460668087,
+   "yes": -15.125519752502441,
+   "no": -8.625519752502441
+  },
+  "p_yes": 0.0002611228027951541,
+  "pass": false
+ },
+ "error": null,
+ "seconds": {
+  "judge": 1.37,
+  "total": 1.6
+ }
+}

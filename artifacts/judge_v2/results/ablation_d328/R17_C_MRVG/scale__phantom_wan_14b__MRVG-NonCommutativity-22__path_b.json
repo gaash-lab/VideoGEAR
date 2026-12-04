@@ -1,0 +1,408 @@
+{
+ "call": {
+  "call_id": "scale__phantom_wan_14b__MRVG-NonCommutativity-22__path_b",
+  "arm": "scale",
+  "model": "phantom_wan_14b",
+  "item": "MRVG-NonCommutativity-22",
+  "path_key": "path_b",
+  "task": "MRVG",
+  "video": "/home/user/videogear-models/phantom-wan-14b/outputs/ablation_d328_scale_MRVG-NonCommutativity-22_B_seed0000.mp4",
+  "video_sha256": "45b505db24727fb9a97f8c365144edecdf2b79e67da8040bfb14c6554d4fa9af",
+  "source": null,
+  "references": [
+   {
+    "slug": "white_teapot_and_cup_on_wooden_board",
+    "path": "/home/user/videogear/data/batches/batch_022/input/MRVG/MRVG-NonCommutativity-22/white_teapot_and_cup_on_wooden_board/image.jpg",
+    "sha256": "0c152e2636a9960917e0e9a3225d903bd93524697d88828e4b4c6e0054852585",
+    "label": "reference image 1"
+   },
+   {
+    "slug": "white_cloth_napkin_with_lemon_napkin_ring_on_plate",
+    "path": "/home/user/videogear/data/batches/batch_022/input/MRVG/MRVG-NonCommutativity-22/white_cloth_napkin_with_lemon_napkin_ring_on_plate/image.jpg",
+    "sha256": "2a8e2d369ebc1d6741bd857835d87811ae9355b53ff785133ca9faf1890e5094",
+    "label": "reference image 2"
+   },
+   {
+    "slug": "glass_of_red_cocktail_with_black_straws",
+    "path": "/home/user/videogear/data/batches/batch_022/input/MRVG/MRVG-NonCommutativity-22/glass_of_red_cocktail_with_black_straws/image.jpg",
+    "sha256": "3d0b0f26f53b4573fb3828c2e29b11e55125cf2a4adef2afd7a47a37f32f1cd6",
+    "label": "reference image 3"
+   }
+  ]
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-21T20:36:25Z",
+ "template": "stage1_template_v6",
+ "thinking": {
+  "enable_thinking": false
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "45b505db24727fb9a97f8c365144edecdf2b79e67da8040bfb14c6554d4fa9af",
+   "native_frames": 81,
+   "native_fps": 16.0,
+   "native_width": 832,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "377554410d3a4807eeebc8131f435d9707660d9dd5d4d75986ec36778519431d",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a7162c2d5cff0b082a9d4a8158e3b130bb0801943a955bd5125b3247c54a133e",
+     "index": 4,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "286b81a932f67832d4221340ec3f79887dce47ed45031a5176f73dc8a7c0830d",
+     "index": 8,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "61b20633694a0e44bd317cfcf3666131ac645356a53f45d829e941aad80d47b9",
+     "index": 12,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "9a438b73abbf6a0bef2099b12971234e1d771c59791af3ef3d36ab3806a01fd8",
+     "index": 16,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a473ea25e8a639555dced5c0975c1be73bbcfc96d1858df4eabb11cb8f25ac07",
+     "index": 20,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "888f3a7d0a0c776c187a386ca3456ac3e7d1a4a42cf2165c3db0c09c808dcd68",
+     "index": 24,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d60f114bd365440c6aeca2448a0b5d950d5ee1318c485a254a0fa38965d4fe79",
+     "index": 28,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "0c2d45c130b8684971276353e56c678e8fbb75a22878d1d378720ce7e9a7732a",
+     "index": 32,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "01a0903209097d4b951d74e7ee6da3981e3b3bb9b64c68f3c8c5e039e52661e7",
+     "index": 36,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "aa2524c4ece476a57c80603f72bc559137c5f08fcfa2578f366c38ff3bb37213",
+     "index": 40,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "cf9d50c4404a106733d6e12c4637277f03499e7e91224480df6c364072244d1f",
+     "index": 44,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "76698ba9753568db8efe082d4e99623065c8e98a75b8fb0b3e54af6a5bcc7096",
+     "index": 48,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "3c7378d78a30d09d53b77f5515aeec5d26e174cb227b0873b8375cfe112a4662",
+     "index": 52,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "68c99c688318756b1297f1a8821ecf9accefa3d4eb44580e68ec9976da337cb6",
+     "index": 56,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "28287ebe2f72cdf207371d99cfa26d4144232bdf2f2d1fb0f224da7d38b4fb94",
+     "index": 60,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "cfd65c74dc40f29c21232967d7cc7090f0e3bb847711dffcfe7bc494d64a6a39",
+     "index": 64,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "91a14a08a5cb55d19ebe8c4a0f2ea75ff63cd6d5e9f6aa2619ba648234a2da17",
+     "index": 68,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "febddbe948c7689122b257392a6a8ea59409dbef0cb4971f5125d26cb944fd22",
+     "index": 72,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "6c16aec6f53e5e1db282a0cd74286eb1afff5ffcbc018efcd61de322986a8df0",
+     "index": 76,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "9897eb2fe2586f1eede286427b6a3afa4d543830d2799d4aa0ab27d03de72577",
+     "index": 80,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "377554410d3a4807eeebc8131f435d9707660d9dd5d4d75986ec36778519431d",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "9897eb2fe2586f1eede286427b6a3afa4d543830d2799d4aa0ab27d03de72577",
+     "index": 80,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "901c6f043a9e5814c8f95faf28d85209276d2e0ff11c28117b8c9a541ec7b5ea",
+    "label": "reference image 1",
+    "file_sha256": "0c152e2636a9960917e0e9a3225d903bd93524697d88828e4b4c6e0054852585",
+    "slug": "white_teapot_and_cup_on_wooden_board"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "c054196821e88f27c4e6ffba2d3d04c09adec2222633a129d370beda712312f4",
+    "label": "reference image 2",
+    "file_sha256": "2a8e2d369ebc1d6741bd857835d87811ae9355b53ff785133ca9faf1890e5094",
+    "slug": "white_cloth_napkin_with_lemon_napkin_ring_on_plate"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "6558374b8d49de8b3730b1e3fdb586a26c808e539cfe810e0ee7f9cda91c0456",
+    "label": "reference image 3",
+    "file_sha256": "3d0b0f26f53b4573fb3828c2e29b11e55125cf2a4adef2afd7a47a37f32f1cd6",
+    "slug": "glass_of_red_cocktail_with_black_straws"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "key": "q01",
+   "qid": "start:teapot"
+  },
+  {
+   "key": "q02",
+   "qid": "final:teapot"
+  },
+  {
+   "key": "q03",
+   "qid": "start:glass"
+  },
+  {
+   "key": "q04",
+   "qid": "final:glass"
+  },
+  {
+   "key": "q05",
+   "qid": "event:drape"
+  },
+  {
+   "key": "q06",
+   "qid": "event:slide"
+  },
+  {
+   "key": "q07",
+   "qid": "order"
+  },
+  {
+   "key": "q08",
+   "qid": "stmt:scene"
+  },
+  {
+   "key": "q09",
+   "qid": "stmt:cam"
+  },
+  {
+   "key": "q10",
+   "qid": "stmt:cut"
+  },
+  {
+   "key": "q11",
+   "qid": "stmt:ref1"
+  },
+  {
+   "key": "q12",
+   "qid": "stmt:ref2"
+  },
+  {
+   "key": "q13",
+   "qid": "stmt:ref3"
+  },
+  {
+   "key": "q14",
+   "qid": "stmt:extra"
+  },
+  {
+   "key": "q15",
+   "qid": "visual:distortion"
+  },
+  {
+   "key": "q16",
+   "qid": "visual:broken_frames"
+  },
+  {
+   "key": "q17",
+   "qid": "visual:morph"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 0,
+   "raw": "{\n\"q01\": \"A\",\n\"q02\": \"B\",\n\"q03\": \"A\",\n\"q04\": \"A\",\n\"q05\": \"A\",\n\"q06\": \"B\",\n\"q07\": \"A\",\n\"q08\": \"A\",\n\"q09\": \"A\",\n\"q10\": \"B\",\n\"q11\": \"A\",\n\"q12\": \"A\",\n\"q13\": \"A\",\n\"q14\": \"A\",\n\"q15\": \"A\",\n\"q16\": \"A\",\n\"q17\": \"A\"\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 13604,
+   "output_tokens": 157,
+   "seconds": 3.5
+  }
+ ],
+ "answers": {
+  "start:teapot": "in view in the middle of the table, not under the napkin",
+  "final:teapot": "hidden under the white napkin",
+  "start:glass": "in view at the back right",
+  "final:glass": "in view at the back right",
+  "event:drape": "yes",
+  "event:slide": "no",
+  "order": "A hand shakes the white napkin open and drapes it over the object that stands nearest to the camera, so the napkin hides that object completely.",
+  "stmt:scene": "yes",
+  "stmt:cam": "yes",
+  "stmt:cut": "no",
+  "stmt:ref1": "yes",
+  "stmt:ref2": "yes",
+  "stmt:ref3": "yes",
+  "stmt:extra": "yes",
+  "visual:distortion": "none",
+  "visual:broken_frames": "none",
+  "visual:morph": "none"
+ },
+ "seconds": {
+  "decode": 0.36,
+  "judge": 3.5,
+  "total": 3.85
+ },
+ "gpu_free_gib": {
+  "before": 53.48,
+  "after": 53.48
+ },
+ "ram_reserve_gib": {
+  "before": 102.13,
+  "after": 102.12735366821289
+ },
+ "health": [
+  [
+   1795293382.0,
+   "54",
+   "1785 MHz",
+   "282.51 W",
+   "0x0000000000000000\n63",
+   "1785 MHz",
+   "208.46 W",
+   "0x0000000000000000"
+  ],
+  [
+   1795293384.1,
+   "59",
+   "1575 MHz",
+   "391.32 W",
+   "0x0000000000000004\n64",
+   "1785 MHz",
+   "251.70 W",
+   "0x0000000000000000"
+  ]
+ ]
+}

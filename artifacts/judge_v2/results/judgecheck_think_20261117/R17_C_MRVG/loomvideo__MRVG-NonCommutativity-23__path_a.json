@@ -1,0 +1,525 @@
+{
+ "call": {
+  "call_id": "loomvideo__MRVG-NonCommutativity-23__path_a",
+  "model": "loomvideo",
+  "item": "MRVG-NonCommutativity-23",
+  "path_key": "path_a",
+  "task": "MRVG",
+  "video": "/home/user/videogear-models/loomvideo/outputs/tier_c_20261017_MRVG-NonCommutativity-23_A_seed0000.mp4",
+  "video_sha256": "9f2d652b1aef25f259c47844555d165059681bc25cd171523b1ed06ac89cbbda",
+  "source": null,
+  "references": [
+   {
+    "slug": "green_cloth_bound_book_on_a_wooden_table",
+    "path": "/home/user/videogear/data/batches/batch_023/input/MRVG/MRVG-NonCommutativity-23/green_cloth_bound_book_on_a_wooden_table/image.jpg",
+    "sha256": "a45a36aafbe0d79c67c8e36bfed682d76c525c45e1705df2fc85adc6bab485bd",
+    "label": "reference image 1"
+   },
+   {
+    "slug": "magnifying_glass_on_a_sheet_of_brown_paper",
+    "path": "/home/user/videogear/data/batches/batch_023/input/MRVG/MRVG-NonCommutativity-23/magnifying_glass_on_a_sheet_of_brown_paper/image.jpg",
+    "sha256": "66c0f5e47f412516d4933db746f23fc310b92b9d2ee7a053626536be87d0499a",
+    "label": "reference image 2"
+   }
+  ]
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-16T21:56:21Z",
+ "template": "stage1_template_v6",
+ "thinking": {
+  "enable_thinking": true,
+  "reasoning_effort": "medium"
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "9f2d652b1aef25f259c47844555d165059681bc25cd171523b1ed06ac89cbbda",
+   "native_frames": 81,
+   "native_fps": 24.0,
+   "native_width": 832,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "03fcb37a04c2025197699b28c888210268b3afac139860565e570f5bd28bed19",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "f220b6967aa7f5d26c0d89ab39ec0fa6bead457d0f57c3e5bb461ef68a275708",
+     "index": 6,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "871c6c1d5b393bd6cfee33626fc3dd59f8cf0b3b0e41207ad941a8fe00259667",
+     "index": 12,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "135aa3cd863142b4265c2210732d662ecff81fde9bb17872584716f7ee9b4a85",
+     "index": 18,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "ac800ca8e057b5e80fe043c6f44dad357e978e6cd2f0395b0db2d664b061d23a",
+     "index": 24,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "279ed112dc92cf9dfcb53114517c96dbe8e124e9c8eca8e961c339715dcc53df",
+     "index": 30,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "9d1aa3feb1e74621a031aff2cc068182be88b83e7c3bc6a5ed40b61aafa9df1a",
+     "index": 36,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "cf11c7cd352cdcc926e94d26426e52b7ac54c947e13061b2c8f30472093cf37e",
+     "index": 42,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "407b368f046f2d7ad175014efe07a412ea0c166157c7a3498b784f8b644e2e5b",
+     "index": 48,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "7a6fdd6c77f765590e3053823a0860fe14e71e1c2f6efca2ecfe554faed776c7",
+     "index": 54,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "47b30015c3795e6ff272efefca7113c4ec98084243295deebf9c0ef9bb7886fc",
+     "index": 60,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "fa752a855230cba56f0f5948113c19e73e6db7c76b1c5915b827f1014c783c7d",
+     "index": 66,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "7d8df5008c0c8ef9c31ab2a937bfb74326c05489996d7841ff4019a6a14f8859",
+     "index": 72,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "2ea31a4822e2c822223551567cd94d6ecc872d48baff86c1ddd92a55d693d1cb",
+     "index": 78,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "aebc39bf3034ac5108036d754406b582c4444a3e0ca7b1d547efbea08d80265f",
+     "index": 80,
+     "time_s": 3.3333
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "03fcb37a04c2025197699b28c888210268b3afac139860565e570f5bd28bed19",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "aebc39bf3034ac5108036d754406b582c4444a3e0ca7b1d547efbea08d80265f",
+     "index": 80,
+     "time_s": 3.3333
+    }
+   ]
+  },
+  "source": [],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "b0a7f596154ec0a838e5309d393b9c13178ae9b0c664a671f644be5b41a95a23",
+    "label": "reference image 1",
+    "file_sha256": "a45a36aafbe0d79c67c8e36bfed682d76c525c45e1705df2fc85adc6bab485bd",
+    "slug": "green_cloth_bound_book_on_a_wooden_table"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "822d3918f93a748f371c64970c0d6c9cca7679294a720c4fc8c3dbafa8ea1363",
+    "label": "reference image 2",
+    "file_sha256": "66c0f5e47f412516d4933db746f23fc310b92b9d2ee7a053626536be87d0499a",
+    "slug": "magnifying_glass_on_a_sheet_of_brown_paper"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "key": "q01",
+   "qid": "start:mid"
+  },
+  {
+   "key": "q02",
+   "qid": "final:mid"
+  },
+  {
+   "key": "q03",
+   "qid": "event:book"
+  },
+  {
+   "key": "q04",
+   "qid": "event:glass"
+  },
+  {
+   "key": "q05",
+   "qid": "order"
+  },
+  {
+   "key": "q06",
+   "qid": "stmt:scene"
+  },
+  {
+   "key": "q07",
+   "qid": "stmt:cut"
+  },
+  {
+   "key": "q08",
+   "qid": "stmt:ref1"
+  },
+  {
+   "key": "q09",
+   "qid": "stmt:ref2"
+  },
+  {
+   "key": "q10",
+   "qid": "stmt:extra"
+  },
+  {
+   "key": "q11",
+   "qid": "visual:distortion"
+  },
+  {
+   "key": "q12",
+   "qid": "visual:broken_frames"
+  },
+  {
+   "key": "q13",
+   "qid": "visual:morph"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 0,
+   "raw": "Let me analyze the video frames carefully.\n\nThe video shows a grey desk seen from above. On the left, a hand holds a black magnifying glass (just the lens part initially, then with handle). On the right, a hand holds a green cloth-bound book.\n\nLet me look at the frames:\n\n[0.00 s]: Left hand holds a black-rimmed circular lens (magnifying glass without visible handle, or handle hidden). Right hand holds green book on right side. Middle of desk is empty (bare grey desk).\n\n[0.25 s]: Left hand holds the lens, moving it. Right hand holds green book.\n\n[0.50 s]: Left hand places the lens down on left side. Right hand holds green book.\n\n[0.75 s]: Left hand on the lens (now lying on left). Right hand holds green book.\n\n[1.00 s]: Left hand on lens. Right hand holds green book.\n\n[1.25 s]: Left hand on lens. Right hand holds green book.\n\n[1.50 s]: Now the magnifying glass has a handle visible (pointing down-left). Left hand near it. Right hand holds green book.\n\n[1.75 s]: Magnifying glass with handle on left. Left hand below. Right hand holds green book.\n\n[2.00 s]: Similar.\n\n[2.25 s]: Similar.\n\n[2.50 s]: Similar.\n\n[2.75 s]: Similar.\n\n[3.00 s]: Similar.\n\n[3.25 s]: Similar.\n\n[3.33 s]: Similar (last frame).\n\nSo throughout, the green book is held on the right by a hand, never laid down in the middle. The magnifying glass is on the left, never in the middle.\n\nNow the questions:\n\nq01: At start, what is seen in the middle of the desk? The middle is bare desk (empty). The magnifying glass is on left, book on right. So middle = bare desk. Answer A.\n\nq02: At end, middle of desk? Still bare desk. The magnifying glass is on left, book on right. So A.\n\nq03: Does a hand lay the green book down in the middle on top of anything? No, the book stays on the right held by hand. Answer B (no).\n\nq04: Does a hand lay the magnifying glass down in the middle on top of anything? The magnifying glass is laid down on the left, not middle. So no. Answer B.\n\nq05: Which happens earlier? Neither happens (neither laid in middle). So C (only one or neither). Actually both are \"no\", so neither happens. C.\n\nq06: At start, true? On grey desk from above, black magnifying glass lies on left and closed green book on right; middle empty. At start, the magnifying glass is held by hand on left (not lying), and book held on right. Hmm \"lies on the left\" - at 0.00s the magnifying glass is being held by hand, not lying. But the description says \"lies on the left\". At start it's held. But the position is left. The book is held on right. The middle is empty. The statement says \"a black magnifying glass lies on the left and a closed green cloth-bound book lies on the right; the middle of the desk is empty.\" At the very start (0.00s), the magnifying glass is held in hand, not lying. But maybe \"lies\" loosely means positioned. Hmm. The middle is empty - true. The book is closed green cloth-bound - true. The magnifying glass is black on left - true (held but on left). I think the intended answer is yes, because the overall layout matches. But strictly at 0.00s the magnifying glass is held, not lying. However the question is about the start configuration. Let's think: the statement is a description of the scene. The middle empty is the key. I'd say yes (A). Actually wait, at 0.00s the magnifying glass is held up by hand, the book held by hand. They are not \"lying\". But the layout (left magnifying glass, right book, empty middle) holds. I'll go with A yes.\n\nHmm but the rule: \"An action happens only if you can see it take place\". This is a state statement, not action. The statement \"lies on the left\" - at start it's held. I think it's close enough; the intended answer likely A. Let's consider the reference: the video is a top-down of desk with magnifying glass left, book right. I'll answer A.\n\nq07: For whole video, no brown paper, fountain pen, pen cap or other books appear. In the video frames, I see only grey desk, magnifying glass, green book, hands. No brown paper, no pen, no other books. The reference images 1 and 2 show those, but the video to check does not. So yes, none appear. Answer A.\n\nq08: Whenever book seen, looks like green cloth-bound book in ref image 1? Ref image 1 green book is cloth-bound green. The video's green book looks similar (green cloth-bound). Yes. A.\n\nq09: Whenever magnifying glass seen, looks like one in ref image 2? Ref image 2 magnifying glass has black rim and black handle. The video's magnifying glass has black rim and black handle. Yes. A.\n\nq10: For whole video, apart from desk, magnifying glass, book and a hand, no other object/person/animal/text appears. I see hands (two hands actually - left and right). The statement says \"a hand\" but there are two hands. Hmm. \"apart from the desk, the magnifying glass, the book and a hand\" - two hands are still \"a hand\" category? It says \"a hand\" singular but means hands. I think it's fine. No other objects. There's a small white mark top-left corner in some frames (a tiny white speck). Is that an object? It's at the very top-left edge, looks like a small white dot, maybe a piece of paper or reflection. Hard to say. The rule: if anything not in list can be seen, answer no. There's a tiny white thing top-left in many frames. Could be a corner of paper. Hmm. Let's look: in frames there's a small white mark at top-left corner. That might be considered an object. But it's very small and could be a reflection or part of desk edge. The reference images also have such? Not sure. I think it's a minor artifact. The question is strict. But \"a hand\" - there are two hands, but that's still hands. I'll consider the white speck. It's at the very edge top-left, looks like a torn paper corner maybe. This is borderline. Given the strictness, maybe answer B (no) because of the white speck? But it's so tiny and could be a reflection. Hmm.\n\nLet's look more carefully. In the larger first frame, top-left there's a small white irregular shape. In the last frame too. It looks like a piece of white paper or a sticker at the corner of the desk. That would be \"another object\". So q10 would be no. But it's really at the edge and ambiguous.\n\nThe instructions: \"look at every frame, also at the edges and in the background. If anything that is not in the list can be seen in any frame, even if it is small or seen only for a short time, answer no.\" So the white speck at top-left edge counts. So q10 = B (no).\n\nHmm but is it an object? It looks like a small white torn piece. I'll go with B.\n\nActually, let's reconsider. The white mark could be a reflection of light on the desk. But it has an irregular shape like a torn paper corner. Given the strict rule, I'll answer B.\n\nWait, but q07 also asks about brown paper etc. The white speck is not brown paper. So q07 still yes.\n\nFor q10, the white speck is \"another object\". So no. I'll go B.\n\nHmm, but I'm not confident. Let's think about typical answers. The white thing top-left is present in all frames consistently, looks like a small piece of paper or a label. I'll treat it as an object \u2192 q10 = B.\n\nActually, re-examining: it might just be a small white dot that's part of the desk surface (a scratch or reflection). The shape is irregular. I'll commit to B for q10 due to strictness.\n\nHold on, but the question lists \"a hand\" - there are two hands visible (left and right). That's fine, \"a hand\" generically. The white speck is the issue.\n\nLet me look at the larger first frame again: top-left corner there's a faint white irregular blob. Yes. I'll say B.\n\nq11: Warping/melting of hands/objects? The hands look normal. The magnifying glass handle appears/disappears? At 0.00-1.25 the handle isn't visible (just lens), then at 1.50 the handle appears. That's a shape change of the magnifying glass without visible action? Actually the hand was holding it; the handle might have been hidden behind the lens or the hand. At 0.00 the lens is held and we see no handle; later the handle shows. This could be considered the object changing shape (lens only \u2192 lens+handle) without a clear action. But it's plausible the handle was just out of view or the angle changed. Hmm. The rule for q13: object changes shape or turns into another without visible action. The magnifying glass going from no-handle to handle is a shape change. But is there a visible action? The hand moves it. Possibly the handle was there but hidden. I'd say minor or none. Let's think: at 0.00 we see a circular lens with black rim, no handle visible. At 1.50 we see the same lens with a black handle pointing down-left. The transition: between 1.25 and 1.50 the handle appears. The hand was on the lens. It's possible the handle was always there but pointing up (hidden behind lens) and then rotated. Hard to say. I'd call this minor warping/shape change. For q11 (warping/melting of hands/bodies/objects) - hands look fine, no melting. The magnifying glass handle appearance is more a shape change (q13). For q11 I'd say none or minor. The hands look natural. I'll say A none for q11? But the magnifying glass is an object; its handle appearing could be \"object changes shape\" which is q13 not q11. q11 is about warping/melting of hands, bodies, faces, objects. The handle appearing isn't melting. I'll say A none for q11.\n\nq13: object changes shape without visible action: the magnifying glass handle appearing. That's a shape change. Is it \"without a visible action that causes it\"? The hand is moving it, so there is an action (hand moving). But the specific change (handle appearing) isn't clearly caused. I'd say minor. Hmm. Actually it's quite clear that the handle wasn't there then is. But it's a small part. I'll say B minor. Or maybe it's just that initially the handle was pointing up out of frame or hidden. Let's look at 0.00: the lens is held by left hand at top-left of lens; the handle would be at bottom but we don't see it because the hand/desk? Actually at 0.00 the lens is fully visible as a circle, no handle at bottom. At 1.50 handle at bottom-left. So the handle appeared. This is a shape change. I'll mark q13 = B minor.\n\nHmm, but maybe the intended reading: the magnifying glass is the same object, the handle was just not in view initially because the lens was held at an angle. The change is minor. I'll go B.\n\nq12: noisy/blank/corrupted frames? All frames look clean. A none.\n\nLet me finalize:\n\nq01 A\nq02 A\nq03 B\nq04 B\nq05 C\nq06 A\nq07 A\nq08 A\nq09 A\nq10 B\nq11 A\nq12 A\nq13 B\n\nLet me double check q06: \"At the start of the video, is this true? On a grey desk seen from above, a black magnifying glass lies on the left and a closed green cloth-bound book lies on the right; the middle of the desk is empty.\" At 0.00s, the magnifying glass is held by a hand (not lying), and the book is held by a hand (not lying). So \"lies\" is not strictly true at the very start. But the layout matches. The middle is empty - true. Hmm. The phrase \"lies on the left\" vs \"held on left\". At 0.00 the book is held by right hand at its right edge; it's resting on the desk though (the book is on the desk, hand just touching edge). The magnifying glass is held up by hand, possibly not on desk. Looking at 0.00, the lens appears to be on the desk (we see it flat). The hand grips the top. So it's lying on desk with hand on it. OK so \"lies on left\" acceptable. Book lies on right with hand on edge. Middle empty. So yes A.\n\nI'm comfortable with A.\n\nq10: I'll keep B due to white speck. But I'm uncertain. The white speck top-left is small. The rule is strict about edges. I'll keep B.\n\nActually, let's reconsider q10 vs the white speck. The white speck might be a piece of paper that's part of the scene but not listed. The list: desk, magnifying glass, book, a hand. The white speck is none of these. So no. B.\n\nFinal answer.\n</think>{\"q01\": \"A\", \"q02\": \"A\", \"q03\": \"B\", \"q04\": \"B\", \"q05\": \"C\", \"q06\": \"A\", \"q07\": \"A\", \"q08\": \"A\", \"q09\": \"A\", \"q10\": \"B\", \"q11\": \"A\", \"q12\": \"A\", \"q13\": \"B\"}",
+   "finish_reason": "stop",
+   "prompt_tokens": 10027,
+   "output_tokens": 3239,
+   "seconds": 43.82
+  }
+ ],
+ "answers": {
+  "start:mid": "the bare desk",
+  "final:mid": "the bare desk",
+  "event:book": "no",
+  "event:glass": "no",
+  "order": "only one of them or neither",
+  "stmt:scene": "yes",
+  "stmt:cut": "yes",
+  "stmt:ref1": "yes",
+  "stmt:ref2": "yes",
+  "stmt:extra": "no",
+  "visual:distortion": "none",
+  "visual:broken_frames": "none",
+  "visual:morph": "minor"
+ },
+ "seconds": {
+  "decode": 0.09,
+  "judge": 43.82,
+  "total": 43.91
+ },
+ "gpu_free_gib": {
+  "before": 5.32,
+  "after": 5.32
+ },
+ "ram_reserve_gib": {
+  "before": 174.13,
+  "after": 174.01105499267578
+ },
+ "health": [
+  [
+   1794866137.9,
+   "71",
+   "1770 MHz",
+   "353.74 W",
+   "0x0000000000000004\n66",
+   "1785 MHz",
+   "345.54 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794866140.0,
+   "73",
+   "1365 MHz",
+   "398.47 W",
+   "0x0000000000000004\n67",
+   "1785 MHz",
+   "344.77 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794866142.1,
+   "73",
+   "1425 MHz",
+   "397.33 W",
+   "0x0000000000000004\n66",
+   "1785 MHz",
+   "295.04 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794866144.1,
+   "73",
+   "1470 MHz",
+   "396.80 W",
+   "0x0000000000000004\n66",
+   "1785 MHz",
+   "337.58 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794866146.2,
+   "73",
+   "1500 MHz",
+   "396.88 W",
+   "0x0000000000000004\n64",
+   "1785 MHz",
+   "305.65 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794866148.3,
+   "73",
+   "1500 MHz",
+   "397.36 W",
+   "0x0000000000000004\n66",
+   "1785 MHz",
+   "307.33 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794866150.3,
+   "73",
+   "1515 MHz",
+   "396.90 W",
+   "0x0000000000000004\n65",
+   "1785 MHz",
+   "317.84 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794866152.4,
+   "73",
+   "1515 MHz",
+   "397.00 W",
+   "0x0000000000000004\n67",
+   "1785 MHz",
+   "331.16 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794866154.4,
+   "73",
+   "1530 MHz",
+   "396.96 W",
+   "0x0000000000000004\n65",
+   "1785 MHz",
+   "329.41 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794866156.5,
+   "73",
+   "1545 MHz",
+   "396.99 W",
+   "0x0000000000000004\n67",
+   "1785 MHz",
+   "344.71 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794866158.5,
+   "73",
+   "1545 MHz",
+   "396.79 W",
+   "0x0000000000000004\n65",
+   "1785 MHz",
+   "340.45 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794866160.6,
+   "73",
+   "1515 MHz",
+   "396.44 W",
+   "0x0000000000000004\n67",
+   "1785 MHz",
+   "347.39 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794866162.6,
+   "73",
+   "1530 MHz",
+   "397.09 W",
+   "0x0000000000000004\n65",
+   "1785 MHz",
+   "320.04 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794866164.7,
+   "73",
+   "1530 MHz",
+   "397.10 W",
+   "0x0000000000000004\n65",
+   "1785 MHz",
+   "307.54 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794866166.7,
+   "73",
+   "1515 MHz",
+   "397.40 W",
+   "0x0000000000000004\n65",
+   "1785 MHz",
+   "329.65 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794866168.8,
+   "73",
+   "1530 MHz",
+   "396.53 W",
+   "0x0000000000000004\n65",
+   "1785 MHz",
+   "326.56 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794866170.8,
+   "73",
+   "1530 MHz",
+   "396.77 W",
+   "0x0000000000000004\n66",
+   "1785 MHz",
+   "315.80 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794866172.9,
+   "73",
+   "1545 MHz",
+   "396.99 W",
+   "0x0000000000000004\n64",
+   "1785 MHz",
+   "302.43 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794866174.9,
+   "73",
+   "1515 MHz",
+   "396.92 W",
+   "0x0000000000000004\n65",
+   "1785 MHz",
+   "301.65 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794866177.0,
+   "73",
+   "1515 MHz",
+   "396.98 W",
+   "0x0000000000000004\n63",
+   "1785 MHz",
+   "305.07 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794866179.0,
+   "73",
+   "1515 MHz",
+   "397.14 W",
+   "0x0000000000000004\n65",
+   "1785 MHz",
+   "304.99 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794866181.1,
+   "73",
+   "1515 MHz",
+   "396.77 W",
+   "0x0000000000000004\n65",
+   "1785 MHz",
+   "294.03 W",
+   "0x0000000000000000"
+  ]
+ ]
+}

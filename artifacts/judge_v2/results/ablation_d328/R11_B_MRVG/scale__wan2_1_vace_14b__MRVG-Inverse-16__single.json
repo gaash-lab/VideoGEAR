@@ -1,0 +1,408 @@
+{
+ "call": {
+  "call_id": "scale__wan2_1_vace_14b__MRVG-Inverse-16__single",
+  "arm": "scale",
+  "model": "wan2_1_vace_14b",
+  "item": "MRVG-Inverse-16",
+  "path_key": "single",
+  "task": "MRVG",
+  "video": "/home/user/videogear-models/wan2.1-vace-14b/outputs/ablation_d328_scale_MRVG-Inverse-16_None_seed0000.mp4",
+  "video_sha256": "f072c07a52acd111b2823f7a61ac37878e4aff715a9ceb5f72828c5e2cc46c33",
+  "source": null,
+  "references": [
+   {
+    "slug": "ornate_silver_rings_on_crossed_hands",
+    "path": "/home/user/videogear/data/batches/batch_016/input/MRVG/MRVG-Inverse-16/ornate_silver_rings_on_crossed_hands/image.jpg",
+    "sha256": "f14ae28ac0d4a00fd44e9d48218926db19a4f2ecf19facd48c948fc7387ab349",
+    "label": "reference image 1"
+   },
+   {
+    "slug": "green_glass_bead_bracelet",
+    "path": "/home/user/videogear/data/batches/batch_016/input/MRVG/MRVG-Inverse-16/green_glass_bead_bracelet/image.jpg",
+    "sha256": "a7bc923cba9b34793ba0e3ced4745daab00009b797cee2ab7cb5e2418117f3f8",
+    "label": "reference image 2"
+   },
+   {
+    "slug": "two_gold_bangles_with_green_stones",
+    "path": "/home/user/videogear/data/batches/batch_016/input/MRVG/MRVG-Inverse-16/two_gold_bangles_with_green_stones/image.jpg",
+    "sha256": "bd15d77afd582029a6248ab9c97cb85328332fab5d659be5d5a4f65a847ed0f6",
+    "label": "reference image 3"
+   }
+  ]
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-23T12:34:04Z",
+ "template": "stage1_template_v6",
+ "thinking": {
+  "enable_thinking": false
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "f072c07a52acd111b2823f7a61ac37878e4aff715a9ceb5f72828c5e2cc46c33",
+   "native_frames": 81,
+   "native_fps": 16.0,
+   "native_width": 832,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b760fb5bb3e67b8d9d7f07136bdc409504f0430f00e3fca167a77ccd8c92813b",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "9cf14dfb5dd99842d7c605387d25576df59f16b1f6b586a485cf43ac080423fb",
+     "index": 4,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a4cc3f08c7160ebb2ebe110bc095c149d64083abfe15f322296544ac6dd09a6a",
+     "index": 8,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "36f4d6d548863ac0563dd690973ec49859e6b4d45fa2c8be13129c1b9f6781a2",
+     "index": 12,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4f7b7980180731830c5d4cf81f9d0835c9c9c46fa5df467698063a409386e912",
+     "index": 16,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "e6aef2616e952d6dfcdb67d0f0b457c84144b92918384ff3807d507fa97f279f",
+     "index": 20,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "839830265491685589976076d3ed70e0fd92cc3da7bc72ccace7b3bd753efad4",
+     "index": 24,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "fdfa1bb074e7c3f5fe4915c0d34ca40d0194289946907e455742b723bcb80f2c",
+     "index": 28,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "3c5f506ab860c317a9795b09f83395bc328821cf09d2e10160c83a1627b6db2b",
+     "index": 32,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "09fab968b932e32b49a42c7a934fbb09190f5b2b9486586e56432002d43e87fd",
+     "index": 36,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4bdd9202587f5384268f0c32e08481fcdfa9dc95d6a9ca36c73d506d765c2af1",
+     "index": 40,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "9bdaac24ecf2086e5e33eff6ce7f011098e9a0d5c391ba7b091ddc61a97a9d25",
+     "index": 44,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c2d1c9e5d4d2580b8ffb79a96353e1d2a66224b455ad065670e4272be03c319f",
+     "index": 48,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "f15e85b936438c6afe3b7069a5e431ccb707de682414e1b27c386c8f78e82cc1",
+     "index": 52,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "472a54ea9c176e11ec7470b7083ec618f2a95e51c110832d0881e0f84182bdfa",
+     "index": 56,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "76be4ba0897106caefef3f164e1068e9ced44d7a1aab5babca2428da519d9c20",
+     "index": 60,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c8c450862d2b98c4533f6fbbb612f00d890469dc095e91e6577ac85fdc4d5810",
+     "index": 64,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a3af89f81311877eae09551caf756f1eca67fc9d73a0ad367f0e6c7ffd990417",
+     "index": 68,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b650deed3fbf912cc8730d7d655094f5143250c6ddbf81cfc97b2afe2dd6816b",
+     "index": 72,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "3eec100d86bbd8894fc5656d404ea38a6a31dd7490526d97fb1132db2b3acb7c",
+     "index": 76,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "763422633afaaa7cb26bfcc013642c312780f53fce6b8ab42c388d534541c0b4",
+     "index": 80,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b760fb5bb3e67b8d9d7f07136bdc409504f0430f00e3fca167a77ccd8c92813b",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "763422633afaaa7cb26bfcc013642c312780f53fce6b8ab42c388d534541c0b4",
+     "index": 80,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "8a4271844ad736cd2f4606938ff8f2d470be114ef23e1aa44c5a4ead841ac14a",
+    "label": "reference image 1",
+    "file_sha256": "f14ae28ac0d4a00fd44e9d48218926db19a4f2ecf19facd48c948fc7387ab349",
+    "slug": "ornate_silver_rings_on_crossed_hands"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "bf19e3c11f679fbb86b16583285f0ec3da04888fb881a4632189d5a5927a5ae1",
+    "label": "reference image 2",
+    "file_sha256": "a7bc923cba9b34793ba0e3ced4745daab00009b797cee2ab7cb5e2418117f3f8",
+    "slug": "green_glass_bead_bracelet"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "433b626add392592510d33fa154ff695e1d6177d56820586b9f64e84f3ae5de8",
+    "label": "reference image 3",
+    "file_sha256": "bd15d77afd582029a6248ab9c97cb85328332fab5d659be5d5a4f65a847ed0f6",
+    "slug": "two_gold_bangles_with_green_stones"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "key": "q01",
+   "qid": "start:bracelet"
+  },
+  {
+   "key": "q02",
+   "qid": "final:bracelet"
+  },
+  {
+   "key": "q03",
+   "qid": "event:back"
+  },
+  {
+   "key": "q04",
+   "qid": "event:go"
+  },
+  {
+   "key": "q05",
+   "qid": "order"
+  },
+  {
+   "key": "q06",
+   "qid": "stmt:scene"
+  },
+  {
+   "key": "q07",
+   "qid": "stmt:cam"
+  },
+  {
+   "key": "q08",
+   "qid": "stmt:bangle"
+  },
+  {
+   "key": "q09",
+   "qid": "stmt:bare"
+  },
+  {
+   "key": "q10",
+   "qid": "stmt:cut"
+  },
+  {
+   "key": "q11",
+   "qid": "stmt:ref1"
+  },
+  {
+   "key": "q12",
+   "qid": "stmt:ref2"
+  },
+  {
+   "key": "q13",
+   "qid": "stmt:ref3"
+  },
+  {
+   "key": "q14",
+   "qid": "stmt:extra"
+  },
+  {
+   "key": "q15",
+   "qid": "visual:distortion"
+  },
+  {
+   "key": "q16",
+   "qid": "visual:broken_frames"
+  },
+  {
+   "key": "q17",
+   "qid": "visual:morph"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 0,
+   "raw": "{\"q01\": \"C\", \"q02\": \"C\", \"q03\": \"B\", \"q04\": \"B\", \"q05\": \"C\", \"q06\": \"B\", \"q07\": \"B\", \"q08\": \"A\", \"q09\": \"B\", \"q10\": \"B\", \"q11\": \"B\", \"q12\": \"B\", \"q13\": \"A\", \"q14\": \"B\", \"q15\": \"A\", \"q16\": \"A\", \"q17\": \"A\"}",
+   "finish_reason": "stop",
+   "prompt_tokens": 13492,
+   "output_tokens": 137,
+   "seconds": 3.98
+  }
+ ],
+ "answers": {
+  "start:bracelet": "something else",
+  "final:bracelet": "something else",
+  "event:back": "no",
+  "event:go": "no",
+  "order": "only one of them or neither",
+  "stmt:scene": "no",
+  "stmt:cam": "no",
+  "stmt:bangle": "yes",
+  "stmt:bare": "no",
+  "stmt:cut": "no",
+  "stmt:ref1": "no",
+  "stmt:ref2": "no",
+  "stmt:ref3": "yes",
+  "stmt:extra": "no",
+  "visual:distortion": "none",
+  "visual:broken_frames": "none",
+  "visual:morph": "none"
+ },
+ "seconds": {
+  "decode": 0.37,
+  "judge": 3.98,
+  "total": 4.35
+ },
+ "gpu_free_gib": {
+  "before": 58.58,
+  "after": 54.37
+ },
+ "ram_reserve_gib": {
+  "before": 166.55,
+  "after": 166.27038955688477
+ },
+ "health": [
+  [
+   1795437240.9,
+   "45",
+   "1785 MHz",
+   "93.47 W",
+   "0x0000000000000000\n72",
+   "1785 MHz",
+   "335.26 W",
+   "0x0000000000000000"
+  ],
+  [
+   1795437243.0,
+   "53",
+   "900 MHz",
+   "402.17 W",
+   "0x0000000000000004\n72",
+   "1785 MHz",
+   "335.54 W",
+   "0x0000000000000000"
+  ]
+ ]
+}

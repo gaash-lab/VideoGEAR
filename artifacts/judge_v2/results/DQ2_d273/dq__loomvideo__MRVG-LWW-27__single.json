@@ -1,0 +1,229 @@
+{
+ "call": {
+  "call_id": "dq__loomvideo__MRVG-LWW-27__single",
+  "model": "loomvideo",
+  "item": "MRVG-LWW-27",
+  "path_key": "single",
+  "task": "MRVG",
+  "video": "/home/user/videogear-models/loomvideo/outputs/tier_c_20261017_MRVG-LWW-27_single_seed0000.mp4",
+  "video_sha256": "c2ce589f1ab24c58841120fe21bb5b73e4d19a1398396e9bd9ca9ab3554dc640",
+  "source": null,
+  "references": [
+   {
+    "slug": "ballerina_in_sequinned_tutu_between_ladders",
+    "path": "/home/user/videogear/data/batches/batch_027/input/MRVG/MRVG-LWW-27/ballerina_in_sequinned_tutu_between_ladders/image.jpg",
+    "sha256": "fc48b0d50c545bfceeeec5bff72ebc25b4dfa5925ecf5f865792416d9772329a",
+    "label": "reference image 1"
+   },
+   {
+    "slug": "flamenco_dancer_in_black_vest_holding_red_fan",
+    "path": "/home/user/videogear/data/batches/batch_027/input/MRVG/MRVG-LWW-27/flamenco_dancer_in_black_vest_holding_red_fan/image.jpg",
+    "sha256": "f0e0aa9cc249a769b3e5211d3c32ae7291fa34dabc97aace81deb1e1772dfc9a",
+    "label": "reference image 2"
+   }
+  ],
+  "prompt": "Render a video. Use one reference image each for the flamenco dancer with the red fan and the ballerina in the sequinned tutu. Take each dancer alone: the flamenco dancer without the green backdrop, and the ballerina without the ladders behind her. Construct the starting scene on an empty dark stage: a round pool of white light lies on the middle of the floor; the flamenco dancer, dressed all in black and holding the open red fan, stands at the left of the stage, and the ballerina in the sequinned top and white tutu stands at the right; a still camera frames the stage head-on. First, the flamenco dancer walks into the pool of light and stands in its middle. Then, the ballerina walks into the pool of light while the flamenco dancer leaves it and returns to the left side of the stage; the ballerina stands alone in the middle of the light."
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-05T18:22:28Z",
+ "template": "direct_question_v2",
+ "question": "Does this video follow the instruction \"Render a video. Use one reference image each for the flamenco dancer with the red fan and the ballerina in the sequinned tutu. Take each dancer alone: the flamenco dancer without the green backdrop, and the ballerina without the ladders behind her. Construct the starting scene on an empty dark stage: a round pool of white light lies on the middle of the floor; the flamenco dancer, dressed all in black and holding the open red fan, stands at the left of the stage, and the ballerina in the sequinned top and white tutu stands at the right; a still camera frames the stage head-on. First, the flamenco dancer walks into the pool of light and stands in its middle. Then, the ballerina walks into the pool of light while the flamenco dancer leaves it and returns to the left side of the stage; the ballerina stands alone in the middle of the light.\"? Please answer yes or no.",
+ "thinking": {
+  "enable_thinking": false
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "c2ce589f1ab24c58841120fe21bb5b73e4d19a1398396e9bd9ca9ab3554dc640",
+   "native_frames": 81,
+   "native_fps": 24.0,
+   "native_width": 832,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a1065ab916426f209895e80899b7aa1266763cef3888c87098d3c882797437ca",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "e74f365f9509ee0a86de6d3fd3b3899b6e282ffe97b049b0c241284598881142",
+     "index": 6,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "41316247927bfc2dea41d80998278044069a817d0bd396799c94cb9374f1fb73",
+     "index": 12,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "baee0e1a488cf420d51aec9218eb7141609cec987a330ab8b6c6ef64fe82922a",
+     "index": 18,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "63a0d18155da6ba9b7dd62cb6d8666df607b4e3ad91f2bc39c861526e6fd2ef6",
+     "index": 24,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "dd6de77be4fef2289512314361fd4cc3af17798b9c296af30331fa640b80e0ce",
+     "index": 30,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5a3074b8d688f94b161e8d25bb9b301cb407cef7be712f142289488b39c75fde",
+     "index": 36,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "0671933b465f3f563a591760969f0aca2c8a1c565e4d27b8fd97c209a79c58ae",
+     "index": 42,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "1abb7f7a05ff2a6d4fcf2c46393afd00bdaf623f33aa6b14cabc2dc6a7dae289",
+     "index": 48,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "312b68b17a559291ee08cd43ec34959a25da93ca26ffd3d9faa7790830b05304",
+     "index": 54,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "2bcacdc4b37ed43f1bc7c8301a77fd7c16d5c73dcd12687dbb01666012db58c3",
+     "index": 60,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d27b69ec99e9049a9e3be38af6fd99bdf6a102675ec55eed35ce68716a998604",
+     "index": 66,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "fa7ec2e46d7f644a978755d0d5f097e860ae855321d7d45e06ac0a26e2469370",
+     "index": 72,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "6e84216d13094d433921bee51ecd54575843d4cef17b48628a5c99bb090f9dd3",
+     "index": 78,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "01aa82477f94b61aa1048baf32db02ea85e2f29e42e87ec6b5ce02b1f2b823f5",
+     "index": 80,
+     "time_s": 3.3333
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a1065ab916426f209895e80899b7aa1266763cef3888c87098d3c882797437ca",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "01aa82477f94b61aa1048baf32db02ea85e2f29e42e87ec6b5ce02b1f2b823f5",
+     "index": 80,
+     "time_s": 3.3333
+    }
+   ]
+  },
+  "source": [],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "bbfa6a84f22d5768e375ea65b5bf2eb027e87f941ee4f5e2254bf8c470e3da31",
+    "label": "reference image 1",
+    "file_sha256": "fc48b0d50c545bfceeeec5bff72ebc25b4dfa5925ecf5f865792416d9772329a",
+    "slug": "ballerina_in_sequinned_tutu_between_ladders"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "de1c27af079596f41c9a5ef7a7ac0f59b580410e329607d06727c8ad0ad2e115",
+    "label": "reference image 2",
+    "file_sha256": "f0e0aa9cc249a769b3e5211d3c32ae7291fa34dabc97aace81deb1e1772dfc9a",
+    "slug": "flamenco_dancer_in_black_vest_holding_red_fan"
+   }
+  ]
+ },
+ "prompt_tokens": 9102,
+ "answers": {
+  "text": "No",
+  "logprobs": {
+   "Yes": -6.005220413208008,
+   "No": -0.005220471881330013,
+   "yes": -14.130220413208008,
+   "no": -9.255220413208008
+  },
+  "p_yes": 0.002465845783727168,
+  "pass": false
+ },
+ "error": null,
+ "seconds": {
+  "judge": 0.99,
+  "total": 1.13
+ }
+}

@@ -1,0 +1,519 @@
+{
+ "call": {
+  "call_id": "joyai_video_edit__RVE-Idempotence-16__single",
+  "model": "joyai_video_edit",
+  "item": "RVE-Idempotence-16",
+  "path_key": "single",
+  "task": "RVE",
+  "video": "/home/user/videogear-models/joyai-video-edit/outputs/tier_b_20261017_RVE-Idempotence-16_single_seed0000.mp4",
+  "video_sha256": "fe8e13516cec8f2d963295ee0a11f51f1a289fc6828713b271cdbf33a43f953d",
+  "source": {
+   "path": "/home/user/videogear/data/batches/batch_016/input/RVE/RVE-Idempotence-16/person_stretching_arms_overhead/video.mp4",
+   "sha256": "f99dd0ea7a2bf06e45d89e52d07ac5ad76867b582b9fe88d2fdb76ff2d34d091"
+  },
+  "references": [
+   {
+    "slug": "tennis_player_with_a_white_wristband",
+    "path": "/home/user/videogear/data/batches/batch_016/input/RVE/RVE-Idempotence-16/tennis_player_with_a_white_wristband/image.jpg",
+    "sha256": "1ba2892e02410b68fedbfb8094da40222bf8296c1a5df33efdff82da3c75e264",
+    "label": "reference image 1"
+   }
+  ]
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-06T07:58:51Z",
+ "template": "stage1_template_v6",
+ "thinking": {
+  "enable_thinking": false
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "fe8e13516cec8f2d963295ee0a11f51f1a289fc6828713b271cdbf33a43f953d",
+   "native_frames": 81,
+   "native_fps": 16.0,
+   "native_width": 840,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "46337bc6f3bb10921bbcb1f760a47528e54ab5ef0efa7f51c03bb615bf915318",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "237385c3d6c843dc5cc908335035372fbf740ad68b1e2f8e805a802bf4b7c7a5",
+     "index": 4,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "3255bb5e8031f53b12e932a905fe60ace3e13681b1d764487f96a586e0b86caa",
+     "index": 8,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "f7111fcb14a4003f29e510ba7914a180559d00c17de6671e6dc4cd3701079a1d",
+     "index": 12,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "fa1fa62101054b903868a6e8a6eeccf69ffcd33560f6a79994a2f5a7f2a482c1",
+     "index": 16,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b9737d758e18503f75cfaa6233c1f55c4c82b9a04e820639c064880f199cb7b0",
+     "index": 20,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "81ef59213151482bb0964fe2e297d848590c5be1e477852123809874096ca1f4",
+     "index": 24,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "72c51cb309045a05985fdf848a5a500cc799a66570170ed210b7d38a60f0086d",
+     "index": 28,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "93658d962f53ed6a5eaafa2f50dff84da89d93528e6dab28dc3a3f0ad99583c3",
+     "index": 32,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "47e2c1e2930341b2bed7f95b7f288931e38859189ded60703e4cfe1d4b3f8bf7",
+     "index": 36,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "e20f53f8dbd50a01a23059483edf991269909f116fb966be7a048fc5038ec733",
+     "index": 40,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "16211a9777a13bf2c458e9aa9bd6274f1aff319584a5d0630dcfb34db49eea7b",
+     "index": 44,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "ab3d8b2af1714060b4fdcae6918bc7fcb4db4f01a26643ff2add8e884fd37a5e",
+     "index": 48,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "9d55e6a95a9927c9d0c7b877ceebdd08719fe6c6d0376796cae4ba796e340e67",
+     "index": 52,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "6641b8d02ebdc978183278535cc3cb3ea6acd52b94b9423c89bd2297aa7fdae9",
+     "index": 56,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "7ebe87f19a6dea4023422e8c7f2b9e95ccaca6bd8ebd30f9f21d9799806d12a9",
+     "index": 60,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c255d4e42f2c07cb5b5c45717d9de6e3c51fb31cc77e09a7a5313e71409cc20a",
+     "index": 64,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "e388410eef3113d207bb47d8ea3a1de5888457a1ee6fea80a727aecac3c2f3b2",
+     "index": 68,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "426d44fc2c1ad93404c3240ec2f6574d2bee075b21b0c008415dda82f885e445",
+     "index": 72,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c227aab53a6be547bd5795888798fc0b08cc34d35427a6e0e68941d6799b327b",
+     "index": 76,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5fc4644f0024c2bd9acd0d2aae68264f38b3b0df5d6027c3ad4c7516f9c0be01",
+     "index": 80,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "46337bc6f3bb10921bbcb1f760a47528e54ab5ef0efa7f51c03bb615bf915318",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5fc4644f0024c2bd9acd0d2aae68264f38b3b0df5d6027c3ad4c7516f9c0be01",
+     "index": 80,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "3df5d20d9904af3dca054c3fbfc430c40165105460c9099ebafa183c054d048d",
+    "index": 0,
+    "time_s": 0.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "4b8fdc0ea4ce6e04013feaae560cc2b5fc04f7f91c4e6b148aee698ebd2e7e6e",
+    "index": 4,
+    "time_s": 0.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "b97e5e3e118f31d8558936e066d7a332d743efdcf3af09efe809eb5c30442b8d",
+    "index": 8,
+    "time_s": 0.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "26aa47caad37858fb17f7e1a46165e2926fc7244c83c1dbc64da334c1bce3411",
+    "index": 12,
+    "time_s": 0.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "65f5d52f88d526ac6954c5cbede7ac2699fc3095a0238434e6eacfa8b1af808c",
+    "index": 16,
+    "time_s": 1.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "fbd0b11ecd85456f3ccf19bacb5505fafa842f930b040cc8e9ffedff75a8a087",
+    "index": 20,
+    "time_s": 1.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "60beb5b263fd015db3389c9eff1a592e3b95e52556c71e407136a6f262618c7e",
+    "index": 24,
+    "time_s": 1.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "27da29dd285c89f53ae128c0be19f6dfe40e5c1ea19d39ec13864145605c88e0",
+    "index": 28,
+    "time_s": 1.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "7b9a2d17635241f6aa50e04366c4f4691eed1972ff949e5fe1c80c2c07d6ae54",
+    "index": 32,
+    "time_s": 2.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "0792e0399efadc8a5a56e6b389767df9422f5bf90c016835d77a8cd748822dd8",
+    "index": 36,
+    "time_s": 2.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "9c01c239dc9390b86f127cf23b21c82a590ac4645d6541e0843927598df2e656",
+    "index": 40,
+    "time_s": 2.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "27352489a3fb44f60a989d432a105701c29e0dac86f2af4b89573384cdac8f0d",
+    "index": 44,
+    "time_s": 2.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "9b1064fccf31d8bf38645bb7cd540081ef914963342c7bfda78ee8c3a48eeda6",
+    "index": 48,
+    "time_s": 3.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "f1acff227164694d3c9ba4ab846c6434f91c34b89124b0537be1ccb5dce8e50c",
+    "index": 52,
+    "time_s": 3.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "f07cc4182b99c820b46ec389f99c46e2b6e7081dada2bde5993f097549771b1a",
+    "index": 56,
+    "time_s": 3.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "c33349e718bf59ffff6a4249dad283c0de5f79ee1aba4e0c9e8352a5dc0db5eb",
+    "index": 60,
+    "time_s": 3.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "e8626d739969137109379bc5333238fd46ef62df14419967ad7b45803855cd22",
+    "index": 64,
+    "time_s": 4.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "1ab602cbbfb46ab1502e450f78548bdab9e77326e458c23cd3ec3aa593942d7b",
+    "index": 68,
+    "time_s": 4.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "cfc0c1fb9eac82b1ccc8626f6c923f764d00a572b640937f4d76044163bfe10d",
+    "index": 72,
+    "time_s": 4.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "2ea6caa9edef4807ac7e612d9439cf0d843cef575b7e44dae3f337fa9bc989fa",
+    "index": 76,
+    "time_s": 4.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "bedd237ba43174fc5a00b4d6594987de82ea29bb17f32df1dfc94f1fc6c7fa8a",
+    "index": 80,
+    "time_s": 5.0
+   }
+  ],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "90774ada0b13005f2a3a98413758cc22239f80e803b58dd6d838b8efbb4b43c9",
+    "label": "reference image 1",
+    "file_sha256": "1ba2892e02410b68fedbfb8094da40222bf8296c1a5df33efdff82da3c75e264",
+    "slug": "tennis_player_with_a_white_wristband"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "key": "q01",
+   "qid": "start:panels"
+  },
+  {
+   "key": "q02",
+   "qid": "final:panels"
+  },
+  {
+   "key": "q03",
+   "qid": "event:do"
+  },
+  {
+   "key": "q04",
+   "qid": "detail:do:d1"
+  },
+  {
+   "key": "q05",
+   "qid": "stmt:src"
+  },
+  {
+   "key": "q06",
+   "qid": "stmt:keep"
+  },
+  {
+   "key": "q07",
+   "qid": "stmt:ref"
+  },
+  {
+   "key": "q08",
+   "qid": "stmt:extra"
+  },
+  {
+   "key": "q09",
+   "qid": "visual:distortion"
+  },
+  {
+   "key": "q10",
+   "qid": "visual:broken_frames"
+  },
+  {
+   "key": "q11",
+   "qid": "visual:morph"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 0,
+   "raw": "{\"q01\": \"B\", \"q02\": \"B\", \"q03\": \"B\", \"q04\": \"A\", \"q05\": \"B\", \"q06\": \"B\", \"q07\": \"B\", \"q08\": \"B\", \"q09\": \"C\", \"q10\": \"A\", \"q11\": \"C\"}",
+   "finish_reason": "stop",
+   "prompt_tokens": 21649,
+   "output_tokens": 89,
+   "seconds": 3.67
+  }
+ ],
+ "answers": {
+  "start:panels": "one",
+  "final:panels": "one",
+  "event:do": "no",
+  "detail:do:d1": "yes",
+  "stmt:src": "no",
+  "stmt:keep": "no",
+  "stmt:ref": "no",
+  "stmt:extra": "no",
+  "visual:distortion": "clear",
+  "visual:broken_frames": "none",
+  "visual:morph": "clear"
+ },
+ "seconds": {
+  "decode": 0.42,
+  "judge": 3.67,
+  "total": 4.09
+ },
+ "gpu_free_gib": {
+  "before": 52.47,
+  "after": 52.47
+ },
+ "ram_reserve_gib": {
+  "before": 175.66,
+  "after": 175.31147384643555
+ },
+ "health": [
+  [
+   1793951927.9,
+   "59",
+   "1785 MHz",
+   "269.29 W",
+   "0x0000000000000000\n56",
+   "1785 MHz",
+   "181.77 W",
+   "0x0000000000000000"
+  ],
+  [
+   1793951929.9,
+   "66",
+   "1110 MHz",
+   "397.36 W",
+   "0x0000000000000004\n57",
+   "1785 MHz",
+   "184.43 W",
+   "0x0000000000000000"
+  ]
+ ]
+}

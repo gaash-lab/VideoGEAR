@@ -1,0 +1,373 @@
+{
+ "call": {
+  "call_id": "scale__phantom_wan_14b__MRVG-Identity-21__single",
+  "arm": "scale",
+  "model": "phantom_wan_14b",
+  "item": "MRVG-Identity-21",
+  "path_key": "single",
+  "task": "MRVG",
+  "video": "/home/user/videogear-models/phantom-wan-14b/outputs/ablation_d328_scale_MRVG-Identity-21_None_seed0000.mp4",
+  "video_sha256": "36775d09b4d14017eb936eb4108da6221eeb51d6a478a4e53a272f80f49cb4d7",
+  "source": null,
+  "references": [
+   {
+    "slug": "pair_of_cast_iron_hex_dumbbells",
+    "path": "/home/user/videogear/data/batches/batch_021/input/MRVG/MRVG-Identity-21/pair_of_cast_iron_hex_dumbbells/image.jpg",
+    "sha256": "5a351597b6ac6225eb8d2af8c6cfc577c68e3ee5e875543c3e0b4eabf79c5371",
+    "label": "reference image 1"
+   },
+   {
+    "slug": "legs_with_resistance_band_on_a_red_mat",
+    "path": "/home/user/videogear/data/batches/batch_021/input/MRVG/MRVG-Identity-21/legs_with_resistance_band_on_a_red_mat/image.jpg",
+    "sha256": "c95470beefe7825d5e77dd3dee2f3235e1e4e202b41e9804779cf4708bf02e38",
+    "label": "reference image 2"
+   }
+  ]
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-22T21:19:16Z",
+ "template": "stage1_template_v6",
+ "thinking": {
+  "enable_thinking": false
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "36775d09b4d14017eb936eb4108da6221eeb51d6a478a4e53a272f80f49cb4d7",
+   "native_frames": 81,
+   "native_fps": 16.0,
+   "native_width": 832,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "31562ba8afc9273fb19417813e481d211506b71516f775008aefac1b85aa6484",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "0df97f1ba372b1d0762e79989818fdbf12d6b3685e0b209dd362e8355da41454",
+     "index": 4,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "82daee4828b53a6fd1b66d62e9c2c1241c655a00efa1459d8e856fabcfe55e13",
+     "index": 8,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "2be967005500047248cfd08dc47dfc8c775b225fb1ee54007a2ce11b63b3bb2b",
+     "index": 12,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "20d10eeceb9be7d7b647404586743e50894e34039eaa3793175647718212358a",
+     "index": 16,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "f435e40a6489d728b2ceafa9ba38e407f8146d1c25b6abbeb7b30a7214d7b9cd",
+     "index": 20,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "fabf115e989b220d13154b3362a85e2e29d12d582bacd8550b97d251f6d6001b",
+     "index": 24,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "419589a28da902560d1f867eaf8a93fe85f3f2271804b7d425863032c81e96b5",
+     "index": 28,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "be2eedcd8bd047816f15c368be3f37fe1b5cd7884ab5d563efc1d6f6fd930c92",
+     "index": 32,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b35a050b9b7f3a46eb1d0a2bd0167bb8e6cc74116520db07a1185abffb73dcf3",
+     "index": 36,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "f2ca2ae9e75accbaaa40a5cec684fdeb4730a5316a44a451fbd2f31c21b966a7",
+     "index": 40,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "e60caa8222b88f3cfd3d06a345bddd4653d4a78147db0d40d5ec6247410aa22a",
+     "index": 44,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "39076723c467cabf2328c1c0e2487c5743ccbdaddeb4b25b4c2f406b989a5c24",
+     "index": 48,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "abc10133e61db1c8c9b792f3b3ab1a722e3d488db55588d0b3d98a30110ec14c",
+     "index": 52,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "db1e849e8a5f5994d9c0f8f108e961abf0ed2c0f204be9bdc2406da0fdac69d8",
+     "index": 56,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "bb93ee987096a3487b5e9656726557f09bcbf50d44d0c3586121ef82a144471e",
+     "index": 60,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "dbe2d0f620714b9a9f7bf77df9ddda76bcc906f8c6f73e20f5a97f0673b2e522",
+     "index": 64,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "6cfffe93e585061a589dbdbadf81bcd17941e767778ad3fe668546e9badbb9e0",
+     "index": 68,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a8d4dadf8775c5c518349c362edef0f733756ec1a8c3321536d144cf61f62273",
+     "index": 72,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c8cd47516928864a53ed65b0f5f8b26434712927eb03c3e8739f16a1012ef5d2",
+     "index": 76,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c8b6d5e133b463b6ccca1f0a253aaa4381988fe7987f894cd89621ebe30ece97",
+     "index": 80,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "31562ba8afc9273fb19417813e481d211506b71516f775008aefac1b85aa6484",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c8b6d5e133b463b6ccca1f0a253aaa4381988fe7987f894cd89621ebe30ece97",
+     "index": 80,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "8133c4ea20692668dc35596c66f2e9cfd6ae542792091a1221549cb7ab679cc1",
+    "label": "reference image 1",
+    "file_sha256": "5a351597b6ac6225eb8d2af8c6cfc577c68e3ee5e875543c3e0b4eabf79c5371",
+    "slug": "pair_of_cast_iron_hex_dumbbells"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "a65e3ab7306bb5c1e9c72eb17b78d3ea8115f870732368c0adea1d1c3855aebc",
+    "label": "reference image 2",
+    "file_sha256": "c95470beefe7825d5e77dd3dee2f3235e1e4e202b41e9804779cf4708bf02e38",
+    "slug": "legs_with_resistance_band_on_a_red_mat"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "key": "q01",
+   "qid": "start:leg"
+  },
+  {
+   "key": "q02",
+   "qid": "final:leg"
+  },
+  {
+   "key": "q03",
+   "qid": "stmt:still"
+  },
+  {
+   "key": "q04",
+   "qid": "stmt:keep"
+  },
+  {
+   "key": "q05",
+   "qid": "stmt:light"
+  },
+  {
+   "key": "q06",
+   "qid": "stmt:scene"
+  },
+  {
+   "key": "q07",
+   "qid": "stmt:cut"
+  },
+  {
+   "key": "q08",
+   "qid": "stmt:ref1"
+  },
+  {
+   "key": "q09",
+   "qid": "stmt:ref2"
+  },
+  {
+   "key": "q10",
+   "qid": "stmt:extra"
+  },
+  {
+   "key": "q11",
+   "qid": "visual:distortion"
+  },
+  {
+   "key": "q12",
+   "qid": "visual:broken_frames"
+  },
+  {
+   "key": "q13",
+   "qid": "visual:morph"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 0,
+   "raw": "{\"q01\": \"B\", \"q02\": \"B\", \"q03\": \"B\", \"q04\": \"B\", \"q05\": \"A\", \"q06\": \"B\", \"q07\": \"B\", \"q08\": \"A\", \"q09\": \"B\", \"q10\": \"B\", \"q11\": \"A\", \"q12\": \"A\", \"q13\": \"A\"}",
+   "finish_reason": "stop",
+   "prompt_tokens": 12738,
+   "output_tokens": 105,
+   "seconds": 2.76
+  }
+ ],
+ "answers": {
+  "start:leg": "both feet down on the mat",
+  "final:leg": "both feet down on the mat",
+  "stmt:still": "no",
+  "stmt:keep": "no",
+  "stmt:light": "yes",
+  "stmt:scene": "no",
+  "stmt:cut": "no",
+  "stmt:ref1": "yes",
+  "stmt:ref2": "no",
+  "stmt:extra": "no",
+  "visual:distortion": "none",
+  "visual:broken_frames": "none",
+  "visual:morph": "none"
+ },
+ "seconds": {
+  "decode": 0.38,
+  "judge": 2.76,
+  "total": 3.14
+ },
+ "gpu_free_gib": {
+  "before": 54.5,
+  "after": 54.5
+ },
+ "ram_reserve_gib": {
+  "before": 102.02,
+  "after": 101.86134338378906
+ },
+ "health": [
+  [
+   1795382354.1,
+   "59",
+   "1785 MHz",
+   "279.69 W",
+   "0x0000000000000000\n43",
+   "1785 MHz",
+   "90.52 W",
+   "0x0000000000000000"
+  ],
+  [
+   1795382356.1,
+   "64",
+   "1545 MHz",
+   "394.93 W",
+   "0x0000000000000004\n43",
+   "1785 MHz",
+   "90.45 W",
+   "0x0000000000000000"
+  ]
+ ]
+}

@@ -1,0 +1,434 @@
+{
+ "call": {
+  "call_id": "dq__bernini_r_1_3b__RVE-NonCommutativity-30__path_b",
+  "model": "bernini_r_1_3b",
+  "item": "RVE-NonCommutativity-30",
+  "path_key": "path_b",
+  "task": "RVE",
+  "video": "/home/user/videogear-models/bernini-r-1.3b/outputs/tier_c_20261017_RVE-NonCommutativity-30_B_seed0000.mp4",
+  "video_sha256": "e0a22cc2dfd5856f4579726c77b7ec573bef07d62678112a013c405fe97a3315",
+  "source": {
+   "path": "/home/user/videogear/data/batches/batch_030/input/RVE/RVE-NonCommutativity-30/woman_vacuuming_a_rug_in_a_bright_living_room/video.mp4",
+   "sha256": "a4337b28c6a889eb859b840b6284b9b6822432e10016be8d750558004ed0dc60"
+  },
+  "references": [
+   {
+    "slug": "red_green_and_yellow_clothespins_on_a_wire",
+    "path": "/home/user/videogear/data/batches/batch_030/input/RVE/RVE-NonCommutativity-30/red_green_and_yellow_clothespins_on_a_wire/image.jpg",
+    "sha256": "ba1bef1f029f70006bb9048b8513758596f5bb2d65f9081e586760cbd75a2151",
+    "label": "reference image 1"
+   }
+  ],
+  "prompt": "Edit the source video. Use the reference image of the red, green and yellow clothespins on a wire. The source shows a bright living room with a cream sofa at the left and tall windows; a woman in a white shirt vacuums a grey rug in the middle as the camera slowly drifts. Keep the woman, the vacuuming and the camera drift as filmed. First, flip the entire frame horizontally, carrying along whatever was put on it before. Then, put the whole reference image as an opaque panel into the upper-left corner of the frame, fixed to the screen and a quarter of the frame in width."
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-05T18:23:37Z",
+ "template": "direct_question_v2",
+ "question": "Does this video follow the instruction \"Edit the source video. Use the reference image of the red, green and yellow clothespins on a wire. The source shows a bright living room with a cream sofa at the left and tall windows; a woman in a white shirt vacuums a grey rug in the middle as the camera slowly drifts. Keep the woman, the vacuuming and the camera drift as filmed. First, flip the entire frame horizontally, carrying along whatever was put on it before. Then, put the whole reference image as an opaque panel into the upper-left corner of the frame, fixed to the screen and a quarter of the frame in width.\"? Please answer yes or no.",
+ "thinking": {
+  "enable_thinking": false
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "e0a22cc2dfd5856f4579726c77b7ec573bef07d62678112a013c405fe97a3315",
+   "native_frames": 81,
+   "native_fps": 16.0,
+   "native_width": 848,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4bb935e038b4ae8b7eb6c69c29ff14ab2514fdf4d65a47c03d1450e64687886b",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a36e1a1f7f06c09cd1eb8d4ceb215e84bdc9d9b67e4740cc4e4805cda4755654",
+     "index": 4,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d87ec91c803c111a50145e48dc890a67f6073ce530165b7c70637cdbfe50dd93",
+     "index": 8,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a3c8c8b31483fc1da522eb36914b0b359ff376adbe3ae9aacf879eb9598bfa1d",
+     "index": 12,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "1281de96fd062b984b0cbe2a9c821e6dd1ebb5f36b7c6734924e44c41019651c",
+     "index": 16,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5919b093d21eff8f890b007eaa5d5bcb62efe5251cb5132231ddc58efbf918c1",
+     "index": 20,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "6b0803c2aa8916b0162789f97ec2cbf7774816ff1e1c5fae0205e1b7cf43649c",
+     "index": 24,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a38e65504e8da2d6adff0ef8b061e7f57fc5b3a05c82150aba2f140973deaa82",
+     "index": 28,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "f587f6ed432022ce067ac0937e1fd66cbb1f46f132bece5a3f64d703c9ec1c47",
+     "index": 32,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "7e7fa96e532c9c2b23bf7747c453da2abd22d5525b3f56d03c96134aa23968f1",
+     "index": 36,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "e27ac88e68f7da7bf431515278f7778827200d620c7f761ca36b7f56f236faed",
+     "index": 40,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "2669bcffaaf87cd0b3a8c2295da4745411c1c354837eda2deb459e3a99f9c140",
+     "index": 44,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "3136662d073df7b9a5493932cebc7619bffbe7a492cde36f5f717bc214742196",
+     "index": 48,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "cfcae5984e5cd5d094df13367d229fd23eebe66ec8c8ef4883b17cb53f1dc963",
+     "index": 52,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "74aac6df0266fcbc59dff2063c2c238bbdb8219f79f68cbba540adde5d56eef4",
+     "index": 56,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "1706709a5ab1ea7ed378b8287f848352ce448ace78e88555951ed740b3ec75e7",
+     "index": 60,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "7a8bba96a848fa69a3ef23f76957601e2170803a2562ceab95151a25ac092182",
+     "index": 64,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "6cf4d6da517fb446cfc88ff6afa2bcaaa49f7809bab90cdb16f790da06805fa6",
+     "index": 68,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "cecabd145cbcb58febc5624059aed7e88d10b39cbc7ff2ae43c4109ec0df08d4",
+     "index": 72,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4e7ca343460d351e13c6c6df1a47e80cd604a2ec07d4d9be13ef6ef9cf911bfc",
+     "index": 76,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "7383c773544dd2542eaed9f799ae95bb73cb32b480ba1645619c69e6f7cea0e5",
+     "index": 80,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4bb935e038b4ae8b7eb6c69c29ff14ab2514fdf4d65a47c03d1450e64687886b",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "7383c773544dd2542eaed9f799ae95bb73cb32b480ba1645619c69e6f7cea0e5",
+     "index": 80,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "0c02e17a387e9b0be7fdd5326b018b003fd65f76b1ee0c6ddf4108b47adbe8f9",
+    "index": 0,
+    "time_s": 0.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "7983ee2689ea080c9d8d5b804691e9626dd5a891fb1a2f3a28abee57704ce54b",
+    "index": 4,
+    "time_s": 0.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "26d59a32b64dd6b26281d188e77691d1f4781eac091594f30a0d80338e6cc722",
+    "index": 8,
+    "time_s": 0.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "d01398214ef483b3b30b2a710bec2013784b268b398c444c586cbd67a918fffc",
+    "index": 12,
+    "time_s": 0.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "379a6c3f439d24669271c4c83722512473299021c63d837f3aa37542aeb3ff9f",
+    "index": 16,
+    "time_s": 1.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "dc73af29f1dcafe99f4c097e94100426fbd56435c10d13c9f7f5dec9f35dbed3",
+    "index": 20,
+    "time_s": 1.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "da9cc24940a278fa244b5f0ad92865f2ef0132b74cbd1c4956692a5ec326d304",
+    "index": 24,
+    "time_s": 1.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "d6e9b647d0c59c2e9dd4385f67370741d61cf604807001514a7c6de28e058639",
+    "index": 28,
+    "time_s": 1.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "718ba5d11eb2285fd2607851bd20c09a36f823dc662b6fb3b0a819b4ed0208b1",
+    "index": 32,
+    "time_s": 2.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "0df33fcd061cc646fe15d5389b7755cc36dfdd9b766e317ac5bd338222b820bb",
+    "index": 36,
+    "time_s": 2.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "941cd739edb588fe5006f05118cbc489dd8e0f3550804c702d2810e1ecc714d4",
+    "index": 40,
+    "time_s": 2.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "d7907f602b359f08e9e7f02547c8583fca682ad8d847de990a784dca86b98060",
+    "index": 44,
+    "time_s": 2.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "78d62c08fc51c50c4b724c6ab58538e642f1c808da9148051d349529f66fb963",
+    "index": 48,
+    "time_s": 3.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "c6febf6d7db5e0601a1f4b4337362761d5cb7af8bc939b5179b3f452667ddaed",
+    "index": 52,
+    "time_s": 3.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "20d556cf232c7c72146bf074c49b67dad55768297725ee61c8f65e013664acf1",
+    "index": 56,
+    "time_s": 3.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "6ede16427c107c0377f09db6bad91e76183f0cd7b7022db5b54ef4d24acac070",
+    "index": 60,
+    "time_s": 3.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "01db5f5b7b5d947834307a84dcaa1be62f5d4b29300f84cef20d2bcdb334f0a1",
+    "index": 64,
+    "time_s": 4.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "f8644f66b426e87c5123e895cc91f3484cd4eb85172ddc19b32b045fd4d745b6",
+    "index": 68,
+    "time_s": 4.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "d88bc6ff87aa3db2c33bf9ea4bc029e014c9fa4892d4d721bc8bdf298d1e9faf",
+    "index": 72,
+    "time_s": 4.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "bf5a2b83918e9575b13e568a66a2c4b1dd141d86e200b09001d5393d9850649e",
+    "index": 76,
+    "time_s": 4.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "4ad5216f786da88d88d41e8db5bd9512eabcb21c72e920527019eac521fc1d2a",
+    "index": 80,
+    "time_s": 5.0
+   }
+  ],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "dff611e0738ed63dcabc19e966fcf4cd848b32782088c378cc2814e3eefe204d",
+    "label": "reference image 1",
+    "file_sha256": "ba1bef1f029f70006bb9048b8513758596f5bb2d65f9081e586760cbd75a2151",
+    "slug": "red_green_and_yellow_clothespins_on_a_wire"
+   }
+  ]
+ },
+ "prompt_tokens": 20879,
+ "answers": {
+  "text": "No",
+  "logprobs": {
+   "Yes": -2.35349178314209,
+   "No": -0.10349178314208984,
+   "yes": -7.22849178314209,
+   "no": -5.97849178314209
+  },
+  "p_yes": 0.09503673450315289,
+  "pass": false
+ },
+ "error": null,
+ "seconds": {
+  "judge": 2.31,
+  "total": 2.84
+ }
+}

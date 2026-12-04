@@ -1,0 +1,393 @@
+{
+ "call": {
+  "call_id": "scale__phantom_wan_14b__MRVG-Inverse-01__single",
+  "arm": "scale",
+  "model": "phantom_wan_14b",
+  "item": "MRVG-Inverse-01",
+  "path_key": "single",
+  "task": "MRVG",
+  "video": "/home/user/videogear-models/phantom-wan-14b/outputs/ablation_d328_scale_MRVG-Inverse-01_None_seed0000.mp4",
+  "video_sha256": "da4d64ffbd3826b73f0a4d1506825a6f2c1afb272d6c29982388b3da2806aab0",
+  "source": null,
+  "references": [
+   {
+    "slug": "green_ceramic_table_lamp_with_pleated_teal_shade",
+    "path": "/home/user/videogear/data/batches/batch_001/input/MRVG/MRVG-Inverse-01/green_ceramic_table_lamp_with_pleated_teal_shade/image.jpg",
+    "sha256": "450053e6320f7fcbeff0bb8c61c4a154bcc7463682e6a49c6f473720365d673a",
+    "label": "reference image 1"
+   },
+   {
+    "slug": "silver_carved_side_table_with_marble_top",
+    "path": "/home/user/videogear/data/batches/batch_001/input/MRVG/MRVG-Inverse-01/silver_carved_side_table_with_marble_top/image.jpg",
+    "sha256": "23d50d29a83a8dc15f6cd3bb6d8347e9ed845bfd47df5f335b0a88746504b4cd",
+    "label": "reference image 2"
+   }
+  ]
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-21T20:23:48Z",
+ "template": "stage1_template_v6",
+ "thinking": {
+  "enable_thinking": false
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "da4d64ffbd3826b73f0a4d1506825a6f2c1afb272d6c29982388b3da2806aab0",
+   "native_frames": 81,
+   "native_fps": 16.0,
+   "native_width": 832,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "1010ece16eb894c883f97aad93d5477406bd359c39bd0780d3f37a1434466ef9",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d5f59dd1d7ac5ba413e4774b9148854e7311a5709c8197ebe75152b7b85d27d6",
+     "index": 4,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "9124a0f9c3d953d4a60bb4aa0cb2d856ecb15d46661ef39c0fef2f57e8c296fd",
+     "index": 8,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "0549cb2a9d3260e0fcda9ca354ab722d86b51115d0358babcfceaf903f1f9721",
+     "index": 12,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "2ce3c50670f7da46e6eab8fad6dfdb5762199dd4e9eeec9212a68d1296184f56",
+     "index": 16,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "ae41c4d3ff401a4bc189658c81bec27784446bc391202153a67c5668b5c1faac",
+     "index": 20,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "6438650a270c574a9f8b318a05c4037723ce37796b5a41e4d9ce35ed4b51f536",
+     "index": 24,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "1f169ff89272987bd26fdcc669392f73340d0ae38cf5ee637b2bd3ef043b538c",
+     "index": 28,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "9d4f071196c8263e401ec79ba26b4d620962610b1bfd6aa94c6ef9f956c600ea",
+     "index": 32,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "58b026bbd508511f4469a48012c826e61ebb351204cae3f87ae30f0b8f683587",
+     "index": 36,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "04539fdc34c8765f61efc71658731cac3c6a4e0b8e90602f2c3c7aaac6385515",
+     "index": 40,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "8d52ecf0c6341da00bdacfc18f56c1d57feb8e980f8d12014ff5087c533c23ac",
+     "index": 44,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "cdf0fd50b352e5c21a1ff8979bdd71355072f7bbd7da09fa5b3d750c11285ce5",
+     "index": 48,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "955ebf3406f2be388e45f75a346af0973377cfce4d9f9ee24861a18bbfc7c9be",
+     "index": 52,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "9daee00bb2a0f0caa12ffb86a5613cd8cd9a4ce22fa59bb57cde171071f3b650",
+     "index": 56,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d367eda1af508ac9864071097513484838b2b977a5a3a675f1b870745182cc7a",
+     "index": 60,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "57a8422007064a00fb04301e22d2d7fff4bbb57201fbf0d4d578adce0087f7b0",
+     "index": 64,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "7fdf39a94ff5e3db3e787a441f7d8bf745b5e17e4660ba3ae0b0a330a2135f1e",
+     "index": 68,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "fb1c75719b32619ab6d5753c2cabb4c1be8ae2ce7ccca29982fb1caa350a3705",
+     "index": 72,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "08e86ddd42c023ce4efcb6771ce14f440f6d22b1b79367efd1b6057f3e29f108",
+     "index": 76,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "aeb4c722acb8ab7658a058d8fa5f21830eb0d95dd849d6e31a7c21ae506f4053",
+     "index": 80,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "1010ece16eb894c883f97aad93d5477406bd359c39bd0780d3f37a1434466ef9",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "aeb4c722acb8ab7658a058d8fa5f21830eb0d95dd849d6e31a7c21ae506f4053",
+     "index": 80,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 608,
+    "height": 896,
+    "rgb_sha256": "3bfe60e0cb3c6bfd18a5b2a96fd9206fe85bf379bb2dce6ac15d423a47951f6e",
+    "label": "reference image 1",
+    "file_sha256": "450053e6320f7fcbeff0bb8c61c4a154bcc7463682e6a49c6f473720365d673a",
+    "slug": "green_ceramic_table_lamp_with_pleated_teal_shade"
+   },
+   {
+    "kind": "reference",
+    "width": 864,
+    "height": 896,
+    "rgb_sha256": "f55aea50cb0690ef678a5222cd5fe0dbfabfcda3cb90de749b8c4d05b2e099af",
+    "label": "reference image 2",
+    "file_sha256": "23d50d29a83a8dc15f6cd3bb6d8347e9ed845bfd47df5f335b0a88746504b4cd",
+    "slug": "silver_carved_side_table_with_marble_top"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "key": "q01",
+   "qid": "start:lamp"
+  },
+  {
+   "key": "q02",
+   "qid": "final:lamp"
+  },
+  {
+   "key": "q03",
+   "qid": "event:down"
+  },
+  {
+   "key": "q04",
+   "qid": "event:up"
+  },
+  {
+   "key": "q05",
+   "qid": "detail:up:d1"
+  },
+  {
+   "key": "q06",
+   "qid": "order"
+  },
+  {
+   "key": "q07",
+   "qid": "stmt:scene"
+  },
+  {
+   "key": "q08",
+   "qid": "stmt:bare"
+  },
+  {
+   "key": "q09",
+   "qid": "stmt:off"
+  },
+  {
+   "key": "q10",
+   "qid": "stmt:size"
+  },
+  {
+   "key": "q11",
+   "qid": "stmt:cam"
+  },
+  {
+   "key": "q12",
+   "qid": "stmt:ref1"
+  },
+  {
+   "key": "q13",
+   "qid": "stmt:ref2"
+  },
+  {
+   "key": "q14",
+   "qid": "stmt:extra"
+  },
+  {
+   "key": "q15",
+   "qid": "visual:distortion"
+  },
+  {
+   "key": "q16",
+   "qid": "visual:broken_frames"
+  },
+  {
+   "key": "q17",
+   "qid": "visual:morph"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 0,
+   "raw": "{\"q01\": \"C\", \"q02\": \"A\", \"q03\": \"A\", \"q04\": \"B\", \"q05\": \"A\", \"q06\": \"A\", \"q07\": \"A\", \"q08\": \"A\", \"q09\": \"A\", \"q10\": \"A\", \"q11\": \"A\", \"q12\": \"A\", \"q13\": \"A\", \"q14\": \"A\", \"q15\": \"A\", \"q16\": \"A\", \"q17\": \"A\"}",
+   "finish_reason": "stop",
+   "prompt_tokens": 13097,
+   "output_tokens": 137,
+   "seconds": 3.22
+  }
+ ],
+ "answers": {
+  "start:lamp": "something else",
+  "final:lamp": "on the floor to the left of the side table",
+  "event:down": "yes",
+  "event:up": "no",
+  "detail:up:d1": "yes",
+  "order": "The hand lifts the lamp off the table and sets it on the floor at its start place to the left.",
+  "stmt:scene": "yes",
+  "stmt:bare": "yes",
+  "stmt:off": "yes",
+  "stmt:size": "yes",
+  "stmt:cam": "yes",
+  "stmt:ref1": "yes",
+  "stmt:ref2": "yes",
+  "stmt:extra": "yes",
+  "visual:distortion": "none",
+  "visual:broken_frames": "none",
+  "visual:morph": "none"
+ },
+ "seconds": {
+  "decode": 0.2,
+  "judge": 3.22,
+  "total": 3.42
+ },
+ "gpu_free_gib": {
+  "before": 54.42,
+  "after": 54.42
+ },
+ "ram_reserve_gib": {
+  "before": 102.52,
+  "after": 102.40742111206055
+ },
+ "health": [
+  [
+   1795292625.5,
+   "53",
+   "1770 MHz",
+   "320.51 W",
+   "0x0000000000000004\n64",
+   "1785 MHz",
+   "226.56 W",
+   "0x0000000000000000"
+  ],
+  [
+   1795292627.5,
+   "57",
+   "1680 MHz",
+   "395.05 W",
+   "0x0000000000000004\n65",
+   "1785 MHz",
+   "254.61 W",
+   "0x0000000000000000"
+  ]
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "started_at_utc": "2026-11-21T02:52:03Z",
+ "host": "gpu-host",
+ "slurm": {
+  "SLURM_JOB_ID": "14007",
+  "SLURM_STEP_ID": "37"
+ },
+ "cuda_visible_devices": "GPU-15e893c7-2586-a46f-d075-cf77592b5e82",
+ "nvidia_smi_L": "GPU 0: NVIDIA H100 NVL (UUID: GPU-15e893c7-2586-a46f-d075-cf77592b5e82)\nGPU 1: NVIDIA H100 NVL (UUID: GPU-e6e40b5d-dc45-ecfa-1e4e-9ebbf012d5db)\n  MIG 3g.47gb     Device  0: (UUID: MIG-69cae80b-a4bf-5800-a6ac-76ba39a507d6)\n  MIG 1g.12gb     Device  1: (UUID: MIG-808167ce-4856-5981-8b0b-8b0869d0fb13)",
+ "driver": "575.51.03\n575.51.03",
+ "gpu_total_gib": 93.09,
+ "gpu_memory_utilization": 0.3906,
+ "versions": {
+  "vllm": "0.31.0",
+  "torch": "2.13.0+cu129",
+  "cuda": "12.9",
+  "transformers": "5.17.0",
+  "opencv": "5.0.0"
+ },
+ "model": "/tmp/videogear-user/judge-qwen38/model/Qwen--Qwen3.8-27B-FP8",
+ "revision": "017b9c7af6b5689d5dd426a76e0bc077eb5ca20a",
+ "config_sha256": "74227dd615bf1ea975aa676bdf355a0379858c12f394b5365cd9dfa5fc2c70bc",
+ "chat_template_sha256": "c3cf9e34abf4f9e36c2d72165aa9c132d3e2a725b6c2586aaa3a8af9d7a81041",
+ "engine": {
+  "max_model_len": 32768,
+  "max_num_seqs": 1,
+  "seed": 0,
+  "enable_prefix_caching": false,
+  "trust_remote_code": false,
+  "limit_mm_per_prompt": {
+   "image": {
+    "count": 64,
+    "width": 896,
+    "height": 896
+   },
+   "video": 0
+  }
+ },
+ "thinking": {
+  "enable_thinking": false
+ },
+ "sampling": {
+  "temperature": 0.0,
+  "max_tokens": 1024,
+  "seed": 0,
+  "structured_outputs": "json schema of option letters"
+ },
+ "reserve_gib": 8.0,
+ "stop_gib": 1.0,
+ "template": "stage1_template_v6",
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "code_sha256": {
+  "judge_v2.py": "a74d130bda9b57ea10b58a1c46db743ac7bfc7ae9d59f8ed921984cd0f26e29a",
+  "frames.py": "00edf03936ae334f569a62b34f5988b329720900ff0867ed4de04baf4ec1900b",
+  "records_v2.py": "0b5772cfd385922a781694d78fbd4deb0b148727265af04fce962c582e4f0939",
+  "stage1_v2.py": "ec3dd9ab73171030a04862f8dca591af2b6a7b6b70eb6bdf8f92c6135d36dd79",
+  "stubs/torchcodec/__init__.py": "40c2bec07f7e63b2f4ae20c2108b44696f8b63910693d0161e01187be9a496e2"
+ },
+ "records": "configs/R17_C_MRVG.json",
+ "records_sha256": "bcbb76366d77d803d37102677a28fe73557c5f736abf37527c1ceee27779a342",
+ "plan": "configs/s5_R17_C_MRVG.json",
+ "plan_sha256": "6ba8a023a9e6893f49f71f3df849447d1a2357899a1eda546f667c622c2b3ee7"
+}

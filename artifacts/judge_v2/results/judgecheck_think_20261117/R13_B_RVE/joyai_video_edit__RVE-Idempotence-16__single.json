@@ -1,0 +1,690 @@
+{
+ "call": {
+  "call_id": "joyai_video_edit__RVE-Idempotence-16__single",
+  "model": "joyai_video_edit",
+  "item": "RVE-Idempotence-16",
+  "path_key": "single",
+  "task": "RVE",
+  "video": "/home/user/videogear-models/joyai-video-edit/outputs/tier_b_20261017_RVE-Idempotence-16_single_seed0000.mp4",
+  "video_sha256": "fe8e13516cec8f2d963295ee0a11f51f1a289fc6828713b271cdbf33a43f953d",
+  "source": {
+   "path": "/home/user/videogear/data/batches/batch_016/input/RVE/RVE-Idempotence-16/person_stretching_arms_overhead/video.mp4",
+   "sha256": "f99dd0ea7a2bf06e45d89e52d07ac5ad76867b582b9fe88d2fdb76ff2d34d091"
+  },
+  "references": [
+   {
+    "slug": "tennis_player_with_a_white_wristband",
+    "path": "/home/user/videogear/data/batches/batch_016/input/RVE/RVE-Idempotence-16/tennis_player_with_a_white_wristband/image.jpg",
+    "sha256": "1ba2892e02410b68fedbfb8094da40222bf8296c1a5df33efdff82da3c75e264",
+    "label": "reference image 1"
+   }
+  ]
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-16T22:20:29Z",
+ "template": "stage1_template_v6",
+ "thinking": {
+  "enable_thinking": true,
+  "reasoning_effort": "medium"
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "fe8e13516cec8f2d963295ee0a11f51f1a289fc6828713b271cdbf33a43f953d",
+   "native_frames": 81,
+   "native_fps": 16.0,
+   "native_width": 840,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "46337bc6f3bb10921bbcb1f760a47528e54ab5ef0efa7f51c03bb615bf915318",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "237385c3d6c843dc5cc908335035372fbf740ad68b1e2f8e805a802bf4b7c7a5",
+     "index": 4,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "3255bb5e8031f53b12e932a905fe60ace3e13681b1d764487f96a586e0b86caa",
+     "index": 8,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "f7111fcb14a4003f29e510ba7914a180559d00c17de6671e6dc4cd3701079a1d",
+     "index": 12,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "fa1fa62101054b903868a6e8a6eeccf69ffcd33560f6a79994a2f5a7f2a482c1",
+     "index": 16,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b9737d758e18503f75cfaa6233c1f55c4c82b9a04e820639c064880f199cb7b0",
+     "index": 20,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "81ef59213151482bb0964fe2e297d848590c5be1e477852123809874096ca1f4",
+     "index": 24,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "72c51cb309045a05985fdf848a5a500cc799a66570170ed210b7d38a60f0086d",
+     "index": 28,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "93658d962f53ed6a5eaafa2f50dff84da89d93528e6dab28dc3a3f0ad99583c3",
+     "index": 32,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "47e2c1e2930341b2bed7f95b7f288931e38859189ded60703e4cfe1d4b3f8bf7",
+     "index": 36,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "e20f53f8dbd50a01a23059483edf991269909f116fb966be7a048fc5038ec733",
+     "index": 40,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "16211a9777a13bf2c458e9aa9bd6274f1aff319584a5d0630dcfb34db49eea7b",
+     "index": 44,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "ab3d8b2af1714060b4fdcae6918bc7fcb4db4f01a26643ff2add8e884fd37a5e",
+     "index": 48,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "9d55e6a95a9927c9d0c7b877ceebdd08719fe6c6d0376796cae4ba796e340e67",
+     "index": 52,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "6641b8d02ebdc978183278535cc3cb3ea6acd52b94b9423c89bd2297aa7fdae9",
+     "index": 56,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "7ebe87f19a6dea4023422e8c7f2b9e95ccaca6bd8ebd30f9f21d9799806d12a9",
+     "index": 60,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c255d4e42f2c07cb5b5c45717d9de6e3c51fb31cc77e09a7a5313e71409cc20a",
+     "index": 64,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "e388410eef3113d207bb47d8ea3a1de5888457a1ee6fea80a727aecac3c2f3b2",
+     "index": 68,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "426d44fc2c1ad93404c3240ec2f6574d2bee075b21b0c008415dda82f885e445",
+     "index": 72,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c227aab53a6be547bd5795888798fc0b08cc34d35427a6e0e68941d6799b327b",
+     "index": 76,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5fc4644f0024c2bd9acd0d2aae68264f38b3b0df5d6027c3ad4c7516f9c0be01",
+     "index": 80,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "46337bc6f3bb10921bbcb1f760a47528e54ab5ef0efa7f51c03bb615bf915318",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5fc4644f0024c2bd9acd0d2aae68264f38b3b0df5d6027c3ad4c7516f9c0be01",
+     "index": 80,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "3df5d20d9904af3dca054c3fbfc430c40165105460c9099ebafa183c054d048d",
+    "index": 0,
+    "time_s": 0.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "4b8fdc0ea4ce6e04013feaae560cc2b5fc04f7f91c4e6b148aee698ebd2e7e6e",
+    "index": 4,
+    "time_s": 0.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "b97e5e3e118f31d8558936e066d7a332d743efdcf3af09efe809eb5c30442b8d",
+    "index": 8,
+    "time_s": 0.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "26aa47caad37858fb17f7e1a46165e2926fc7244c83c1dbc64da334c1bce3411",
+    "index": 12,
+    "time_s": 0.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "65f5d52f88d526ac6954c5cbede7ac2699fc3095a0238434e6eacfa8b1af808c",
+    "index": 16,
+    "time_s": 1.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "fbd0b11ecd85456f3ccf19bacb5505fafa842f930b040cc8e9ffedff75a8a087",
+    "index": 20,
+    "time_s": 1.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "60beb5b263fd015db3389c9eff1a592e3b95e52556c71e407136a6f262618c7e",
+    "index": 24,
+    "time_s": 1.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "27da29dd285c89f53ae128c0be19f6dfe40e5c1ea19d39ec13864145605c88e0",
+    "index": 28,
+    "time_s": 1.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "7b9a2d17635241f6aa50e04366c4f4691eed1972ff949e5fe1c80c2c07d6ae54",
+    "index": 32,
+    "time_s": 2.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "0792e0399efadc8a5a56e6b389767df9422f5bf90c016835d77a8cd748822dd8",
+    "index": 36,
+    "time_s": 2.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "9c01c239dc9390b86f127cf23b21c82a590ac4645d6541e0843927598df2e656",
+    "index": 40,
+    "time_s": 2.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "27352489a3fb44f60a989d432a105701c29e0dac86f2af4b89573384cdac8f0d",
+    "index": 44,
+    "time_s": 2.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "9b1064fccf31d8bf38645bb7cd540081ef914963342c7bfda78ee8c3a48eeda6",
+    "index": 48,
+    "time_s": 3.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "f1acff227164694d3c9ba4ab846c6434f91c34b89124b0537be1ccb5dce8e50c",
+    "index": 52,
+    "time_s": 3.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "f07cc4182b99c820b46ec389f99c46e2b6e7081dada2bde5993f097549771b1a",
+    "index": 56,
+    "time_s": 3.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "c33349e718bf59ffff6a4249dad283c0de5f79ee1aba4e0c9e8352a5dc0db5eb",
+    "index": 60,
+    "time_s": 3.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "e8626d739969137109379bc5333238fd46ef62df14419967ad7b45803855cd22",
+    "index": 64,
+    "time_s": 4.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "1ab602cbbfb46ab1502e450f78548bdab9e77326e458c23cd3ec3aa593942d7b",
+    "index": 68,
+    "time_s": 4.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "cfc0c1fb9eac82b1ccc8626f6c923f764d00a572b640937f4d76044163bfe10d",
+    "index": 72,
+    "time_s": 4.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "2ea6caa9edef4807ac7e612d9439cf0d843cef575b7e44dae3f337fa9bc989fa",
+    "index": 76,
+    "time_s": 4.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "bedd237ba43174fc5a00b4d6594987de82ea29bb17f32df1dfc94f1fc6c7fa8a",
+    "index": 80,
+    "time_s": 5.0
+   }
+  ],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "90774ada0b13005f2a3a98413758cc22239f80e803b58dd6d838b8efbb4b43c9",
+    "label": "reference image 1",
+    "file_sha256": "1ba2892e02410b68fedbfb8094da40222bf8296c1a5df33efdff82da3c75e264",
+    "slug": "tennis_player_with_a_white_wristband"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "key": "q01",
+   "qid": "start:panels"
+  },
+  {
+   "key": "q02",
+   "qid": "final:panels"
+  },
+  {
+   "key": "q03",
+   "qid": "event:do"
+  },
+  {
+   "key": "q04",
+   "qid": "detail:do:d1"
+  },
+  {
+   "key": "q05",
+   "qid": "stmt:src"
+  },
+  {
+   "key": "q06",
+   "qid": "stmt:keep"
+  },
+  {
+   "key": "q07",
+   "qid": "stmt:ref"
+  },
+  {
+   "key": "q08",
+   "qid": "stmt:extra"
+  },
+  {
+   "key": "q09",
+   "qid": "visual:distortion"
+  },
+  {
+   "key": "q10",
+   "qid": "visual:broken_frames"
+  },
+  {
+   "key": "q11",
+   "qid": "visual:morph"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 0,
+   "raw": "Let me analyze each question carefully based on the frames provided.\n\nq01: At the start of the video (0.00s), looking at the top left, there is one panel showing a tennis player (woman in red outfit with a racket). So answer is B) one.\n\nq02: At the end of the video (5.00s), looking at the top left, there is one panel showing a tennis player. So answer is B) one.\n\nq03: Does the entire tennis player photo get placed as a fixed panel at top left? Looking at the frames, the panel at top left shows a tennis player (woman in red) but it's not the \"entire\" reference image 1. Reference image 1 shows a woman in red holding a racket over her shoulder with a tennis court background. The panel shows a woman in red/lilac top with red shorts, but it's a different image - it shows her in a lilac top and red shorts, not the full reference image 1. Wait, let me look more carefully.\n\nReference image 1: woman in red polo shirt and red skirt, holding a tennis racket over her shoulder, on a clay court.\n\nThe panel in the video: shows a woman in a lilac/purple top and red shorts, in front of a net. This is NOT the same as reference image 1. So the panel does NOT show the entire reference image 1.\n\nWait, but q03 asks \"The entire tennis player photo is placed as a fixed panel at the top left of the screen.\" This is asking whether a tennis player photo (the reference image) is placed as a fixed panel. The panel does show a tennis player, but is it the \"entire\" reference image? The reference image shows a woman in red on a clay court. The panel shows a woman in lilac top and red shorts in front of a net. These are different images.\n\nHmm, but the question says \"the entire tennis player photo\" - this might refer to the reference image 1. The panel does NOT show reference image 1 in its entirety. The panel shows a different image (lilac top, red shorts). So the answer would be B) no.\n\nWait, let me reconsider. The reference image 1 is the \"tennis player photo.\" The panel in the video shows a woman in a lilac top and red shorts. This is NOT the same as reference image 1 (which shows a woman in all red on a clay court). So the entire tennis player photo (reference image 1) is NOT placed as a fixed panel. Answer: B) no.\n\nActually wait - I need to look more carefully at the panel. In the panel, the woman is wearing a lilac/purple crop top and red shorts. In reference image 1, the woman is wearing a red polo shirt and red skirt. These are clearly different outfits and different scenes. So the panel does NOT show reference image 1.\n\nBut q03 asks if \"the entire tennis player photo is placed as a fixed panel.\" If \"the tennis player photo\" refers to reference image 1, then no, it's not placed there. The panel shows a different image. Answer: B) no.\n\nq04: Is the panel about a quarter as wide as the frame? Looking at the frames, the panel at top left appears to be roughly 1/4 to 1/3 of the frame width. Let me estimate. The frame is 1024 pixels wide (approximately). The panel appears to span from about x=0 to x=250, which is about 250/1024 \u2248 24%. That's about a quarter. So answer: A) yes.\n\nq05: At the start of the video, is this true? \"Seen from below, a person in a lilac sports top stands against a pale sky with the arms down.\" At 0.00s of the video to check, the main person (center) has arms UP (raised above head in a stretch position), not down. So the statement \"arms down\" is false. Answer: B) no.\n\nWait, but the source video at 0.00s shows the person with arms down. But the question is about \"the video to check\" at the start. In the video to check at 0.00s, the main person has arms raised. So the statement is false. Answer: B) no.\n\nq06: For the whole video, is this true? \"The person's stretch stays as filmed.\" Looking at the source video, the person does a stretch (raising one arm). In the video to check, the main person's pose changes - at the start she has both arms up in a triangle shape, then later she has one arm extended to the side. The source video shows her raising one arm gradually. But in the edited video, the main person's pose is different from the source - at the start she has both arms up (which doesn't match the source at 0.00s where arms are down). So the stretch does NOT stay as filmed. The edited video shows a different pose than the source. Answer: B) no.\n\nWait, let me look more carefully. In the source video, the person starts with arms down and gradually raises one arm. In the video to check, the main person starts with both arms raised in a triangle/heart shape above her head, then transitions to a side stretch. This is NOT the same as the source video's movement. So the stretch does not stay as filmed. Answer: B) no.\n\nq07: \"Whenever it can be seen in the video, is this true? The panel shows the whole of reference image 1.\" The panel shows a woman in lilac top and red shorts, NOT the reference image 1 (woman in red on clay court). So the panel does NOT show the whole of reference image 1. Answer: B) no.\n\nq08: \"For the whole video, is this true? Apart from what the source video shows and the panel, no other object, person, animal or text appears.\" Looking at the frames, I see the main person (from source), the panel (top left), and the sky background with a street lamp. The street lamp is part of the source video background. I don't see any other objects, persons, animals, or text that aren't in the source or the panel. Wait, but in some frames there's a blurry arm/hand that appears to be floating (like at 1.00s, 1.25s, 1.50s, 1.75s, 2.00s, 2.25s, 2.50s). This floating arm seems to be an artifact of the editing - it's not in the source video and not part of the panel. Let me check the source video - in the source, the person raises her right arm. In the edited video, there's a separate floating arm/hand that appears on the left side. This is an extra object not in the source or panel. So the statement is false. Answer: B) no.\n\nActually wait, let me look again. In the source video at 1.00s, the person's right hand starts to come up. At 1.25s, the right hand is raised. In the edited video at 1.00s, there's a blurry red/dark shape at the bottom left. At 1.25s, there's a blurry arm shape on the left. At 1.50s, a more defined arm. At 1.75s, an arm with hand. At 2.00s, an arm. At 2.25s, an arm. At 2.50s, the arm merges with the main person's arm.\n\nThis floating arm is clearly an editing artifact - it's a separate piece that doesn't belong to the source video's main person (who has both arms up in the edited version) and isn't part of the panel. So there IS an extra object. Answer: B) no.\n\nq09: How bad is the worst warping or melting of hands, bodies, faces or objects? Looking at the frames, the floating arm at 1.00s-2.50s appears to be a warped/melted artifact. At 1.00s it's a blurry blob, at 1.25s it's a blurry arm shape, at 1.50s it's more defined but still looks like a separate floating limb. This is a clear warping/melting issue. The arm appears to be a melted/warped version of the source arm that's been misplaced. I'd say this is \"clear\" warping. Answer: C) clear.\n\nActually, looking more carefully, the floating arm seems to be the source video's arm that's been incorrectly composited. It's a clear visual artifact. I'll go with C) clear.\n\nq10: How bad are the worst noisy, blank, corrupted or torn frames? Looking at all frames, I don't see any blank, corrupted, or torn frames. The frames all look complete. There might be some minor noise but nothing severe. I'd say A) none or B) minor. The frames look clean overall. I'll go with A) none.\n\nWait, actually the floating arm could be considered a \"corrupted\" element, but that's more of a warping issue (q09) than a frame corruption issue. The frames themselves aren't blank or torn. I'll go with A) none.\n\nq11: How bad is the worst case of an object that changes its shape or turns into another object without a visible action that causes it? The floating arm appears and changes shape over time (from a blob to a defined arm) without a clear cause. Also, the main person's pose in the edited video doesn't match the source - at the start she has both arms up in a triangle, but in the source at 0.00s she has arms down. This is a shape change without visible action. The floating arm morphing from a blob to an arm is a clear case. I'd say C) clear.\n\nLet me reconsider q03. The question asks \"Does this happen in the video? The entire tennis player photo is placed as a fixed panel at the top left of the screen.\" The \"tennis player photo\" likely refers to reference image 1. The panel at top left does NOT show reference image 1 - it shows a different image (lilac top, red shorts). So the entire tennis player photo (ref image 1) is NOT placed as a fixed panel. Answer: B) no.\n\nLet me reconsider q07. \"Whenever it can be seen in the video, is this true? The panel shows the whole of reference image 1.\" The panel is visible in all frames. It does NOT show reference image 1. So the statement is false. Answer: B) no.\n\nLet me double check q04. The panel width vs frame width. Looking at the first frame, the panel spans from roughly x=10 to x=250 out of 1024 total width. That's about 240/1024 \u2248 23%. A quarter would be 25%. So \"about a quarter\" is reasonable. Answer: A) yes.\n\nLet me finalize:\nq01: B\nq02: B\nq03: B\nq04: A\nq05: B\nq06: B\nq07: B\nq08: B\nq09: C\nq10: A\nq11: C\n</think>{\"q01\": \"B\", \"q02\": \"B\", \"q03\": \"B\", \"q04\": \"A\", \"q05\": \"B\", \"q06\": \"B\", \"q07\": \"B\", \"q08\": \"B\", \"q09\": \"C\", \"q10\": \"A\", \"q11\": \"C\"}",
+   "finish_reason": "stop",
+   "prompt_tokens": 21647,
+   "output_tokens": 2605,
+   "seconds": 37.51
+  }
+ ],
+ "answers": {
+  "start:panels": "one",
+  "final:panels": "one",
+  "event:do": "no",
+  "detail:do:d1": "yes",
+  "stmt:src": "no",
+  "stmt:keep": "no",
+  "stmt:ref": "no",
+  "stmt:extra": "no",
+  "visual:distortion": "clear",
+  "visual:broken_frames": "none",
+  "visual:morph": "clear"
+ },
+ "seconds": {
+  "decode": 0.39,
+  "judge": 37.51,
+  "total": 37.9
+ },
+ "gpu_free_gib": {
+  "before": 5.72,
+  "after": 5.72
+ },
+ "ram_reserve_gib": {
+  "before": 174.74,
+  "after": 174.33333587646484
+ },
+ "health": [
+  [
+   1794867591.6,
+   "68",
+   "1785 MHz",
+   "281.84 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "346.71 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867593.7,
+   "74",
+   "1020 MHz",
+   "394.70 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "342.67 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867595.7,
+   "71",
+   "1530 MHz",
+   "396.29 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "349.89 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867597.8,
+   "71",
+   "1530 MHz",
+   "396.37 W",
+   "0x0000000000000004\n68",
+   "1785 MHz",
+   "338.48 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867599.9,
+   "71",
+   "1485 MHz",
+   "395.86 W",
+   "0x0000000000000004\n68",
+   "1785 MHz",
+   "342.28 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867601.9,
+   "71",
+   "1515 MHz",
+   "396.99 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "351.27 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867604.0,
+   "71",
+   "1515 MHz",
+   "397.17 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "342.74 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867606.0,
+   "71",
+   "1545 MHz",
+   "396.77 W",
+   "0x0000000000000004\n68",
+   "1785 MHz",
+   "350.56 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867608.1,
+   "71",
+   "1515 MHz",
+   "396.98 W",
+   "0x0000000000000004\n68",
+   "1785 MHz",
+   "341.00 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867610.1,
+   "71",
+   "1530 MHz",
+   "396.84 W",
+   "0x0000000000000004\n68",
+   "1785 MHz",
+   "338.29 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867612.2,
+   "71",
+   "1515 MHz",
+   "397.18 W",
+   "0x0000000000000004\n68",
+   "1785 MHz",
+   "345.79 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867614.2,
+   "71",
+   "1500 MHz",
+   "397.16 W",
+   "0x0000000000000004\n67",
+   "1785 MHz",
+   "341.57 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867616.3,
+   "71",
+   "1485 MHz",
+   "397.43 W",
+   "0x0000000000000004\n68",
+   "1785 MHz",
+   "345.27 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867618.3,
+   "71",
+   "1515 MHz",
+   "396.54 W",
+   "0x0000000000000004\n67",
+   "1785 MHz",
+   "342.42 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867620.4,
+   "71",
+   "1515 MHz",
+   "396.68 W",
+   "0x0000000000000004\n68",
+   "1785 MHz",
+   "339.02 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867622.4,
+   "71",
+   "1485 MHz",
+   "397.02 W",
+   "0x0000000000000004\n68",
+   "1785 MHz",
+   "347.42 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867624.5,
+   "71",
+   "1530 MHz",
+   "396.79 W",
+   "0x0000000000000004\n68",
+   "1785 MHz",
+   "336.80 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867626.5,
+   "71",
+   "1500 MHz",
+   "396.79 W",
+   "0x0000000000000004\n68",
+   "1785 MHz",
+   "344.16 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867628.6,
+   "72",
+   "1500 MHz",
+   "396.89 W",
+   "0x0000000000000004\n68",
+   "1785 MHz",
+   "338.34 W",
+   "0x0000000000000000"
+  ]
+ ]
+}

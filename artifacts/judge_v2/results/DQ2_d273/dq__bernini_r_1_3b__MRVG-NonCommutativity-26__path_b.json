@@ -1,0 +1,292 @@
+{
+ "call": {
+  "call_id": "dq__bernini_r_1_3b__MRVG-NonCommutativity-26__path_b",
+  "model": "bernini_r_1_3b",
+  "item": "MRVG-NonCommutativity-26",
+  "path_key": "path_b",
+  "task": "MRVG",
+  "video": "/home/user/videogear-models/bernini-r-1.3b/outputs/tier_c_20261017_MRVG-NonCommutativity-26_B_seed0000.mp4",
+  "video_sha256": "62a7666dff70da3038edd116569e3edb6786f12d826f8ed9c341d710a0e4b711",
+  "source": null,
+  "references": [
+   {
+    "slug": "empty_wooden_cutting_board_on_beige_linen",
+    "path": "/home/user/videogear/data/batches/batch_026/input/MRVG/MRVG-NonCommutativity-26/empty_wooden_cutting_board_on_beige_linen/image.jpg",
+    "sha256": "868bb381c6620d8db09e388f6c20bb2f0170a1976792d44013f101be74af8d50",
+    "label": "reference image 1"
+   },
+   {
+    "slug": "pale_grey_folded_napkin_on_white_plate",
+    "path": "/home/user/videogear/data/batches/batch_026/input/MRVG/MRVG-NonCommutativity-26/pale_grey_folded_napkin_on_white_plate/image.jpg",
+    "sha256": "9a414f260bc03797bd1bff599331a45b152deda1f36bc8712420fe6c661f75c3",
+    "label": "reference image 2"
+   },
+   {
+    "slug": "one_red_and_yellow_apple_on_white",
+    "path": "/home/user/videogear/data/batches/batch_026/input/MRVG/MRVG-NonCommutativity-26/one_red_and_yellow_apple_on_white/image.jpg",
+    "sha256": "29081b199d3620ac0449815f511dbb698d435a5d3793611d0aaec76b38e40d67",
+    "label": "reference image 3"
+   }
+  ],
+  "prompt": "Render a video. Use one reference image each for the cutting board, the red and yellow apple and the folded napkin. Take the board empty, the apple alone, and the napkin without the plate under it. Construct this starting scene in a bakery, viewed head-on from a raised camera that never moves: two bakers in white aprons stand behind a steel table; the wooden cutting board sits at the centre of the steel table, about half of the frame wide; the baker on the left holds the folded pale grey napkin and the baker on the right holds the apple. First, the baker on the right sets the apple on the middle of the board, on top of whatever lies there. Then, the baker on the left unfolds the napkin and spreads it flat over the middle of the board, on top of whatever lies there."
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-05T18:22:22Z",
+ "template": "direct_question_v2",
+ "question": "Does this video follow the instruction \"Render a video. Use one reference image each for the cutting board, the red and yellow apple and the folded napkin. Take the board empty, the apple alone, and the napkin without the plate under it. Construct this starting scene in a bakery, viewed head-on from a raised camera that never moves: two bakers in white aprons stand behind a steel table; the wooden cutting board sits at the centre of the steel table, about half of the frame wide; the baker on the left holds the folded pale grey napkin and the baker on the right holds the apple. First, the baker on the right sets the apple on the middle of the board, on top of whatever lies there. Then, the baker on the left unfolds the napkin and spreads it flat over the middle of the board, on top of whatever lies there.\"? Please answer yes or no.",
+ "thinking": {
+  "enable_thinking": false
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "62a7666dff70da3038edd116569e3edb6786f12d826f8ed9c341d710a0e4b711",
+   "native_frames": 81,
+   "native_fps": 16.0,
+   "native_width": 848,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "e9b65f85b3128c4ec800845e55cfaae2c4250b471f45ee260f8a37a8340d215a",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "db6ea25f03517534bf122de7a4ff5313173741101bba6887f9bb310b0c1f599d",
+     "index": 4,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "0b80ad7e8d269f21cebb6b973ddfe7b691bdd35833d781514d9575333f3b6bb5",
+     "index": 8,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "027e1d0bd030c59cf3a5447f903b4ee8e8e3ddb4923a07c5d4ddf636f75c8ca9",
+     "index": 12,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "2c99a66972fc677c38a9fbbd18e0d8ad17206f569a4a6bd95822f3cb57b89633",
+     "index": 16,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "f8a0aaa17fc75d14482de4ede26bee3649a6acdf2147605290bed1128efb6b7a",
+     "index": 20,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "e4dc273b7a17dc2f77e1dcafbeafa7dbb2f189c4a94f3b2c1ba7c56a7eda038d",
+     "index": 24,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "944807b3c7743c72a975b9668b5e11c9392b51b4dc6da536d142acb7348d91b3",
+     "index": 28,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "418895ee9b75256d5e7c7b76483623374c63a05bb6f1e0a1fb2abe183ea431d7",
+     "index": 32,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b712ac7cc3d25078654e3246e4e9ecb08e656942abd486322ced7ff73e43fdf2",
+     "index": 36,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "17f2900b81cd28af6c1bc41e6e2b1b1cfd1bd41c48b9570c00671a3ffa80290b",
+     "index": 40,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "e38239e6a9c0ffe95cf4ea90d49db67f78d06a8e23068c5cc2ac71695378ec83",
+     "index": 44,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "96cd03f001379ae777005e768b4ad734be0843e4c448fd53866442dfcc40b0c5",
+     "index": 48,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "1314f22ba27f633a668df896f7d2e57cbae13a6100f89b34ff30b59a8cc3e8b9",
+     "index": 52,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "acf7c4a5c6074a06e677b28f063ce58f04b88f6c4421be7fb6aa921e159ff2ae",
+     "index": 56,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4f97e883bdbc47b9381ff64342896f506faa4b9b904692670f3531fa7a8a0a6b",
+     "index": 60,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "7d347cf0e81f3598e2e5bd637097ce7ceba5f2d435867dbe4aa89362467a3cf2",
+     "index": 64,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "cf2c436b33bffe8c73696f86de085d9364a98b7010c5babeea6de44942759a83",
+     "index": 68,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "7f13170b0a67c28d2364a73e2a8e2abe479d2a7777054254c49fa4e2005c8b14",
+     "index": 72,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "2de13239ac8e7ac3755a61ad61bf268d52101fd076d8f34867e9fc8cfba1bf99",
+     "index": 76,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "52829ac6a923aaf4df5e16866d411f1dbca7862572727c8d4a287f0083fed2f3",
+     "index": 80,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "e9b65f85b3128c4ec800845e55cfaae2c4250b471f45ee260f8a37a8340d215a",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "52829ac6a923aaf4df5e16866d411f1dbca7862572727c8d4a287f0083fed2f3",
+     "index": 80,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "3fa203dcdd276441380282c34b21c7680d134785fdee5a4100c8689c2772fc60",
+    "label": "reference image 1",
+    "file_sha256": "868bb381c6620d8db09e388f6c20bb2f0170a1976792d44013f101be74af8d50",
+    "slug": "empty_wooden_cutting_board_on_beige_linen"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 672,
+    "rgb_sha256": "08bbca0ca74339293970d6e4ff9bbedbb55207eba801876d621b04f70f54f840",
+    "label": "reference image 2",
+    "file_sha256": "9a414f260bc03797bd1bff599331a45b152deda1f36bc8712420fe6c661f75c3",
+    "slug": "pale_grey_folded_napkin_on_white_plate"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "a9e823d6f8d4dafb98b8e0b251761c5aea24472640aa6d81ea7f6e860a8d5564",
+    "label": "reference image 3",
+    "file_sha256": "29081b199d3620ac0449815f511dbb698d435a5d3793611d0aaec76b38e40d67",
+    "slug": "one_red_and_yellow_apple_on_white"
+   }
+  ]
+ },
+ "prompt_tokens": 12423,
+ "answers": {
+  "text": "No",
+  "logprobs": {
+   "Yes": -1.4081180095672607,
+   "No": -0.28311794996261597,
+   "yes": -8.28311824798584,
+   "no": -7.908117771148682
+  },
+  "p_yes": 0.24460319111199316,
+  "pass": false
+ },
+ "error": null,
+ "seconds": {
+  "judge": 1.37,
+  "total": 1.64
+ }
+}

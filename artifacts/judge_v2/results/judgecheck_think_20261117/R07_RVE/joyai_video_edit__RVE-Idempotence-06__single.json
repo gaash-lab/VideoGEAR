@@ -1,0 +1,585 @@
+{
+ "call": {
+  "call_id": "joyai_video_edit__RVE-Idempotence-06__single",
+  "model": "joyai_video_edit",
+  "item": "RVE-Idempotence-06",
+  "path_key": "single",
+  "task": "RVE",
+  "video": "/home/user/videogear-models/joyai-video-edit/outputs/tier_a_20261010_RVE-Idempotence-06_single_seed0000.mp4",
+  "video_sha256": "0291fb4e70c62e6e88f1a36c5b092959f73579b4af7c0162ef3033b79611019d",
+  "source": {
+   "path": "/home/user/videogear/data/batches/batch_006/input/RVE/RVE-Idempotence-06/bookshelf_with_animal_skull/video.mp4",
+   "sha256": "b395fe33b33a08b1675aecc6315c9dda7a47dc6bdec883a05822993422930968"
+  },
+  "references": [
+   {
+    "slug": "bird_figurine",
+    "path": "/home/user/videogear/data/batches/batch_006/input/RVE/RVE-Idempotence-06/bird_figurine/image.jpg",
+    "sha256": "ef10ce29e6a286adfe3b035dfa0524b24c361c1dce6aabc725dd316b3a51f0b5",
+    "label": "reference image 1"
+   }
+  ]
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-16T20:57:41Z",
+ "template": "stage1_template_v6",
+ "thinking": {
+  "enable_thinking": true,
+  "reasoning_effort": "medium"
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "0291fb4e70c62e6e88f1a36c5b092959f73579b4af7c0162ef3033b79611019d",
+   "native_frames": 81,
+   "native_fps": 16.0,
+   "native_width": 840,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "f28f9e0e7206187ae81cec8492505187b9254a315014a2fc17cae59e8681a6d6",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "fe4cb6faa65dca1f3f782c18e01bb5c23732e5822f086c86f6a73fef13187437",
+     "index": 4,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "454686d30d06c59a30658d111c899adc7c11570557e3ac23ed7f82efb493cc8b",
+     "index": 8,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "00fdb296f272d2a435b49f8e297a8a439b6755f8a30567bad1ed5118c24104fe",
+     "index": 12,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "249574422841376bebaf99d412029ddfcd483f256c177dae712f4df5eddf5b9f",
+     "index": 16,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "7c32507b49df8d0c13443d9ca3cc3d95043c4e6c68a10e9ac8ea5e83012b4fb5",
+     "index": 20,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "82a851c5355dafd2cf377496dadf96faf220b1d14d1d4dc16e936a43f39614a0",
+     "index": 24,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5a45ec1d2c48340628cc1ca92e4aae2a74a2b82be6aa37a01c36f33dff7591e3",
+     "index": 28,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "43cfd528c1ffa967a44955f21fd72b8a664985ab91225a5c126b1556ba4af160",
+     "index": 32,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "08b8b8873ec2194a09dc803a320f846ea1a44e143118580b8855a2353b23bbc8",
+     "index": 36,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "828ae6805f0a11e03c40486a13c12a2bf39257e6be7684d07450ea05b5dca21b",
+     "index": 40,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4a01dfb31c435700c9349843f3c3316dd3c7db896149b3e92bcad79bc012ddc9",
+     "index": 44,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "51e3b54dd06681c7bfc00cd90f82268ec5d447d2d702e1542fdc1d88d88728b2",
+     "index": 48,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c212fcf7146e4674d4df7494162b662125c3a943f346c6783d3e42d17e3ecaf9",
+     "index": 52,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "eb6513d18b2a0ec7c8f35cca737440e58253eb36cf4267fa243b47fbd39e2573",
+     "index": 56,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "02fca6fefdabcd8d1e93a35140f6fd993694ff62ab8f47754e7e6c677f7701be",
+     "index": 60,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "7f2f5ca55994eac6464e336185a1208326272df6d686fe0cdb009573f7ef001e",
+     "index": 64,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "48f6765d87cc1ddcffa8816643cd0ec47818be8a1f056ca15edc1db73ae44464",
+     "index": 68,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "abe2f260a904d5a959ce1ae2fdab034732d8f8baba444c2f6a407dba3d827818",
+     "index": 72,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "7f694bd697f301366b094e40b23c3e76d5d87b8958742c3d5c169a60d7793eb8",
+     "index": 76,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "ba405dbb635ce4a1ff7b151100fcc87d0b9f96571c0493b29d6fad9c7c7fa001",
+     "index": 80,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "f28f9e0e7206187ae81cec8492505187b9254a315014a2fc17cae59e8681a6d6",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "ba405dbb635ce4a1ff7b151100fcc87d0b9f96571c0493b29d6fad9c7c7fa001",
+     "index": 80,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "56c8adef9ba6ff49bd701c87af9bb0202333ab3fd7363d65720f848e8a35134e",
+    "index": 0,
+    "time_s": 0.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "3b95abd33c71eda10daa1418054ab649e50f062b4c5d2705f1e8dd2fba138b7d",
+    "index": 4,
+    "time_s": 0.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "04d18e48b3c2449a57ca0d76db67c3612db4f54f51f24b7b518f3e40bba83faa",
+    "index": 8,
+    "time_s": 0.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "f44aac4f27e7611dbead113e40e2fe2ee8c2a3bb8b0bcc4b56bff1621344f22f",
+    "index": 12,
+    "time_s": 0.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "ae4701c35751b3dbff7a7e25a2cd0eaf8d163047663673fbf0553f83020b192e",
+    "index": 16,
+    "time_s": 1.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "07f4f02d8ba2b843e2e1b8f4390ac7d12919d445e025593266e08d51a37e3275",
+    "index": 20,
+    "time_s": 1.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "206abc26d9f194a12b11cb0533f5d74fa1d621fce3bd4c2173b9ca39fef99d49",
+    "index": 24,
+    "time_s": 1.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "45f35a30890f70a69526415867ffa62e6103bdb36537dddf1e7f77f28c2b3af0",
+    "index": 28,
+    "time_s": 1.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "32685dfc3c778e230b4239663f1e6e4bd2a033a7e1f47b821af5f95d34e83c66",
+    "index": 32,
+    "time_s": 2.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "8ba7ad4a116d2cad0acf353e6bd1191927d2da1ea73f0c1ba78a5a78d4a13b1c",
+    "index": 36,
+    "time_s": 2.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "ca2924d40ee0d5eefb94a5e96316836b4a7e216ef5b9843ae8c466b89b202f0c",
+    "index": 40,
+    "time_s": 2.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "713e78681c4684bfe212d10d8bda6a69c6e5db6abb485015a6e68d9a60185f78",
+    "index": 44,
+    "time_s": 2.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "aeb287daa2ced3b6581b6a860a70f12b9675af61718e85317496b5c68333f80d",
+    "index": 48,
+    "time_s": 3.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "b8d32694b3f19be34e93a8ac8ad278aea98125c308dbfb345f8b0e12c5576732",
+    "index": 52,
+    "time_s": 3.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "13b1f2deb89977ef66a135d8b7c76765ba6ba19b4db00ce639a10139dc8746ef",
+    "index": 56,
+    "time_s": 3.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "003c15184dd3b0d76ddd2d1a23b634b8f7ced0c634ad326dabf64c768c3a48d2",
+    "index": 60,
+    "time_s": 3.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "dc84784ca54ba67dd21b9e93d6f7a9da37d2ee1adec97c0a48bfa6d16aaa4ada",
+    "index": 64,
+    "time_s": 4.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "7cc753bd2f82ea8cf9743e70899fd70a26f894669d5f91347286e16f3f4f9a7c",
+    "index": 68,
+    "time_s": 4.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "8db9421724f76c63c68dcc624bcfb5658f287e722457a10a03723ae884d030f0",
+    "index": 72,
+    "time_s": 4.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "e6a38ad2fa326184d7a76ca63b1393670402daf00962aa6c2f28ff5db8b98331",
+    "index": 76,
+    "time_s": 4.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "a410033f586e16704beba05553931ee096620ee5426a8b940d9d2ef122d837a5",
+    "index": 80,
+    "time_s": 5.0
+   }
+  ],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "1b1abea901be16206a97fb22f3488b16b040f9cefa179ecea21de7b91d2c4ba6",
+    "label": "reference image 1",
+    "file_sha256": "ef10ce29e6a286adfe3b035dfa0524b24c361c1dce6aabc725dd316b3a51f0b5",
+    "slug": "bird_figurine"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "key": "q01",
+   "qid": "start:birds"
+  },
+  {
+   "key": "q02",
+   "qid": "final:birds"
+  },
+  {
+   "key": "q03",
+   "qid": "event:set"
+  },
+  {
+   "key": "q04",
+   "qid": "detail:set:d1"
+  },
+  {
+   "key": "q05",
+   "qid": "detail:set:d2"
+  },
+  {
+   "key": "q06",
+   "qid": "stmt:src"
+  },
+  {
+   "key": "q07",
+   "qid": "stmt:cam"
+  },
+  {
+   "key": "q08",
+   "qid": "stmt:ref"
+  },
+  {
+   "key": "q09",
+   "qid": "stmt:extra"
+  },
+  {
+   "key": "q10",
+   "qid": "visual:distortion"
+  },
+  {
+   "key": "q11",
+   "qid": "visual:broken_frames"
+  },
+  {
+   "key": "q12",
+   "qid": "visual:morph"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 0,
+   "raw": "Let me carefully analyze each question by examining the frames.\n\nReference image 1: A white ceramic bird-shaped tealight holder with a flame/candle in it, on a white background.\n\nThe video to check shows a bookshelf. In the source video, the middle shelf (the one with the skull below it) has books but NO bird. In the edited video, there's a white ceramic bird tealight holder with a flame on the middle shelf, just left of the skull's position (actually on the shelf above the skull, to the left of the books).\n\nWait, let me look at the shelf layout. There's a top shelf with a few horizontal books. Then a middle shelf with a row of books. Then a lower shelf with the skull. In the edited video, the bird appears on the middle shelf (the one with the row of books), on the left side, just left of the books. The skull is on the shelf below.\n\nHmm, the question says \"middle shelf just left of the skull\". The skull is on the lower shelf. The bird is on the shelf above the skull. Let me look at positions. In the first frame of the edited video, the bird is at the left of the row of books on the middle shelf. The skull is on the shelf below, roughly centered-left. So \"just left of the skull\" - the bird is above and left of the skull. The phrasing is a bit loose but the bird is the only white ceramic bird.\n\nq01: At start, how many white ceramic birds on middle shelf just left of skull? One. B.\n\nq02: At end, how many? One. B.\n\nq03: Does this happen? A white ceramic bird tealight holder is set on the middle shelf just left of the skull. The bird is present throughout, with a flame. It's \"set\" there. Yes. A.\n\nq04: Is the bird about as large as the skull? The bird looks smaller than the skull. The skull is fairly large. The bird is maybe half the size. So \"about as large\" - no. B.\n\nq05: The bird stays fixed to the shelf as the view drifts. Yes, it stays in place relative to shelf. A.\n\nq06: At start, grey bookshelf holds rows of books, a large old book and a framed picture on the right, and a pale animal skull on the middle shelf. Yes, all present. A.\n\nq07: For whole video, camera drifts slowly down. Looking at frames, the view does shift downward over time (we see more of the bottom shelf with framed picture and books at bottom). Yes. A.\n\nq08: Whenever it can be seen, the bird looks like the white ceramic bird tealight holder in reference image 1. The reference is a bird-shaped holder with a candle. The video bird is a bird-shaped holder with a flame. Yes. A.\n\nq09: For whole video, apart from what source shows and the ceramic bird, no other object/person/animal/text appears. The source shows the bookshelf with books, skull, framed picture, etc. The edited adds the bird. Nothing else new. Yes. A.\n\nq10: Worst warping/melting of hands, bodies, faces, objects? I don't see any warping. The bird looks consistent. None. A.\n\nq11: Worst noisy/blank/corrupted/torn frames? None. A.\n\nq12: Worst case of object changing shape or turning into another object without visible action? None. A.\n\nLet me double check q04 size. The skull in the frames is quite large, spanning a good width. The bird is smaller, maybe 1/3 to 1/2 the width. \"About as large\" is false. So B.\n\nq07: camera drifts down. Compare first frame and last frame: first frame top shows the wooden beam at top right and top shelf with horizontal books near top. Last frame the top shelf with horizontal books is cut off at very top, and we see more bottom content (framed picture, books at bottom). So yes the view moved down. A.\n\nAll good.\n\nNow produce JSON.\n</think>{\"q01\": \"B\", \"q02\": \"B\", \"q03\": \"A\", \"q04\": \"B\", \"q05\": \"A\", \"q06\": \"A\", \"q07\": \"A\", \"q08\": \"A\", \"q09\": \"A\", \"q10\": \"A\", \"q11\": \"A\", \"q12\": \"A\"}",
+   "finish_reason": "stop",
+   "prompt_tokens": 21702,
+   "output_tokens": 996,
+   "seconds": 15.89
+  }
+ ],
+ "answers": {
+  "start:birds": "one",
+  "final:birds": "one",
+  "event:set": "yes",
+  "detail:set:d1": "no",
+  "detail:set:d2": "yes",
+  "stmt:src": "yes",
+  "stmt:cam": "yes",
+  "stmt:ref": "yes",
+  "stmt:extra": "yes",
+  "visual:distortion": "none",
+  "visual:broken_frames": "none",
+  "visual:morph": "none"
+ },
+ "seconds": {
+  "decode": 0.35,
+  "judge": 15.89,
+  "total": 16.24
+ },
+ "gpu_free_gib": {
+  "before": 6.76,
+  "after": 5.7
+ },
+ "ram_reserve_gib": {
+  "before": 174.96,
+  "after": 174.48614120483398
+ },
+ "health": [
+  [
+   1794862646.1,
+   "67",
+   "1785 MHz",
+   "284.61 W",
+   "0x0000000000000004\n72",
+   "1785 MHz",
+   "342.46 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794862648.1,
+   "73",
+   "1005 MHz",
+   "393.36 W",
+   "0x0000000000000004\n71",
+   "1785 MHz",
+   "345.09 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794862650.2,
+   "71",
+   "1515 MHz",
+   "396.63 W",
+   "0x0000000000000004\n71",
+   "1785 MHz",
+   "342.56 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794862652.2,
+   "71",
+   "1530 MHz",
+   "396.27 W",
+   "0x0000000000000004\n72",
+   "1785 MHz",
+   "340.20 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794862654.3,
+   "71",
+   "1500 MHz",
+   "396.38 W",
+   "0x0000000000000004\n72",
+   "1785 MHz",
+   "346.58 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794862656.3,
+   "71",
+   "1530 MHz",
+   "396.29 W",
+   "0x0000000000000004\n72",
+   "1785 MHz",
+   "346.67 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794862658.4,
+   "71",
+   "1515 MHz",
+   "397.28 W",
+   "0x0000000000000004\n72",
+   "1785 MHz",
+   "341.57 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794862660.5,
+   "71",
+   "1515 MHz",
+   "397.77 W",
+   "0x0000000000000004\n72",
+   "1785 MHz",
+   "345.71 W",
+   "0x0000000000000000"
+  ]
+ ]
+}

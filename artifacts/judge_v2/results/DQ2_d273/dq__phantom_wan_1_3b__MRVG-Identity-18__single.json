@@ -1,0 +1,292 @@
+{
+ "call": {
+  "call_id": "dq__phantom_wan_1_3b__MRVG-Identity-18__single",
+  "model": "phantom_wan_1_3b",
+  "item": "MRVG-Identity-18",
+  "path_key": "single",
+  "task": "MRVG",
+  "video": "/home/user/videogear-models/phantom-wan-1.3b/outputs/tier_b_20261017_MRVG-Identity-18_single_seed0000.mp4",
+  "video_sha256": "571316f597b5bd1f2ceaf1ed3393f753688011d266ed323e067d22647b6966c7",
+  "source": null,
+  "references": [
+   {
+    "slug": "red_cola_can_with_droplets_on_its_side",
+    "path": "/home/user/videogear/data/batches/batch_018/input/MRVG/MRVG-Identity-18/red_cola_can_with_droplets_on_its_side/image.jpg",
+    "sha256": "455aefdf988d1476e37c2582ea188338fce0796c7e7bff1b1256d4f895b0b5d4",
+    "label": "reference image 1"
+   },
+   {
+    "slug": "open_bag_of_ridged_potato_chips",
+    "path": "/home/user/videogear/data/batches/batch_018/input/MRVG/MRVG-Identity-18/open_bag_of_ridged_potato_chips/image.jpg",
+    "sha256": "95281a83c4c18af9e0ab732ccb6b269caf41e94f1cad76352e2361014ad5a574",
+    "label": "reference image 2"
+   },
+   {
+    "slug": "foil_wrapped_peppermint_patties",
+    "path": "/home/user/videogear/data/batches/batch_018/input/MRVG/MRVG-Identity-18/foil_wrapped_peppermint_patties/image.jpg",
+    "sha256": "82c36df0a83e2919f7002c7c5935338b28045ca1ce69bfcbd6c3b61b947fbcd1",
+    "label": "reference image 3"
+   }
+  ],
+  "prompt": "Render a video. Use one reference image each for the red cola can with droplets lying on its side, the open bag of ridged potato chips, and the foil-wrapped peppermint patties, taking the red can with its white script lettering and water droplets, without the black surface; a small heap of the pale yellow ridged chips, without the bag; and only the unwrapped dark chocolate patty in its open silver foil at the centre, without the wrapped candies around it. Show the three items side by side on a dark wooden shelf in a close view, seen by a fixed camera: the can lying on its side at the left, the heap of ridged chips in the centre, and the dark patty in its open silver foil at the right; the three items fill most of the frame width. Keep the three items, their places, the shelf, the light and the camera unchanged for the entire video."
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-05T18:18:34Z",
+ "template": "direct_question_v2",
+ "question": "Does this video follow the instruction \"Render a video. Use one reference image each for the red cola can with droplets lying on its side, the open bag of ridged potato chips, and the foil-wrapped peppermint patties, taking the red can with its white script lettering and water droplets, without the black surface; a small heap of the pale yellow ridged chips, without the bag; and only the unwrapped dark chocolate patty in its open silver foil at the centre, without the wrapped candies around it. Show the three items side by side on a dark wooden shelf in a close view, seen by a fixed camera: the can lying on its side at the left, the heap of ridged chips in the centre, and the dark patty in its open silver foil at the right; the three items fill most of the frame width. Keep the three items, their places, the shelf, the light and the camera unchanged for the entire video.\"? Please answer yes or no.",
+ "thinking": {
+  "enable_thinking": false
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "571316f597b5bd1f2ceaf1ed3393f753688011d266ed323e067d22647b6966c7",
+   "native_frames": 81,
+   "native_fps": 16.0,
+   "native_width": 832,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "315cee5d7340e3178bbfd2761f32ae1cec3cd7d54e8e982180f127a7d0c03f76",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "937014f95ebe208f5a1344f6c1e54b50a52b8e81390f8c7243874984a0c157c6",
+     "index": 4,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "9e4052b99a7e7bbd3a0d3e799545b8c3edb61421a0e055b9f1323312f5ddcef2",
+     "index": 8,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "ad5660613cf665c89625a1afac6f89126ae4d6a61e2ffe634af3dbffee546e1f",
+     "index": 12,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "afb80a995fa766f214c734ad83da147e45ee2d0c4a3c0fab28a01fa1b23e8dae",
+     "index": 16,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "9e1aa200a3607c74e9e1229f39623fbd4f84b272b5cbbc1718a2284c93b650c4",
+     "index": 20,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "bb2d68d217a9ab029d98a6008e18c2d754fd39b1bb7a00f7d56e168c41164b4a",
+     "index": 24,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "af9b687003b0c5ca991d56943b3cb5ecb4d3604e72159ea85ecf5af5ed52831a",
+     "index": 28,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "cb15cbd6a4247c54e68abcb30edd66302111d08be40389782209ab0258b07f2f",
+     "index": 32,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "777e7edd51729c54034175d16a4d482c14c1b3e9e0eef2e41a4db10879500295",
+     "index": 36,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a1059833b5fee6586bfaf62c8c8f537cd05c91eef87bdf96d47b70111190eded",
+     "index": 40,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "6ad62ab8a70845914819216b287ed5bf347dc58c09a343f2b7e8f5ec3e4f8acd",
+     "index": 44,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "e55dddb1c7b14aa4cef96bd6091046fdccb6864bccc8b3ad6fb97a0d70c1873a",
+     "index": 48,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b89585dd579ff997b4c79e801264dd5ee9ea8d9bf027f11976b1d931e86ee364",
+     "index": 52,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "e4a12aa5a367a7c7d8a3f5edac7fe3ab5d92b602f33c15e0a9c1936d5d535433",
+     "index": 56,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "69a2428cefb2cae05977d03631f0f28d10542196e3a77e74b9697c76e325e403",
+     "index": 60,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "31130160d23a933291701a8afa3dd4fc873993d216a3a7e9e4ab74b284881069",
+     "index": 64,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "607b234c1e97a37894856516c9f2e62bb34507b45a2df08e3e67a172a9516caa",
+     "index": 68,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "fd59ba5523665a2957cc30d2c621a57448b68e6fff420a9542fe6c4915880db2",
+     "index": 72,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d8a9cc522e7c076e9008a67f10290d606da8c4275dba814aa0d69d38e54fd191",
+     "index": 76,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "7d3dd2c050211fbd8a14a31a04e6fe5656095ebb6561c08b5c0df5123ba01b72",
+     "index": 80,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "315cee5d7340e3178bbfd2761f32ae1cec3cd7d54e8e982180f127a7d0c03f76",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "7d3dd2c050211fbd8a14a31a04e6fe5656095ebb6561c08b5c0df5123ba01b72",
+     "index": 80,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "26cff4b307306525dfb71389004c0aac9cce74e6b00d4edc6114722720d8f0e0",
+    "label": "reference image 1",
+    "file_sha256": "455aefdf988d1476e37c2582ea188338fce0796c7e7bff1b1256d4f895b0b5d4",
+    "slug": "red_cola_can_with_droplets_on_its_side"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "192fcc1f6eb5139c39a52b9e1d17e4bfabf54ee64d58192286febeff54e0de50",
+    "label": "reference image 2",
+    "file_sha256": "95281a83c4c18af9e0ab732ccb6b269caf41e94f1cad76352e2361014ad5a574",
+    "slug": "open_bag_of_ridged_potato_chips"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 672,
+    "rgb_sha256": "75340f018c5f6f86ac0a373d7915580781124008bc59dd6e155cae46db53ebcc",
+    "label": "reference image 3",
+    "file_sha256": "82c36df0a83e2919f7002c7c5935338b28045ca1ce69bfcbd6c3b61b947fbcd1",
+    "slug": "foil_wrapped_peppermint_patties"
+   }
+  ]
+ },
+ "prompt_tokens": 12442,
+ "answers": {
+  "text": "No",
+  "logprobs": {
+   "Yes": -2.8123977184295654,
+   "No": -0.062397781759500504,
+   "yes": -10.937397956848145,
+   "no": -9.312397956848145
+  },
+  "p_yes": 0.06006081069519446,
+  "pass": false
+ },
+ "error": null,
+ "seconds": {
+  "judge": 1.4,
+  "total": 1.8
+ }
+}

@@ -1,0 +1,262 @@
+{
+ "call": {
+  "call_id": "dq__phantom_wan_1_3b__SRVG-Identity-01__single",
+  "model": "phantom_wan_1_3b",
+  "item": "SRVG-Identity-01",
+  "path_key": "single",
+  "task": "SRVG",
+  "video": "/home/user/videogear-models/phantom-wan-1.3b/outputs/tier_a_20261010_SRVG-Identity-01_single_seed0000.mp4",
+  "video_sha256": "2f56fe6f537e633a44bae7c292d71000ce36cd3ddeca2a24e40a19033401ca5f",
+  "source": null,
+  "references": [
+   {
+    "slug": "ginger_tabby_cat_sitting_beside_cardboard_boxes",
+    "path": "/home/user/videogear/data/batches/batch_001/input/SRVG/SRVG-Identity-01/ginger_tabby_cat_sitting_beside_cardboard_boxes/image.jpg",
+    "sha256": "ee4da44f566a4b34571cca60c4f7c632716819b4eb97646325c8f5133e3f83ee",
+    "label": "reference image 1"
+   }
+  ],
+  "prompt": "Render a video. Use the reference image of the ginger tabby cat with the white chest and white paws. Construct the starting scene by matching it: the cat sits upright on a pale tiled floor beside a stack of taped cardboard boxes at the left, with a dark door and a metal gate behind it; the camera looks at the cat from the front and holds still, and the cat is about half of the frame high. For the entire video the cat sits still in that pose, and the boxes, the floor, the light and the camera stay unchanged."
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-05T18:15:06Z",
+ "template": "direct_question_v2",
+ "question": "Does this video follow the instruction \"Render a video. Use the reference image of the ginger tabby cat with the white chest and white paws. Construct the starting scene by matching it: the cat sits upright on a pale tiled floor beside a stack of taped cardboard boxes at the left, with a dark door and a metal gate behind it; the camera looks at the cat from the front and holds still, and the cat is about half of the frame high. For the entire video the cat sits still in that pose, and the boxes, the floor, the light and the camera stay unchanged.\"? Please answer yes or no.",
+ "thinking": {
+  "enable_thinking": false
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "2f56fe6f537e633a44bae7c292d71000ce36cd3ddeca2a24e40a19033401ca5f",
+   "native_frames": 81,
+   "native_fps": 16.0,
+   "native_width": 832,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "8088a273f3bf896d8814cc18f6950356e250bde97fa92b70e772a92617155023",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5423127258fcc6c1611faa8234d748c200adcfc3aeffbebba38058b5b6350d59",
+     "index": 4,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "3d7a069ffe183074e7aa3d1df8b44488d2dc0eeaf31af8d88c78ab4e83e8d094",
+     "index": 8,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "207a1ecbbdc033a23f03c882c82ba2ac12f917b46b0c08f2027e86cde26b373b",
+     "index": 12,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "f99afd530401bfd59fb60f0930d97fdb012f0afe2d1ff86dd3a747b5c53a7dda",
+     "index": 16,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "f52e566e829b81562e6f11deb47b68b4a5d56145f83b9b888da37d69b5023e44",
+     "index": 20,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "76d92b01daf5d5c75999d39a820551fc7e9077fe1683200180c2bad665ccc9e1",
+     "index": 24,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "cb8ad5419920ea928fb866ed467d5a95ef1e2cea92e644adb9cf42c97fd4798c",
+     "index": 28,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "e91a019f99d10157dfced8e4e1202d34fd803aaff82675a6effe19ea638e5d55",
+     "index": 32,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "6b7c442edcdc6e449200717249a16a26730dfc3ddee5046720d758b6e678daee",
+     "index": 36,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c1b1d44dff63bdf0cd561b31385cb902af75fbc82c36843e252c22461c8ddf88",
+     "index": 40,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a8c5fe3231710ae60e1ae56a5ec66819368fceff7c82e06b254df0a509086e53",
+     "index": 44,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "ccf044394e3a7afe75a3e252a9918280f0c83e121bc076a493109d8228c2e57c",
+     "index": 48,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "ecbb85075a2140835a02598b7f17f073ace8c9bdf3fbe8d87917dd26670d1c8c",
+     "index": 52,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "e7f404ccfde06b5d42cc13e695dd06124f6ba0496e527fa4b5fdd3fdd8871a71",
+     "index": 56,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "06b460bbe27191671fc073145a3a4969b915bfaa22fb43aea66bd796ff393236",
+     "index": 60,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "227687e74529886808ce71316442432553458ca620e25b2095ae715fa2ba6584",
+     "index": 64,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d93cc133fb37586ff6837cee835dc29bec447dcae4b535ead88534d09d6d2bf2",
+     "index": 68,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "70a18f48967bb6f2284e0b16963155428dafdfafad31e8b753d2830359790bd6",
+     "index": 72,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b19fbc8216168755202ae5afafcbf367afd55d1535522ddf0d78ac088a5ad0e5",
+     "index": 76,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a554fa024c22dbadc79ff83aae1b213494ec620830b75d2e5966c33c95784f6c",
+     "index": 80,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "8088a273f3bf896d8814cc18f6950356e250bde97fa92b70e772a92617155023",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a554fa024c22dbadc79ff83aae1b213494ec620830b75d2e5966c33c95784f6c",
+     "index": 80,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "6164cba8a534fbcbce1a25135fb7307923d424b9c06b6aeca4f4ecaad16ca338",
+    "label": "reference image 1",
+    "file_sha256": "ee4da44f566a4b34571cca60c4f7c632716819b4eb97646325c8f5133e3f83ee",
+    "slug": "ginger_tabby_cat_sitting_beside_cardboard_boxes"
+   }
+  ]
+ },
+ "prompt_tokens": 11231,
+ "answers": {
+  "text": "Yes",
+  "logprobs": {
+   "Yes": -0.25287261605262756,
+   "No": -1.5028725862503052,
+   "yes": -8.127872467041016,
+   "no": -10.627872467041016
+  },
+  "p_yes": 0.776566797667544,
+  "pass": true
+ },
+ "error": null,
+ "seconds": {
+  "judge": 1.21,
+  "total": 1.37
+ }
+}

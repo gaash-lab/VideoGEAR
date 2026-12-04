@@ -1,0 +1,403 @@
+{
+ "call": {
+  "call_id": "scale__phantom_wan_14b__MRVG-Commutativity-06__path_b",
+  "arm": "scale",
+  "model": "phantom_wan_14b",
+  "item": "MRVG-Commutativity-06",
+  "path_key": "path_b",
+  "task": "MRVG",
+  "video": "/home/user/videogear-models/phantom-wan-14b/outputs/ablation_d328_scale_MRVG-Commutativity-06_B_seed0000.mp4",
+  "video_sha256": "c9d1930552e6dd674b27bd89e5e28727ac397e8480333d6a1ff95b6f44e95e30",
+  "source": null,
+  "references": [
+   {
+    "slug": "wide_plate",
+    "path": "/home/user/videogear/data/batches/batch_006/input/MRVG/MRVG-Commutativity-06/wide_plate/image.jpg",
+    "sha256": "138d10853a17d8486f535b65d44cd9b13ac6e49af20890d4df6af333afdba351",
+    "label": "reference image 1"
+   },
+   {
+    "slug": "glass_bead",
+    "path": "/home/user/videogear/data/batches/batch_006/input/MRVG/MRVG-Commutativity-06/glass_bead/image.jpg",
+    "sha256": "1d47077b687baf000f2798f88a5caed9bba43a8032a2a82c17d9f6a73238ffe0",
+    "label": "reference image 2"
+   },
+   {
+    "slug": "dried_orange_slice",
+    "path": "/home/user/videogear/data/batches/batch_006/input/MRVG/MRVG-Commutativity-06/dried_orange_slice/image.jpg",
+    "sha256": "1f5086a767b88c44eb51e919b3db2920165f3fa0db6622eed4b1845cc09f67fe",
+    "label": "reference image 3"
+   }
+  ]
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-22T21:00:15Z",
+ "template": "stage1_template_v6",
+ "thinking": {
+  "enable_thinking": false
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "c9d1930552e6dd674b27bd89e5e28727ac397e8480333d6a1ff95b6f44e95e30",
+   "native_frames": 81,
+   "native_fps": 16.0,
+   "native_width": 832,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "fc884be06b83e13977a0e2d7c6305fa7086c6eb8a7786afa795e3b4a017a54e3",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "0a8264b2980068f72dfdcc6177200c61dbc19c02203c0961bbb98629d7139e6b",
+     "index": 4,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5e8117d26b123238d31b171b1e5ae6f8ab85ecf0b979d66e587df7513c49f380",
+     "index": 8,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "0950e471195dc44f5bb20420599dc06a8485acf54422f57ac70b0393b4379896",
+     "index": 12,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "27f07140bf7bd615c2799adf02db28eb51be1bdade227654a9bfc4d223a395a2",
+     "index": 16,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "459173b3cf6c8fed620da3a3bb1e5cded3fa0a07df609cd6586700e43af3ea83",
+     "index": 20,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "1c0408e5cd3ec0ef94561943d345ae972b0375d861f1e0c3f21d26153529418d",
+     "index": 24,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "54c6d911f9f3f6e00fb195c901ba8490ee215fb750fdd743ff14db2791348e55",
+     "index": 28,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "cb4221adfd00b583b7f67fefaf597735ca90dcdc4b8da799ab6969a222b5877c",
+     "index": 32,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "f1fc298d9502f8cda2d5e38df5d2b7bc8bd238dca37ea2b72faf3334b03e010c",
+     "index": 36,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "3fbbe253aed73255ebeb64da8b41d18ce0dc0231650426c0c9c3968c14a3e9fe",
+     "index": 40,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "29d436077abde67ce75df06a0ea17423eb5110ad92e61e3c1bf18c47d578e6cc",
+     "index": 44,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "bddf5927109a0d3687523e8bf084ce6da73690e1b2d920fafcc81b591c26779d",
+     "index": 48,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d7434fea9621192d239077579b4baf79f30d8c4cef5c64889d58c601fe3cf81a",
+     "index": 52,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "885c3fd4672e123d34a3d116979ccf9f8ab4917089f0be003d3e9cfe42395ed2",
+     "index": 56,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "9554c9b135fbfae39ad8fca4e4837f944f88daee576ffdab113ac9c3f6c4d5cb",
+     "index": 60,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "e3e643b38fb66ab17a1cecc6a6bd2d866366f6ccd57f833fe2f277de924a83d9",
+     "index": 64,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "cbfae601d1795e3bc20a0d17f9fb54fe77a3251a7090c091dce2bb159ebb18f4",
+     "index": 68,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "e40e07b9a5bd34791ea8214978b13b3f4fb6961cc091f147edfc17cd1c5d7a19",
+     "index": 72,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "697133d9c08535fc82094203318443dc941f3899fd3ad88d3a869800b04fe3b0",
+     "index": 76,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "0c9946013dfa47fe110e0c795cba261f3616fed87de960fa512d164bb295d95c",
+     "index": 80,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "fc884be06b83e13977a0e2d7c6305fa7086c6eb8a7786afa795e3b4a017a54e3",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "0c9946013dfa47fe110e0c795cba261f3616fed87de960fa512d164bb295d95c",
+     "index": 80,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 672,
+    "rgb_sha256": "df361b609681e119c1b254427810282611965080bdbe6a0bc9719be03af27221",
+    "label": "reference image 1",
+    "file_sha256": "138d10853a17d8486f535b65d44cd9b13ac6e49af20890d4df6af333afdba351",
+    "slug": "wide_plate"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "19a128901de3503f906c39f8f423a5cf3c0bb0527aa77a700ad121619f290997",
+    "label": "reference image 2",
+    "file_sha256": "1d47077b687baf000f2798f88a5caed9bba43a8032a2a82c17d9f6a73238ffe0",
+    "slug": "glass_bead"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "3c50e635667c94f640b9818643784a7f29793b7a16392f28cbcbf0a6784ab9ed",
+    "label": "reference image 3",
+    "file_sha256": "1f5086a767b88c44eb51e919b3db2920165f3fa0db6622eed4b1845cc09f67fe",
+    "slug": "dried_orange_slice"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "key": "q01",
+   "qid": "start:orange"
+  },
+  {
+   "key": "q02",
+   "qid": "final:orange"
+  },
+  {
+   "key": "q03",
+   "qid": "start:beads"
+  },
+  {
+   "key": "q04",
+   "qid": "final:beads"
+  },
+  {
+   "key": "q05",
+   "qid": "event:beads"
+  },
+  {
+   "key": "q06",
+   "qid": "event:orange"
+  },
+  {
+   "key": "q07",
+   "qid": "order"
+  },
+  {
+   "key": "q08",
+   "qid": "stmt:plate"
+  },
+  {
+   "key": "q09",
+   "qid": "stmt:ref_plate"
+  },
+  {
+   "key": "q10",
+   "qid": "stmt:ref_beads"
+  },
+  {
+   "key": "q11",
+   "qid": "stmt:ref_orange"
+  },
+  {
+   "key": "q12",
+   "qid": "stmt:one"
+  },
+  {
+   "key": "q13",
+   "qid": "stmt:extra"
+  },
+  {
+   "key": "q14",
+   "qid": "visual:distortion"
+  },
+  {
+   "key": "q15",
+   "qid": "visual:broken_frames"
+  },
+  {
+   "key": "q16",
+   "qid": "visual:morph"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 0,
+   "raw": "{\"q01\": \"A\", \"q02\": \"E\", \"q03\": \"A\", \"q04\": \"E\", \"q05\": \"B\", \"q06\": \"B\", \"q07\": \"C\", \"q08\": \"B\", \"q09\": \"A\", \"q10\": \"A\", \"q11\": \"A\", \"q12\": \"B\", \"q13\": \"B\", \"q14\": \"A\", \"q15\": \"D\", \"q16\": \"A\"}",
+   "finish_reason": "stop",
+   "prompt_tokens": 13498,
+   "output_tokens": 129,
+   "seconds": 3.14
+  }
+ ],
+ "answers": {
+  "start:orange": "on the table to the left of the plate",
+  "final:orange": "cannot tell",
+  "start:beads": "in a small heap on the table to the right of the plate",
+  "final:beads": "cannot tell",
+  "event:beads": "no",
+  "event:orange": "no",
+  "order": "only one of them or neither",
+  "stmt:plate": "no",
+  "stmt:ref_plate": "yes",
+  "stmt:ref_beads": "yes",
+  "stmt:ref_orange": "yes",
+  "stmt:one": "no",
+  "stmt:extra": "no",
+  "visual:distortion": "none",
+  "visual:broken_frames": "severe",
+  "visual:morph": "none"
+ },
+ "seconds": {
+  "decode": 0.41,
+  "judge": 3.14,
+  "total": 3.56
+ },
+ "gpu_free_gib": {
+  "before": 54.35,
+  "after": 54.35
+ },
+ "ram_reserve_gib": {
+  "before": 102.45,
+  "after": 102.17724609375
+ },
+ "health": [
+  [
+   1795381211.9,
+   "51",
+   "1785 MHz",
+   "281.42 W",
+   "0x0000000000000000\n42",
+   "1785 MHz",
+   "90.08 W",
+   "0x0000000000000000"
+  ],
+  [
+   1795381214.0,
+   "56",
+   "1725 MHz",
+   "389.52 W",
+   "0x0000000000000004\n42",
+   "1785 MHz",
+   "90.01 W",
+   "0x0000000000000000"
+  ]
+ ]
+}

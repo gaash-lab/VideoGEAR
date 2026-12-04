@@ -1,0 +1,690 @@
+{
+ "call": {
+  "call_id": "bernini_r_1_3b__RVE-LWW-26__single",
+  "model": "bernini_r_1_3b",
+  "item": "RVE-LWW-26",
+  "path_key": "single",
+  "task": "RVE",
+  "video": "/home/user/videogear-models/bernini-r-1.3b/outputs/tier_c_20261017_RVE-LWW-26_single_seed0000.mp4",
+  "video_sha256": "bd3bf43de6ae3e73173bbaa50584b2352df943ee3bb53ea4e751b7fd214ed217",
+  "source": {
+   "path": "/home/user/videogear/data/batches/batch_026/input/RVE/RVE-LWW-26/hands_passing_a_bowl_of_green_beans_over_a_table/video.mp4",
+   "sha256": "9ada9dc98a32aa3ef2b2fadd2bf558027a9a1bd711e8975afc6f5f2ae6bdb5c2"
+  },
+  "references": [
+   {
+    "slug": "woman_serving_food_from_a_baking_tray_at_dinner",
+    "path": "/home/user/videogear/data/batches/batch_026/input/RVE/RVE-LWW-26/woman_serving_food_from_a_baking_tray_at_dinner/image.jpg",
+    "sha256": "fb20614ea13b6bd939391c9c6d23a78db6b43f4d4a96c2b8cb5f261d5be81e67",
+    "label": "reference image 1"
+   }
+  ]
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-16T19:34:14Z",
+ "template": "stage1_template_v6",
+ "thinking": {
+  "enable_thinking": true,
+  "reasoning_effort": "medium"
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "bd3bf43de6ae3e73173bbaa50584b2352df943ee3bb53ea4e751b7fd214ed217",
+   "native_frames": 81,
+   "native_fps": 16.0,
+   "native_width": 848,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "1dd2249e79bf7abcc86914fea982d485b2c8b9377b4d2835aec5eb60e91f7975",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "7a12b97aaaf650c705b34dd0e0660352f7ffc8e8edf8c477cf2c2e053efd9804",
+     "index": 4,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "26e1f784f725c3a20570ad4eac029769e3ba6959420da575f5b65f75490cfd05",
+     "index": 8,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "af0a6e7677ff43cf57d0bca281c5168eab799ead87269e391d3c468e15f12d5e",
+     "index": 12,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "3b48864c34f516cd719c1af15170162fc20a09670d96e0a6a92ee3701ba3d61a",
+     "index": 16,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c7a46861fe31e3a78315b9db9d8c6d179b57807d4dcf703c57b78d64f172688b",
+     "index": 20,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "acdfb2ab86b5079a253d0b413e160d623f69efb0e3e4adffb1b359654c7c89d6",
+     "index": 24,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c83dc07bd9a0629f16b7adee284e65f517fdade0ed86a8f4337f3c1fdb6aae7b",
+     "index": 28,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c8aefbda4fb89f3a7423d25ca6656fbf4c5a204b7baca1fd0e6f15c4ac45ad2f",
+     "index": 32,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "222fa134873f03d9d5ae237bfbdbf93e16a8f1563fe9c29f58ca2798f7102bd8",
+     "index": 36,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "475bc00615456a1b6085c889528c374329f9c0ac61b7ba6c88e03509cff8d6e5",
+     "index": 40,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "f9fd16e19207a1b9750231cb43a65a27773662464bc708d489903e56ec1e36b0",
+     "index": 44,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "610f94f2c6aee6fe7320f5e4f6bb4789248cdb3431d7ca415032082b1450c292",
+     "index": 48,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "be112bc8bd54edaa99f8eff71f13e286dbf57b2c12055f16495d954f5da95fcd",
+     "index": 52,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d7e1c9a1d29cca997a858963b1b16bf667a7983171899ad32d8a3f95ef334e5f",
+     "index": 56,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d30923ac488e6cc25fa9498cbe78e8eb4332f60cb79b12ad4ebd5762dd51eda5",
+     "index": 60,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a7ee6e6fc650b909c8c6c2b7ee57da2219aee92f0da76faaec68bcd743a51f78",
+     "index": 64,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d4d1ccbe3b82399b0014d0051be868d3fcadc04fc041a67f852b5ff9d1da40af",
+     "index": 68,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "100f5bf8af85d6565ab3518823be68aeb82de3a70eba11947594776c7dd7aeb4",
+     "index": 72,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "27dbb570190f3f6c42d4d3e11f64733246afd476d768a6d9a806b4e1f574a0e6",
+     "index": 76,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "bc3a7336f3194519aeb00f9bce82313547310df458a0fc7c26bb3455385a5f92",
+     "index": 80,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "1dd2249e79bf7abcc86914fea982d485b2c8b9377b4d2835aec5eb60e91f7975",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "bc3a7336f3194519aeb00f9bce82313547310df458a0fc7c26bb3455385a5f92",
+     "index": 80,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "d6581469322fc4c80657045f6b5f568ff864d0a3399b9857f56ade40ee6b8db2",
+    "index": 0,
+    "time_s": 0.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "f7a5660d690f045d8f6c8458033768609540f3fcbdbd4f04814da195f23002b5",
+    "index": 4,
+    "time_s": 0.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "d9e68a7faa9afac539c259d9562720b442c64e9a5336f4a5565aba629e709261",
+    "index": 8,
+    "time_s": 0.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "28a100e4125a27c79a14f2b3e49939eca1d0c38d08013ecffa133babcab936ec",
+    "index": 12,
+    "time_s": 0.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "41a632e9c5c81d05dda6d1f49e9888899e225cf766ceeee75d210b7fc6b4cab1",
+    "index": 16,
+    "time_s": 1.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "aeb16f1765f005cc76bbbd565490b635cddae6ac427462cbb9bd1f3968cd0b6f",
+    "index": 20,
+    "time_s": 1.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "fa81a388ecafc26d5674a9046019d61f31d3a8b2d710ae13510b6f7b7edbc934",
+    "index": 24,
+    "time_s": 1.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "779accbe548a91bb44b6617012693e51978f9901d70d6cbaa205ab25d24a541e",
+    "index": 28,
+    "time_s": 1.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "17b4948911fc25acd73123ca15176bccdd2d4745d9603b4ec81ec859b51b53aa",
+    "index": 32,
+    "time_s": 2.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "f9bac014c3dfeec9cb93c5964ad1847f6f2aa1a26b30c2c1fbc96316431a12af",
+    "index": 36,
+    "time_s": 2.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "809be9a4330e43e35c15b7d7cc9eed718043187fb2733b0ea28cd08d983850af",
+    "index": 40,
+    "time_s": 2.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "5ec4a8ee4fcd74375bfe1de3a383de010559751811134196dae77d4e7908e922",
+    "index": 44,
+    "time_s": 2.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "9a4588b454884ad6a4d1e50e0b0d043a01c486ee2bfb05946a9d3fba38fc7f85",
+    "index": 48,
+    "time_s": 3.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "d59265409eca95f7f97223411ce02ffc6c26077caea924bf4fd147a58c7f1880",
+    "index": 52,
+    "time_s": 3.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "320c4d781304c5694a0cd63407c5f00a9bdfc24546a07a26b43841d2d1243007",
+    "index": 56,
+    "time_s": 3.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "ae35e53b1e5e43a26b1c5189e70b0404c59301f38b328d66b37114513db73355",
+    "index": 60,
+    "time_s": 3.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "552e39d32e03cb00ebc329cdd81390720a3333e716b5603e00ee0596b5e5a786",
+    "index": 64,
+    "time_s": 4.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "d5738ca1bc1ca56aedb490d872b1fd3468bbeca318eec57f8bf62157b5f09e7c",
+    "index": 68,
+    "time_s": 4.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "9daadf4f5280189dbed2e27b8b570a327ad82e720cd7155f7dd2c5dd0e8a66d2",
+    "index": 72,
+    "time_s": 4.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "73b30ccdcff60cb334bcb4771ac867432c41b74dba1d9d336fa2899d36b88ec9",
+    "index": 76,
+    "time_s": 4.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "2d365cdad5029a0ff696531c468e1f617bf83e289d4968812561c35276dff65b",
+    "index": 80,
+    "time_s": 5.0
+   }
+  ],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "516d597c9b39332cfa9b09fc838a9f30de28b1113ed6774f859d5ba6e7766a5d",
+    "label": "reference image 1",
+    "file_sha256": "fb20614ea13b6bd939391c9c6d23a78db6b43f4d4a96c2b8cb5f261d5be81e67",
+    "slug": "woman_serving_food_from_a_baking_tray_at_dinner"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "key": "q01",
+   "qid": "start:tl"
+  },
+  {
+   "key": "q02",
+   "qid": "final:tl"
+  },
+  {
+   "key": "q03",
+   "qid": "event:one"
+  },
+  {
+   "key": "q04",
+   "qid": "detail:one:d1"
+  },
+  {
+   "key": "q05",
+   "qid": "event:two"
+  },
+  {
+   "key": "q06",
+   "qid": "order"
+  },
+  {
+   "key": "q07",
+   "qid": "stmt:src"
+  },
+  {
+   "key": "q08",
+   "qid": "stmt:keep"
+  },
+  {
+   "key": "q09",
+   "qid": "stmt:ref"
+  },
+  {
+   "key": "q10",
+   "qid": "stmt:extra"
+  },
+  {
+   "key": "q11",
+   "qid": "visual:distortion"
+  },
+  {
+   "key": "q12",
+   "qid": "visual:broken_frames"
+  },
+  {
+   "key": "q13",
+   "qid": "visual:morph"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 0,
+   "raw": "Let me carefully analyze the frames of the video to check.\n\nThe video to check has frames at 0.00s, 0.25s, 0.50s, etc. The first frame (0.00s) and the larger first frame show an opaque blue square in the top-left corner. The reference image 1 is a woman serving food from a baking tray (a different scene entirely - a kitchen scene with a woman in tan coat).\n\nLet me look at the top-left corner across frames:\n- 0.00s: opaque blue square in top-left\n- 0.25s: opaque blue square (smaller, vertical rectangle) in top-left\n- 0.50s: no blue square, just the table scene / patterned clothing\n- 0.75s onward: no blue square\n\nSo at the start, the top-left corner is covered by an opaque blue square. At the end (5.00s), the top-left shows the table scene (chair, floor) - nothing covering it.\n\nq01: At start, top-left corner covered by? B) opaque blue square, with no serving food picture. Yes, the first frame shows a blue square. There's no picture of woman serving food in that corner. So B.\n\nq02: At end, top-left corner? The last frame shows the table scene (chair, floor) in top-left. So A) nothing; the table scene shows there.\n\nq03: Does an opaque blue square fixed to screen laid over top-left happen? At 0.00s and 0.25s we see the blue square. But is it \"fixed to the screen\"? It appears in top-left in first two frames then disappears. The question asks if this happens. We see the blue square present at start. So yes, A.\n\nWait, but the rule: an action happens only if you can see it take place (earlier frame state before, later frame change). Here the blue square is present at 0.00 and 0.25 then gone at 0.50. The \"laid over\" action - we see it present then removed. Hmm. The statement is \"An opaque blue square, fixed to the screen, is laid over the top-left corner.\" We see the square in the first frames. Whether it's \"laid over\" as an action... The square is there at start. I think the intended answer is yes, the square appears. Let's think about q05 and q06 which reference swapping.\n\nq05: Does the blue square get swapped for the complete reference image in that corner? The reference image 1 is the woman serving food. Do we ever see that picture in the top-left corner? Looking at frames, I never see the woman-serving-food picture in the corner. The corner just goes from blue square to normal table scene. So no swap to reference image. So B) no.\n\nq06: Which happens earlier? A) blue square laid over; B) swapped for reference image. Since B never happens, and A happens (square present), then A happens earlier? But C says \"only one of them or neither\". Hmm. The phrasing \"only one of them or neither\" is for when only one of the two listed events occurs. Since only A occurs (the square is present), the answer would be... Actually the question \"which of these happens earlier\" - if only one happens, then that one is the earlier one. But option C \"only one of them or neither\" seems to be the catch-all when you can't determine ordering because one doesn't happen. Let's think.\n\nActually these questions are from a template. q06 likely expects: if both happen, pick the earlier; if only one or neither, pick C. Since B (swap to reference image) does not happen, only A happens, so \"only one of them\" \u2192 C.\n\nHmm but A does happen. The option C text \"only one of them or neither\" means the situation is that only one (or neither) of the two events occurs, so you can't say which is earlier. I'll go with C.\n\nLet me reconsider q03. The blue square is present at 0.00 and 0.25. So we do see the square over the top-left. The statement \"is laid over\" - we see it there. I'll say yes A.\n\nq04: Is the square about a quarter of the picture wide? In the first frame, the blue square spans from left edge to about x=300 out of 1280 width? Let's look. The larger first frame is 1280 wide. The blue square right edge is around x=300 (in the 1280 image, the square ends around 23% width). Actually in the 0.00s frame (1280 wide), the blue square goes from ~110 to ~300? Let's look: the blue square left edge ~110, right edge ~300. That's about 190 px wide out of 1280 = ~15%. Hmm \"about a quarter\" = 25%. 15% is not a quarter. But in the 0.25s frame the square is narrower. Hard to say. The first frame larger: blue square from x\u2248110 to x\u2248300, width \u2248190/1280 \u2248 0.15. Not a quarter. So B) no? But maybe they consider it about a quarter. Let's look more carefully at the larger first frame. The image width 1280. The blue rectangle appears to start near left ~110 and end ~300. That's less than a quarter. Hmm.\n\nActually maybe I should look at the 0.00s frame which is 1280x800. The blue square: left edge around x=110, top y=0, right edge x=300, bottom y=235. Width ~190. Quarter of 1280 = 320. So 190 is not a quarter. So answer B no.\n\nBut the question might be approximate. \"about a quarter\" - 190/1280 = 15%, that's more like a sixth. I'd say no.\n\nHmm, but maybe the intended reading: the square covers top-left corner and is roughly a quarter width. Let's look at the 0.25s frame: square from x=110 to x=235, width ~125, even smaller. So definitely not a quarter. I'll answer B.\n\nWait, but maybe I'm misjudging pixel positions. Let's look at the larger first frame description: the blue square occupies the upper-left, roughly from 8% to 23% horizontally. That's ~15% width. Not a quarter. So B.\n\nq07: At start, hands pass white bowl of green beans from one person to another above a set table while camera follows bowl. At 0.00s we see two people's hands holding the bowl (one in blue, one with red nails/bangles). The bowl is being passed. The camera follows the bowl through the video (the bowl moves across frames as the person in colorful dress carries it). At the start yes hands pass the bowl. So A yes.\n\nq08: For whole video, hands, bowl, camera movement stay as filmed (i.e., match source). The source video frames match the check video frames (the check video is the source with a blue square overlay at start). The hands/bowl/camera appear consistent. So yes A.\n\nq09: Whenever it can be seen, does the picture show the whole of reference image 1? The reference image 1 (woman serving food) never appears in the video to check. So \"whenever it can be seen\" - it's never seen, so cannot tell? The rule: a statement that begins \"Whenever it can be seen\" is \"cannot tell\" when the object never appears. So C.\n\nq10: For whole video, apart from source video content and the square and the picture, no other object/person/animal/text appears. The \"picture\" (reference image) never appears, but that's fine. We see only the source content plus the blue square. No extra text/objects. So yes A.\n\nq11: Worst warping/melting of hands/bodies/faces/objects? The hands look normal across frames. The blue square is an overlay, not warping. I see no warping. So A none.\n\nq12: Worst noisy/blank/corrupted/torn frames? The blue square is a clean overlay, not corruption. Frames look fine. So A none.\n\nq13: Worst case of object changing shape/turning into another without visible action? The blue square appears/disappears but that's an overlay edit, not an object in the scene morphing. The hands/bowl consistent. So A none.\n\nLet me double check q03 vs q05 consistency. q03 yes (square present). q05 no (no swap to reference image). q06 then only A happens \u2192 C.\n\nNow q01: B. q02: A.\n\nLet me double check q02 end frame top-left: last frame shows top-left as floor/chair (table scene). Yes nothing covering. A.\n\nNow finalize.\n\nq04: I'll commit to B (no, not a quarter). Hmm but risk. Let's look once more at the larger first frame. The blue square's right edge relative to total width: The image is 1280 wide. The square right edge looks to be at about 23% (\u2248300px). Left edge at about 8% (\u2248110px). So width \u224815%. A quarter would be 25% (320px). 15% is notably less. I'll say B.\n\nActually, \"about a quarter of the picture wide\" might refer to the square's width being about 1/4 of the picture's width. 15% vs 25% - \"about\" is generous but 15% is closer to a sixth. I think the intended answer might be yes if they think it's a quarter. Hmm. This is too uncertain. Let's look at the 0.00s (non-larger) frame: same proportions. The square width ~190/1280.\n\nI'll go with B (no) because it's clearly less than a quarter.\n\nHold on, maybe I should reconsider: maybe the square in the larger first frame actually spans from x=110 to x=300 which is 190, but the picture width in that larger image might be 1280. Yes.\n\nI'll commit B.\n\nNow produce JSON.\n</think>{\"q01\": \"B\", \"q02\": \"A\", \"q03\": \"A\", \"q04\": \"B\", \"q05\": \"B\", \"q06\": \"C\", \"q07\": \"A\", \"q08\": \"A\", \"q09\": \"C\", \"q10\": \"A\", \"q11\": \"A\", \"q12\": \"A\", \"q13\": \"A\"}",
+   "finish_reason": "stop",
+   "prompt_tokens": 21853,
+   "output_tokens": 2484,
+   "seconds": 36.12
+  }
+ ],
+ "answers": {
+  "start:tl": "an opaque blue square, with no serving food picture",
+  "final:tl": "nothing; the table scene shows there",
+  "event:one": "yes",
+  "detail:one:d1": "no",
+  "event:two": "no",
+  "order": "only one of them or neither",
+  "stmt:src": "yes",
+  "stmt:keep": "yes",
+  "stmt:ref": "cannot tell",
+  "stmt:extra": "yes",
+  "visual:distortion": "none",
+  "visual:broken_frames": "none",
+  "visual:morph": "none"
+ },
+ "seconds": {
+  "decode": 0.64,
+  "judge": 36.12,
+  "total": 36.77
+ },
+ "gpu_free_gib": {
+  "before": 5.68,
+  "after": 5.68
+ },
+ "ram_reserve_gib": {
+  "before": 172.91,
+  "after": 172.548583984375
+ },
+ "health": [
+  [
+   1794857618.6,
+   "70",
+   "1785 MHz",
+   "216.01 W",
+   "0x0000000000000000\n64",
+   "1785 MHz",
+   "292.72 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794857620.7,
+   "76",
+   "930 MHz",
+   "394.95 W",
+   "0x0000000000000004\n64",
+   "1785 MHz",
+   "292.82 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794857622.7,
+   "74",
+   "1530 MHz",
+   "396.44 W",
+   "0x0000000000000004\n65",
+   "1785 MHz",
+   "301.36 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794857624.8,
+   "73",
+   "1500 MHz",
+   "396.83 W",
+   "0x0000000000000004\n65",
+   "1785 MHz",
+   "328.25 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794857626.8,
+   "74",
+   "1485 MHz",
+   "397.66 W",
+   "0x0000000000000004\n64",
+   "1785 MHz",
+   "300.50 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794857628.9,
+   "74",
+   "1485 MHz",
+   "396.30 W",
+   "0x0000000000000004\n65",
+   "1785 MHz",
+   "301.51 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794857630.9,
+   "74",
+   "1455 MHz",
+   "397.09 W",
+   "0x0000000000000004\n65",
+   "1785 MHz",
+   "308.52 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794857633.0,
+   "74",
+   "1485 MHz",
+   "396.92 W",
+   "0x0000000000000004\n64",
+   "1785 MHz",
+   "304.66 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794857635.0,
+   "74",
+   "1500 MHz",
+   "397.06 W",
+   "0x0000000000000004\n65",
+   "1785 MHz",
+   "317.23 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794857637.1,
+   "74",
+   "1470 MHz",
+   "397.14 W",
+   "0x0000000000000004\n65",
+   "1785 MHz",
+   "302.57 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794857639.1,
+   "74",
+   "1500 MHz",
+   "396.91 W",
+   "0x0000000000000004\n64",
+   "1785 MHz",
+   "299.76 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794857641.1,
+   "74",
+   "1500 MHz",
+   "397.09 W",
+   "0x0000000000000004\n65",
+   "1785 MHz",
+   "307.13 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794857643.2,
+   "74",
+   "1485 MHz",
+   "397.16 W",
+   "0x0000000000000004\n65",
+   "1785 MHz",
+   "322.20 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794857645.2,
+   "74",
+   "1470 MHz",
+   "396.72 W",
+   "0x0000000000000004\n65",
+   "1785 MHz",
+   "318.77 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794857647.3,
+   "74",
+   "1470 MHz",
+   "396.85 W",
+   "0x0000000000000004\n64",
+   "1785 MHz",
+   "298.85 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794857649.3,
+   "74",
+   "1470 MHz",
+   "397.10 W",
+   "0x0000000000000004\n64",
+   "1785 MHz",
+   "290.56 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794857651.4,
+   "74",
+   "1470 MHz",
+   "397.32 W",
+   "0x0000000000000004\n65",
+   "1785 MHz",
+   "309.18 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794857653.4,
+   "74",
+   "1440 MHz",
+   "397.04 W",
+   "0x0000000000000004\n66",
+   "1785 MHz",
+   "302.76 W",
+   "0x0000000000000000"
+  ]
+ ]
+}

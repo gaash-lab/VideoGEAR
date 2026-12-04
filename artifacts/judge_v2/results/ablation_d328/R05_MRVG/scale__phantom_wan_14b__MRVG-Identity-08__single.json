@@ -1,0 +1,408 @@
+{
+ "call": {
+  "call_id": "scale__phantom_wan_14b__MRVG-Identity-08__single",
+  "arm": "scale",
+  "model": "phantom_wan_14b",
+  "item": "MRVG-Identity-08",
+  "path_key": "single",
+  "task": "MRVG",
+  "video": "/home/user/videogear-models/phantom-wan-14b/outputs/ablation_d328_scale_MRVG-Identity-08_None_seed0000.mp4",
+  "video_sha256": "5986f1a161b9bf67e81c49fb96fc55bfb50e97a9c0aeb2396f9e94b131a8c982",
+  "source": null,
+  "references": [
+   {
+    "slug": "three_matryoshka_dolls_on_black_background",
+    "path": "/home/user/videogear/data/batches/batch_008/input/MRVG/MRVG-Identity-08/three_matryoshka_dolls_on_black_background/image.jpg",
+    "sha256": "e6b193f7e06c286117c4c71941aac6a84c11dec6b1b5f9c8e15ccfa871218bca",
+    "label": "reference image 1"
+   },
+   {
+    "slug": "two_traditional_japanese_dolls_on_wooden_shelf",
+    "path": "/home/user/videogear/data/batches/batch_008/input/MRVG/MRVG-Identity-08/two_traditional_japanese_dolls_on_wooden_shelf/image.jpg",
+    "sha256": "4441e1805ac97888ddab9dac694ac646e9af76c461d5728818d3884d3380a41f",
+    "label": "reference image 2"
+   },
+   {
+    "slug": "colourful_alebrije_fish_sculpture",
+    "path": "/home/user/videogear/data/batches/batch_008/input/MRVG/MRVG-Identity-08/colourful_alebrije_fish_sculpture/image.jpg",
+    "sha256": "3369a3a0440d492812cd50353c096bfa9e9328c078d32129d4c7fce1664d7cb6",
+    "label": "reference image 3"
+   }
+  ]
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-22T21:06:41Z",
+ "template": "stage1_template_v6",
+ "thinking": {
+  "enable_thinking": false
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "5986f1a161b9bf67e81c49fb96fc55bfb50e97a9c0aeb2396f9e94b131a8c982",
+   "native_frames": 81,
+   "native_fps": 16.0,
+   "native_width": 832,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "dbf5d299ec16ef139f8b371c4409107e34f6d21071967b9c33d39b04bee6be41",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5cb7abb86babf83bf73734cae5e96648e851dad66dec85a7d54ff2a010140e51",
+     "index": 4,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "20f46850b7e159264c41709998f302da627e745424722f233c3db7b797a15b6f",
+     "index": 8,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "bc2f42f28441eaa8b5adfcc66dd0afc039761b9f2001f4e1c6426a247e0548fc",
+     "index": 12,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "818cdee9048644db169214628098c160bb9f4191142841d60125164cef45e34b",
+     "index": 16,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "ac6c75e17cee0122bb8b0b27d655c199f960da483b42abff400a536f83bc3af3",
+     "index": 20,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5c4860256b01dd6590b7f02d1982cd8b0c3ffdb73e7aed19a5052962a2f27dea",
+     "index": 24,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "06e3cf8e5dfeba68a5a6ba7ebcf65f23e66d8a1ff8e4fa15478fd5b6dd7a34c5",
+     "index": 28,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "f99897e4806b175d3392e8c37d17752b8408ba3488ac5850537b196166380f91",
+     "index": 32,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "651633a19bd2a1693bcbff1fba1454f4fcfb1fc676a60d1ae9f4d2e07d692008",
+     "index": 36,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "f4e8414d11c07b0408f18f7523adfb3ac90c867fe4534f3c12e180d9b2ba1da6",
+     "index": 40,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "e3d1ad06a7fb012fe8667f54af79660d6277781ce2043fbe6ce7673956eb6eb5",
+     "index": 44,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d407c9a4d80fc860a81562ae2fc4dcba244d644ab2131b37f70b23e300d5e66e",
+     "index": 48,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "1d0b95ee7ed2016ee9607992b08d923659013de345a98c8797aeb9b49f43bf06",
+     "index": 52,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "6305714602dc93919aa5cb1b4e1abb441eda2992c2dd58e2a045d1d5f39609c1",
+     "index": 56,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b455ebf75eafb796fe7a807c8b4c54ab439e302b907c1800e29f8ce2e64bca92",
+     "index": 60,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "2ece3ec6b42d90554aaca80038d6c5e359dd9172d0238f76c380fb081efbd8ff",
+     "index": 64,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "7944ba09f8c9f9a791d972b6bebbb4972d8630baf3f4e15757409227121b87d1",
+     "index": 68,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "16e3e1acfa9e5c82d6931d1572368983426ad9518be0998d61e04f2478f06764",
+     "index": 72,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5f27921e988121a841b89626586a4ec85309c0e24c000f2ac3ea34f25107fa95",
+     "index": 76,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "f8f618ec35e25f5cfd7d490eea211b7ebae31e64567c8ab617123ed48f62ed39",
+     "index": 80,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "dbf5d299ec16ef139f8b371c4409107e34f6d21071967b9c33d39b04bee6be41",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "f8f618ec35e25f5cfd7d490eea211b7ebae31e64567c8ab617123ed48f62ed39",
+     "index": 80,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "d8efcfeb3eeed3c363f21aa8ead215d80f57ce01bf358bdad9b0a9260bab7319",
+    "label": "reference image 1",
+    "file_sha256": "e6b193f7e06c286117c4c71941aac6a84c11dec6b1b5f9c8e15ccfa871218bca",
+    "slug": "three_matryoshka_dolls_on_black_background"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "07c3f343b3eb967d3f83d026bfa5575eec27376b74a5e31a5003d1e9fd8a29af",
+    "label": "reference image 2",
+    "file_sha256": "4441e1805ac97888ddab9dac694ac646e9af76c461d5728818d3884d3380a41f",
+    "slug": "two_traditional_japanese_dolls_on_wooden_shelf"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "d66341795116f77517840cbebb98f81eb638c32a31056b4d971f6d13b85598d8",
+    "label": "reference image 3",
+    "file_sha256": "3369a3a0440d492812cd50353c096bfa9e9328c078d32129d4c7fce1664d7cb6",
+    "slug": "colourful_alebrije_fish_sculpture"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "key": "q01",
+   "qid": "start:place"
+  },
+  {
+   "key": "q02",
+   "qid": "final:place"
+  },
+  {
+   "key": "q03",
+   "qid": "stmt:still"
+  },
+  {
+   "key": "q04",
+   "qid": "stmt:keep"
+  },
+  {
+   "key": "q05",
+   "qid": "stmt:scene"
+  },
+  {
+   "key": "q06",
+   "qid": "stmt:dolls"
+  },
+  {
+   "key": "q07",
+   "qid": "stmt:fish"
+  },
+  {
+   "key": "q08",
+   "qid": "stmt:mat"
+  },
+  {
+   "key": "q09",
+   "qid": "stmt:light"
+  },
+  {
+   "key": "q10",
+   "qid": "stmt:cut"
+  },
+  {
+   "key": "q11",
+   "qid": "stmt:ref1"
+  },
+  {
+   "key": "q12",
+   "qid": "stmt:ref2"
+  },
+  {
+   "key": "q13",
+   "qid": "stmt:ref3"
+  },
+  {
+   "key": "q14",
+   "qid": "stmt:extra"
+  },
+  {
+   "key": "q15",
+   "qid": "visual:distortion"
+  },
+  {
+   "key": "q16",
+   "qid": "visual:broken_frames"
+  },
+  {
+   "key": "q17",
+   "qid": "visual:morph"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 0,
+   "raw": "{\"q01\": \"B\", \"q02\": \"B\", \"q03\": \"A\", \"q04\": \"A\", \"q05\": \"B\", \"q06\": \"A\", \"q07\": \"B\", \"q08\": \"B\", \"q09\": \"A\", \"q10\": \"B\", \"q11\": \"A\", \"q12\": \"A\", \"q13\": \"A\", \"q14\": \"B\", \"q15\": \"A\", \"q16\": \"A\", \"q17\": \"A\"}",
+   "finish_reason": "stop",
+   "prompt_tokens": 13434,
+   "output_tokens": 137,
+   "seconds": 3.97
+  }
+ ],
+ "answers": {
+  "start:place": "in another arrangement",
+  "final:place": "in another arrangement",
+  "stmt:still": "yes",
+  "stmt:keep": "yes",
+  "stmt:scene": "no",
+  "stmt:dolls": "yes",
+  "stmt:fish": "no",
+  "stmt:mat": "no",
+  "stmt:light": "yes",
+  "stmt:cut": "no",
+  "stmt:ref1": "yes",
+  "stmt:ref2": "yes",
+  "stmt:ref3": "yes",
+  "stmt:extra": "no",
+  "visual:distortion": "none",
+  "visual:broken_frames": "none",
+  "visual:morph": "none"
+ },
+ "seconds": {
+  "decode": 0.51,
+  "judge": 3.97,
+  "total": 4.48
+ },
+ "gpu_free_gib": {
+  "before": 58.58,
+  "after": 54.37
+ },
+ "ram_reserve_gib": {
+  "before": 102.71,
+  "after": 102.44100189208984
+ },
+ "health": [
+  [
+   1795381597.8,
+   "49",
+   "1785 MHz",
+   "95.15 W",
+   "0x0000000000000000\n43",
+   "1785 MHz",
+   "90.43 W",
+   "0x0000000000000000"
+  ],
+  [
+   1795381599.8,
+   "56",
+   "945 MHz",
+   "407.28 W",
+   "0x0000000000000004\n43",
+   "1785 MHz",
+   "90.13 W",
+   "0x0000000000000000"
+  ]
+ ]
+}

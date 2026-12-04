@@ -1,0 +1,558 @@
+{
+ "call": {
+  "call_id": "wan2_1_vace_1_3b__MRVG-Inverse-17__single",
+  "model": "wan2_1_vace_1_3b",
+  "item": "MRVG-Inverse-17",
+  "path_key": "single",
+  "task": "MRVG",
+  "video": "/home/user/videogear-models/wan2.1-vace-1.3b/outputs/tier_b_20261017_MRVG-Inverse-17_single_seed0000.mp4",
+  "video_sha256": "e1e8beb586cd4a25dc1446d0c913f17ac13637fb2895cadb45774dd8ee910c02",
+  "source": null,
+  "references": [
+   {
+    "slug": "glass_petri_dish_with_water_drops",
+    "path": "/home/user/videogear/data/batches/batch_017/input/MRVG/MRVG-Inverse-17/glass_petri_dish_with_water_drops/image.jpg",
+    "sha256": "7515e936546cab5e2bd2501295ae13016ed6fe68dfab0bec0d6f5a1435badb21",
+    "label": "reference image 1"
+   },
+   {
+    "slug": "grey_beach_pebbles_on_sand",
+    "path": "/home/user/videogear/data/batches/batch_017/input/MRVG/MRVG-Inverse-17/grey_beach_pebbles_on_sand/image.jpg",
+    "sha256": "74e019a2828ccba73f75c29f6aeaf911057a973eeb5c14820007e71b72437790",
+    "label": "reference image 2"
+   },
+   {
+    "slug": "natural_sea_sponge",
+    "path": "/home/user/videogear/data/batches/batch_017/input/MRVG/MRVG-Inverse-17/natural_sea_sponge/image.jpg",
+    "sha256": "78383f75d4c6ce5c71a0f6106346bf2681032bd77609d7029b538262bff86b07",
+    "label": "reference image 3"
+   }
+  ]
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-16T20:31:38Z",
+ "template": "stage1_template_v6",
+ "thinking": {
+  "enable_thinking": true,
+  "reasoning_effort": "medium"
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "e1e8beb586cd4a25dc1446d0c913f17ac13637fb2895cadb45774dd8ee910c02",
+   "native_frames": 81,
+   "native_fps": 16.0,
+   "native_width": 832,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c462a0a8d61f8fe26406b802fe34c540df8f94de66483de77c7f78a59cb58475",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "cd4a83b45d0a43a7073661d47310cfd6f0b57d80b0b4e64ded96f5ee3d564958",
+     "index": 4,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "bdb52705c717a27860ad753891d157dd86c5fb42ecafbd511813a5e6142f6fb9",
+     "index": 8,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "fffffbe8d7107223582ac3e8183cde05cf4c1375d7902ead237df3b18c54ad35",
+     "index": 12,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "118068fbead7fcbcfd43dd738b2e2cf0e9f4e4acab0902c69759da8d99887995",
+     "index": 16,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "73a6245a143545ddfc36e5f7bc2eb3fe6457b771e729e29e7fbbc8df15d434e5",
+     "index": 20,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "ab9a8a99022819460a55c45b9d6e9d00416b2e66f2e43e7647b2a054f65f8e9f",
+     "index": 24,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "0816f3554d2a73242fbd5a4d2b435e7f18efbb8a8d7635bd09b931a077498431",
+     "index": 28,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "859106f359ce40b8c2e8257a428f96b1c9481668eb0f7265e5f7c2eec85df98b",
+     "index": 32,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "f7b02c4b4a69986565f22644433b179562ccb61b490e774c34224336a6312577",
+     "index": 36,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "e919a52e003bf646fdb1e348df44815441ec560cb30217e452f1bdab14fa056c",
+     "index": 40,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "f30fc8246e7455f7cc4188d1fb7a742458bdfc338a8f442652934fd81c3ad633",
+     "index": 44,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "fcdba0bc4031cb57900f75fc7c8933c74ff1a720db9741198d16b1b5a0d9676a",
+     "index": 48,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5f30e4d18bc8ec593ba4b9e2f8b8b7a7ee5ff796a418c0115636cb329660956c",
+     "index": 52,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c45873b915de936e61e461d6ab6ed9dae8674a35bd61b8102df2f7ce84ce3746",
+     "index": 56,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "2f6b29d9d922747f8279af4904513abdb80998e3e1b8848cffc4698232f7b8a0",
+     "index": 60,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "3153d64d74be258ae99fec3713325f68314285fd48f6066211ea0bce30409fcf",
+     "index": 64,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "6ed8c488bce57cd2ff115d75fa75b09f71799ef6ee7f6d22b19295d0965e1f91",
+     "index": 68,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "abb93cc045e883159872050b0d0b4592945b70b836c489cb605df5dbc87b11fc",
+     "index": 72,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "e7d473a38d6854e88eda21d1951eeae50330c7299b7fac1f7fb547ecee749d79",
+     "index": 76,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "53ba77917eb43bae490505441faeecd53f5b871a7d33c1aa43c63015111b77ff",
+     "index": 80,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c462a0a8d61f8fe26406b802fe34c540df8f94de66483de77c7f78a59cb58475",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "53ba77917eb43bae490505441faeecd53f5b871a7d33c1aa43c63015111b77ff",
+     "index": 80,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "133208dc8b8d24f251c93c7eb8b3e2d4122135d8cf5c76fc313cde963810f737",
+    "label": "reference image 1",
+    "file_sha256": "7515e936546cab5e2bd2501295ae13016ed6fe68dfab0bec0d6f5a1435badb21",
+    "slug": "glass_petri_dish_with_water_drops"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "b69fcfa6501b10e34ec8904504084c22eae0dda1c8e1d302dbe084ef77066623",
+    "label": "reference image 2",
+    "file_sha256": "74e019a2828ccba73f75c29f6aeaf911057a973eeb5c14820007e71b72437790",
+    "slug": "grey_beach_pebbles_on_sand"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 800,
+    "rgb_sha256": "9a28dd1f0e4fc9d4f0c341f5a2bf55471f0af32b56cbb17f01d2d9feae687be2",
+    "label": "reference image 3",
+    "file_sha256": "78383f75d4c6ce5c71a0f6106346bf2681032bd77609d7029b538262bff86b07",
+    "slug": "natural_sea_sponge"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "key": "q01",
+   "qid": "start:pebble"
+  },
+  {
+   "key": "q02",
+   "qid": "final:pebble"
+  },
+  {
+   "key": "q03",
+   "qid": "event:back"
+  },
+  {
+   "key": "q04",
+   "qid": "event:go"
+  },
+  {
+   "key": "q05",
+   "qid": "order"
+  },
+  {
+   "key": "q06",
+   "qid": "stmt:scene"
+  },
+  {
+   "key": "q07",
+   "qid": "stmt:ref1"
+  },
+  {
+   "key": "q08",
+   "qid": "stmt:ref2"
+  },
+  {
+   "key": "q09",
+   "qid": "stmt:ref3"
+  },
+  {
+   "key": "q10",
+   "qid": "stmt:extra"
+  },
+  {
+   "key": "q11",
+   "qid": "visual:distortion"
+  },
+  {
+   "key": "q12",
+   "qid": "visual:broken_frames"
+  },
+  {
+   "key": "q13",
+   "qid": "visual:morph"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 0,
+   "raw": "Let me analyze the video frames carefully.\n\nThe video shows a dark wooden table with three objects: a glass bowl (petri dish-like) with water on the left, a pale sea sponge in the middle, and a smooth grey pebble on the right.\n\nq01: At start (0.00s), the smooth grey pebble is on the table on the right. Answer A.\n\nq02: At end (5.00s), there's a pebble on top of the sponge AND a pebble on the table on the right. Wait, let me look. At the end, the sponge has a pebble on top, and there's also a pebble on the right. So \"the smooth grey pebble\" - which one? The question asks where is the smooth grey pebble. There are two pebbles visible at the end. Hmm. Actually at the start there was one pebble on the right. Then a hand brings in a second pebble (at 0.50s we see a hand holding a pebble) and places it on the sponge. So at the end there are two pebbles: one on the sponge, one on the right.\n\nThe question q02 \"Where is the smooth grey pebble?\" is ambiguous but likely refers to the original one which is on the table on the right. But there's also one on the sponge. Hmm. Let's think about the intended answer. The original pebble on the right stays on the right throughout. The hand picks up a different pebble (from off-screen? at 0.50s a hand holds a pebble that wasn't there before) and places it on the sponge. So at the end, the pebble on the right is the original, and the one on the sponge is the new one.\n\nSo q02: the smooth grey pebble (original) is on the table on the right. Answer A.\n\nBut wait, both pebbles look like smooth grey pebbles. The question is singular. Given the start had one on the right, and that one remains on the right, the answer for \"the pebble\" at the end is on the table on the right. Answer A.\n\nq03: Does the hand lift the pebble off and put it back on the table on the right? Looking at frames: at 0.50s hand holds a pebble near the right pebble. At 0.75s-1.75s hand moves pebble to sponge and places it. At 2.00s hand is near the right pebble (touching it?). At 2.25s hand gone, right pebble still there. I don't see the hand lifting the right pebble off and putting it back. The hand places a pebble on the sponge. So q03 = no. Answer B.\n\nq04: A hand sets the pebble on top of the sponge. Yes, we see the hand move a pebble onto the sponge and release it (1.75s-2.00s). Answer A.\n\nq05: Which happens earlier? A) hand lifts pebble off and puts back on right - this doesn't happen. B) hand sets pebble on sponge - happens around 1.0-2.0s. So only B happens. The question \"which of these happens earlier\" with option C \"only one of them or neither\". Since A doesn't happen, only B happens, so the answer is C? Hmm. The phrasing: \"Which of these happens earlier in the video?\" If only one happens, then that one is the earlier one. But option C says \"only one of them or neither\". This is a typical format where if both happen you pick the earlier; if only one or neither, pick C. Since A never happens, only B happens, so C. Answer C.\n\nq06: At start, on dark wooden table, an empty glass petri dish lies on the left and a pale sea sponge in the middle. The left object is a glass bowl with water in it, not empty, and it's a bowl not a petri dish. Hmm. The statement says \"empty glass petri dish\". The left object contains water (we see liquid). So it's not empty. Also it's a bowl, not a petri dish. So the statement is false. Answer B (no).\n\nWait but reference image 1 shows a petri dish (the flat dish with droplets) and a beaker with water. In the video, the left object is a glass bowl with water. The statement calls it \"empty glass petri dish\". It's not empty (has water) and not a petri dish. So false. Answer B.\n\nq07: Whenever it can be seen, is the petri dish like reference image 1? But there's no petri dish in the video; the left object is a bowl. So the named object (petri dish) is missing. The statement \"Whenever it can be seen\" - if the object never appears, then \"cannot tell\". Per rules: a statement that begins \"Whenever it can be seen\" is \"cannot tell\" when the object never appears. So q07 = C.\n\nq08: Whenever it can be seen, the pebble looks like one of the smooth grey pebbles in reference image 2. The pebbles in the video are smooth grey pebbles, similar to reference image 2. Yes. Answer A.\n\nq09: Whenever it can be seen, the sponge looks like reference image 3. Reference image 3 is a porous white sponge (sea sponge). The video's middle object is a pale round sponge, looks like a sea sponge. Yes, similar. Answer A.\n\nq10: For whole video, apart from table, petri dish, sponge, pebble and hand, no other object appears. But the left object is a bowl with water, not a petri dish. The statement lists \"the petri dish\" as an allowed object. But actually there's a bowl with water. Hmm. The water is inside the bowl. Is water an \"other object\"? The statement says apart from table, petri dish, sponge, pebble and hand, no other object. The bowl with water - if we consider the bowl as the \"petri dish\" (mislabeled), then water is inside it. But the statement's list includes \"petri dish\" which doesn't match. This is tricky.\n\nLet's think about the intent. The video clearly has: table, a glass bowl with water, a sponge, pebbles, a hand. The statement's list: table, petri dish, sponge, pebble, hand. The \"petri dish\" in the list is meant to refer to the glass container on the left. But it's actually a bowl with water, not a petri dish, and it's not empty. So the list is wrong about that object. Also water is present.\n\nGiven the rules about naming: \"A question or statement that names an object is about that kind of object only. If that object is not in the video, or a different kind of object is in its place... the named object is missing.\" So the petri dish is missing (it's a bowl instead). Then the statement \"apart from ... the petri dish ...\" - the petri dish isn't there, but a bowl is. The bowl is not in the list, so it's an \"other object\". Therefore the statement is false. Answer B.\n\nHmm but this is getting too deep. Let's consider the simpler reading: the left glass container is what they call the petri dish (loosely). The water inside might be considered part of it. The hand appears. No other objects. So maybe they intend yes. But the water is clearly visible and the container is a bowl not a petri dish.\n\nI think the safest is B (no) because the left object is a bowl with water, not an empty petri dish, and water is an extra element. Actually the statement doesn't say empty here. It just says \"the petri dish\". The presence of water inside a bowl that's mislabeled as petri dish... The water is a separate thing? Water in a bowl is part of the bowl's contents.\n\nLet's look at q06 which explicitly says \"empty glass petri dish\" and I answered no because it's not empty and not a petri dish. For q10, the list includes \"petri dish\" which is the misnamed bowl. Since the bowl (with water) is present and is not in the list under a correct name, but the list does include \"petri dish\" intending that container... This is too ambiguous.\n\nI'll go with the interpretation that the video's left object is a bowl of water, which is not a petri dish, so the list is inaccurate, and additionally water is present. So \"no other object\" is violated because there's a bowl (not petri dish) and water. Answer B.\n\nHmm, but maybe the test expects us to treat the bowl as the petri dish and water as part of it, making the statement true. Let's look at the reference images: reference 1 has a beaker with water and a petri dish. The video's left object resembles the beaker (a glass bowl with water) more than the petri dish. So the video's left object is like the beaker, not the petri dish. So the petri dish is genuinely absent. Thus the list's \"petri dish\" is wrong, and the actual beaker/bowl is an unlisted object. So statement false. B.\n\nq11: Warping/melting of hands/objects? The hand looks normal across frames. No warping. Answer A (none).\n\nq12: Noisy/blank/corrupted frames? All frames look clean. Answer A (none).\n\nq13: Object changes shape without visible action? The sponge stays same, pebble stays same. The hand brings a pebble onto sponge - that's a visible action. No unexplained shape change. Answer A (none).\n\nLet me double check q03 vs q04 and q05. At 0.50s, a hand appears holding a pebble at the bottom right, near the right pebble. At 0.75s the hand holds the pebble over the sponge. So the hand picked up a pebble (the one it's holding) - where did it come from? Possibly from off-screen or it was the right pebble? At 0.25s the right pebble is there. At 0.50s the right pebble is still there AND the hand holds another pebble. So the hand brought a new pebble from off-screen. Then places it on sponge. So the right pebble never gets lifted. So q03 (lift pebble off and put back on right) = no. q04 (set pebble on sponge) = yes.\n\nThus q05: only B happens \u2192 C.\n\nNow finalize:\nq01 A\nq02 A\nq03 B\nq04 A\nq05 C\nq06 B\nq07 C\nq08 A\nq09 A\nq10 B\nq11 A\nq12 A\nq13 A\n\nLet me reconsider q02. At the end there are two pebbles: one on sponge, one on right. The question \"Where is the smooth grey pebble?\" If they mean the one that was on the right at start, it's still on the right \u2192 A. If they consider the pebble on the sponge as \"the pebble\", then B. But the original right pebble is still on the right. The phrasing likely tracks the original pebble. I'll keep A.\n\nReconsider q06: \"empty glass petri dish lies on the left\". The left object is a glass bowl with water. Not empty, not petri dish. So false \u2192 B. Good.\n\nReconsider q10: I'll commit to B.\n\nNow produce JSON.\n</think>{\"q01\": \"A\", \"q02\": \"A\", \"q03\": \"B\", \"q04\": \"A\", \"q05\": \"C\", \"q06\": \"B\", \"q07\": \"C\", \"q08\": \"A\", \"q09\": \"A\", \"q10\": \"B\", \"q11\": \"A\", \"q12\": \"A\", \"q13\": \"A\"}",
+   "finish_reason": "stop",
+   "prompt_tokens": 13410,
+   "output_tokens": 2697,
+   "seconds": 37.46
+  }
+ ],
+ "answers": {
+  "start:pebble": "on the table on the right",
+  "final:pebble": "on the table on the right",
+  "event:back": "no",
+  "event:go": "yes",
+  "order": "only one of them or neither",
+  "stmt:scene": "no",
+  "stmt:ref1": "cannot tell",
+  "stmt:ref2": "yes",
+  "stmt:ref3": "yes",
+  "stmt:extra": "no",
+  "visual:distortion": "none",
+  "visual:broken_frames": "none",
+  "visual:morph": "none"
+ },
+ "seconds": {
+  "decode": 0.46,
+  "judge": 37.46,
+  "total": 37.92
+ },
+ "gpu_free_gib": {
+  "before": 7.62,
+  "after": 7.62
+ },
+ "ram_reserve_gib": {
+  "before": 174.27,
+  "after": 174.11285018920898
+ },
+ "health": [
+  [
+   1794861060.9,
+   "72",
+   "1785 MHz",
+   "257.14 W",
+   "0x0000000000000000\n71",
+   "1785 MHz",
+   "339.09 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794861063.0,
+   "75",
+   "1455 MHz",
+   "395.59 W",
+   "0x0000000000000004\n71",
+   "1785 MHz",
+   "342.44 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794861065.1,
+   "75",
+   "1425 MHz",
+   "396.07 W",
+   "0x0000000000000004\n71",
+   "1785 MHz",
+   "338.85 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794861067.1,
+   "75",
+   "1410 MHz",
+   "396.36 W",
+   "0x0000000000000004\n70",
+   "1785 MHz",
+   "326.18 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794861069.2,
+   "75",
+   "1470 MHz",
+   "396.89 W",
+   "0x0000000000000004\n70",
+   "1785 MHz",
+   "337.99 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794861071.3,
+   "75",
+   "1455 MHz",
+   "396.27 W",
+   "0x0000000000000004\n71",
+   "1785 MHz",
+   "347.53 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794861073.3,
+   "75",
+   "1500 MHz",
+   "397.33 W",
+   "0x0000000000000004\n70",
+   "1785 MHz",
+   "327.94 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794861075.4,
+   "75",
+   "1485 MHz",
+   "396.81 W",
+   "0x0000000000000004\n71",
+   "1785 MHz",
+   "332.68 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794861077.4,
+   "75",
+   "1515 MHz",
+   "396.68 W",
+   "0x0000000000000004\n71",
+   "1785 MHz",
+   "349.69 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794861079.5,
+   "75",
+   "1515 MHz",
+   "396.46 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "327.56 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794861081.6,
+   "75",
+   "1500 MHz",
+   "397.13 W",
+   "0x0000000000000004\n71",
+   "1785 MHz",
+   "332.07 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794861083.6,
+   "75",
+   "1500 MHz",
+   "396.86 W",
+   "0x0000000000000004\n70",
+   "1785 MHz",
+   "323.66 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794861085.7,
+   "75",
+   "1485 MHz",
+   "397.10 W",
+   "0x0000000000000004\n70",
+   "1785 MHz",
+   "351.58 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794861087.7,
+   "75",
+   "1485 MHz",
+   "397.53 W",
+   "0x0000000000000004\n70",
+   "1785 MHz",
+   "328.31 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794861089.8,
+   "75",
+   "1485 MHz",
+   "395.94 W",
+   "0x0000000000000004\n70",
+   "1785 MHz",
+   "326.07 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794861091.8,
+   "75",
+   "1500 MHz",
+   "396.99 W",
+   "0x0000000000000004\n70",
+   "1785 MHz",
+   "345.60 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794861093.9,
+   "75",
+   "1500 MHz",
+   "396.54 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "332.06 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794861095.9,
+   "75",
+   "1500 MHz",
+   "397.23 W",
+   "0x0000000000000004\n71",
+   "1785 MHz",
+   "340.95 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794861098.0,
+   "75",
+   "1485 MHz",
+   "398.27 W",
+   "0x0000000000000004\n71",
+   "1785 MHz",
+   "348.38 W",
+   "0x0000000000000000"
+  ]
+ ]
+}

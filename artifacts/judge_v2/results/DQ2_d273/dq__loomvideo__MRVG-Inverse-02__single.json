@@ -1,0 +1,244 @@
+{
+ "call": {
+  "call_id": "dq__loomvideo__MRVG-Inverse-02__single",
+  "model": "loomvideo",
+  "item": "MRVG-Inverse-02",
+  "path_key": "single",
+  "task": "MRVG",
+  "video": "/home/user/videogear-models/loomvideo/outputs/tier_a_20261010_MRVG-Inverse-02_single_seed0000.mp4",
+  "video_sha256": "97fb0e88de3d8700b5389dde128fa7c483958c3b26b8b4d579b0223cc7af2f8f",
+  "source": null,
+  "references": [
+   {
+    "slug": "plain_croissant_on_grey_surface",
+    "path": "/home/user/videogear/data/batches/batch_002/input/MRVG/MRVG-Inverse-02/plain_croissant_on_grey_surface/image.jpg",
+    "sha256": "18ddc42007fccd99d0ff00ae929677eafb341ba9c401ed2eedaddba02be2ad41",
+    "label": "reference image 1"
+   },
+   {
+    "slug": "oak_top_table_with_steel_legs_by_white_wall",
+    "path": "/home/user/videogear/data/batches/batch_002/input/MRVG/MRVG-Inverse-02/oak_top_table_with_steel_legs_by_white_wall/image.jpg",
+    "sha256": "e71813178829cdbf65be319a16be145ff5e2860a3347f6f3ffb5612ac384218d",
+    "label": "reference image 2"
+   },
+   {
+    "slug": "white_wavy_rim_plate_on_dark_wood",
+    "path": "/home/user/videogear/data/batches/batch_002/input/MRVG/MRVG-Inverse-02/white_wavy_rim_plate_on_dark_wood/image.jpg",
+    "sha256": "5ac68ca553a63fd99bd020fef53c47a02481517aff18504b8739c9266023a9c2",
+    "label": "reference image 3"
+   }
+  ],
+  "prompt": "Render a video. Use one reference image each for the bare table with the oak top, the empty white plate with the wavy rim, and the plain golden croissant. Take the croissant alone, without the other pastries. Construct the starting scene: the table stands against the white wall on its grey tiled floor, viewed from the front and a little above in a still shot; the plate lies in the middle of the oak top, and the croissant lies on the oak top to the right of the plate. First, a hand lifts the croissant and sets it in the middle of the plate. Then, the hand takes the croissant off the plate and puts it back on the oak top at its start place to the right."
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-05T18:14:19Z",
+ "template": "direct_question_v2",
+ "question": "Does this video follow the instruction \"Render a video. Use one reference image each for the bare table with the oak top, the empty white plate with the wavy rim, and the plain golden croissant. Take the croissant alone, without the other pastries. Construct the starting scene: the table stands against the white wall on its grey tiled floor, viewed from the front and a little above in a still shot; the plate lies in the middle of the oak top, and the croissant lies on the oak top to the right of the plate. First, a hand lifts the croissant and sets it in the middle of the plate. Then, the hand takes the croissant off the plate and puts it back on the oak top at its start place to the right.\"? Please answer yes or no.",
+ "thinking": {
+  "enable_thinking": false
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "97fb0e88de3d8700b5389dde128fa7c483958c3b26b8b4d579b0223cc7af2f8f",
+   "native_frames": 81,
+   "native_fps": 24.0,
+   "native_width": 832,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "2b7ad8275a295a9782ff87d444f3c40731b5c8ff53f2a2f1b460abc9b87d7435",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a258871773548a1f663e3b5b7ca9a40675eb4d5e3d08dc11a7a68876696d1f34",
+     "index": 6,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "ffe06a5b105799b84dfcafe22197695a3af2bb3b400b225e19555601a4b3b7d6",
+     "index": 12,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "cc8de30d145a8d741d49b1840493c36b6dacb92b49fca12d3c58f42b80f42228",
+     "index": 18,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "dfd783043e34f53c7a5754c8eb66e23fe293b0e1d13ab52cc6acebd1b69561b2",
+     "index": 24,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4a81471662bd149ba0cf403a4412edc3d461f8c9df7f96fb030fb3c7576c2fac",
+     "index": 30,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "930039bd58e252ec2c1100eef03b4682d21a7f16f4432214aedd55046d431423",
+     "index": 36,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b437ddb33a483745ef7e102ea8fcf8c24178a423f5076ff3d2ef8987b193314c",
+     "index": 42,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "cdc88b78ec6d3847b9fa61d2fc1eeaeca434349066a1863a610a655d0708bc7b",
+     "index": 48,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "2b9a9302bdd5ce92136dfcb7e7ced3fdd8a6b1cf459d22094f2f70423db89002",
+     "index": 54,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "8df58a6b2d5b53615febe1c99e35dd8f0be0884824e4d9bb42ab997b86921887",
+     "index": 60,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "8a4494dd8cee2e4ec4d799f8ea0c0db0c0dc7fd844f3e261bd0e0c1513fb1b96",
+     "index": 66,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "6f1e791aed267dbf47c207eaf0f6b022387b2fe58bbd79c1be6ac513affdeb51",
+     "index": 72,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b76cd30e4d84097d215c762cb5c93932a5f885f45cc8dee015466996697e4b46",
+     "index": 78,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b48e70ed450c57856e53b5e9584a7a184b20435a998cf82fc5beebdbe3efea64",
+     "index": 80,
+     "time_s": 3.3333
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "2b7ad8275a295a9782ff87d444f3c40731b5c8ff53f2a2f1b460abc9b87d7435",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b48e70ed450c57856e53b5e9584a7a184b20435a998cf82fc5beebdbe3efea64",
+     "index": 80,
+     "time_s": 3.3333
+    }
+   ]
+  },
+  "source": [],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "230f8ad27e24a9ff9609c50be5189ebe57ce962a350584e441b2bb6275ba6987",
+    "label": "reference image 1",
+    "file_sha256": "18ddc42007fccd99d0ff00ae929677eafb341ba9c401ed2eedaddba02be2ad41",
+    "slug": "plain_croissant_on_grey_surface"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "fe93a84b40cd13f60f464528784885c4227bed277424fe79416e2707c96122ae",
+    "label": "reference image 2",
+    "file_sha256": "e71813178829cdbf65be319a16be145ff5e2860a3347f6f3ffb5612ac384218d",
+    "slug": "oak_top_table_with_steel_legs_by_white_wall"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "d40aeb35772aaf75288dfbd483090c42b1d34bb4063e404bfb386239f6afeaff",
+    "label": "reference image 3",
+    "file_sha256": "5ac68ca553a63fd99bd020fef53c47a02481517aff18504b8739c9266023a9c2",
+    "slug": "white_wavy_rim_plate_on_dark_wood"
+   }
+  ]
+ },
+ "prompt_tokens": 9604,
+ "answers": {
+  "text": "No",
+  "logprobs": {
+   "Yes": -5.131185531616211,
+   "No": -0.006185672711580992,
+   "yes": -13.256185531616211,
+   "no": -9.881185531616211
+  },
+  "p_yes": 0.005909550360357623,
+  "pass": false
+ },
+ "error": null,
+ "seconds": {
+  "judge": 1.02,
+  "total": 1.13
+ }
+}

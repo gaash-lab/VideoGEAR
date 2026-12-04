@@ -1,0 +1,700 @@
+{
+ "call": {
+  "call_id": "joyai_video_edit__RVE-Commutativity-19__path_a",
+  "model": "joyai_video_edit",
+  "item": "RVE-Commutativity-19",
+  "path_key": "path_a",
+  "task": "RVE",
+  "video": "/home/user/videogear-models/joyai-video-edit/outputs/tier_b_20261017_RVE-Commutativity-19_A_seed0000.mp4",
+  "video_sha256": "04075ef051431b7661f3952e8fc109503e3ad5ef6cef132b8b232f61602f367f",
+  "source": {
+   "path": "/home/user/videogear/data/batches/batch_019/input/RVE/RVE-Commutativity-19/low_waves_washing_over_dark_rocks/video.mp4",
+   "sha256": "46341ee6cd65d95ca21eeb1c9d9c4a27b7423f10f65fcd65d0d6829fb973854e"
+  },
+  "references": [
+   {
+    "slug": "yellow_brown_giant_kelp_underwater",
+    "path": "/home/user/videogear/data/batches/batch_019/input/RVE/RVE-Commutativity-19/yellow_brown_giant_kelp_underwater/image.jpg",
+    "sha256": "ea3d9118b0925953806889d5d68a88ae1b83530c3d49740836337c6453bcab8f",
+    "label": "reference image 1"
+   }
+  ]
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-16T22:27:14Z",
+ "template": "stage1_template_v6",
+ "thinking": {
+  "enable_thinking": true,
+  "reasoning_effort": "medium"
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "04075ef051431b7661f3952e8fc109503e3ad5ef6cef132b8b232f61602f367f",
+   "native_frames": 81,
+   "native_fps": 16.0,
+   "native_width": 840,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "3f234e15be9d58e1112a0e14d97f4a24a028f759d23e4f7f7df8b0419d66505e",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "648f012e084eb9a94e0b9f9b6867111429a725906f1429bce953a5a1b2c25671",
+     "index": 4,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "0026b9a5b6ba92bf1f30000dceb09a565cf22c10ed9bf87be6c3fa9cb741650f",
+     "index": 8,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "6dab1d1dbe7c879aa0fd7082580f656d23e66190c00216c4d00192da018c39e7",
+     "index": 12,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "272e096c4cb51821adf7bac4cc24d499b27e20f75381546aa79c0164db8aaee9",
+     "index": 16,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "1376a8b37a84db07ca8d0918e6ee04a893f59e5fca2dd98670dac13027288433",
+     "index": 20,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a81c0705304e0c713f7ff69a008619794fa26732e91987a5ac29f4a61e9b95ee",
+     "index": 24,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4ea7183d4071f56c42733c4650ff3a6ae9c6a3318c8011176e5fba27fe646d97",
+     "index": 28,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c2677342f1e8b708d59df1a4a705e7571035b5e92d38caad5908a993e948a3f7",
+     "index": 32,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "43b5f3b6a25e97f82a264a23541e0c65e7d9989ede1636d777d400a970e21ecd",
+     "index": 36,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b98c21c30a1d928fe0e3810bbbde5bed4b5ccdf9ede1a10c8c853402ec366c54",
+     "index": 40,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "e9f0534b58fa940f331598592a6cd23fd4b313c58ebc77834f88fe807c2eaefd",
+     "index": 44,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "e09fafcd12a0f69a83606c1d1a32a4ec5c785027b0e5fbc527e57aa363a17299",
+     "index": 48,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "059765f80e44464c66a95bc813d77f26c2cf35ec8169e0f858b386bfe52a2cb5",
+     "index": 52,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "01e32e568db63154313fc568229ae4a667d6309aef40d24e5ed61aac53bcfcf5",
+     "index": 56,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "e4147fbf1e61d3343bd20a88e527d44e35d063be872eba592a442cb1d0fc0b81",
+     "index": 60,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b04ca03b9164b39f7d282dab7f6781a0dea0b9efd8e284db3fc95710e048ce1c",
+     "index": 64,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "9faba93f86c5ca44a567c9b6ca6dd92ccbc22fa4e3380902dcc9f4a43d99bb3a",
+     "index": 68,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5c87a56bef9491d249b8dee1c6a71f79b98ffb6526ec579a4b7dbe23f6cd02a1",
+     "index": 72,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "ca2c7be6bbc6f99e6e0b05a336ccf95b255d2eed8577b6046123f51c1de9766f",
+     "index": 76,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d98452995901d6a67fd4cdb5cb57b5a5485e1d565147e5096fa68d416802fd36",
+     "index": 80,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "3f234e15be9d58e1112a0e14d97f4a24a028f759d23e4f7f7df8b0419d66505e",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d98452995901d6a67fd4cdb5cb57b5a5485e1d565147e5096fa68d416802fd36",
+     "index": 80,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "a6d3573e5a07500061c03a53642b4ca5f9f14dabba1f8f4b1ffa3adfaee350a0",
+    "index": 0,
+    "time_s": 0.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "9bc770267da4150f744d020f08d209df7850378b7996a5e8f4a55d1a203649f5",
+    "index": 4,
+    "time_s": 0.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "8c019d3017d013b072bb779686a039aacd94c7f428fba3c8d95d7c9232e0289b",
+    "index": 8,
+    "time_s": 0.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "003d5100a834487cf06e5a054b9d44451308e85404b4a25472aa768c6fbf7741",
+    "index": 12,
+    "time_s": 0.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "7932a68fb607542dffd334ecbb2abca59b8d4ae5728ca93cfda4c009e889ee49",
+    "index": 16,
+    "time_s": 1.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "e16eb04badb0bb699e74aaf90ed09cb985125a68143623e3206994a2a494b4d7",
+    "index": 20,
+    "time_s": 1.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "a4c5e2e2e3c388f716d31af94205f58e6db668d90c2676ffcb8f715f4eb435f8",
+    "index": 24,
+    "time_s": 1.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "1e4cd418c04d384b520c1a44f432cf7bf197832102569c497be5792fef58468a",
+    "index": 28,
+    "time_s": 1.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "501b70916937b12a643cea25b49ac64eea7275eac20487929a035740860c6471",
+    "index": 32,
+    "time_s": 2.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "4b2d604086bcd87c64eee98860ba328520b96e0fe34babfe4978ae254cfe6163",
+    "index": 36,
+    "time_s": 2.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "f2d0102d123aad2de192008c60f66ee004fba513a2d5b2574fdd06eef0a64248",
+    "index": 40,
+    "time_s": 2.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "45dc9a9dcfc4385c9de1e77fe3606596263747ce586d4f25f14f5581d1ac6c14",
+    "index": 44,
+    "time_s": 2.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "91f4435bbb9c6de5a6570f4da8486bbd10b83496ee7129d3702ca372a9dc07c6",
+    "index": 48,
+    "time_s": 3.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "534ae49712be2092b15b01b79be8e8d853305ecf0794eeaf03c1e96dc63bf7ff",
+    "index": 52,
+    "time_s": 3.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "93b23d8e993e95944c6ff03b618cee93bc80a9e207049515c8abe93fd5bb3c40",
+    "index": 56,
+    "time_s": 3.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "4fc4ab8e8e6ca5f98ce2adeda9e702e6eeb190f955d50f3041eeef64771837b0",
+    "index": 60,
+    "time_s": 3.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "e7d779298028bc2307ee1f0dc84f8b457638d002b0ebda8edd67c79b2fe8bbb7",
+    "index": 64,
+    "time_s": 4.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "95ad8da8501043f196eafe2be83d0a5637d2a983c5df8c8b1de58d1b64769d8a",
+    "index": 68,
+    "time_s": 4.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "296b23c77e0645b359b4bbc9ae456023c59b630b3f14a42143f81a94df09f503",
+    "index": 72,
+    "time_s": 4.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "ea9aee5a702090f814e9a730ce1835dcc94c301bfc09dc80ee770f7eba48eaba",
+    "index": 76,
+    "time_s": 4.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "7950a7129806aae295c142c7f105438c88ec21c0b887c661412b78dd9a7f25c8",
+    "index": 80,
+    "time_s": 5.0
+   }
+  ],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 672,
+    "rgb_sha256": "7597205c9d6f3a708c76aaf8f936f9f5c46acf10baa22d7f8546a2064226a6c1",
+    "label": "reference image 1",
+    "file_sha256": "ea3d9118b0925953806889d5d68a88ae1b83530c3d49740836337c6453bcab8f",
+    "slug": "yellow_brown_giant_kelp_underwater"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "key": "q01",
+   "qid": "start:tl"
+  },
+  {
+   "key": "q02",
+   "qid": "final:tl"
+  },
+  {
+   "key": "q03",
+   "qid": "start:tr"
+  },
+  {
+   "key": "q04",
+   "qid": "final:tr"
+  },
+  {
+   "key": "q05",
+   "qid": "event:tl"
+  },
+  {
+   "key": "q06",
+   "qid": "event:tr"
+  },
+  {
+   "key": "q07",
+   "qid": "order"
+  },
+  {
+   "key": "q08",
+   "qid": "stmt:src"
+  },
+  {
+   "key": "q09",
+   "qid": "stmt:keep"
+  },
+  {
+   "key": "q10",
+   "qid": "stmt:size"
+  },
+  {
+   "key": "q11",
+   "qid": "stmt:ref"
+  },
+  {
+   "key": "q12",
+   "qid": "stmt:extra"
+  },
+  {
+   "key": "q13",
+   "qid": "visual:distortion"
+  },
+  {
+   "key": "q14",
+   "qid": "visual:broken_frames"
+  },
+  {
+   "key": "q15",
+   "qid": "visual:morph"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 0,
+   "raw": "Let me carefully analyze the frames of the video to check.\n\nThe video to check shows a composite: the bottom portion is the wave/rock scene (matching the source video), and the top portion is split into panels. Let me look at the layout.\n\nLooking at the first frame (0.00 s) of the video to check: The top-left area shows yellow-brown kelp in blue-green water (matching reference image 1). The top-middle shows a vertical strip of the wave/rock scene. The top-right shows a white measuring staff (ruler) in calm pale blue water. The bottom shows the wave/rock scene.\n\nSo the frame is divided: left panel (kelp), middle strip (waves), right panel (measuring staff). The bottom is waves.\n\nLet me look at the proportions. The frame width is 1024 (approx). The left kelp panel goes from x=0 to about x=460. The middle wave strip from ~460 to ~540. The right measuring staff panel from ~540 to 1024. Hmm, that's not exactly quarters.\n\nWait, the question q10 asks: \"At the end of the video, is this true? Each of the two panels is one quarter of the frame in width.\" Let's look at the last frame. The left kelp panel goes from 0 to about 460 (out of 1024) which is about 0.45, not a quarter. The right panel from ~540 to 1024 is about 0.47. So not a quarter. So q10 = B (no).\n\nHmm but let me look more carefully. Actually the layout: left panel width ~460/1024 \u2248 0.45. Right panel ~484/1024 \u2248 0.47. Middle strip ~80/1024 \u2248 0.08. So neither is a quarter. So q10 = B.\n\nNow q01: top-left corner at start = kelp picture. B.\nq02: top-left at end = kelp picture. B.\nq03: top-right at start = measuring staff in calm pale blue water. B.\nq04: top-right at end = measuring staff. B.\n\nq05: \"The whole kelp reference image is laid over the top-left corner of the frame as a solid panel.\" Does this happen? The kelp panel is present throughout. But is it the \"whole\" reference image? The reference image 1 is a full frame of kelp. In the video, the top-left panel shows a cropped portion of the kelp image (the kelp plant). Hmm. The reference image 1 shows kelp centered with water around. The top-left panel in the video shows the kelp plant but it's a different crop/zoom. Actually the panel shows the kelp from the reference but cropped to the left portion? Let's compare. Reference image 1: kelp in center, water all around, surface at top. The video top-left panel: kelp on left, water on right, no surface visible at top (the top is just blue-green water). It looks like a zoomed/cropped version. The question q11 asks \"Whenever it can be seen, is this true? The top-left panel shows the whole of reference image 1.\" That's likely false because it's cropped. So q11 = B.\n\nFor q05, \"the whole kelp reference image is laid over the top-left corner as a solid panel.\" Since the panel does not show the whole reference image (it's cropped), the statement \"the whole kelp reference image\" is not accurate. Hmm but the question is whether this happens. The panel is there but it's not the whole reference image. So I'd say no? But the panel is a solid panel of kelp. The phrasing \"the whole kelp reference image\" suggests the entire image. Since it's cropped, it's not the whole. So q05 = B (no).\n\nHmm, but maybe the intended reading: a solid panel containing the kelp reference image is laid over top-left. The \"whole\" might modify that the panel is solid (whole panel). This is ambiguous. Let's think about typical question design. They often have a pair: q05 about left panel, q06 about right panel, q07 which earlier. The right panel q06 describes \"a picture of a white measuring staff with black scale lines that stands in calm pale blue water\" which matches. The left q05 says \"the whole kelp reference image\". The reference image 1 is exactly the kelp in blue-green water. In the video the left panel shows that kelp but cropped. So \"the whole reference image\" is false.\n\nGiven q11 explicitly asks whether the panel shows the whole of reference image 1, and the answer is no (cropped), then q05's \"whole kelp reference image\" is also not shown. So q05 = B.\n\nBut wait, q07 asks which happens earlier. If both happen (panels present from start), then they happen simultaneously at start, so \"only one or neither\"? Actually both are present from the very first frame. So neither happens earlier; they're simultaneous. The options: A left earlier, B right earlier, C only one or neither, D cannot tell. Since both appear at the same time (start), the answer is C (only one of them or neither) \u2014 meaning neither is earlier. Hmm but \"only one of them or neither\" means exactly one happens or none happen. But both happen. That's not \"only one\". Hmm.\n\nLet's reconsider. Maybe the panels are not present from the start? Let's look at the first frame of the video to check (0.00 s). It already shows the kelp panel and the measuring staff panel. So both present at start. So they happen at the same time. The question \"which happens earlier\" \u2014 if both at same time, then neither is earlier, so the correct choice among A/B/C/D would be C? But C says \"only one of them or neither\" which is about count of events, not about ordering. This is confusing.\n\nMaybe the intended interpretation: these are static overlays present throughout, so the \"action\" of laying them over doesn't happen (no transition seen). The rules say an action happens only if you see it take place (earlier frame before, later frame change). Since the panels are present in the first frame already, the action of laying them over is not observed. So q05 = no, q06 = no. Then q07: neither happens, so C (only one of them or neither) -> \"neither\" fits C. Yes C includes \"neither\". Good.\n\nThus q05 = B, q06 = B, q07 = C.\n\nNow q08: At start, is it true that a low close view shows small waves washing over dark wet rocks in bright low sunlight with dark out-of-focus shore along top? But at the start of the video to check, the top is covered by panels, not the shore. The bottom shows waves over rocks. But the top of the frame is the panels, not a dark out-of-focus shore. The source video had the dark shore at top, but the edited video's top is replaced by panels. So at the start of the video to check, the top of the frame is panels, not the dark shore. So the statement \"with a dark out-of-focus shore along the top of the frame\" is false for the edited video. So q08 = B (no).\n\nWait but the bottom portion still shows the wave scene. The statement describes the whole frame view. Since top is panels, the description doesn't match. So no.\n\nq09: For the whole video, do the waves stay as filmed? The bottom wave scene matches the source video frames (the waves washing over rocks). They appear unchanged (as filmed). The panels are overlays but the wave part stays as filmed. So yes? The statement \"the waves stay as filmed\" means the wave footage is the original. Looking at frames, the bottom wave scene progresses like the source. So yes. q09 = A.\n\nBut need to check: in the edited video, the bottom wave region \u2014 does it match source? The source is full frame waves. The edited bottom shows waves over rocks. Yes consistent. So A.\n\nq10: each panel one quarter width? As computed, no. B.\n\nq11: top-left panel shows whole of reference image 1? It's cropped, so no. B.\n\nq12: Apart from source video and two panels, no other object/person/animal/text appears. The panels contain kelp and a measuring staff (which is part of the panel picture, not separate). The measuring staff is within the right panel picture. So no extra objects. So yes. A.\n\nBut wait, the right panel's measuring staff is part of the panel image, fine. No other text. So A.\n\nq13: warping/melting of hands/bodies/faces/objects? There are no hands/bodies/faces. Objects? The kelp and staff look static, no warping. So none. A.\n\nq14: noisy/blank/corrupted/torn frames? None visible. A.\n\nq15: object changes shape without cause? The kelp panel's kelp does change shape across frames? Let's look: the kelp in left panel seems to change its leaf arrangement over time (it's a video of kelp moving). Actually the left panel appears to be a video (the kelp moves/changes). Compare 0.00s vs 5.00s: the kelp leaves are in different positions. That's natural motion of kelp in water, not warping. The reference image 1 is a still; the panel shows moving kelp. Hmm but is that \"object changes shape without visible action\"? The kelp moving in water is natural. I'd say none. A.\n\nBut the question 15 is about an object turning into another object or changing shape without cause. The kelp just sways. So none. A.\n\nNow finalize:\n\nq01 B\nq02 B\nq03 B\nq04 B\nq05 B\nq06 B\nq07 C\nq08 B\nq09 A\nq10 B\nq11 B\nq12 A\nq13 A\nq14 A\nq15 A\n\nLet me double check q03/q04 top-right: yes measuring staff in calm pale blue water. B.\n\nq08: The edited video top is panels, so the \"dark out-of-focus shore along the top\" is not present. So false. B.\n\nq09: waves stay as filmed: the bottom wave footage matches source progression. Yes A.\n\nq12: no other objects. The measuring staff is within panel. The kelp within panel. So yes A.\n\nThus final JSON.\n</think>{\"q01\": \"B\", \"q02\": \"B\", \"q03\": \"B\", \"q04\": \"B\", \"q05\": \"B\", \"q06\": \"B\", \"q07\": \"C\", \"q08\": \"B\", \"q09\": \"A\", \"q10\": \"B\", \"q11\": \"B\", \"q12\": \"A\", \"q13\": \"A\", \"q14\": \"A\", \"q15\": \"A\"}",
+   "finish_reason": "stop",
+   "prompt_tokens": 22022,
+   "output_tokens": 2514,
+   "seconds": 36.39
+  }
+ ],
+ "answers": {
+  "start:tl": "a picture of yellow-brown kelp in blue-green water",
+  "final:tl": "a picture of yellow-brown kelp in blue-green water",
+  "start:tr": "a picture of a white measuring staff in calm pale blue water",
+  "final:tr": "a picture of a white measuring staff in calm pale blue water",
+  "event:tl": "no",
+  "event:tr": "no",
+  "order": "only one of them or neither",
+  "stmt:src": "no",
+  "stmt:keep": "yes",
+  "stmt:size": "no",
+  "stmt:ref": "no",
+  "stmt:extra": "yes",
+  "visual:distortion": "none",
+  "visual:broken_frames": "none",
+  "visual:morph": "none"
+ },
+ "seconds": {
+  "decode": 0.5,
+  "judge": 36.39,
+  "total": 36.9
+ },
+ "gpu_free_gib": {
+  "before": 5.72,
+  "after": 5.72
+ },
+ "ram_reserve_gib": {
+  "before": 171.25,
+  "after": 171.12835693359375
+ },
+ "health": [
+  [
+   1794867997.9,
+   "70",
+   "1785 MHz",
+   "254.91 W",
+   "0x0000000000000000\n64",
+   "1785 MHz",
+   "317.01 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867999.9,
+   "76",
+   "945 MHz",
+   "393.34 W",
+   "0x0000000000000004\n64",
+   "1785 MHz",
+   "304.83 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794868002.0,
+   "73",
+   "1500 MHz",
+   "396.86 W",
+   "0x0000000000000004\n64",
+   "1785 MHz",
+   "306.44 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794868004.0,
+   "73",
+   "1500 MHz",
+   "397.12 W",
+   "0x0000000000000004\n64",
+   "1785 MHz",
+   "318.59 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794868006.1,
+   "73",
+   "1485 MHz",
+   "396.90 W",
+   "0x0000000000000004\n65",
+   "1785 MHz",
+   "334.97 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794868008.1,
+   "73",
+   "1500 MHz",
+   "396.83 W",
+   "0x0000000000000004\n64",
+   "1785 MHz",
+   "305.48 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794868010.1,
+   "73",
+   "1500 MHz",
+   "397.47 W",
+   "0x0000000000000004\n64",
+   "1785 MHz",
+   "300.84 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794868012.2,
+   "73",
+   "1500 MHz",
+   "396.91 W",
+   "0x0000000000000004\n63",
+   "1785 MHz",
+   "300.54 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794868014.2,
+   "73",
+   "1485 MHz",
+   "396.50 W",
+   "0x0000000000000004\n64",
+   "1785 MHz",
+   "296.28 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794868016.3,
+   "73",
+   "1500 MHz",
+   "396.81 W",
+   "0x0000000000000004\n65",
+   "1785 MHz",
+   "332.92 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794868018.3,
+   "73",
+   "1500 MHz",
+   "397.21 W",
+   "0x0000000000000004\n65",
+   "1785 MHz",
+   "333.03 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794868020.4,
+   "73",
+   "1515 MHz",
+   "396.80 W",
+   "0x0000000000000004\n65",
+   "1785 MHz",
+   "302.99 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794868022.5,
+   "73",
+   "1500 MHz",
+   "396.83 W",
+   "0x0000000000000004\n64",
+   "1785 MHz",
+   "304.33 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794868024.5,
+   "73",
+   "1500 MHz",
+   "397.06 W",
+   "0x0000000000000004\n62",
+   "1785 MHz",
+   "292.76 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794868026.6,
+   "73",
+   "1485 MHz",
+   "397.28 W",
+   "0x0000000000000004\n62",
+   "1785 MHz",
+   "297.95 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794868028.6,
+   "73",
+   "1500 MHz",
+   "396.62 W",
+   "0x0000000000000004\n66",
+   "1785 MHz",
+   "326.63 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794868030.7,
+   "72",
+   "1500 MHz",
+   "396.78 W",
+   "0x0000000000000004\n65",
+   "1785 MHz",
+   "333.75 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794868032.7,
+   "73",
+   "1485 MHz",
+   "397.38 W",
+   "0x0000000000000004\n64",
+   "1785 MHz",
+   "346.09 W",
+   "0x0000000000000000"
+  ]
+ ]
+}

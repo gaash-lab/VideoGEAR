@@ -1,0 +1,600 @@
+{
+ "call": {
+  "call_id": "bernini_r_1_3b__RVE-Identity-19__single",
+  "model": "bernini_r_1_3b",
+  "item": "RVE-Identity-19",
+  "path_key": "single",
+  "task": "RVE",
+  "video": "/home/user/videogear-models/bernini-r-1.3b/outputs/tier_b_20261017_RVE-Identity-19_single_seed0000.mp4",
+  "video_sha256": "dc2fbbbc019c547dc059a8b86a6d88d3b3b88007a233b0ea74996284c98fe5c3",
+  "source": {
+   "path": "/home/user/videogear/data/batches/batch_019/input/RVE/RVE-Identity-19/aerial_view_of_a_horseshoe_river_bend/video.mp4",
+   "sha256": "20c16e10d03b2245c1d306d5abc36f511ceba03210e8de11ef8ed62d8d300a37"
+  },
+  "references": [
+   {
+    "slug": "red_sandstone_cliff_with_dark_streaks",
+    "path": "/home/user/videogear/data/batches/batch_019/input/RVE/RVE-Identity-19/red_sandstone_cliff_with_dark_streaks/image.jpg",
+    "sha256": "3f1580b4ed37c394c29dc3bcd9403c3f6596cf8078e238acbdcf20495904b121",
+    "label": "reference image 1"
+   }
+  ]
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-16T22:24:29Z",
+ "template": "stage1_template_v6",
+ "thinking": {
+  "enable_thinking": true,
+  "reasoning_effort": "medium"
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "dc2fbbbc019c547dc059a8b86a6d88d3b3b88007a233b0ea74996284c98fe5c3",
+   "native_frames": 81,
+   "native_fps": 16.0,
+   "native_width": 848,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "cfd7fbb76659f8dc69940f1cd4757a2b55b37079cf14e19b14e90074b3c6da42",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "909ed90314dfa26fb78f61ad5562c10985f70fd74316cf48c6abf84a33062b23",
+     "index": 4,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b2c504668ba46a2602287ad2a33afa2b0ab7b977ddaa2c3354f2015ab8de2a83",
+     "index": 8,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "494567342f05c4749934b384e6d90699ebba3fed51eef4b77501fe2ea8d347bb",
+     "index": 12,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b9e9193282ad6414eabdc72a50a55a3e9cd65f51ca6333c3c884dc2176e2bf97",
+     "index": 16,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "9d6e2d844dcaa07fd2b4a090f4b1f3254a9b32373a4655f9a7ff5930ff26602c",
+     "index": 20,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "959ad52cad65e4966cef69aab3ae2681d5197fa6a90bd3619b2ab8531c4ca50f",
+     "index": 24,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c10333857c0a58fb1b19359c7c72a5deecfc3f25e3fe23be18d4cd5578ae6bac",
+     "index": 28,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "6998ed52307e4674b30b1c84601074598c35504665bfddf206abed38e4e552e0",
+     "index": 32,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "dad2f1e7facc64e15b0cbabf143260bd1a8ddb8f22d02ef2c29fb3f2cc0e0b2a",
+     "index": 36,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "817b58295c7d46f7dfb3bc1711101f636f606da08746d5f1947dd04856b991cf",
+     "index": 40,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "9c6dfe3120f5f36d7785f8fa6343f05bed4901d65b25ab9e5eaff0ad0e397c46",
+     "index": 44,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5a08060becbe7b0c310f4fecab091bb5aa1be7bf417cdc8fdf94f0d7685795c3",
+     "index": 48,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "eb4ef8831e3c81f742a13ced22984fb6d5a6485147fdca7c300ba8305aae985f",
+     "index": 52,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "109789123e7c3943eceeef77d14bdcd12911944679fff1f33b795094d777c336",
+     "index": 56,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "0a43e60ac326545e82ca0e195c52b01e75a16fbdc998f6038bcfa60eb15520f0",
+     "index": 60,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "01af036390a2eb86706d65eb17b069498e6c6f8377eff1a7cfc390bec5eac41f",
+     "index": 64,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "8f9e713f5a8857ecfdfec624497553e4516b4ea22889e4380d4256aef94bcb02",
+     "index": 68,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "81e542dc8280ccbd7ddbfe9dbd21216a53422a60b579dddf8d634f277ec5a545",
+     "index": 72,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "23418d26b812af3281b421bc9d49c581cec41b3435f0e37c92a1c5caf97bc6ae",
+     "index": 76,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d4ba11c9c220c593d95d486cdea923691de56fccb0066924e92f080a6c7cbda8",
+     "index": 80,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "cfd7fbb76659f8dc69940f1cd4757a2b55b37079cf14e19b14e90074b3c6da42",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d4ba11c9c220c593d95d486cdea923691de56fccb0066924e92f080a6c7cbda8",
+     "index": 80,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "db6e457c9718c3f997419bbb92fd9618f0e1b0357889c6dd9e54879015964bc8",
+    "index": 0,
+    "time_s": 0.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "df96601236ff7f5f94994575da85716b831174a3c13fe547e0b83e2706e5f11b",
+    "index": 4,
+    "time_s": 0.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "a94ef23202b73bdc334cc504a3b331af17410f4b6ee61970aedf6465b8a55ebd",
+    "index": 8,
+    "time_s": 0.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "25f788d2a0e74a48cdeb50f8343355747a71e7142fedda70fdb47bcfb678ee7d",
+    "index": 12,
+    "time_s": 0.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "966464c822e26044b96d6eeba3a58e6aaa5a9f88c7bee37b08a1074baceeb343",
+    "index": 16,
+    "time_s": 1.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "360de96d9f74779768bb8fef1e1001c081a082140a6dd9d16a2090e9e2b2cf68",
+    "index": 20,
+    "time_s": 1.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "29cd0bf534096f95de1fe6fdcc0839418f34e14d7063ffcc882b774c54f1205c",
+    "index": 24,
+    "time_s": 1.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "fe35756d280eb2dee3c7f9e98278856267c24e92fb962db8a82718a3e831bbd9",
+    "index": 28,
+    "time_s": 1.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "2a26f1933fe6a100fbdc0bec3d756bc6fcd1597713062a44041543704dc172c7",
+    "index": 32,
+    "time_s": 2.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "a029128789abc13f7be4bdc6d9483f64ef0888fa626c475a2d679dea4e37e44e",
+    "index": 36,
+    "time_s": 2.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "a89823bc223d45415235520550561198741378839b5ae0a33ecec5d4f4f11c7d",
+    "index": 40,
+    "time_s": 2.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "d58237beb3e3d7161c94ef275baa5ad25a0b2890354ce0e1b536a97ba768f98e",
+    "index": 44,
+    "time_s": 2.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "89afe25795b7d437c9f1c438a19dbc5bc925234aa2bce9b419d4fc6d86bb056f",
+    "index": 48,
+    "time_s": 3.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "cd1a7fb118458ba59075049ae25165ef290ab1e9cef89114a1e98c292f89c6bb",
+    "index": 52,
+    "time_s": 3.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "33c8f26f0e776aeeca17c558c0297896f6eacf3f717059c436f0fbd33a976d2f",
+    "index": 56,
+    "time_s": 3.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "70a01ed6939639238d6969ad40480ddba00322d59c4fe9e3d7bc6f93650069c6",
+    "index": 60,
+    "time_s": 3.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "0767deee63e0a2698f50262ac3473d0adfadeb19c63a7c1d4996033bfd81a994",
+    "index": 64,
+    "time_s": 4.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "8571a853a6b83767aabdda7746eb9250824f77c075df5a33339213bc607e7a76",
+    "index": 68,
+    "time_s": 4.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "dc0c63667d1b76fab22a46eff02b4b30c70eb76d90973a28ecbe1a1eec2e8b50",
+    "index": 72,
+    "time_s": 4.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "63a8d477a075488b1de50a337ac2277867da956a5e283ea3e65983bc9817f692",
+    "index": 76,
+    "time_s": 4.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "3a76f80ff1409929d94bd91338f008722a30ffad9b4f068d745549a02b16fc9f",
+    "index": 80,
+    "time_s": 5.0
+   }
+  ],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 672,
+    "rgb_sha256": "854d1998ca149b87c0b642fa42c91b9a6d53c7a8876e301aa5a26ac348eb2060",
+    "label": "reference image 1",
+    "file_sha256": "3f1580b4ed37c394c29dc3bcd9403c3f6596cf8078e238acbdcf20495904b121",
+    "slug": "red_sandstone_cliff_with_dark_streaks"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "key": "q01",
+   "qid": "start:ul"
+  },
+  {
+   "key": "q02",
+   "qid": "final:ul"
+  },
+  {
+   "key": "q03",
+   "qid": "stmt:still"
+  },
+  {
+   "key": "q04",
+   "qid": "stmt:ins"
+  },
+  {
+   "key": "q05",
+   "qid": "stmt:src"
+  },
+  {
+   "key": "q06",
+   "qid": "stmt:keep"
+  },
+  {
+   "key": "q07",
+   "qid": "stmt:ref"
+  },
+  {
+   "key": "q08",
+   "qid": "stmt:extra"
+  },
+  {
+   "key": "q09",
+   "qid": "visual:distortion"
+  },
+  {
+   "key": "q10",
+   "qid": "visual:broken_frames"
+  },
+  {
+   "key": "q11",
+   "qid": "visual:morph"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 0,
+   "raw": "Let me analyze the video frames carefully.\n\nThe video to check shows an aerial view of a river bend (Horseshoe Bend-like) with a red rock formation in the center. In the upper-left corner, there's a small inset box (picture-in-picture) showing a photo of a tall red sandstone cliff with some green vegetation at the bottom and blue sky.\n\nLet me go through each question.\n\nq01: At the start, upper-left region shows a photo of a tall red sandstone cliff. Yes, the inset box shows exactly that. Answer A.\n\nq02: At the end, upper-left region shows the same inset box with the cliff photo. Answer A.\n\nq03: For the whole video, apart from motion of source video, nothing appears/disappears/changes? The inset box is present throughout. The source video drifts. The inset box stays. Does anything appear/disappear/change? The inset box is constant. The main view drifts (source motion). So apart from source motion, nothing changes. The inset is constant. So yes. Answer A.\n\nWait, but the inset box itself is an addition. The statement says \"apart from the motion of the source video, nothing appears, disappears or changes during the video.\" The inset box is present from start to end, so it doesn't appear or disappear during the video. It's constant. So nothing changes. Answer A (yes).\n\nq04: At start, is the whole cliff photo set into upper-left as a still box one fourth as wide as the frame? Let's look at the width. The frame is 1024 wide (approx). The inset box appears to span from x=0 to about x=290 in the larger image (which is 1024 wide). That's about 290/1024 \u2248 0.28, roughly a quarter. Hmm \"one fourth as wide as the frame\" - the box width looks like about 28-30% of frame width. Close to a quarter. The phrase \"the whole cliff photo\" - does the box show the whole of reference image 1? Reference image 1 is the cliff photo. The inset shows the cliff with sky and vegetation. It looks like the whole reference image 1 is shown. So \"the whole cliff photo is set into the upper-left region as a still box one fourth as wide as the frame.\" The width ~ quarter. I'd say yes. Answer A.\n\nLet me double check width. In the larger first frame, the box right edge is around x=290 out of 1024, that's 0.28. A quarter would be 256. Close enough? The question is somewhat precise. Hmm. The box looks like it's about a quarter to a third. I think the intended answer is yes. Let's consider the inset in the smaller frames: box right edge ~290/1024 too. I'll go with yes (A).\n\nq05: At start, aerial view slowly drifts over dark river curving around large red rock bend. Yes, that's the source video. Answer A.\n\nq06: For whole video, panel stays in place, river bend and drift stay as filmed. The inset panel stays in upper-left constant. The main view is the source drift. Yes. Answer A.\n\nq07: Whenever it can be seen, the box shows the whole of reference image 1. The inset shows the cliff photo which matches reference image 1 (cliff, sky, vegetation). Does it show the whole? Reference image 1 has the cliff taking right side, sky left, vegetation bottom. The inset shows similar composition. I think yes. Answer A.\n\nq08: For whole video, apart from source video and cliff photo, no other object/person/animal/text appears. The inset is the cliff photo. The main is source. No other objects. Answer A.\n\nq09: Warping/melting of hands/bodies/faces/objects? None visible. Answer A (none).\n\nq10: Noisy/blank/corrupted/torn frames? None. Answer A.\n\nq11: Object changes shape/turns into another without visible action? None. Answer A.\n\nThus all A except maybe q04. Let me reconsider q04 width. The box in the larger image: left edge at 0, right edge around 290 px. Image width 1024. 290/1024 = 0.283. \"one fourth as wide\" = 0.25. Slightly more but visually about a quarter. I think the intended answer is yes. The phrasing \"the whole cliff photo\" matches q07. I'll commit A.\n\nActually, let's look more carefully at the inset box width relative to frame. In the 1024-wide larger image, the black-bordered box spans from x\u224818 to x\u2248290, width \u2248272, which is 0.265 of 1024. Roughly a quarter. Good.\n\nSo q04 = A.\n\nAll answers A. Let me double check q03: \"nothing appears, disappears or changes during the video\" apart from source motion. The inset is constant, main drifts. So yes nothing else changes. A.\n\nThus final: all A.\n\nI'll produce JSON.\n</think>{\"q01\": \"A\", \"q02\": \"A\", \"q03\": \"A\", \"q04\": \"A\", \"q05\": \"A\", \"q06\": \"A\", \"q07\": \"A\", \"q08\": \"A\", \"q09\": \"A\", \"q10\": \"A\", \"q11\": \"A\"}",
+   "finish_reason": "stop",
+   "prompt_tokens": 21747,
+   "output_tokens": 1254,
+   "seconds": 19.35
+  }
+ ],
+ "answers": {
+  "start:ul": "a photo of a tall red sandstone cliff",
+  "final:ul": "a photo of a tall red sandstone cliff",
+  "stmt:still": "yes",
+  "stmt:ins": "yes",
+  "stmt:src": "yes",
+  "stmt:keep": "yes",
+  "stmt:ref": "yes",
+  "stmt:extra": "yes",
+  "visual:distortion": "none",
+  "visual:broken_frames": "none",
+  "visual:morph": "none"
+ },
+ "seconds": {
+  "decode": 0.72,
+  "judge": 19.35,
+  "total": 20.08
+ },
+ "gpu_free_gib": {
+  "before": 5.72,
+  "after": 5.72
+ },
+ "ram_reserve_gib": {
+  "before": 172.49,
+  "after": 172.25391006469727
+ },
+ "health": [
+  [
+   1794867850.0,
+   "68",
+   "1785 MHz",
+   "185.57 W",
+   "0x0000000000000000\n64",
+   "1785 MHz",
+   "323.54 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867852.1,
+   "75",
+   "945 MHz",
+   "396.47 W",
+   "0x0000000000000004\n64",
+   "1785 MHz",
+   "340.83 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867854.1,
+   "72",
+   "1515 MHz",
+   "396.66 W",
+   "0x0000000000000004\n63",
+   "1785 MHz",
+   "304.76 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867856.2,
+   "72",
+   "1530 MHz",
+   "396.43 W",
+   "0x0000000000000004\n64",
+   "1785 MHz",
+   "336.85 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867858.2,
+   "72",
+   "1485 MHz",
+   "397.33 W",
+   "0x0000000000000004\n65",
+   "1785 MHz",
+   "352.29 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867860.3,
+   "72",
+   "1485 MHz",
+   "397.16 W",
+   "0x0000000000000004\n65",
+   "1785 MHz",
+   "322.62 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867862.3,
+   "72",
+   "1515 MHz",
+   "397.39 W",
+   "0x0000000000000004\n65",
+   "1785 MHz",
+   "335.95 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867864.4,
+   "72",
+   "1500 MHz",
+   "397.00 W",
+   "0x0000000000000004\n63",
+   "1785 MHz",
+   "307.19 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867866.4,
+   "72",
+   "1530 MHz",
+   "397.44 W",
+   "0x0000000000000004\n64",
+   "1785 MHz",
+   "324.60 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867868.5,
+   "72",
+   "1500 MHz",
+   "396.88 W",
+   "0x0000000000000004\n63",
+   "1785 MHz",
+   "316.97 W",
+   "0x0000000000000000"
+  ]
+ ]
+}

@@ -1,0 +1,262 @@
+{
+ "call": {
+  "call_id": "dq__bernini_r_1_3b__SRVG-LWW-12__single",
+  "model": "bernini_r_1_3b",
+  "item": "SRVG-LWW-12",
+  "path_key": "single",
+  "task": "SRVG",
+  "video": "/home/user/videogear-models/bernini-r-1.3b/outputs/tier_b_20261017_SRVG-LWW-12_single_seed0000.mp4",
+  "video_sha256": "f26faa3648c75163e7faa00172549f43578a5cdc2fd42ebbe5c232cdff8f8569",
+  "source": null,
+  "references": [
+   {
+    "slug": "woman_sneezing_into_a_tissue_indoors",
+    "path": "/home/user/videogear/data/batches/batch_012/input/SRVG/SRVG-LWW-12/woman_sneezing_into_a_tissue_indoors/image.jpg",
+    "sha256": "b79c151a3b0169f9629557988da24711c5366ac7017991d5090fd1a246141e48",
+    "label": "reference image 1"
+   }
+  ],
+  "prompt": "Render a video. Use the sneezing woman reference image. Start with the woman from the reference, with long auburn hair and a black dress with white polka dots, sitting in a carved wooden armchair in a room with large black-and-white portraits on the wall, holding a white tissue to her nose. She lowers the tissue into her lap. First, she puts on a pair of dark sunglasses. Then, she takes the sunglasses off, sets them out of view, and puts on a pair of clear glasses with thin gold frames in the same place."
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-05T18:18:31Z",
+ "template": "direct_question_v2",
+ "question": "Does this video follow the instruction \"Render a video. Use the sneezing woman reference image. Start with the woman from the reference, with long auburn hair and a black dress with white polka dots, sitting in a carved wooden armchair in a room with large black-and-white portraits on the wall, holding a white tissue to her nose. She lowers the tissue into her lap. First, she puts on a pair of dark sunglasses. Then, she takes the sunglasses off, sets them out of view, and puts on a pair of clear glasses with thin gold frames in the same place.\"? Please answer yes or no.",
+ "thinking": {
+  "enable_thinking": false
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "f26faa3648c75163e7faa00172549f43578a5cdc2fd42ebbe5c232cdff8f8569",
+   "native_frames": 81,
+   "native_fps": 16.0,
+   "native_width": 848,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "6513a947872367812d87a90f7e6960faf9027af733d49dcfefdc601cadc5c5bd",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "ce0fc8f6ac50278fdb3eea8ff6c0bcf9f57d70b9c1512023bc03dffff7a700b8",
+     "index": 4,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "debddc8e563984639c902a1a75911594d825a919b8c26edf73257b035197f56f",
+     "index": 8,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5a524ecb615c657e1c8de2cb89d4d0277e54bb7b523f7a7f4741b2ea33ec4cbf",
+     "index": 12,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "e88654ff71758ba582e4fb01359920b6a732bb52fc0d48cec181fd86a3c7000b",
+     "index": 16,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "7ab770b1fdfe0f6ebed859e27ddf13084a0bb92aca1feaaa7e8cd16891e2b6fa",
+     "index": 20,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5c830b52fc7d0a7844f5ee1bd30a09462a91485cf0fe4cc2636d3ec13489a4bd",
+     "index": 24,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "2a8c036614ce16da2fff7281a9788656f5325858d0430de4369e6b27318df4bb",
+     "index": 28,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4dfbc1d26a12562bce7ac64f8a585f28c9e19e9fb51ba0bfc89c3317fa7343bc",
+     "index": 32,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "594869b97b63d34a0f7adce87ee95f78228b66c5b3ea1683a819a912e1745528",
+     "index": 36,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d81b487172aa214f0b89b2e8618048063bef5b76c758c2b6660a34b93c9fdc2c",
+     "index": 40,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "6a6225842f46bf6d17888f498e0765e85e4a8fc67cde6b8804fbb6c118b9265d",
+     "index": 44,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "1a423113e87cd8c455f72639c90db2d0e150d11b869dc8dee7c2ed3bb071c28b",
+     "index": 48,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "f7a0caf3c687a2c050b961f98ca0e59b700cb99c7bd9ecc169cf56ff143be7f2",
+     "index": 52,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "bc9217e06f4950851963b28ab9fba9611ee9e5b6f6791219e6933773a6bceee9",
+     "index": 56,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "560700f34e1f5e868aeee6582ca883a1dc44a1173e22f41f4c4fe342b99e64f8",
+     "index": 60,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c962d007d0e5ffc7a8dc663a340dc50eedd2642465ca87b4c90731c6352c19f2",
+     "index": 64,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a0a8c4671419869cdc6ebbb04fa9fa9f4c51004c0a7e881145f5b10f63ec289a",
+     "index": 68,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "77a909a1822561646c84a470ed0e905c023e37b63973ae61337d69d69c8d9de8",
+     "index": 72,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "18ca60a33924d831dbc95c9e8ec374b3421455b6be606f7b5b4ecf7c03b526e1",
+     "index": 76,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "feb2fc4fc00de03d60fe0b68522a4c315611ce0240f59d6b79908baacaa8a04a",
+     "index": 80,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "6513a947872367812d87a90f7e6960faf9027af733d49dcfefdc601cadc5c5bd",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "feb2fc4fc00de03d60fe0b68522a4c315611ce0240f59d6b79908baacaa8a04a",
+     "index": 80,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "ed3e3e1bc81e9956aa99277fa4eb30766e15ec6f1c570f11bb9b078651d66c91",
+    "label": "reference image 1",
+    "file_sha256": "b79c151a3b0169f9629557988da24711c5366ac7017991d5090fd1a246141e48",
+    "slug": "woman_sneezing_into_a_tissue_indoors"
+   }
+  ]
+ },
+ "prompt_tokens": 11233,
+ "answers": {
+  "text": "No",
+  "logprobs": {
+   "Yes": -4.759265422821045,
+   "No": -0.009265400469303131,
+   "yes": -12.259264945983887,
+   "no": -8.509264945983887
+  },
+  "p_yes": 0.00857190381026825,
+  "pass": false
+ },
+ "error": null,
+ "seconds": {
+  "judge": 1.24,
+  "total": 1.61
+ }
+}

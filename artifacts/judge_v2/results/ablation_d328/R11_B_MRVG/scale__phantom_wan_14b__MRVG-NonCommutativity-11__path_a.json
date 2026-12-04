@@ -1,0 +1,393 @@
+{
+ "call": {
+  "call_id": "scale__phantom_wan_14b__MRVG-NonCommutativity-11__path_a",
+  "arm": "scale",
+  "model": "phantom_wan_14b",
+  "item": "MRVG-NonCommutativity-11",
+  "path_key": "path_a",
+  "task": "MRVG",
+  "video": "/home/user/videogear-models/phantom-wan-14b/outputs/ablation_d328_scale_MRVG-NonCommutativity-11_A_seed0000.mp4",
+  "video_sha256": "70e80cb8829fd2c34d9f40df9023b36bb8e5839ec1f88316403dbd7004f5c97f",
+  "source": null,
+  "references": [
+   {
+    "slug": "single_basketball_on_an_outdoor_court",
+    "path": "/home/user/videogear/data/batches/batch_011/input/MRVG/MRVG-NonCommutativity-11/single_basketball_on_an_outdoor_court/image.jpg",
+    "sha256": "530b7aa8f819717a860891a52d38c3a3f7b466ea00497688db087548d3c3569d",
+    "label": "reference image 1"
+   },
+   {
+    "slug": "single_volleyball_on_an_indoor_court",
+    "path": "/home/user/videogear/data/batches/batch_011/input/MRVG/MRVG-NonCommutativity-11/single_volleyball_on_an_indoor_court/image.jpg",
+    "sha256": "d5f303e4a0a9e3e1baecaf62c86baeacb6484af0db0a048d495ef9b592520e5c",
+    "label": "reference image 2"
+   },
+   {
+    "slug": "single_soccer_ball_on_a_football_field",
+    "path": "/home/user/videogear/data/batches/batch_011/input/MRVG/MRVG-NonCommutativity-11/single_soccer_ball_on_a_football_field/image.jpg",
+    "sha256": "1e335ce39def9cfdb662b4981f94d76168ab91af26c4a35544c761caed2c3e6b",
+    "label": "reference image 3"
+   }
+  ]
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-22T21:12:49Z",
+ "template": "stage1_template_v6",
+ "thinking": {
+  "enable_thinking": false
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "70e80cb8829fd2c34d9f40df9023b36bb8e5839ec1f88316403dbd7004f5c97f",
+   "native_frames": 81,
+   "native_fps": 16.0,
+   "native_width": 832,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "15470d0bd224ec77e275f76a166cf40e2cfe511494c74dcdebde336c03744111",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "9998a09ebe33c60c75bc90427c483a14d4eae51c7e1f312f0f6feaed4a664dc6",
+     "index": 4,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5ab8d70806048badcd6713030ab311df316665ae3dc059a5978616c0b4723332",
+     "index": 8,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c0df28becea93e2acfcc1411c6196e4450ee76e63a1978efda99603d034d4fc1",
+     "index": 12,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "ffef5cffe7b4ad3c3820bc2e0cfde47764bf3fe6f2ea46a8a643e6ece0be15c0",
+     "index": 16,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b18fc4dac53718574e1a9ca7e3b1914a731f680a6efe7042698c777babcd6a7d",
+     "index": 20,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c0fac083d95bf30ced4cce156163513c8cbb6b33761767e544ed12387ba257b9",
+     "index": 24,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c29a3765f54f43eeae42421b3321473c716a7841b5ab874d54d2678dab3d3aee",
+     "index": 28,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "512a4ca4edfe815e026df3ac4ba58b9f722686c27cb01a762b4e03ccdb53fe0f",
+     "index": 32,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "7092fc71e5acef26f70653b9908702558b775eb55f3334f4f03170ba7960066d",
+     "index": 36,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "ecc55d3f29400ed8f1d65a4ae6a2453be81e9fed150fa5d97e77ff756ae00a08",
+     "index": 40,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "3e2e3a81dcba96dbf27b0ec4695c8496e4e2ed98886230c7282ebd7d6f80fc3b",
+     "index": 44,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4c3a7f732fd769baefb76e4e42a23f977717ad4bf9a497c27f6ba92f07c82268",
+     "index": 48,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "cbc215d150635ca2cdb1f891c0162a4d5b1f9454f7c0a56bb19e7cb8e64efb4a",
+     "index": 52,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4aff9fcc3ee3ebc6310ffd7d97b932c19ce76a0baade88ea4925e809ef40bd8e",
+     "index": 56,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "f594233e089d4fa4f6f4f0897b8f2b275548058cfc71a89bd2e318486ac793f0",
+     "index": 60,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "0790708532e22b63ff8110843b63bfe10f42da2d29799339ac9df296306ce60b",
+     "index": 64,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "fdbaba5bfd2f9b53011f4b38521e7877f920a113f8a3df69aa9b36d15a9e9453",
+     "index": 68,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "02eaa970ef024e7944f53eeccc21f93544f8aca1a90003fc419c8565ba56c1b5",
+     "index": 72,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "37eeb6daff62566904370a92a72c80b110ad209edadd7d3cc421c1b1768204c7",
+     "index": 76,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "45b6e22dbf009c186e3c3ff863740a50802361a5f5a4f06685e3a34e15948158",
+     "index": 80,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "15470d0bd224ec77e275f76a166cf40e2cfe511494c74dcdebde336c03744111",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "45b6e22dbf009c186e3c3ff863740a50802361a5f5a4f06685e3a34e15948158",
+     "index": 80,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "7299378f78416e2a09be26ae11926e47306a2c647f0bb651b86dbc47835bc04b",
+    "label": "reference image 1",
+    "file_sha256": "530b7aa8f819717a860891a52d38c3a3f7b466ea00497688db087548d3c3569d",
+    "slug": "single_basketball_on_an_outdoor_court"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "e4b203f495399ac681e7257284128f47cafef7aec1266dff57f30d74e5da4a79",
+    "label": "reference image 2",
+    "file_sha256": "d5f303e4a0a9e3e1baecaf62c86baeacb6484af0db0a048d495ef9b592520e5c",
+    "slug": "single_volleyball_on_an_indoor_court"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "c40ab7fdb85112cbc6c2c3abb00dd447660aba9c179232d8b23d0766d031cf5d",
+    "label": "reference image 3",
+    "file_sha256": "1e335ce39def9cfdb662b4981f94d76168ab91af26c4a35544c761caed2c3e6b",
+    "slug": "single_soccer_ball_on_a_football_field"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "key": "q01",
+   "qid": "start:top"
+  },
+  {
+   "key": "q02",
+   "qid": "final:top"
+  },
+  {
+   "key": "q03",
+   "qid": "event:soccer"
+  },
+  {
+   "key": "q04",
+   "qid": "event:volley"
+  },
+  {
+   "key": "q05",
+   "qid": "order"
+  },
+  {
+   "key": "q06",
+   "qid": "stmt:scene"
+  },
+  {
+   "key": "q07",
+   "qid": "stmt:width"
+  },
+  {
+   "key": "q08",
+   "qid": "stmt:ref1"
+  },
+  {
+   "key": "q09",
+   "qid": "stmt:ref2"
+  },
+  {
+   "key": "q10",
+   "qid": "stmt:ref3"
+  },
+  {
+   "key": "q11",
+   "qid": "stmt:extra"
+  },
+  {
+   "key": "q12",
+   "qid": "visual:distortion"
+  },
+  {
+   "key": "q13",
+   "qid": "visual:broken_frames"
+  },
+  {
+   "key": "q14",
+   "qid": "visual:morph"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 0,
+   "raw": "{\n    \"q01\": \"A\",\n    \"q02\": \"D\",\n    \"q03\": \"B\",\n    \"q04\": \"B\",\n    \"q05\": \"C\",\n    \"q06\": \"A\",\n    \"q07\": \"A\",\n    \"q08\": \"A\",\n    \"q09\": \"A\",\n    \"q10\": \"A\",\n    \"q11\": \"A\",\n    \"q12\": \"A\",\n    \"q13\": \"D\",\n    \"q14\": \"A\"\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 13296,
+   "output_tokens": 144,
+   "seconds": 3.31
+  }
+ ],
+ "answers": {
+  "start:top": "the basketball, alone",
+  "final:top": "something else",
+  "event:soccer": "no",
+  "event:volley": "no",
+  "order": "only one of them or neither",
+  "stmt:scene": "yes",
+  "stmt:width": "yes",
+  "stmt:ref1": "yes",
+  "stmt:ref2": "yes",
+  "stmt:ref3": "yes",
+  "stmt:extra": "yes",
+  "visual:distortion": "none",
+  "visual:broken_frames": "severe",
+  "visual:morph": "none"
+ },
+ "seconds": {
+  "decode": 0.46,
+  "judge": 3.31,
+  "total": 3.77
+ },
+ "gpu_free_gib": {
+  "before": 54.37,
+  "after": 54.37
+ },
+ "ram_reserve_gib": {
+  "before": 102.26,
+  "after": 102.10494613647461
+ },
+ "health": [
+  [
+   1795381966.4,
+   "53",
+   "1785 MHz",
+   "246.52 W",
+   "0x0000000000000000\n44",
+   "1785 MHz",
+   "90.58 W",
+   "0x0000000000000000"
+  ],
+  [
+   1795381968.5,
+   "58",
+   "1605 MHz",
+   "393.98 W",
+   "0x0000000000000004\n44",
+   "1785 MHz",
+   "90.46 W",
+   "0x0000000000000000"
+  ]
+ ]
+}

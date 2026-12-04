@@ -1,0 +1,277 @@
+{
+ "call": {
+  "call_id": "dq__wan2_1_vace_1_3b__MRVG-LWW-28__single",
+  "model": "wan2_1_vace_1_3b",
+  "item": "MRVG-LWW-28",
+  "path_key": "single",
+  "task": "MRVG",
+  "video": "/home/user/videogear-models/wan2.1-vace-1.3b/outputs/tier_c_20261017_MRVG-LWW-28_single_seed0000.mp4",
+  "video_sha256": "2679ff0f06a8f6cf0bcea88a791f1f6e50f373aec412b7d04058954d262c1194",
+  "source": null,
+  "references": [
+   {
+    "slug": "hand_drawing_a_blue_graph_on_a_whiteboard",
+    "path": "/home/user/videogear/data/batches/batch_028/input/MRVG/MRVG-LWW-28/hand_drawing_a_blue_graph_on_a_whiteboard/image.jpg",
+    "sha256": "a4bdc772b89b6f188366435e0e816a15bffc7a5ad4d200a677aa31b2ce296cdd",
+    "label": "reference image 1"
+   },
+   {
+    "slug": "hand_writing_with_a_red_marker_on_a_whiteboard",
+    "path": "/home/user/videogear/data/batches/batch_028/input/MRVG/MRVG-LWW-28/hand_writing_with_a_red_marker_on_a_whiteboard/image.jpg",
+    "sha256": "fc7b3af8e444c3cae991959f1fc6fcb101b61e88d50b40d5c83f7ab03106c03d",
+    "label": "reference image 2"
+   }
+  ],
+  "prompt": "Render a video. Use one reference image each for the hand drawing the blue graph and the hand with the red marker. Show the whiteboard with the blue line graph and the hand in the pale blue sleeve holding the blue marker with the eraser cap, as in its reference image; the hand with the red marker from the other reference image, without its red writing, waits at the right edge of the board. First, the hand with the blue marker draws a blue circle, as big as a fist, in the empty lower-right part of the board. Then, that hand rubs the circle out with the eraser cap of its marker, and the hand with the red marker draws a red triangle of that size in the place where the circle was."
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-05T18:22:31Z",
+ "template": "direct_question_v2",
+ "question": "Does this video follow the instruction \"Render a video. Use one reference image each for the hand drawing the blue graph and the hand with the red marker. Show the whiteboard with the blue line graph and the hand in the pale blue sleeve holding the blue marker with the eraser cap, as in its reference image; the hand with the red marker from the other reference image, without its red writing, waits at the right edge of the board. First, the hand with the blue marker draws a blue circle, as big as a fist, in the empty lower-right part of the board. Then, that hand rubs the circle out with the eraser cap of its marker, and the hand with the red marker draws a red triangle of that size in the place where the circle was.\"? Please answer yes or no.",
+ "thinking": {
+  "enable_thinking": false
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "2679ff0f06a8f6cf0bcea88a791f1f6e50f373aec412b7d04058954d262c1194",
+   "native_frames": 81,
+   "native_fps": 16.0,
+   "native_width": 832,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4317b11c3e6df49b7e8c7ad47ebcc0d59a4c667548c66f05be1cfc4f1536a418",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "8788fd766b9a5c29ae975dfeb08b51fba2e0a193fe7091a0f618240f1c1c0ba2",
+     "index": 4,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c308324ac21dacbcfc335662d6ee597ce107c5c7a583465b96d89cb9cb2830b0",
+     "index": 8,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "42d10cacdd68a7b5ec722675be800d49207d584193aa700b9b98a65c31d8bf09",
+     "index": 12,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "7dffb0611129917bf144f870e2fb3b1e4582b487ced8faa6147c2626ee5ed325",
+     "index": 16,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "0162c535c30468537b50e0a59fe2a1d6294480b4017a16ef08ea384c9c490605",
+     "index": 20,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a0eff68869c455f9eec8b7be0cb709c2399ab7099d93eab1c9cb310778e9c027",
+     "index": 24,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b3cc17af39ac3020f75f5ea5f46d2497fb19d99ea1f5b0a4e796f4a5590a1774",
+     "index": 28,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "6236b9e0e696a3085f0baa843954863e4f87888646035f50e1ad2c14af790196",
+     "index": 32,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "530eb13211f04c5e233b6f0edbd0f6ae12cd1cd895a54712c592bd04129aa34b",
+     "index": 36,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "300014cf2e8bdbb721caf97524d92fa0e683f31cdc363d5c82d703e1ad9bb240",
+     "index": 40,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a4398db7bcb9541c04ba75da34ab610176a206d2c160e02d5d8c8b3e64814f53",
+     "index": 44,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "0298bae1c63d4062229fdedb92168fa4587c7ed1c27b594001ec66bc3fa2a170",
+     "index": 48,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "710f8bd985329fedbc9b2ffcdee4247cbab0ee12b0dd03df04e61b5e6b05072c",
+     "index": 52,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "59903293cadc69331f0c271cdd55ee4f6418333831ae8c0342cee63ffa362b5e",
+     "index": 56,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "fb3efc9e313e24203e1e7a1cce7c420d1d5ffdc4b1f02d3d5f3892306ad7b8d4",
+     "index": 60,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "536243e05bddb00bcefb8cb649f539510da74654a67d9f961cfaddba1c0607ad",
+     "index": 64,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "7fa1f0ae3089408b668ab75c1aba564895e7ca96f7b228f55f67e8acde2c8733",
+     "index": 68,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "9742b8905d08ea7b2b48984bc1bd6ad2d0084ee83c17a163d822e1fcfdac10b4",
+     "index": 72,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5fce3926fe11d36efdad3f7ea0fa65d9d4f654875e5bd3b0860f969e46b6ca2e",
+     "index": 76,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "9ecb959949866ddaa81ff357d194fd4d40475386c0ace0bae15a4ef12a002fa8",
+     "index": 80,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4317b11c3e6df49b7e8c7ad47ebcc0d59a4c667548c66f05be1cfc4f1536a418",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "9ecb959949866ddaa81ff357d194fd4d40475386c0ace0bae15a4ef12a002fa8",
+     "index": 80,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "c8d8e75fcf48a6b3b5d1881d97f3306e21870046f7b1057fc094c165ec99081b",
+    "label": "reference image 1",
+    "file_sha256": "a4bdc772b89b6f188366435e0e816a15bffc7a5ad4d200a677aa31b2ce296cdd",
+    "slug": "hand_drawing_a_blue_graph_on_a_whiteboard"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "644326804f1b476bc6c8ccf12c2419b88d8ef0559fae185f0ee6da3d6d70156f",
+    "label": "reference image 2",
+    "file_sha256": "fc7b3af8e444c3cae991959f1fc6fcb101b61e88d50b40d5c83f7ab03106c03d",
+    "slug": "hand_writing_with_a_red_marker_on_a_whiteboard"
+   }
+  ]
+ },
+ "prompt_tokens": 11809,
+ "answers": {
+  "text": "No",
+  "logprobs": {
+   "Yes": -5.7537760734558105,
+   "No": -0.0037762064021080732,
+   "yes": -12.878776550292969,
+   "no": -7.8787760734558105
+  },
+  "p_yes": 0.0031707850451012203,
+  "pass": false
+ },
+ "error": null,
+ "seconds": {
+  "judge": 1.34,
+  "total": 1.54
+ }
+}

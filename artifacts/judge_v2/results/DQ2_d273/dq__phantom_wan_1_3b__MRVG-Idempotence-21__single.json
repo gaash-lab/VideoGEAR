@@ -1,0 +1,292 @@
+{
+ "call": {
+  "call_id": "dq__phantom_wan_1_3b__MRVG-Idempotence-21__single",
+  "model": "phantom_wan_1_3b",
+  "item": "MRVG-Idempotence-21",
+  "path_key": "single",
+  "task": "MRVG",
+  "video": "/home/user/videogear-models/phantom-wan-1.3b/outputs/tier_c_20261017_MRVG-Idempotence-21_single_seed0000.mp4",
+  "video_sha256": "c539058f892b00c3febab8500dcfcfc815548b76df4a96b210afa4755ad8a038",
+  "source": null,
+  "references": [
+   {
+    "slug": "man_gripping_kettlebell_on_blue_mats",
+    "path": "/home/user/videogear/data/batches/batch_021/input/MRVG/MRVG-Idempotence-21/man_gripping_kettlebell_on_blue_mats/image.jpg",
+    "sha256": "a8b9596c6db1217abb6381a0cf8bf730c4ab0b6940dfca794792fdd33d512549",
+    "label": "reference image 1"
+   },
+   {
+    "slug": "man_mid_pull_up_on_outdoor_bar",
+    "path": "/home/user/videogear/data/batches/batch_021/input/MRVG/MRVG-Idempotence-21/man_mid_pull_up_on_outdoor_bar/image.jpg",
+    "sha256": "52963a2ac8be798039f1cc2d49879bcf59cc7e09834d9e658b2caf91cedd2561",
+    "label": "reference image 2"
+   },
+   {
+    "slug": "hands_gripping_wooden_gymnastic_rings",
+    "path": "/home/user/videogear/data/batches/batch_021/input/MRVG/MRVG-Idempotence-21/hands_gripping_wooden_gymnastic_rings/image.jpg",
+    "sha256": "873fbd5a892e90d3f74a91259eeacd3a484c6abef0c197698a23899b054d5f23",
+    "label": "reference image 3"
+   }
+  ],
+  "prompt": "Render a video. Use one reference image each for the man gripping a kettlebell on blue mats, the man mid pull-up on an outdoor bar, and the hands gripping wooden gymnastic rings. Construct the starting scene across three stations side by side in an outdoor training area, seen by a still camera, with each person shown whole: on the left, the man in a white T-shirt and navy trousers bends over the blue floor mats and grips the black kettlebell, without the orange kettlebell behind him; in the centre, the man in a sand-coloured T-shirt and black shorts holds himself on the bar between the blue posts with his arms bent and his chin at the bar; on the right, a person in dark clothes stands and holds the pair of wooden rings that hang from black straps. First, the man on the centre bar lowers himself until both arms are straight and he hangs at full length below the bar. Then, he lowers himself to the straight-arm hang again; he already hangs there, so nothing moves."
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-05T18:22:15Z",
+ "template": "direct_question_v2",
+ "question": "Does this video follow the instruction \"Render a video. Use one reference image each for the man gripping a kettlebell on blue mats, the man mid pull-up on an outdoor bar, and the hands gripping wooden gymnastic rings. Construct the starting scene across three stations side by side in an outdoor training area, seen by a still camera, with each person shown whole: on the left, the man in a white T-shirt and navy trousers bends over the blue floor mats and grips the black kettlebell, without the orange kettlebell behind him; in the centre, the man in a sand-coloured T-shirt and black shorts holds himself on the bar between the blue posts with his arms bent and his chin at the bar; on the right, a person in dark clothes stands and holds the pair of wooden rings that hang from black straps. First, the man on the centre bar lowers himself until both arms are straight and he hangs at full length below the bar. Then, he lowers himself to the straight-arm hang again; he already hangs there, so nothing moves.\"? Please answer yes or no.",
+ "thinking": {
+  "enable_thinking": false
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "c539058f892b00c3febab8500dcfcfc815548b76df4a96b210afa4755ad8a038",
+   "native_frames": 81,
+   "native_fps": 16.0,
+   "native_width": 832,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b8ca9a88b8e34a72a12c591489711dfcf8dad455ff09e1ff4426344cb50429e8",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "09b0eb9d4beeafd7621fe35f5cb7820271e81c80eb3a4c58682741c6996d2998",
+     "index": 4,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "fe4838e6aaee9ec6215ad751abd7180b9bc84156a569b4ea8e0e06ecd0a1e7da",
+     "index": 8,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a17e331aa218e2af65a43e1b33db00922aa329554da0a54f7bee96281bc5fbc6",
+     "index": 12,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4b65da523f133d38558cefe75acc85feb2ea8c3b6c24716fe0b9113690e5a216",
+     "index": 16,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "11d140a7acd059a7a9a557b5329d37f782476a9b8b20ee9fe90594f24957064a",
+     "index": 20,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "2e643ea6c9fda12c2610212646032201987280e3a5dd8209a526eb76cfd02d7f",
+     "index": 24,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "9d4d2875c9b51267070e4b5aaaac8e7a4f844a8ff0b58129f7553c0da56435d1",
+     "index": 28,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "698eec6189168b5dc0e9056a7c90a4c8019d9e233a2e016c24c60e7d1b8babba",
+     "index": 32,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "dcbcaafedd448251d299f31c3bc27f58f84e0600e0398e8b40ec553e69b584bf",
+     "index": 36,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d6454e4ed6f110cae54ea4c0cdcfff7eee9f7c2e6938554918095a0823982581",
+     "index": 40,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "56906a320b92ee695c7614a84e9631ad9ccb4ff9d7e8150b5ef055106ba48157",
+     "index": 44,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "7d8c50f7ff56ae4aa6e50d92779636a56b6fd82eb112549f2836d1c57bde42d8",
+     "index": 48,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "876c14092ba85f3333b8875732d57df047a2208e1331ac4cc7cfbb4a48c99d31",
+     "index": 52,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5bd987449decc4a5489f88bca1c64931b5c86139bf03e6cbfaf39760a0a45351",
+     "index": 56,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "1daa52445ebe37d7a21d5135cbd4afe82c327646d7ef1685e19cff21609f6e23",
+     "index": 60,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "59745c77b86ea37bf71df1fa055f93d0af4b4c4d081d8b872710a76915fb67e4",
+     "index": 64,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "13dc0165a219be91a4d0542cb8be61ffb943961de5953ce1a3314fe4db0d88c6",
+     "index": 68,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5f98a5f8921fd49ec9567b15c08de0cca510162f9e1f37d8f5692993086e6a95",
+     "index": 72,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a40e57cc923aad2fe4cf65695fda2e25cdb6664f19bb61be2156241be8cafebc",
+     "index": 76,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "849fde67277fbef35b3342b0b07fb1b05f8ecee8c595e8597404e4a4220e7fc9",
+     "index": 80,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b8ca9a88b8e34a72a12c591489711dfcf8dad455ff09e1ff4426344cb50429e8",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "849fde67277fbef35b3342b0b07fb1b05f8ecee8c595e8597404e4a4220e7fc9",
+     "index": 80,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "ef29b3e357c73abd8d03085a82681f50d0ab6fcc50e168f5b977959ee053fe4f",
+    "label": "reference image 1",
+    "file_sha256": "a8b9596c6db1217abb6381a0cf8bf730c4ab0b6940dfca794792fdd33d512549",
+    "slug": "man_gripping_kettlebell_on_blue_mats"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "bd100bebc5584e2cc33798b737c9727d35ff99109f643fb179fd836eceaabc63",
+    "label": "reference image 2",
+    "file_sha256": "52963a2ac8be798039f1cc2d49879bcf59cc7e09834d9e658b2caf91cedd2561",
+    "slug": "man_mid_pull_up_on_outdoor_bar"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "6e77d7312a0766c605390c626072fb877c2688aae63d3f2b6d91cb4bea839268",
+    "label": "reference image 3",
+    "file_sha256": "873fbd5a892e90d3f74a91259eeacd3a484c6abef0c197698a23899b054d5f23",
+    "slug": "hands_gripping_wooden_gymnastic_rings"
+   }
+  ]
+ },
+ "prompt_tokens": 12403,
+ "answers": {
+  "text": "No",
+  "logprobs": {
+   "Yes": -5.629845142364502,
+   "No": -0.004845305811613798,
+   "yes": -11.25484561920166,
+   "no": -6.754845142364502
+  },
+  "p_yes": 0.003589131088652776,
+  "pass": false
+ },
+ "error": null,
+ "seconds": {
+  "judge": 1.41,
+  "total": 1.96
+ }
+}

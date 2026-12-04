@@ -1,0 +1,434 @@
+{
+ "call": {
+  "call_id": "dq__bernini_r_1_3b__RVE-NonCommutativity-25__path_b",
+  "model": "bernini_r_1_3b",
+  "item": "RVE-NonCommutativity-25",
+  "path_key": "path_b",
+  "task": "RVE",
+  "video": "/home/user/videogear-models/bernini-r-1.3b/outputs/tier_c_20261017_RVE-NonCommutativity-25_B_seed0000.mp4",
+  "video_sha256": "9272c77ec3e6178845ddcf6045351b6bdfd144db947c8da61063d2000661551f",
+  "source": {
+   "path": "/home/user/videogear/data/batches/batch_025/input/RVE/RVE-NonCommutativity-25/hands_feeding_black_cables_into_a_round_metal_housing/video.mp4",
+   "sha256": "91a3de2f70f260eb281f0d6965eab580d4318d50ae4af83e21682da53abf57f2"
+  },
+  "references": [
+   {
+    "slug": "rainbow_ribbon_jumper_wires_with_connector_pins",
+    "path": "/home/user/videogear/data/batches/batch_025/input/RVE/RVE-NonCommutativity-25/rainbow_ribbon_jumper_wires_with_connector_pins/image.jpg",
+    "sha256": "88387b57369efa7ef0783117fee0f2c4738671586a1b933b2f32938b4e43720a",
+    "label": "reference image 1"
+   }
+  ],
+  "prompt": "Edit the source video. Use the rainbow jumper wires reference image. The source shows two hands feeding black sleeved cables into a round grey metal housing in a factory, with a green plug at the left. Keep the hands and the cables as filmed. First, mirror the entire frame horizontally, together with anything that has been added to it. Then, place the whole reference image as a panel in the upper-left corner of the picture as it is at that moment."
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-05T18:23:43Z",
+ "template": "direct_question_v2",
+ "question": "Does this video follow the instruction \"Edit the source video. Use the rainbow jumper wires reference image. The source shows two hands feeding black sleeved cables into a round grey metal housing in a factory, with a green plug at the left. Keep the hands and the cables as filmed. First, mirror the entire frame horizontally, together with anything that has been added to it. Then, place the whole reference image as a panel in the upper-left corner of the picture as it is at that moment.\"? Please answer yes or no.",
+ "thinking": {
+  "enable_thinking": false
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "9272c77ec3e6178845ddcf6045351b6bdfd144db947c8da61063d2000661551f",
+   "native_frames": 81,
+   "native_fps": 16.0,
+   "native_width": 848,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b3192930fa7d29fc28f8637802b1995cca9c2edd258dfaab274542b8fc266ccd",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "8d09ba33217697b2e682208e478eab615227ad4dd72c569d70cefa54e1a1af9b",
+     "index": 4,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "09d4be9fd1457bac4d92d00882155175ae5a65728305ea1d44adc0ac0811fff8",
+     "index": 8,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "04d68eb32237d2ffd866c43bd8902e0af95a417ea008b1ee8ff39fec71969a5e",
+     "index": 12,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b56c67fa47d8e6eb0eb23285e38c5165b5a2e741e3d1dbeb8024ea183d8421e1",
+     "index": 16,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "daa8b1412216356a86fb0c93392a54a33da91bfa77f62e9f02d724497c9c6dcd",
+     "index": 20,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "fd3adc30bfbc0edd502482713d3462366ff0e0596db4390bc3c3dc072c0ec522",
+     "index": 24,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a4b51f085d06429fa9a0b6906e7b6e275bd00a7e9d4f187095e973090215a594",
+     "index": 28,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "446b334380631a4bfbd36d182218d07e5c7df7cd153a946211b088531824354d",
+     "index": 32,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "7cc702457baae5e403366b373464a6f9f8f47a0a92b632a7d35de919ada3a079",
+     "index": 36,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4242bcb9bc7bd43b3254fdc2755a5e929f59dc19067c8aab3e9634ecc0faedc0",
+     "index": 40,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c4ca8bb50ed107bee3823aa7a3e7b990479f51f24c35c1891ec4b929e40a86d4",
+     "index": 44,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "25d5b79d7060d42f94efa46ee5f470ef11ba33b711934ff0febbb92556eaf325",
+     "index": 48,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "2a39f6064501689e407ce21a7fbb55987649239737cd2bee8b42701588218af0",
+     "index": 52,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "7899c9caf6b3fe76a3140979cb24ae5bf22dc5cb648ced04e9d77cf76cd1992b",
+     "index": 56,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "9d18e04f734e3fc87f91faeffe32ac8546b304aca91ae6e7fb0627b4761070b7",
+     "index": 60,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "8a77626c01c8ac8654f58588c0ee049493a25fdad443c52f1b897ce8059ea737",
+     "index": 64,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "83f48555b16893642fe472457c1c5453d36284d50b6c6539c71960357bb5b1f4",
+     "index": 68,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "42914155f336ce2815dea226ea2b5e35cfe6448fa8959090c131f5b3d7631baa",
+     "index": 72,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "9eac9bff4bfc2d241cd13d09cba6fe51068acff845093d9391d2c3e50c233e23",
+     "index": 76,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "9ca57b5da88aa44744a2bb1686c1061559c9ca3f965bf186633674eccc2824a0",
+     "index": 80,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b3192930fa7d29fc28f8637802b1995cca9c2edd258dfaab274542b8fc266ccd",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "9ca57b5da88aa44744a2bb1686c1061559c9ca3f965bf186633674eccc2824a0",
+     "index": 80,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "fd7c97de8facacb0df7a9bfced50acdfb3cb2759384a7e7a25e6132fe03acb0d",
+    "index": 0,
+    "time_s": 0.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "95a64a842b203505a24066a0bf271eb651de655f691b3a11eafd4ca4bcfbd2ec",
+    "index": 4,
+    "time_s": 0.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "8fecd4afac6ef0cf09b3177ba5f4d91bc2e97f94405a6cdfbeb5e7e3d0bd60bc",
+    "index": 8,
+    "time_s": 0.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "2ec2c0e7041f2f3a85a16434301fc86344b82bae851aa644385560c3ebc8d412",
+    "index": 12,
+    "time_s": 0.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "5d59bbb48df16d4b3ddfc3786d2a402dedb3372916e3e33fac3078cab8c39f2e",
+    "index": 16,
+    "time_s": 1.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "457f82fd1aeb2aee0451038d8a0e9fada4f9882ab7464b0df6c598065f5806bf",
+    "index": 20,
+    "time_s": 1.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "40098f8d89326e5da293745471565f49ed64d37276ef2c1012b6a2deb39e0c32",
+    "index": 24,
+    "time_s": 1.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "d91b88dbbfc155d3004af7d4f80a7d13cbdab8e272ba60d583510ea956df280e",
+    "index": 28,
+    "time_s": 1.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "8270060235fba071f67cdfbe75e5418188f1edcefe0e175f51fb9b68a4c393ae",
+    "index": 32,
+    "time_s": 2.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "33752f64ea29f29098a92233635ec2d4c3f0bc45f88bab97c9715cd99d55d357",
+    "index": 36,
+    "time_s": 2.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "c5b3309bb7e049b31ca7b072f36f9423275b3557365d8a684e479d60afc07703",
+    "index": 40,
+    "time_s": 2.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "22a5313e3c9c35b51a2450d6edb958ad0330723b29185bef7408ac7ce12b542c",
+    "index": 44,
+    "time_s": 2.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "b18e4f8ae6eb147759b0847fef300719246cf3b651c93b313aef8d83c716e263",
+    "index": 48,
+    "time_s": 3.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "45d1c193a74e7865f2103f0c89e5c47b099948b161eea95af92005acde1c0338",
+    "index": 52,
+    "time_s": 3.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "af45d748531c711d352c3950d18ffcff3ce29a80edb962e4eb3654b6cbc95b8e",
+    "index": 56,
+    "time_s": 3.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "15d26101e43132f725031180a65c8caa3e3589d11d269b0ea9f71845840fec6e",
+    "index": 60,
+    "time_s": 3.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "21477824873c8a6553c668d994e21b643e5c92d34b04c7c2abb3b5e174d147c8",
+    "index": 64,
+    "time_s": 4.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "c37a5a8e5c581e542fb5bbda0632d5bd204da94ed6eb13c690d27209343636b3",
+    "index": 68,
+    "time_s": 4.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "c008234357b9ae8488b5650a9850dc45cbbcd30a719e545af1a802a347534299",
+    "index": 72,
+    "time_s": 4.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "023272f68c22eed7048009c484fda22847767e6b7e1065e275bb2c0d7cced9f5",
+    "index": 76,
+    "time_s": 4.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "dcd6e5bb5c3a034ad41d3cb291d15262e87a367af1878e97ccb31aa1e5fb0a69",
+    "index": 80,
+    "time_s": 5.0
+   }
+  ],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "e54bf6173850d0688fcef425910e8bce74fe75884f7575b497ebcd980d19de6b",
+    "label": "reference image 1",
+    "file_sha256": "88387b57369efa7ef0783117fee0f2c4738671586a1b933b2f32938b4e43720a",
+    "slug": "rainbow_ribbon_jumper_wires_with_connector_pins"
+   }
+  ]
+ },
+ "prompt_tokens": 20846,
+ "answers": {
+  "text": "No",
+  "logprobs": {
+   "Yes": -2.814391851425171,
+   "No": -0.06439182162284851,
+   "yes": -8.31439208984375,
+   "no": -6.689391613006592
+  },
+  "p_yes": 0.05994116078940653,
+  "pass": false
+ },
+ "error": null,
+ "seconds": {
+  "judge": 2.32,
+  "total": 2.82
+ }
+}

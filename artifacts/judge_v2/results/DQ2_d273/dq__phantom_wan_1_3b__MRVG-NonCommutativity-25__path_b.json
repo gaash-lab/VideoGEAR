@@ -1,0 +1,277 @@
+{
+ "call": {
+  "call_id": "dq__phantom_wan_1_3b__MRVG-NonCommutativity-25__path_b",
+  "model": "phantom_wan_1_3b",
+  "item": "MRVG-NonCommutativity-25",
+  "path_key": "path_b",
+  "task": "MRVG",
+  "video": "/home/user/videogear-models/phantom-wan-1.3b/outputs/tier_c_20261017_MRVG-NonCommutativity-25_B_seed0000.mp4",
+  "video_sha256": "4d628f1c6e340237638d074e4d2a2688806ea03b89310f2a67430b9ecc587db9",
+  "source": null,
+  "references": [
+   {
+    "slug": "three_steel_tweezers_on_a_gold_tray",
+    "path": "/home/user/videogear/data/batches/batch_025/input/MRVG/MRVG-NonCommutativity-25/three_steel_tweezers_on_a_gold_tray/image.jpg",
+    "sha256": "2531ddeb071600bd292cde01fb779b6cd9c29f84708d212886c1d91b0bf34db1",
+    "label": "reference image 1"
+   },
+   {
+    "slug": "round_watch_movement_on_a_white_table",
+    "path": "/home/user/videogear/data/batches/batch_025/input/MRVG/MRVG-NonCommutativity-25/round_watch_movement_on_a_white_table/image.jpg",
+    "sha256": "6effa838c30fcf58f91c37f2b4ff2bb5279f6744c2113c9c098a757627fbc1b1",
+    "label": "reference image 2"
+   }
+  ],
+  "prompt": "Render a video. Use one reference image each for the three steel tweezers on the gold tray and the round watch movement. Use this starting scene: the round gold tray lies on a pale table with the three steel tweezers along its front edge, as in its reference image; the round brass watch movement (without the loupe and the tweezers of its reference image) lies on the table to the left of the tray, and a sheet of blue paper lies to the right of the tray. First, the sheet of blue paper is spread by a hand over the centre of the gold tray, hiding whatever is there already. Then, the watch movement is set by a hand onto the centre of the gold tray, resting on whatever is there already."
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-05T18:22:25Z",
+ "template": "direct_question_v2",
+ "question": "Does this video follow the instruction \"Render a video. Use one reference image each for the three steel tweezers on the gold tray and the round watch movement. Use this starting scene: the round gold tray lies on a pale table with the three steel tweezers along its front edge, as in its reference image; the round brass watch movement (without the loupe and the tweezers of its reference image) lies on the table to the left of the tray, and a sheet of blue paper lies to the right of the tray. First, the sheet of blue paper is spread by a hand over the centre of the gold tray, hiding whatever is there already. Then, the watch movement is set by a hand onto the centre of the gold tray, resting on whatever is there already.\"? Please answer yes or no.",
+ "thinking": {
+  "enable_thinking": false
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "4d628f1c6e340237638d074e4d2a2688806ea03b89310f2a67430b9ecc587db9",
+   "native_frames": 81,
+   "native_fps": 16.0,
+   "native_width": 832,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "3aae2c3d60dbfd0e5ddea82640d537783f8193b45c279c465f0244831734ea71",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "6db0f32f33aaac86937e43c8117996079588f2506ed62b55eb1efd7b15cbe678",
+     "index": 4,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c5dc29b2f8be8b0746a36704c88a479525524a40e6bc891645bb9ef949bf4be7",
+     "index": 8,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "cb39302cd8fcd626e0a6b16c0eff985477f4610a419e5a4f11e191eb4d2b6073",
+     "index": 12,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "fe4f7d5d3ce7301b909a03629710e6ba7b2bacfe26f18e3b78904706339934be",
+     "index": 16,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "91d78af4fe580801fbea6756c769bc1aa26f3bb05f8a8ddf5f56bbfb8629c2ba",
+     "index": 20,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "412cc3c0414606caf27fd46e7fa57b7817036be914c0f373a6d86173fc13825e",
+     "index": 24,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "cd66dab4dca08a5605243053a5a0c158cdc4497722307a226665155c905bd1c2",
+     "index": 28,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "20cdfe757394f902f4546399946ab024cc16a4447de7d97823b34aba59a2fb3e",
+     "index": 32,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "57ddbd582c1c5e23c2ccbb26171adde1b2de8f3dbf42eb96a8b636a4b40f04aa",
+     "index": 36,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d2c854d51c668055fabcfefe1ce8068bbddc7409cc8b7c5ca31dd9e716a5ad10",
+     "index": 40,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "fa25dd5d4dcd820746838465346d379bb4a697dfb34fbe3510d3c6bae9ff2bf3",
+     "index": 44,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "dd9988abcba7257ab27662f2ff13139bbe2781b4a233a80d43a132818547edc4",
+     "index": 48,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "3f2709ba3950ba2e06bd76cc92be31b863c6dc2319eb96fe1bb367824bdc8573",
+     "index": 52,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "be5630b431c1d5c62c58f8613e5b98562e40e7191b0f5e385588f28c6ae80a33",
+     "index": 56,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "66f9c1e887502598cc6f94f9d2cf176fe8779dffde474167b2fb77a28cbb236f",
+     "index": 60,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "008ac6305bd23f2902714f23d541b96d08ff12307891724374fb4ea0af0eadc7",
+     "index": 64,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c1d7c501e91f68954e4bd12c459a3218c9a88de406b486c8d3b0a8053a35e226",
+     "index": 68,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "212865aa8f48eb3c71820b87c4bb9e48d39c3e8ba793307f7bb1301ad715db17",
+     "index": 72,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a9d857f61791f0f418b1af1cee4b1d4ae2fee1bd3645edc65f1b94341602f81c",
+     "index": 76,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4963fc0e10c09c1a587ce135c837acce590bc78684057d5f0ec2a86b246d0a30",
+     "index": 80,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "3aae2c3d60dbfd0e5ddea82640d537783f8193b45c279c465f0244831734ea71",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4963fc0e10c09c1a587ce135c837acce590bc78684057d5f0ec2a86b246d0a30",
+     "index": 80,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "59c957e685c2e7b4fa109b0d2e9f1f0438b9d928bfa5f78581042f7c4ad3e6af",
+    "label": "reference image 1",
+    "file_sha256": "2531ddeb071600bd292cde01fb779b6cd9c29f84708d212886c1d91b0bf34db1",
+    "slug": "three_steel_tweezers_on_a_gold_tray"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "3e18891eb16acb289b465c4130f89c36d67260346f10147debac1b18678b643f",
+    "label": "reference image 2",
+    "file_sha256": "6effa838c30fcf58f91c37f2b4ff2bb5279f6744c2113c9c098a757627fbc1b1",
+    "slug": "round_watch_movement_on_a_white_table"
+   }
+  ]
+ },
+ "prompt_tokens": 11811,
+ "answers": {
+  "text": "No",
+  "logprobs": {
+   "Yes": -5.882759094238281,
+   "No": -0.007758956402540207,
+   "yes": -12.070259094238281,
+   "no": -7.007759094238281
+  },
+  "p_yes": 0.002787084827103055,
+  "pass": false
+ },
+ "error": null,
+ "seconds": {
+  "judge": 1.31,
+  "total": 1.48
+ }
+}

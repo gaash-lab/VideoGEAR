@@ -1,0 +1,418 @@
+{
+ "call": {
+  "call_id": "scale__phantom_wan_14b__MRVG-Inverse-16__single",
+  "arm": "scale",
+  "model": "phantom_wan_14b",
+  "item": "MRVG-Inverse-16",
+  "path_key": "single",
+  "task": "MRVG",
+  "video": "/home/user/videogear-models/phantom-wan-14b/outputs/ablation_d328_scale_MRVG-Inverse-16_None_seed0000.mp4",
+  "video_sha256": "23c214f47f6f24cfdbe04d71b31849538dedcd55aaab6eed21aa32760b005fd4",
+  "source": null,
+  "references": [
+   {
+    "slug": "ornate_silver_rings_on_crossed_hands",
+    "path": "/home/user/videogear/data/batches/batch_016/input/MRVG/MRVG-Inverse-16/ornate_silver_rings_on_crossed_hands/image.jpg",
+    "sha256": "f14ae28ac0d4a00fd44e9d48218926db19a4f2ecf19facd48c948fc7387ab349",
+    "label": "reference image 1"
+   },
+   {
+    "slug": "green_glass_bead_bracelet",
+    "path": "/home/user/videogear/data/batches/batch_016/input/MRVG/MRVG-Inverse-16/green_glass_bead_bracelet/image.jpg",
+    "sha256": "a7bc923cba9b34793ba0e3ced4745daab00009b797cee2ab7cb5e2418117f3f8",
+    "label": "reference image 2"
+   },
+   {
+    "slug": "two_gold_bangles_with_green_stones",
+    "path": "/home/user/videogear/data/batches/batch_016/input/MRVG/MRVG-Inverse-16/two_gold_bangles_with_green_stones/image.jpg",
+    "sha256": "bd15d77afd582029a6248ab9c97cb85328332fab5d659be5d5a4f65a847ed0f6",
+    "label": "reference image 3"
+   }
+  ]
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-22T21:12:42Z",
+ "template": "stage1_template_v6",
+ "thinking": {
+  "enable_thinking": false
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "23c214f47f6f24cfdbe04d71b31849538dedcd55aaab6eed21aa32760b005fd4",
+   "native_frames": 81,
+   "native_fps": 16.0,
+   "native_width": 832,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "cc3b5b015c368da87cd70cc148f687d2b0bbdbab9f70e818742afcb46e5914e2",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "cf44a8e7b362613c8b3f3570d47e960e9ada2081578a8e85b420e977a5cfdc4c",
+     "index": 4,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "12446de1a2971d26b9d733e5892469987424b6f871f313d754ab5a37aaf7ccb1",
+     "index": 8,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "ce14d1e6fa16ae33ef4714eb5c863643c3469f6f76533a41d12ff110a540551a",
+     "index": 12,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "89ee679af3ade1a244e9b31b6af4f145afac66b09adf3c1ea2dff5091aac1373",
+     "index": 16,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d3ca684a40c776ccfe3308010dbbbad97f2e2bd1024edfc4bbae8652fd44e8ac",
+     "index": 20,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "baf7abe3a1fe6498b75a812f88f79ac56d0ae85c4d28e9e24f4c97ca28fe509c",
+     "index": 24,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "97773e547a95f81459f8a1e249c1f3da33373de94cee7b91348b5d397f937f52",
+     "index": 28,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "1fd73f2699217fc858a5f21012bb2ef0be5cb110254dda5bdb68fc37d2d22c00",
+     "index": 32,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "1c8f753cf744fc7a432915cc0d3ca561eac30e67a20a19e7ba306a79047f4fc4",
+     "index": 36,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a375e14478d23c7a6521da443c4267c4e8aa50e9fb95115b4a0f44613e9d32ee",
+     "index": 40,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "6716f0425ed203df320e7b99fa942ab69baf606e5dab3feb3cc47778b2149ff0",
+     "index": 44,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4a539df4fbc2d7863b26266ba2258c3b171b18707f0e4a7c30d95370a2fc0f59",
+     "index": 48,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "2fb4a750fa3c2ea83b7782033e59fa55b90f7ce754107f719519d5c0fc717e10",
+     "index": 52,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "ad896cdbca507967d3a55b5df85283ffeb36fe904e9128734c35c1a1345d7d03",
+     "index": 56,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5bb1af316482fc6520cc955a232001ad091208a16a1805ecc2512e287746c872",
+     "index": 60,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "1b61f1c19302c7aab73d6798ac24d75b93dc3be78bfe1904a5e3288844a946d1",
+     "index": 64,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "de246d398a64df6b2e84d2041d2f8874a26d88ec80dcf0300ed5ab57f92c5770",
+     "index": 68,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "9e2f7414a18ac8ff2e2fa169f046f98e1da72bc6f9ae89900985c95a5fe67123",
+     "index": 72,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "858f59a37df91d9148e5dba7279a83db483021b031490712f32d2c72f2e8fcae",
+     "index": 76,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4f0db3a7431e8476f9390190d50e2cb36a75c59365b8a288b9e5298326b6c9da",
+     "index": 80,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "cc3b5b015c368da87cd70cc148f687d2b0bbdbab9f70e818742afcb46e5914e2",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4f0db3a7431e8476f9390190d50e2cb36a75c59365b8a288b9e5298326b6c9da",
+     "index": 80,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "8a4271844ad736cd2f4606938ff8f2d470be114ef23e1aa44c5a4ead841ac14a",
+    "label": "reference image 1",
+    "file_sha256": "f14ae28ac0d4a00fd44e9d48218926db19a4f2ecf19facd48c948fc7387ab349",
+    "slug": "ornate_silver_rings_on_crossed_hands"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "bf19e3c11f679fbb86b16583285f0ec3da04888fb881a4632189d5a5927a5ae1",
+    "label": "reference image 2",
+    "file_sha256": "a7bc923cba9b34793ba0e3ced4745daab00009b797cee2ab7cb5e2418117f3f8",
+    "slug": "green_glass_bead_bracelet"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "433b626add392592510d33fa154ff695e1d6177d56820586b9f64e84f3ae5de8",
+    "label": "reference image 3",
+    "file_sha256": "bd15d77afd582029a6248ab9c97cb85328332fab5d659be5d5a4f65a847ed0f6",
+    "slug": "two_gold_bangles_with_green_stones"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "key": "q01",
+   "qid": "start:bracelet"
+  },
+  {
+   "key": "q02",
+   "qid": "final:bracelet"
+  },
+  {
+   "key": "q03",
+   "qid": "event:back"
+  },
+  {
+   "key": "q04",
+   "qid": "event:go"
+  },
+  {
+   "key": "q05",
+   "qid": "order"
+  },
+  {
+   "key": "q06",
+   "qid": "stmt:scene"
+  },
+  {
+   "key": "q07",
+   "qid": "stmt:cam"
+  },
+  {
+   "key": "q08",
+   "qid": "stmt:bangle"
+  },
+  {
+   "key": "q09",
+   "qid": "stmt:bare"
+  },
+  {
+   "key": "q10",
+   "qid": "stmt:cut"
+  },
+  {
+   "key": "q11",
+   "qid": "stmt:ref1"
+  },
+  {
+   "key": "q12",
+   "qid": "stmt:ref2"
+  },
+  {
+   "key": "q13",
+   "qid": "stmt:ref3"
+  },
+  {
+   "key": "q14",
+   "qid": "stmt:extra"
+  },
+  {
+   "key": "q15",
+   "qid": "visual:distortion"
+  },
+  {
+   "key": "q16",
+   "qid": "visual:broken_frames"
+  },
+  {
+   "key": "q17",
+   "qid": "visual:morph"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 0,
+   "raw": "{\n\"q01\": \"A\",\n\"q02\": \"B\",\n\"q03\": \"B\",\n\"q04\": \"A\",\n\"q05\": \"B\",\n\"q06\": \"A\",\n\"q07\": \"B\",\n\"q08\": \"A\",\n\"q09\": \"B\",\n\"q10\": \"B\",\n\"q11\": \"B\",\n\"q12\": \"B\",\n\"q13\": \"A\",\n\"q14\": \"B\",\n\"q15\": \"A\",\n\"q16\": \"A\",\n\"q17\": \"A\"\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 13492,
+   "output_tokens": 157,
+   "seconds": 4.27
+  }
+ ],
+ "answers": {
+  "start:bracelet": "lying to the left of the gold bangle",
+  "final:bracelet": "on the wrist of the hand on the left of the frame",
+  "event:back": "no",
+  "event:go": "yes",
+  "order": "The hand on the right of the frame picks up the green bead bracelet and slides it onto the wrist of the other hand.",
+  "stmt:scene": "yes",
+  "stmt:cam": "no",
+  "stmt:bangle": "yes",
+  "stmt:bare": "no",
+  "stmt:cut": "no",
+  "stmt:ref1": "no",
+  "stmt:ref2": "no",
+  "stmt:ref3": "yes",
+  "stmt:extra": "no",
+  "visual:distortion": "none",
+  "visual:broken_frames": "none",
+  "visual:morph": "none"
+ },
+ "seconds": {
+  "decode": 0.29,
+  "judge": 4.27,
+  "total": 4.56
+ },
+ "gpu_free_gib": {
+  "before": 58.58,
+  "after": 54.37
+ },
+ "ram_reserve_gib": {
+  "before": 102.74,
+  "after": 102.52334594726562
+ },
+ "health": [
+  [
+   1795381958.5,
+   "48",
+   "1785 MHz",
+   "95.15 W",
+   "0x0000000000000000\n44",
+   "1785 MHz",
+   "90.67 W",
+   "0x0000000000000000"
+  ],
+  [
+   1795381960.5,
+   "56",
+   "870 MHz",
+   "406.83 W",
+   "0x0000000000000004\n44",
+   "1785 MHz",
+   "90.49 W",
+   "0x0000000000000000"
+  ],
+  [
+   1795381962.6,
+   "55",
+   "1515 MHz",
+   "396.78 W",
+   "0x0000000000000004\n44",
+   "1785 MHz",
+   "90.50 W",
+   "0x0000000000000000"
+  ]
+ ]
+}

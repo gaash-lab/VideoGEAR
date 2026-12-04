@@ -1,0 +1,593 @@
+{
+ "call": {
+  "call_id": "phantom_wan_1_3b__MRVG-Commutativity-04__path_b",
+  "model": "phantom_wan_1_3b",
+  "item": "MRVG-Commutativity-04",
+  "path_key": "path_b",
+  "task": "MRVG",
+  "video": "/home/user/videogear-models/phantom-wan-1.3b/outputs/tier_a_20261010_MRVG-Commutativity-04_B_seed0000.mp4",
+  "video_sha256": "43df77056cef9bcec45081a83e896be74b3d89e9e042dcc36e1d080969f36080",
+  "source": null,
+  "references": [
+   {
+    "slug": "wooden_chessboard_with_arranged_pieces",
+    "path": "/home/user/videogear/data/batches/batch_004/input/MRVG/MRVG-Commutativity-04/wooden_chessboard_with_arranged_pieces/image.jpg",
+    "sha256": "7dc02451d2dacac5427405be1f8978bd3db5593c80112ec818e608da64de4c0c",
+    "label": "reference image 1"
+   },
+   {
+    "slug": "pale_chess_king",
+    "path": "/home/user/videogear/data/batches/batch_004/input/MRVG/MRVG-Commutativity-04/pale_chess_king/image.jpg",
+    "sha256": "d9a04a1ee4b05c283caea8b0872f1fab9439dcf903c7c2b3ce6d5a08479857c3",
+    "label": "reference image 2"
+   },
+   {
+    "slug": "light_wooden_chess_pawn",
+    "path": "/home/user/videogear/data/batches/batch_004/input/MRVG/MRVG-Commutativity-04/light_wooden_chess_pawn/image.jpg",
+    "sha256": "1124fd49343e8024d9cf5c81bca8a264f97d0266fc250257324ff19960601a6a",
+    "label": "reference image 3"
+   }
+  ]
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-16T19:56:16Z",
+ "template": "stage1_template_v6",
+ "thinking": {
+  "enable_thinking": true,
+  "reasoning_effort": "medium"
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "43df77056cef9bcec45081a83e896be74b3d89e9e042dcc36e1d080969f36080",
+   "native_frames": 81,
+   "native_fps": 16.0,
+   "native_width": 832,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a10361a5c39051ec5c02e358d7acaac63f6c9bccd0a7b3828fbd6957f115d082",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c1e0b209994ece41af86d65b284774f67d915a367890b866cb61abb8de4f2170",
+     "index": 4,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "95f061935f7d4c823d64ee69309364ff2d206645d2116a35c58bb1cc42214a93",
+     "index": 8,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "147f2a2698f8d6e05b0a690207278d6e2c3b52de7b8d3320c97d1ceadbdd729e",
+     "index": 12,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d3899498e68f51ccc2553279b3379e1eadacbee327220ce77236980bed88bfb2",
+     "index": 16,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "ef8f67731b18aeef78bea8ff3cc7f726e8b0d71b1f807abe736a0a14e30c740e",
+     "index": 20,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "9a176e744411b8cefdfec1a877bc1ce554bf4469388ab6959ef9d2886e8f5e2e",
+     "index": 24,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "6f999f6c02f77eca4ca7708eab13b735e0521ea833d65d4d8e892fe39da59194",
+     "index": 28,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "8ea38f794c47c1a9f778e0180a8f28959f3099591838b8039b8e34ed4edb156d",
+     "index": 32,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4f732fb799a2b30ca2e7ce07e0265780bdac451cfb5cad92872e3906cb2bde18",
+     "index": 36,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "683d22361ff1674875e2f51cf6b4124e8ffbd0516ecd22a9115b68db9aae90ff",
+     "index": 40,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "3f3c7e9b3a377b30553551bfede3309053d30ab12c45e204efae2680c6ff0d3c",
+     "index": 44,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "97c1e3227b18770876e2bf084577ffe8fee5eae959d0a7f67ac6f307bed1579d",
+     "index": 48,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "fb5a5cf61c0ce782809bf35d9cde730cd8d20460088446e51a97c047e60a935c",
+     "index": 52,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5af3ba3c0ba63c3ef8a07de0b399e9236b873fc53d3db489195591cca36642bc",
+     "index": 56,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "291acaecb8d5b3cadb4c7c86b63d6fec44d649041b3f35a0a4de8d17864f771a",
+     "index": 60,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5e76516c4c7ded3baa9d54e35e2b59d3be064fa759851929c909f5c20b10914b",
+     "index": 64,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a5e001b8d531b05d3a6065f31b0f611a6323d6f197032138a5da3135e19e67ce",
+     "index": 68,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4b00df553639b0d0d86bc32c243ca767c4b91b076390f15fa469364b23652c17",
+     "index": 72,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "811388782295a8e507f39fbb8b2b12e15d1dbc750fe2179b56874cd281dcc873",
+     "index": 76,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "ec6161393d02e560523a275ce723f2e3e0b3e5d855bf5812fb21de034ba058f2",
+     "index": 80,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a10361a5c39051ec5c02e358d7acaac63f6c9bccd0a7b3828fbd6957f115d082",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "ec6161393d02e560523a275ce723f2e3e0b3e5d855bf5812fb21de034ba058f2",
+     "index": 80,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "368cf5e67f85d60e3706de58c8cfc108dbad2bd0b240989d81e5f237dbea4ee0",
+    "label": "reference image 1",
+    "file_sha256": "7dc02451d2dacac5427405be1f8978bd3db5593c80112ec818e608da64de4c0c",
+    "slug": "wooden_chessboard_with_arranged_pieces"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "54c5755de927862ec3fe4fefa73f13942323e162a3113b7ad772cda635246da4",
+    "label": "reference image 2",
+    "file_sha256": "d9a04a1ee4b05c283caea8b0872f1fab9439dcf903c7c2b3ce6d5a08479857c3",
+    "slug": "pale_chess_king"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "d2021196019eb37f1b0b0a13f3c3a4f040a70995173dc711da15df6a6113a5d9",
+    "label": "reference image 3",
+    "file_sha256": "1124fd49343e8024d9cf5c81bca8a264f97d0266fc250257324ff19960601a6a",
+    "slug": "light_wooden_chess_pawn"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "key": "q01",
+   "qid": "start:king"
+  },
+  {
+   "key": "q02",
+   "qid": "final:king"
+  },
+  {
+   "key": "q03",
+   "qid": "start:pawn"
+  },
+  {
+   "key": "q04",
+   "qid": "final:pawn"
+  },
+  {
+   "key": "q05",
+   "qid": "event:king"
+  },
+  {
+   "key": "q06",
+   "qid": "event:pawn"
+  },
+  {
+   "key": "q07",
+   "qid": "order"
+  },
+  {
+   "key": "q08",
+   "qid": "stmt:scene"
+  },
+  {
+   "key": "q09",
+   "qid": "stmt:table"
+  },
+  {
+   "key": "q10",
+   "qid": "stmt:others"
+  },
+  {
+   "key": "q11",
+   "qid": "stmt:cut"
+  },
+  {
+   "key": "q12",
+   "qid": "stmt:ref1"
+  },
+  {
+   "key": "q13",
+   "qid": "stmt:ref2"
+  },
+  {
+   "key": "q14",
+   "qid": "stmt:ref3"
+  },
+  {
+   "key": "q15",
+   "qid": "stmt:extra"
+  },
+  {
+   "key": "q16",
+   "qid": "visual:distortion"
+  },
+  {
+   "key": "q17",
+   "qid": "visual:broken_frames"
+  },
+  {
+   "key": "q18",
+   "qid": "visual:morph"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 0,
+   "raw": "Let me carefully analyze the video frames to answer each question.\n\nThe video shows a chessboard from above with pieces in starting positions. There are two large chess kings (pale/white) standing on the table beside the board - one on the left and one on the right.\n\nLet me look at the frames:\n- 0.00s: Chessboard with pieces in starting rows, two pale kings on the table (left and right of board)\n- 0.25s: Same\n- 0.50s: Same\n- 0.75s: A hand appears at the left edge\n- 1.00s: Hand is touching the left pale king\n- 1.25s: Hand is holding/touching the left pale king\n- 1.50s: Hand is touching the left pale king\n- 1.75s: Hand is near the left pale king\n- 2.00s: Hand is touching the left pale king\n- 2.25s: Hand is touching the left pale king\n- 2.50s: Hand is touching the left pale king\n- 2.75s: Hand is touching the left pale king\n- 3.00s: Hand is touching the left pale king\n- 3.25s: Hand is moving away from the left pale king\n- 3.50s: No hand visible, both kings still on table\n- 4.00s: Same\n- 4.25s: Same\n- 4.50s: Same\n- 4.75s: Same\n- 5.00s: Same\n\nNow let me answer each question:\n\nq01: At the start, where is the pale chess king? Looking at the first frame, there are two pale kings on the table beside the board (one left, one right). So the answer is A) on the table beside the board.\n\nq02: At the end, where is the pale chess king? Same as start - on the table beside the board. Answer A.\n\nq03: At the start, where is the light wooden chess pawn? I don't see a separate light wooden pawn in the video. The reference image 3 shows a light wooden pawn, but in the video I don't see a separate pawn standing on the table. The pieces on the board are in starting positions. There's no separate pawn visible on the table. So the answer would be C) something else or D) cannot tell. Wait, let me look more carefully. The reference image 3 shows a light wooden pawn. In the video, I don't see a separate pawn on the table. The pieces on the board include pawns in the starting rows. But the question asks about \"the light wooden chess pawn\" as a specific object. Since I don't see a separate pawn on the table, and the pawns on the board are part of the starting position... Hmm, but the question seems to treat it as a specific object like the king. Let me reconsider.\n\nActually, looking at the video, I only see two large kings on the table (left and right). I don't see a separate pawn on the table. The pawns on the board are in their starting positions. So \"the light wooden chess pawn\" as a distinct object on the table is not present. The answer would be C) something else (it's not on the table beside the board, nor on an empty square in the middle rows).\n\nWait, but maybe the question is about whether the pawn appears at all. Let me re-read: \"At the start of the video: Where is the light wooden chess pawn?\" If the pawn (as a separate object like in reference image 3) is not in the video, then it's \"something else\" or \"cannot tell.\"\n\nActually, I think the question is asking about a specific pawn that should be visible. Since I don't see a separate pawn on the table (only the two kings), the answer is C) something else.\n\nq04: Same reasoning for the end. C) something else.\n\nq05: Does a hand stand the pale king on an empty square in the left half of the middle rows? Looking at the frames, the hand touches the left king but never moves it onto the board. The king stays on the table throughout. So the answer is B) no.\n\nq06: Does a hand stand the light wooden pawn on an empty square in the right half of the middle rows? I don't see a separate pawn being moved. B) no.\n\nq07: Which happens earlier? Neither happens. C) only one of them or neither.\n\nq08: At the start, is the board seen from above with pieces in starting rows and four middle rows empty? Yes, looking at the first frame, the board is seen from above, pieces are in rows 1, 2, 7, 8 (starting positions), and rows 3, 4, 5, 6 are empty. Answer A) yes.\n\nq09: For the whole video, does the board lie on a dark table? Yes, the background is dark (dark blue/black). A) yes.\n\nq10: For the whole video, do the pieces in the starting rows not move? Looking at all frames, the pieces on the board remain in their starting positions throughout. A) yes.\n\nq11: For the whole video, no blurred pieces from behind the pawn in its reference image appear? Reference image 3 shows a pawn with blurred dark pieces behind it. In the video, I don't see such blurred pieces. A) yes.\n\nq12: Whenever the chessboard can be seen, does it look like the wooden chessboard in reference image 1? Reference image 1 shows a wooden chessboard with light and dark squares, pieces in starting positions. The video shows a similar wooden chessboard. A) yes.\n\nq13: Whenever the king can be seen, does it look like the pale chess king with a cross top in reference image 2? Reference image 2 shows a white/pale king with a cross on top. In the video, the kings on the table have a cross on top and are pale/white. A) yes.\n\nq14: Whenever the pawn can be seen, does it look like the light wooden chess pawn in reference image 3? Since I don't see a separate pawn in the video (only the two kings on the table), this is a \"whenever it can be seen\" question. If the pawn never appears as a separate object, then... The rule says: \"a statement that begins 'Whenever it can be seen' is 'cannot tell' when the object never appears.\" So the answer is C) cannot tell.\n\nWait, but there are pawns on the board. Are those \"the light wooden chess pawn\"? The reference image 3 shows a specific light wooden pawn. The pawns on the board in the video are part of the chess set. Hmm, but the question seems to be about a specific pawn object (like the king is a specific object on the table). Since I don't see a separate pawn on the table, and the pawns on the board are just part of the starting position...\n\nActually, let me reconsider. The pawns on the board in the video - are they light wooden? Looking at the board, the top two rows have light-colored pieces (white/light) and the bottom two rows have dark pieces. The light pawns on the board could be considered \"light wooden chess pawns.\" But the reference image 3 shows a specific pawn that looks like a standard wooden pawn.\n\nHmm, I think the question is treating \"the light wooden chess pawn\" as a specific object that should appear in the video (like the king does). Since it doesn't appear as a separate object on the table, and the \"whenever it can be seen\" rule applies... If the pawn (as a distinct object) never appears, the answer is C) cannot tell.\n\nBut wait - the pawns ARE on the board. They are light wooden pawns. So \"whenever it can be seen\" - the pawns on the board are visible. Do they look like the reference image 3 pawn? The reference image 3 pawn is a standard wooden pawn shape. The pawns on the board in the video are also standard pawn shapes. So yes, they look similar.\n\nActually, I'm overthinking this. Let me look at the pawns on the board. In the video, the light pieces on the top rows include pawns that are light-colored. They look like standard wooden pawns. The reference image 3 shows a light wooden pawn. They look similar in style.\n\nBut the question says \"the light wooden chess pawn\" (singular, definite article), suggesting a specific pawn. In the context of this video, I think it's referring to a pawn that should be on the table like the kings. Since it's not there, and \"whenever it can be seen\" with the object never appearing as a separate object... \n\nHmm, but the pawns on the board ARE light wooden pawns. So they can be seen. And they do look like the reference image 3 pawn (standard wooden pawn shape). So A) yes.\n\nActually, I'll go with A) yes for q14, since the light pawns on the board are visible and they look like standard wooden pawns similar to reference image 3.\n\nWait, let me reconsider q03 and q04. If the \"light wooden chess pawn\" refers to a pawn on the board, then at the start it's on the board in the starting row, not \"on the table beside the board\" or \"on an empty square in the right half of the middle rows.\" So the answer would be C) something else.\n\nYes, I'll go with C for q03 and q04.\n\nq15: For the whole video, apart from the table, chessboard, its pieces, the king, the pawn and a hand, no other object appears? Looking at the frames, I see the table (dark background), chessboard, pieces on the board, two kings on the table, and a hand. I don't see any other objects. But wait - the question mentions \"the pawn\" as if it's a separate object. If the pawn isn't actually in the video as a separate object, does that matter? The statement says \"apart from... the pawn...\" - it's listing what may appear. If the pawn doesn't appear, that's fine - the statement is about what DOES appear. Let me re-read: \"Apart from the table, the chessboard, its pieces, the king, the pawn and a hand, no other object, person, animal or text appears.\" This means: the only things that appear are the table, chessboard, pieces, king, pawn, and hand. If the pawn doesn't appear, that's still consistent with the statement (it's saying nothing ELSE appears). So as long as no other objects appear, the answer is A) yes.\n\nLooking at all frames, I only see: dark table/background, chessboard, pieces on board, two kings on table, and a hand. No other objects. A) yes.\n\nq16: Warping or melting of hands, bodies, faces or objects? The hand looks normal in all frames. No warping or melting visible. A) none.\n\nq17: Noisy, blank, corrupted or torn frames? All frames look clean and clear. A) none.\n\nq18: Object that changes shape or turns into another object without visible action? I don't see any such thing. A) none.\n\nLet me double-check q05 and q06. In the video, the hand approaches the left king and touches it, but the king never moves onto the board. It stays on the table. So q05 is B) no. Similarly, no pawn is moved onto the board. q06 is B) no.\n\nq07: Since neither happens, C) only one of them or neither.\n\nLet me finalize my answers:\nq01: A\nq02: A\nq03: C\nq04: C\nq05: B\nq06: B\nq07: C\nq08: A\nq09: A\nq10: A\nq11: A\nq12: A\nq13: A\nq14: A\nq15: A\nq16: A\nq17: A\nq18: A\n</think>{\"q01\": \"A\", \"q02\": \"A\", \"q03\": \"C\", \"q04\": \"C\", \"q05\": \"B\", \"q06\": \"B\", \"q07\": \"C\", \"q08\": \"A\", \"q09\": \"A\", \"q10\": \"A\", \"q11\": \"A\", \"q12\": \"A\", \"q13\": \"A\", \"q14\": \"A\", \"q15\": \"A\", \"q16\": \"A\", \"q17\": \"A\", \"q18\": \"A\"}",
+   "finish_reason": "stop",
+   "prompt_tokens": 13424,
+   "output_tokens": 2838,
+   "seconds": 39.37
+  }
+ ],
+ "answers": {
+  "start:king": "on the table beside the board",
+  "final:king": "on the table beside the board",
+  "start:pawn": "something else",
+  "final:pawn": "something else",
+  "event:king": "no",
+  "event:pawn": "no",
+  "order": "only one of them or neither",
+  "stmt:scene": "yes",
+  "stmt:table": "yes",
+  "stmt:others": "yes",
+  "stmt:cut": "yes",
+  "stmt:ref1": "yes",
+  "stmt:ref2": "yes",
+  "stmt:ref3": "yes",
+  "stmt:extra": "yes",
+  "visual:distortion": "none",
+  "visual:broken_frames": "none",
+  "visual:morph": "none"
+ },
+ "seconds": {
+  "decode": 0.17,
+  "judge": 39.37,
+  "total": 39.54
+ },
+ "gpu_free_gib": {
+  "before": 5.94,
+  "after": 5.94
+ },
+ "ram_reserve_gib": {
+  "before": 173.92,
+  "after": 173.78841018676758
+ },
+ "health": [
+  [
+   1794858937.3,
+   "73",
+   "1770 MHz",
+   "337.97 W",
+   "0x0000000000000004\n71",
+   "1785 MHz",
+   "340.32 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794858939.3,
+   "76",
+   "1455 MHz",
+   "395.62 W",
+   "0x0000000000000004\n70",
+   "1785 MHz",
+   "336.69 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794858941.4,
+   "75",
+   "1440 MHz",
+   "397.02 W",
+   "0x0000000000000004\n71",
+   "1785 MHz",
+   "351.91 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794858943.4,
+   "75",
+   "1440 MHz",
+   "396.12 W",
+   "0x0000000000000004\n71",
+   "1785 MHz",
+   "341.11 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794858945.5,
+   "75",
+   "1470 MHz",
+   "396.08 W",
+   "0x0000000000000004\n71",
+   "1785 MHz",
+   "329.80 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794858947.5,
+   "75",
+   "1500 MHz",
+   "396.50 W",
+   "0x0000000000000004\n71",
+   "1785 MHz",
+   "345.62 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794858949.6,
+   "75",
+   "1470 MHz",
+   "397.65 W",
+   "0x0000000000000004\n70",
+   "1785 MHz",
+   "337.83 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794858951.6,
+   "75",
+   "1485 MHz",
+   "396.76 W",
+   "0x0000000000000004\n71",
+   "1785 MHz",
+   "333.98 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794858953.7,
+   "75",
+   "1500 MHz",
+   "395.74 W",
+   "0x0000000000000004\n70",
+   "1785 MHz",
+   "334.98 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794858955.7,
+   "76",
+   "1515 MHz",
+   "396.53 W",
+   "0x0000000000000004\n70",
+   "1785 MHz",
+   "344.54 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794858957.8,
+   "76",
+   "1500 MHz",
+   "396.78 W",
+   "0x0000000000000004\n71",
+   "1785 MHz",
+   "344.95 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794858959.8,
+   "76",
+   "1485 MHz",
+   "395.89 W",
+   "0x0000000000000004\n71",
+   "1785 MHz",
+   "335.98 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794858961.9,
+   "76",
+   "1485 MHz",
+   "396.76 W",
+   "0x0000000000000004\n70",
+   "1785 MHz",
+   "339.61 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794858963.9,
+   "76",
+   "1485 MHz",
+   "397.84 W",
+   "0x0000000000000004\n71",
+   "1785 MHz",
+   "329.17 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794858966.0,
+   "75",
+   "1485 MHz",
+   "396.51 W",
+   "0x0000000000000004\n71",
+   "1785 MHz",
+   "335.57 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794858968.0,
+   "76",
+   "1470 MHz",
+   "396.38 W",
+   "0x0000000000000004\n71",
+   "1785 MHz",
+   "339.79 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794858970.1,
+   "76",
+   "1485 MHz",
+   "397.48 W",
+   "0x0000000000000004\n71",
+   "1785 MHz",
+   "333.94 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794858972.2,
+   "76",
+   "1485 MHz",
+   "397.28 W",
+   "0x0000000000000004\n70",
+   "1785 MHz",
+   "339.54 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794858974.2,
+   "76",
+   "1485 MHz",
+   "397.94 W",
+   "0x0000000000000004\n70",
+   "1785 MHz",
+   "336.16 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794858976.3,
+   "76",
+   "1500 MHz",
+   "397.36 W",
+   "0x0000000000000004\n71",
+   "1785 MHz",
+   "340.53 W",
+   "0x0000000000000000"
+  ]
+ ]
+}

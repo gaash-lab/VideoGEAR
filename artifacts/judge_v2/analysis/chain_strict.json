@@ -1,0 +1,2153 @@
+{
+ "status": "judge numbers, no human labels; a reading added after the D290 results (reviewer request 2026-11-16)",
+ "units": 128,
+ "left_out": {
+  "first-step call cannot be read": 2
+ },
+ "tests": {
+  "success": {
+   "chain": 0.0,
+   "one_call": 0.0,
+   "items": 59,
+   "diff": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "p_two_sided": 1
+  },
+  "law": {
+   "chain": 0.2637,
+   "one_call": 0.2598,
+   "items": 59,
+   "diff": 0.0039,
+   "ci": [
+    -0.026,
+    0.0323
+   ],
+   "p_two_sided": 0.834
+  },
+  "operation": {
+   "chain": 0.1104,
+   "one_call": 0.1025,
+   "items": 59,
+   "diff": 0.0078,
+   "ci": [
+    -0.0229,
+    0.0369
+   ],
+   "p_two_sided": 0.626
+  }
+ },
+ "by_model": {
+  "joyai_video_edit": {
+   "units": 59,
+   "success_chain": 0.0,
+   "success_base": 0.0,
+   "law_chain": 0.2585,
+   "law_base": 0.2542
+  },
+  "loomvideo": {
+   "units": 29,
+   "success_chain": 0.0,
+   "success_base": 0.0,
+   "law_chain": 0.25,
+   "law_base": 0.2328
+  },
+  "sana_streaming": {
+   "units": 40,
+   "success_chain": 0.0,
+   "success_base": 0.0,
+   "law_chain": 0.2812,
+   "law_base": 0.2875
+  }
+ },
+ "by_law": {
+  "Commutativity": {
+   "units": 26,
+   "success_chain": 0.0,
+   "success_base": 0.0,
+   "law_chain": 0.2308,
+   "law_base": 0.2308
+  },
+  "Idempotence": {
+   "units": 26,
+   "success_chain": 0.0,
+   "success_base": 0.0,
+   "law_chain": 0.4231,
+   "law_base": 0.4231
+  },
+  "Inverse": {
+   "units": 26,
+   "success_chain": 0.0,
+   "success_base": 0.0,
+   "law_chain": 0.2404,
+   "law_base": 0.25
+  },
+  "Last-write-wins": {
+   "units": 26,
+   "success_chain": 0.0,
+   "success_base": 0.0,
+   "law_chain": 0.2019,
+   "law_base": 0.1635
+  },
+  "Non-commutativity": {
+   "units": 24,
+   "success_chain": 0.0,
+   "success_base": 0.0,
+   "law_chain": 0.2188,
+   "law_base": 0.2292
+  }
+ },
+ "rows": [
+  {
+   "model": "joyai_video_edit",
+   "item": "RVE-Commutativity-02",
+   "law": "Commutativity",
+   "task": "RVE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "RVE-Commutativity-06",
+   "law": "Commutativity",
+   "task": "RVE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "RVE-Commutativity-18",
+   "law": "Commutativity",
+   "task": "RVE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 1.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 1.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "RVE-Commutativity-20",
+   "law": "Commutativity",
+   "task": "RVE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "RVE-Idempotence-08",
+   "law": "Idempotence",
+   "task": "RVE",
+   "chain": {
+    "success": false,
+    "law": 0.0,
+    "operation": 1.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.5,
+    "operation": 1.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "RVE-Idempotence-16",
+   "law": "Idempotence",
+   "task": "RVE",
+   "chain": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "RVE-Idempotence-22",
+   "law": "Idempotence",
+   "task": "RVE",
+   "chain": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "RVE-Idempotence-24",
+   "law": "Idempotence",
+   "task": "RVE",
+   "chain": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "RVE-Inverse-10",
+   "law": "Inverse",
+   "task": "RVE",
+   "chain": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "RVE-Inverse-16",
+   "law": "Inverse",
+   "task": "RVE",
+   "chain": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "RVE-Inverse-19",
+   "law": "Inverse",
+   "task": "RVE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "RVE-Inverse-29",
+   "law": "Inverse",
+   "task": "RVE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "RVE-LWW-10",
+   "law": "Last-write-wins",
+   "task": "RVE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "RVE-LWW-11",
+   "law": "Last-write-wins",
+   "task": "RVE",
+   "chain": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.5
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "RVE-LWW-24",
+   "law": "Last-write-wins",
+   "task": "RVE",
+   "chain": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.5
+   },
+   "base": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.5
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "RVE-LWW-27",
+   "law": "Last-write-wins",
+   "task": "RVE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.5
+   },
+   "base": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "RVE-NonCommutativity-04",
+   "law": "Non-commutativity",
+   "task": "RVE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "RVE-NonCommutativity-05",
+   "law": "Non-commutativity",
+   "task": "RVE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "RVE-NonCommutativity-10",
+   "law": "Non-commutativity",
+   "task": "RVE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.5
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.5
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "TAE-Commutativity-02",
+   "law": "Commutativity",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.25
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "TAE-Commutativity-17",
+   "law": "Commutativity",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.25
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "TAE-Commutativity-24",
+   "law": "Commutativity",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "TAE-Commutativity-25",
+   "law": "Commutativity",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "TAE-Idempotence-07",
+   "law": "Idempotence",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "TAE-Idempotence-15",
+   "law": "Idempotence",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "TAE-Idempotence-20",
+   "law": "Idempotence",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "TAE-Idempotence-25",
+   "law": "Idempotence",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "TAE-Inverse-03",
+   "law": "Inverse",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "TAE-Inverse-05",
+   "law": "Inverse",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.5
+   },
+   "base": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "TAE-Inverse-08",
+   "law": "Inverse",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "TAE-Inverse-19",
+   "law": "Inverse",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.5
+   },
+   "base": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.5
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "TAE-LWW-04",
+   "law": "Last-write-wins",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "TAE-LWW-09",
+   "law": "Last-write-wins",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "TAE-LWW-17",
+   "law": "Last-write-wins",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.5
+   },
+   "base": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.5
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "TAE-LWW-20",
+   "law": "Last-write-wins",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.5
+   },
+   "base": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "TAE-NonCommutativity-06",
+   "law": "Non-commutativity",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "TAE-NonCommutativity-16",
+   "law": "Non-commutativity",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.5
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "TAE-NonCommutativity-27",
+   "law": "Non-commutativity",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.375
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.125
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "TAE-NonCommutativity-28",
+   "law": "Non-commutativity",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "TVE-Commutativity-02",
+   "law": "Commutativity",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "TVE-Commutativity-15",
+   "law": "Commutativity",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "TVE-Commutativity-26",
+   "law": "Commutativity",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "TVE-Commutativity-27",
+   "law": "Commutativity",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 1.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.75
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "TVE-Idempotence-02",
+   "law": "Idempotence",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "TVE-Idempotence-04",
+   "law": "Idempotence",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "TVE-Idempotence-20",
+   "law": "Idempotence",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.5,
+    "operation": 1.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.5,
+    "operation": 1.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "TVE-Idempotence-22",
+   "law": "Idempotence",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "TVE-Inverse-02",
+   "law": "Inverse",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "TVE-Inverse-17",
+   "law": "Inverse",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.5
+   },
+   "base": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "TVE-Inverse-18",
+   "law": "Inverse",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "TVE-Inverse-23",
+   "law": "Inverse",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "TVE-LWW-01",
+   "law": "Last-write-wins",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "TVE-LWW-03",
+   "law": "Last-write-wins",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "TVE-LWW-15",
+   "law": "Last-write-wins",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "TVE-LWW-29",
+   "law": "Last-write-wins",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "TVE-NonCommutativity-10",
+   "law": "Non-commutativity",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "TVE-NonCommutativity-15",
+   "law": "Non-commutativity",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "TVE-NonCommutativity-23",
+   "law": "Non-commutativity",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "joyai_video_edit",
+   "item": "TVE-NonCommutativity-26",
+   "law": "Non-commutativity",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "loomvideo",
+   "item": "RVE-Commutativity-06",
+   "law": "Commutativity",
+   "task": "RVE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "loomvideo",
+   "item": "RVE-Commutativity-20",
+   "law": "Commutativity",
+   "task": "RVE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "loomvideo",
+   "item": "RVE-Idempotence-08",
+   "law": "Idempotence",
+   "task": "RVE",
+   "chain": {
+    "success": false,
+    "law": 0.5,
+    "operation": 1.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.5,
+    "operation": 1.0
+   }
+  },
+  {
+   "model": "loomvideo",
+   "item": "RVE-Idempotence-16",
+   "law": "Idempotence",
+   "task": "RVE",
+   "chain": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.5,
+    "operation": 1.0
+   }
+  },
+  {
+   "model": "loomvideo",
+   "item": "RVE-Inverse-10",
+   "law": "Inverse",
+   "task": "RVE",
+   "chain": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "loomvideo",
+   "item": "RVE-Inverse-16",
+   "law": "Inverse",
+   "task": "RVE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "loomvideo",
+   "item": "RVE-LWW-11",
+   "law": "Last-write-wins",
+   "task": "RVE",
+   "chain": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "loomvideo",
+   "item": "RVE-LWW-24",
+   "law": "Last-write-wins",
+   "task": "RVE",
+   "chain": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.5
+   },
+   "base": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "loomvideo",
+   "item": "RVE-NonCommutativity-04",
+   "law": "Non-commutativity",
+   "task": "RVE",
+   "chain": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "loomvideo",
+   "item": "TAE-Commutativity-17",
+   "law": "Commutativity",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "loomvideo",
+   "item": "TAE-Commutativity-24",
+   "law": "Commutativity",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "loomvideo",
+   "item": "TAE-Idempotence-15",
+   "law": "Idempotence",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "loomvideo",
+   "item": "TAE-Idempotence-20",
+   "law": "Idempotence",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "loomvideo",
+   "item": "TAE-Inverse-03",
+   "law": "Inverse",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.5
+   },
+   "base": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "loomvideo",
+   "item": "TAE-Inverse-08",
+   "law": "Inverse",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "loomvideo",
+   "item": "TAE-LWW-04",
+   "law": "Last-write-wins",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "loomvideo",
+   "item": "TAE-LWW-17",
+   "law": "Last-write-wins",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.5
+   }
+  },
+  {
+   "model": "loomvideo",
+   "item": "TAE-NonCommutativity-16",
+   "law": "Non-commutativity",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.5
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.5
+   }
+  },
+  {
+   "model": "loomvideo",
+   "item": "TAE-NonCommutativity-27",
+   "law": "Non-commutativity",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "loomvideo",
+   "item": "TVE-Commutativity-26",
+   "law": "Commutativity",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "loomvideo",
+   "item": "TVE-Commutativity-27",
+   "law": "Commutativity",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.25
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.25
+   }
+  },
+  {
+   "model": "loomvideo",
+   "item": "TVE-Idempotence-02",
+   "law": "Idempotence",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "loomvideo",
+   "item": "TVE-Idempotence-20",
+   "law": "Idempotence",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.5,
+    "operation": 1.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.5,
+    "operation": 1.0
+   }
+  },
+  {
+   "model": "loomvideo",
+   "item": "TVE-Inverse-17",
+   "law": "Inverse",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "loomvideo",
+   "item": "TVE-Inverse-23",
+   "law": "Inverse",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "loomvideo",
+   "item": "TVE-LWW-01",
+   "law": "Last-write-wins",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.5
+   }
+  },
+  {
+   "model": "loomvideo",
+   "item": "TVE-LWW-29",
+   "law": "Last-write-wins",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "loomvideo",
+   "item": "TVE-NonCommutativity-15",
+   "law": "Non-commutativity",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "loomvideo",
+   "item": "TVE-NonCommutativity-23",
+   "law": "Non-commutativity",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "sana_streaming",
+   "item": "TAE-Commutativity-02",
+   "law": "Commutativity",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "sana_streaming",
+   "item": "TAE-Commutativity-17",
+   "law": "Commutativity",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "sana_streaming",
+   "item": "TAE-Commutativity-24",
+   "law": "Commutativity",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "sana_streaming",
+   "item": "TAE-Commutativity-25",
+   "law": "Commutativity",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "sana_streaming",
+   "item": "TAE-Idempotence-07",
+   "law": "Idempotence",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "sana_streaming",
+   "item": "TAE-Idempotence-15",
+   "law": "Idempotence",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "sana_streaming",
+   "item": "TAE-Idempotence-20",
+   "law": "Idempotence",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "sana_streaming",
+   "item": "TAE-Idempotence-25",
+   "law": "Idempotence",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "sana_streaming",
+   "item": "TAE-Inverse-03",
+   "law": "Inverse",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.5
+   },
+   "base": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.5
+   }
+  },
+  {
+   "model": "sana_streaming",
+   "item": "TAE-Inverse-05",
+   "law": "Inverse",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "sana_streaming",
+   "item": "TAE-Inverse-08",
+   "law": "Inverse",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "sana_streaming",
+   "item": "TAE-Inverse-19",
+   "law": "Inverse",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "sana_streaming",
+   "item": "TAE-LWW-04",
+   "law": "Last-write-wins",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "sana_streaming",
+   "item": "TAE-LWW-09",
+   "law": "Last-write-wins",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "sana_streaming",
+   "item": "TAE-LWW-17",
+   "law": "Last-write-wins",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "sana_streaming",
+   "item": "TAE-LWW-20",
+   "law": "Last-write-wins",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "sana_streaming",
+   "item": "TAE-NonCommutativity-06",
+   "law": "Non-commutativity",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "sana_streaming",
+   "item": "TAE-NonCommutativity-16",
+   "law": "Non-commutativity",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "sana_streaming",
+   "item": "TAE-NonCommutativity-27",
+   "law": "Non-commutativity",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "sana_streaming",
+   "item": "TAE-NonCommutativity-28",
+   "law": "Non-commutativity",
+   "task": "TAE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "sana_streaming",
+   "item": "TVE-Commutativity-02",
+   "law": "Commutativity",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "sana_streaming",
+   "item": "TVE-Commutativity-15",
+   "law": "Commutativity",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "sana_streaming",
+   "item": "TVE-Commutativity-26",
+   "law": "Commutativity",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "sana_streaming",
+   "item": "TVE-Commutativity-27",
+   "law": "Commutativity",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "sana_streaming",
+   "item": "TVE-Idempotence-02",
+   "law": "Idempotence",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "sana_streaming",
+   "item": "TVE-Idempotence-04",
+   "law": "Idempotence",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "sana_streaming",
+   "item": "TVE-Idempotence-20",
+   "law": "Idempotence",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.5,
+    "operation": 1.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.5,
+    "operation": 1.0
+   }
+  },
+  {
+   "model": "sana_streaming",
+   "item": "TVE-Idempotence-22",
+   "law": "Idempotence",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "sana_streaming",
+   "item": "TVE-Inverse-02",
+   "law": "Inverse",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "sana_streaming",
+   "item": "TVE-Inverse-17",
+   "law": "Inverse",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "sana_streaming",
+   "item": "TVE-Inverse-18",
+   "law": "Inverse",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "sana_streaming",
+   "item": "TVE-Inverse-23",
+   "law": "Inverse",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.5,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "sana_streaming",
+   "item": "TVE-LWW-01",
+   "law": "Last-write-wins",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "sana_streaming",
+   "item": "TVE-LWW-03",
+   "law": "Last-write-wins",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "sana_streaming",
+   "item": "TVE-LWW-15",
+   "law": "Last-write-wins",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "sana_streaming",
+   "item": "TVE-LWW-29",
+   "law": "Last-write-wins",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "sana_streaming",
+   "item": "TVE-NonCommutativity-10",
+   "law": "Non-commutativity",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "sana_streaming",
+   "item": "TVE-NonCommutativity-15",
+   "law": "Non-commutativity",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.0,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "sana_streaming",
+   "item": "TVE-NonCommutativity-23",
+   "law": "Non-commutativity",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  },
+  {
+   "model": "sana_streaming",
+   "item": "TVE-NonCommutativity-26",
+   "law": "Non-commutativity",
+   "task": "TVE",
+   "chain": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   },
+   "base": {
+    "success": false,
+    "law": 0.25,
+    "operation": 0.0
+   }
+  }
+ ],
+ "problems": []
+}

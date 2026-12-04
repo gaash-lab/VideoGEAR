@@ -1,0 +1,700 @@
+{
+ "meta": {
+  "what": "Wan2.1-VACE-1.3B enh_off (D328, seed 0, highq 13997, whole H100 GPU-15e893c7) against the main-run output of record, SHA-256 of the video, all 84 D1 paths (prep item 2, 2026-11-19)",
+  "tool": "pipeline/shared/d328_restore/repeat_compare.py with every D1 path as picks",
+  "conditions": {
+   "parallel-bernini-vace": "Tier A main run on the same physical whole H100 GPU-15e893c7 (device 0; Bernini ran beside it in another process)",
+   "mig-3g47gb-solo-D245": "Tier B/C main run on MIG slice MIG-69cae80b of another H100 (GPU-e6e40b5d)"
+  },
+  "result": "23 of 84 byte-equal: all 23 made on GPU-15e893c7 are equal, all 61 made on the MIG slice of the other card differ; no A/B pair is split across conditions",
+  "reading": "VACE-1.3B is bit-reproducible on one card; across cards or slices the bytes change, so D1 compares off and on made on one card (D328 plan), and the paired-path rule of the main text (same host and GPU slot) is needed"
+ },
+ "counts": {
+  "equal": 23,
+  "n": 84,
+  "by_condition": {
+   "mig-3g47gb-solo-D245": {
+    "n": 61,
+    "equal": 0
+   },
+   "parallel-bernini-vace": {
+    "n": 23,
+    "equal": 23
+   }
+  }
+ },
+ "rows": [
+  {
+   "path": "T2V-Commutativity-06|path_a",
+   "verdict": "EQUAL",
+   "d328_sha12": "0657106a772e",
+   "main_sha12": "0657106a772e",
+   "main_job": "tier_a_20261010_T2V-Commutativity-06_A_seed0000",
+   "main_condition": "parallel-bernini-vace"
+  },
+  {
+   "path": "T2V-Commutativity-06|path_b",
+   "verdict": "EQUAL",
+   "d328_sha12": "63d8e3f11a3a",
+   "main_sha12": "63d8e3f11a3a",
+   "main_job": "tier_a_20261010_T2V-Commutativity-06_B_seed0000",
+   "main_condition": "parallel-bernini-vace"
+  },
+  {
+   "path": "T2V-Commutativity-11|path_a",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "c013c65d972d",
+   "main_sha12": "e99594f57649",
+   "main_job": "tier_b_20261017_T2V-Commutativity-11_A_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-Commutativity-11|path_b",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "762196d0e843",
+   "main_sha12": "543a086345ad",
+   "main_job": "tier_b_20261017_T2V-Commutativity-11_B_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-Commutativity-14|path_a",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "58f6471eaea9",
+   "main_sha12": "bc73e0fcb073",
+   "main_job": "tier_b_20261017_T2V-Commutativity-14_A_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-Commutativity-14|path_b",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "3216cc88fcf6",
+   "main_sha12": "56301d675d8c",
+   "main_job": "tier_b_20261017_T2V-Commutativity-14_B_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-Commutativity-17|path_a",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "35b8d8eb6760",
+   "main_sha12": "f4e1ce9d302e",
+   "main_job": "tier_b_20261017_T2V-Commutativity-17_A_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-Commutativity-17|path_b",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "26f55450fd04",
+   "main_sha12": "fa7efb7acdd9",
+   "main_job": "tier_b_20261017_T2V-Commutativity-17_B_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-Commutativity-18|path_a",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "3e24050e338a",
+   "main_sha12": "1dade0b1315e",
+   "main_job": "tier_b_20261017_T2V-Commutativity-18_A_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-Commutativity-18|path_b",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "e4cf469a9a8c",
+   "main_sha12": "d8c3a87875a9",
+   "main_job": "tier_b_20261017_T2V-Commutativity-18_B_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-Commutativity-19|path_a",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "c1698cda8b72",
+   "main_sha12": "7c1c7b0bb2ec",
+   "main_job": "tier_b_20261017_T2V-Commutativity-19_A_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-Commutativity-19|path_b",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "168810210649",
+   "main_sha12": "d2a3935f67df",
+   "main_job": "tier_b_20261017_T2V-Commutativity-19_B_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-Commutativity-20|path_a",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "87059f1b06d6",
+   "main_sha12": "346c2f5fa8b9",
+   "main_job": "tier_b_20261017_T2V-Commutativity-20_A_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-Commutativity-20|path_b",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "27a8f4fbbe42",
+   "main_sha12": "a09f114de48d",
+   "main_job": "tier_b_20261017_T2V-Commutativity-20_B_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-Commutativity-21|path_a",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "9a2352367417",
+   "main_sha12": "90fe1005b372",
+   "main_job": "tier_c_20261017_T2V-Commutativity-21_A_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-Commutativity-21|path_b",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "049c0ae42cb2",
+   "main_sha12": "8c2e283e90b4",
+   "main_job": "tier_c_20261017_T2V-Commutativity-21_B_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-Commutativity-25|path_a",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "692c9fa6fc8e",
+   "main_sha12": "76a6fda406e5",
+   "main_job": "tier_c_20261017_T2V-Commutativity-25_A_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-Commutativity-25|path_b",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "a9bc1baab9d8",
+   "main_sha12": "e708a65e79be",
+   "main_job": "tier_c_20261017_T2V-Commutativity-25_B_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-Commutativity-28|path_a",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "e58f0c539fd8",
+   "main_sha12": "ec4f1ed1cf1c",
+   "main_job": "tier_c_20261017_T2V-Commutativity-28_A_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-Commutativity-28|path_b",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "2f8f64d90c94",
+   "main_sha12": "f5931ded1de6",
+   "main_job": "tier_c_20261017_T2V-Commutativity-28_B_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-Commutativity-29|path_a",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "4d1a113a27e5",
+   "main_sha12": "4a6d80ae6806",
+   "main_job": "tier_c_20261017_T2V-Commutativity-29_A_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-Commutativity-29|path_b",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "cf9c3fa31b7b",
+   "main_sha12": "2b2891564f9e",
+   "main_job": "tier_c_20261017_T2V-Commutativity-29_B_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-Commutativity-30|path_a",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "690c3c382c64",
+   "main_sha12": "5196bcdc76ee",
+   "main_job": "tier_c_20261017_T2V-Commutativity-30_A_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-Commutativity-30|path_b",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "d1860334c410",
+   "main_sha12": "be6d0aa8d838",
+   "main_job": "tier_c_20261017_T2V-Commutativity-30_B_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-Idempotence-05|single",
+   "verdict": "EQUAL",
+   "d328_sha12": "ec977a920162",
+   "main_sha12": "ec977a920162",
+   "main_job": "tier_a_20261010_T2V-Idempotence-05_single_seed0000",
+   "main_condition": "parallel-bernini-vace"
+  },
+  {
+   "path": "T2V-Idempotence-06|single",
+   "verdict": "EQUAL",
+   "d328_sha12": "cfe38858ade2",
+   "main_sha12": "cfe38858ade2",
+   "main_job": "tier_a_20261010_T2V-Idempotence-06_single_seed0000",
+   "main_condition": "parallel-bernini-vace"
+  },
+  {
+   "path": "T2V-Idempotence-09|single",
+   "verdict": "EQUAL",
+   "d328_sha12": "e5956eb9f777",
+   "main_sha12": "e5956eb9f777",
+   "main_job": "tier_a_20261010_T2V-Idempotence-09_single_seed0000",
+   "main_condition": "parallel-bernini-vace"
+  },
+  {
+   "path": "T2V-Idempotence-11|single",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "cf178e19ef68",
+   "main_sha12": "863023cfae6e",
+   "main_job": "tier_b_20261017_T2V-Idempotence-11_single_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-Idempotence-13|single",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "ee54bf571cb4",
+   "main_sha12": "74a8e71fd9bb",
+   "main_job": "tier_b_20261017_T2V-Idempotence-13_single_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-Idempotence-17|single",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "ea2faeb72687",
+   "main_sha12": "8c0217bbf858",
+   "main_job": "tier_b_20261017_T2V-Idempotence-17_single_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-Idempotence-19|single",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "586674bc384a",
+   "main_sha12": "cb43d4dad258",
+   "main_job": "tier_b_20261017_T2V-Idempotence-19_single_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-Idempotence-20|single",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "da680a2a01be",
+   "main_sha12": "895065174d68",
+   "main_job": "tier_b_20261017_T2V-Idempotence-20_single_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-Idempotence-22|single",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "1cb8111b904b",
+   "main_sha12": "790884a45647",
+   "main_job": "tier_c_20261017_T2V-Idempotence-22_single_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-Idempotence-23|single",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "71ac68fc05aa",
+   "main_sha12": "cd553c3bb598",
+   "main_job": "tier_c_20261017_T2V-Idempotence-23_single_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-Idempotence-25|single",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "f97917d58e97",
+   "main_sha12": "258d36ead060",
+   "main_job": "tier_c_20261017_T2V-Idempotence-25_single_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-Idempotence-28|single",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "c46f688c2eda",
+   "main_sha12": "c281ba5de1c7",
+   "main_job": "tier_c_20261017_T2V-Idempotence-28_single_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-Inverse-01|single",
+   "verdict": "EQUAL",
+   "d328_sha12": "65f03bcec9e4",
+   "main_sha12": "65f03bcec9e4",
+   "main_job": "tier_a_20261010_T2V-Inverse-01_single_seed0000",
+   "main_condition": "parallel-bernini-vace"
+  },
+  {
+   "path": "T2V-Inverse-02|single",
+   "verdict": "EQUAL",
+   "d328_sha12": "b62915752d63",
+   "main_sha12": "b62915752d63",
+   "main_job": "tier_a_20261010_T2V-Inverse-02_single_seed0000",
+   "main_condition": "parallel-bernini-vace"
+  },
+  {
+   "path": "T2V-Inverse-03|single",
+   "verdict": "EQUAL",
+   "d328_sha12": "6abc27095be2",
+   "main_sha12": "6abc27095be2",
+   "main_job": "tier_a_20261010_T2V-Inverse-03_single_seed0000",
+   "main_condition": "parallel-bernini-vace"
+  },
+  {
+   "path": "T2V-Inverse-08|single",
+   "verdict": "EQUAL",
+   "d328_sha12": "03faec02be93",
+   "main_sha12": "03faec02be93",
+   "main_job": "tier_a_20261010_T2V-Inverse-08_single_seed0000",
+   "main_condition": "parallel-bernini-vace"
+  },
+  {
+   "path": "T2V-Inverse-10|single",
+   "verdict": "EQUAL",
+   "d328_sha12": "fa41e61074f3",
+   "main_sha12": "fa41e61074f3",
+   "main_job": "tier_a_20261010_T2V-Inverse-10_single_seed0000",
+   "main_condition": "parallel-bernini-vace"
+  },
+  {
+   "path": "T2V-Inverse-17|single",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "93777e0efec8",
+   "main_sha12": "3d7b5d4552d4",
+   "main_job": "tier_b_20261017_T2V-Inverse-17_single_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-Inverse-19|single",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "5f1751f8763e",
+   "main_sha12": "48c83a7cce48",
+   "main_job": "tier_b_20261017_T2V-Inverse-19_single_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-Inverse-22|single",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "3fb0ca52071a",
+   "main_sha12": "4946e3014c6e",
+   "main_job": "tier_c_20261017_T2V-Inverse-22_single_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-Inverse-23|single",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "9e0725f751c2",
+   "main_sha12": "3d4b97c8d5c9",
+   "main_job": "tier_c_20261017_T2V-Inverse-23_single_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-Inverse-25|single",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "60af16a4ff0f",
+   "main_sha12": "a0ad570931be",
+   "main_job": "tier_c_20261017_T2V-Inverse-25_single_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-Inverse-28|single",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "ab69ca2a0f14",
+   "main_sha12": "97e9f7e61511",
+   "main_job": "tier_c_20261017_T2V-Inverse-28_single_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-Inverse-30|single",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "42bd5a014f5d",
+   "main_sha12": "49fe52a453b9",
+   "main_job": "tier_c_20261017_T2V-Inverse-30_single_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-LWW-01|single",
+   "verdict": "EQUAL",
+   "d328_sha12": "aeeaf7ae5bdd",
+   "main_sha12": "aeeaf7ae5bdd",
+   "main_job": "tier_a_20261010_T2V-LWW-01_single_seed0000",
+   "main_condition": "parallel-bernini-vace"
+  },
+  {
+   "path": "T2V-LWW-03|single",
+   "verdict": "EQUAL",
+   "d328_sha12": "1919a0a1a346",
+   "main_sha12": "1919a0a1a346",
+   "main_job": "tier_a_20261010_T2V-LWW-03_single_seed0000",
+   "main_condition": "parallel-bernini-vace"
+  },
+  {
+   "path": "T2V-LWW-08|single",
+   "verdict": "EQUAL",
+   "d328_sha12": "6270a235fd2b",
+   "main_sha12": "6270a235fd2b",
+   "main_job": "tier_a_20261010_T2V-LWW-08_single_seed0000",
+   "main_condition": "parallel-bernini-vace"
+  },
+  {
+   "path": "T2V-LWW-11|single",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "faf669f94e4a",
+   "main_sha12": "65a7e57ae87a",
+   "main_job": "tier_b_20261017_T2V-LWW-11_single_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-LWW-14|single",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "d63c1f952b19",
+   "main_sha12": "660305d2095d",
+   "main_job": "tier_b_20261017_T2V-LWW-14_single_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-LWW-15|single",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "484be26babd0",
+   "main_sha12": "3393eeb7da7d",
+   "main_job": "tier_b_20261017_T2V-LWW-15_single_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-LWW-16|single",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "936a6aca3cf8",
+   "main_sha12": "3a2fee63207d",
+   "main_job": "tier_b_20261017_T2V-LWW-16_single_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-LWW-20|single",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "49b2edcf4304",
+   "main_sha12": "8e33db950cac",
+   "main_job": "tier_b_20261017_T2V-LWW-20_single_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-LWW-21|single",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "0916ed2fd803",
+   "main_sha12": "7dcb4393a961",
+   "main_job": "tier_c_20261017_T2V-LWW-21_single_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-LWW-23|single",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "293575aad221",
+   "main_sha12": "5cf6debfd27c",
+   "main_job": "tier_c_20261017_T2V-LWW-23_single_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-LWW-24|single",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "95fa80172bd5",
+   "main_sha12": "4db51d52759e",
+   "main_job": "tier_c_20261017_T2V-LWW-24_single_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-LWW-25|single",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "9abbfe69a629",
+   "main_sha12": "5ed529b8f64f",
+   "main_job": "tier_c_20261017_T2V-LWW-25_single_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-NonCommutativity-01|path_a",
+   "verdict": "EQUAL",
+   "d328_sha12": "6c834da8a69a",
+   "main_sha12": "6c834da8a69a",
+   "main_job": "tier_a_20261010_T2V-NonCommutativity-01_A_seed0000",
+   "main_condition": "parallel-bernini-vace"
+  },
+  {
+   "path": "T2V-NonCommutativity-01|path_b",
+   "verdict": "EQUAL",
+   "d328_sha12": "91f03a8798d5",
+   "main_sha12": "91f03a8798d5",
+   "main_job": "tier_a_20261010_T2V-NonCommutativity-01_B_seed0000",
+   "main_condition": "parallel-bernini-vace"
+  },
+  {
+   "path": "T2V-NonCommutativity-05|path_a",
+   "verdict": "EQUAL",
+   "d328_sha12": "36e6e5b78a00",
+   "main_sha12": "36e6e5b78a00",
+   "main_job": "tier_a_20261010_T2V-NonCommutativity-05_A_seed0000",
+   "main_condition": "parallel-bernini-vace"
+  },
+  {
+   "path": "T2V-NonCommutativity-05|path_b",
+   "verdict": "EQUAL",
+   "d328_sha12": "05ca5c72db74",
+   "main_sha12": "05ca5c72db74",
+   "main_job": "tier_a_20261010_T2V-NonCommutativity-05_B_seed0000",
+   "main_condition": "parallel-bernini-vace"
+  },
+  {
+   "path": "T2V-NonCommutativity-06|path_a",
+   "verdict": "EQUAL",
+   "d328_sha12": "abeb9cdd5cea",
+   "main_sha12": "abeb9cdd5cea",
+   "main_job": "tier_a_20261010_T2V-NonCommutativity-06_A_seed0000",
+   "main_condition": "parallel-bernini-vace"
+  },
+  {
+   "path": "T2V-NonCommutativity-06|path_b",
+   "verdict": "EQUAL",
+   "d328_sha12": "586516087dc6",
+   "main_sha12": "586516087dc6",
+   "main_job": "tier_a_20261010_T2V-NonCommutativity-06_B_seed0000",
+   "main_condition": "parallel-bernini-vace"
+  },
+  {
+   "path": "T2V-NonCommutativity-08|path_a",
+   "verdict": "EQUAL",
+   "d328_sha12": "42c139628527",
+   "main_sha12": "42c139628527",
+   "main_job": "tier_a_20261010_T2V-NonCommutativity-08_A_seed0000",
+   "main_condition": "parallel-bernini-vace"
+  },
+  {
+   "path": "T2V-NonCommutativity-08|path_b",
+   "verdict": "EQUAL",
+   "d328_sha12": "af0c2e826222",
+   "main_sha12": "af0c2e826222",
+   "main_job": "tier_a_20261010_T2V-NonCommutativity-08_B_seed0000",
+   "main_condition": "parallel-bernini-vace"
+  },
+  {
+   "path": "T2V-NonCommutativity-10|path_a",
+   "verdict": "EQUAL",
+   "d328_sha12": "6d7936e387c0",
+   "main_sha12": "6d7936e387c0",
+   "main_job": "tier_a_20261010_T2V-NonCommutativity-10_A_seed0000",
+   "main_condition": "parallel-bernini-vace"
+  },
+  {
+   "path": "T2V-NonCommutativity-10|path_b",
+   "verdict": "EQUAL",
+   "d328_sha12": "61db82cddb31",
+   "main_sha12": "61db82cddb31",
+   "main_job": "tier_a_20261010_T2V-NonCommutativity-10_B_seed0000",
+   "main_condition": "parallel-bernini-vace"
+  },
+  {
+   "path": "T2V-NonCommutativity-12|path_a",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "fbf1e9eccb95",
+   "main_sha12": "81db56405e60",
+   "main_job": "tier_b_20261017_T2V-NonCommutativity-12_A_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-NonCommutativity-12|path_b",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "b29101a8a1ce",
+   "main_sha12": "e17968b07443",
+   "main_job": "tier_b_20261017_T2V-NonCommutativity-12_B_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-NonCommutativity-14|path_a",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "5dda8070a844",
+   "main_sha12": "47d90d042359",
+   "main_job": "tier_b_20261017_T2V-NonCommutativity-14_A_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-NonCommutativity-14|path_b",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "0de592f62d8c",
+   "main_sha12": "4eeabf977574",
+   "main_job": "tier_b_20261017_T2V-NonCommutativity-14_B_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-NonCommutativity-17|path_a",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "73eadd3cf9a9",
+   "main_sha12": "d555ac3686c2",
+   "main_job": "tier_b_20261017_T2V-NonCommutativity-17_A_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-NonCommutativity-17|path_b",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "ca11c615a1af",
+   "main_sha12": "2bfc8c4c0a08",
+   "main_job": "tier_b_20261017_T2V-NonCommutativity-17_B_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-NonCommutativity-18|path_a",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "da7a1e7cc793",
+   "main_sha12": "a13f1c75a7bf",
+   "main_job": "tier_b_20261017_T2V-NonCommutativity-18_A_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-NonCommutativity-18|path_b",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "9c52ce1c827d",
+   "main_sha12": "64bb7d825165",
+   "main_job": "tier_b_20261017_T2V-NonCommutativity-18_B_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-NonCommutativity-25|path_a",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "8ebe2d58e4aa",
+   "main_sha12": "ab6a2635cdf5",
+   "main_job": "tier_c_20261017_T2V-NonCommutativity-25_A_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-NonCommutativity-25|path_b",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "83f948e5b0c6",
+   "main_sha12": "67f4035daa13",
+   "main_job": "tier_c_20261017_T2V-NonCommutativity-25_B_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-NonCommutativity-29|path_a",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "7291ebe5a66e",
+   "main_sha12": "25ad02212ffb",
+   "main_job": "tier_c_20261017_T2V-NonCommutativity-29_A_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-NonCommutativity-29|path_b",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "d30b7dfbdf65",
+   "main_sha12": "198cd872c27c",
+   "main_job": "tier_c_20261017_T2V-NonCommutativity-29_B_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-NonCommutativity-30|path_a",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "7e12950e0644",
+   "main_sha12": "1e76b9351941",
+   "main_job": "tier_c_20261017_T2V-NonCommutativity-30_A_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  },
+  {
+   "path": "T2V-NonCommutativity-30|path_b",
+   "verdict": "DIFFERENT",
+   "d328_sha12": "0bfa47229271",
+   "main_sha12": "a431a0a674b4",
+   "main_job": "tier_c_20261017_T2V-NonCommutativity-30_B_seed0000",
+   "main_condition": "mig-3g47gb-solo-D245"
+  }
+ ]
+}

@@ -1,0 +1,434 @@
+{
+ "call": {
+  "call_id": "dq__loomvideo__RVE-Inverse-09__single",
+  "model": "loomvideo",
+  "item": "RVE-Inverse-09",
+  "path_key": "single",
+  "task": "RVE",
+  "video": "/home/user/videogear-models/loomvideo/outputs/d239_corrections_20261016_RVE-Inverse-09_single_seed0000.mp4",
+  "video_sha256": "e86c0bef1a0b95506c78c0d5746751a1cd3e392e99b223bd896f71f8ed80476e",
+  "source": {
+   "path": "/home/user/videogear/data/batches/batch_009/input/RVE/RVE-Inverse-09/green_sea_turtle_grazing_on_seagrass/video.mp4",
+   "sha256": "919093cf7b24f23e7f85e2819f7f8b4d68d585e4b15ed6e01c0923e782ed9a01"
+  },
+  "references": [
+   {
+    "slug": "seagrass_underwater",
+    "path": "/home/user/videogear/data/batches/batch_009/input/RVE/RVE-Inverse-09/seagrass_underwater/image.jpg",
+    "sha256": "b36f6274d066564b8aa2291f433d64b64e253487f0242f63f0ba7464f06c000f",
+    "label": "reference image 1"
+   }
+  ],
+  "prompt": "Edit the source video. Use the seagrass meadow reference image. The source shows a large green sea turtle grazing on a white sandy seabed with sparse seagrass, with coral heads and blue water behind it. First, add the whole reference image as a large picture fixed in the upper-right corner of the frame, roughly one third as wide as the frame, showing the dense green seagrass meadow. Then, remove the picture completely, so the upper-right corner shows the water and coral heads of the source again, as at the start."
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-05T18:16:46Z",
+ "template": "direct_question_v2",
+ "question": "Does this video follow the instruction \"Edit the source video. Use the seagrass meadow reference image. The source shows a large green sea turtle grazing on a white sandy seabed with sparse seagrass, with coral heads and blue water behind it. First, add the whole reference image as a large picture fixed in the upper-right corner of the frame, roughly one third as wide as the frame, showing the dense green seagrass meadow. Then, remove the picture completely, so the upper-right corner shows the water and coral heads of the source again, as at the start.\"? Please answer yes or no.",
+ "thinking": {
+  "enable_thinking": false
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "e86c0bef1a0b95506c78c0d5746751a1cd3e392e99b223bd896f71f8ed80476e",
+   "native_frames": 121,
+   "native_fps": 24.0,
+   "native_width": 832,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "06e1fc8931e3b5f1cb6900c22f17b6e5b4b887dd4cdf60eebbbc487d7d1528ee",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5b6427da73ca0718a5178a6367b5fb1fc13d47a5f2d5a438817eece35fa47b72",
+     "index": 6,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d00a59fd741150050ed72b2a5b4f41bbfbb951c3b05b261e7f6213c4b1ded15c",
+     "index": 12,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c520952d9c9d8d813d2b404b0638fe7a7dba86040272659f565c52d7775f65ec",
+     "index": 18,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c52cdf6363f9389efe46ef2c87bed657845a6b3e0c8880ba3808398259266987",
+     "index": 24,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "beee985fea7a3628be094f8143578cc8cb4191b18c2f98f035dd5b144439a0c7",
+     "index": 30,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5a0259176c4ae44d212587d6b7aa20d0918fa76390ca600ccf0bdd4d4034cfc2",
+     "index": 36,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b1c95e294b444d2169be6d328c6b9a2c488309c9ffb694a356e7e86357c4e7a7",
+     "index": 42,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a5f19fba01060217b6e6a721868d513d417961582387b9349f3f0c059ab94671",
+     "index": 48,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "86996d2525a4b1f964e0d5c1889d1738547f73c909964d3370d7c3a6ed3f68e6",
+     "index": 54,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c54b40391b9216aa0dc28fa45d66eb5ff863e54e45c639029c9f099f782077ad",
+     "index": 60,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5b53dda1d9fc88b053c81fa9d6c2eaf3509314daab44ea5924cfe047e8c57ca8",
+     "index": 66,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d6499567e663b9004924348e1d14785d9e348a23879863724000e7c68184bd6e",
+     "index": 72,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "8e6df173d6b1977fb76ba68f4554c71971274b187b3214272d72cb239a5fe151",
+     "index": 78,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "e1903ea372bbf20bcc07943399dc35a5a30f46c650e6ba927e353499e313ca8a",
+     "index": 84,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4c7cd74dd2897a54fa9166db50d3dc6b2d74016d49a15f9a8be9216991206c00",
+     "index": 90,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "2e218b3a0499e16e468b403923b2873f0c0003294fedb4b2214b91885ee89ad7",
+     "index": 96,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "71f4f62891b08c69cd448a273352627c0f689babfbabfbd23dd66acda01f92ee",
+     "index": 102,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "fa8f55595302a4c2fd74ef749dd7957def13c90f66e7c25ec0be1847a60199de",
+     "index": 108,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "62dc5d46849d51cff74daa03b1f1f9785584af92748d87647726c1ffa8470879",
+     "index": 114,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "296bc9f4fb8dd5502fae449bce4678629ae78852d6f74cdda73b4e190599ebaf",
+     "index": 120,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "06e1fc8931e3b5f1cb6900c22f17b6e5b4b887dd4cdf60eebbbc487d7d1528ee",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "296bc9f4fb8dd5502fae449bce4678629ae78852d6f74cdda73b4e190599ebaf",
+     "index": 120,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "550f249729c001a9a68aa30c174c8707dd73e92466c9190c16f0af93640b99b6",
+    "index": 0,
+    "time_s": 0.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "3fa92147d624e60dc4924dc50304a160526b27f4470cc7cd5ea87480ac26260e",
+    "index": 4,
+    "time_s": 0.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "823469dce3795852b34c341e802a7ee3dce199e1fde5f42c33a8964246e2753e",
+    "index": 8,
+    "time_s": 0.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "3c55625070edeeb5ca5947526aadbd05d518338c02f29150a05bce98bad5d7a0",
+    "index": 12,
+    "time_s": 0.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "857860142d23bb4720a23aff8246e83d37c2880e15bd640a459d951bdf2979a0",
+    "index": 16,
+    "time_s": 1.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "370041639effc469bea511630dbda9be4c485a26932f60654a6e3c5479b3016d",
+    "index": 20,
+    "time_s": 1.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "b6cb6d32e6f7f1b1eb7ffd4d8228bd9c97bcc4a11ccd0c572ac67c3a05d0db6b",
+    "index": 24,
+    "time_s": 1.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "88e97c394ae9b965ae1e6c5e54294807ffee632f1c68e00c4c22f3786aee1b94",
+    "index": 28,
+    "time_s": 1.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "e5b0e4949b55383614e2a94ccfac47541f69c54b346590296319a3c779f462a2",
+    "index": 32,
+    "time_s": 2.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "bcbc8d21d8f8d03a6d3d895e7e6f518bf7fefb0df2580e666142eb0cdc039f6b",
+    "index": 36,
+    "time_s": 2.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "3e8532937ae67d617267cdba5d871d374480b6df016258f7337ec10349abee2a",
+    "index": 40,
+    "time_s": 2.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "01672e6231181c9f8dd303c6547ade3e67cb2b7235ea208f021ae3144edd2d84",
+    "index": 44,
+    "time_s": 2.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "a1a8183c80f0032ba29a83d50c06259a11722e97e244adfc0e44de77c2b70be1",
+    "index": 48,
+    "time_s": 3.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "2559985888612fe4d4505987a0b7b71bb755dfaa77cbd15ff89eb78cdc2b02ba",
+    "index": 52,
+    "time_s": 3.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "57cad043a6438d38c796b480dd51fa676baedf7b5b1d4c843027ba6192984070",
+    "index": 56,
+    "time_s": 3.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "5c8abdefe877febaa18e7ce57b67eca422aa993f857e85a770796143f7e85df3",
+    "index": 60,
+    "time_s": 3.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "cfc6a302ca2781593c9dfff597454f857204b54a9255651a93ca6b1423b81df4",
+    "index": 64,
+    "time_s": 4.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "e361fcd43fc05b3ebe86bca14e418fffc167171075692078f712fa1eec6c9639",
+    "index": 68,
+    "time_s": 4.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "d57a33be6e5f2bca9439d50bf9d7881acd306734a8a135878cb6c1fa370ebd70",
+    "index": 72,
+    "time_s": 4.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "964abf41ea23aa9c09f6edc79c731d442788f37c82196e18362b88878386e00e",
+    "index": 76,
+    "time_s": 4.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "75abb9f627a3baa0644d303e3b9c0131de353e5e3f7995714f7715b4899c337d",
+    "index": 80,
+    "time_s": 5.0
+   }
+  ],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "72d4dcc517155bea3f939349b2b239004b487b6c792b8eb60db714a491aafef9",
+    "label": "reference image 1",
+    "file_sha256": "b36f6274d066564b8aa2291f433d64b64e253487f0242f63f0ba7464f06c000f",
+    "slug": "seagrass_underwater"
+   }
+  ]
+ },
+ "prompt_tokens": 20866,
+ "answers": {
+  "text": "No",
+  "logprobs": {
+   "Yes": -4.75982141494751,
+   "No": -0.009821543470025063,
+   "yes": -10.384821891784668,
+   "no": -7.38482141494751
+  },
+  "p_yes": 0.008567139223899919,
+  "pass": false
+ },
+ "error": null,
+ "seconds": {
+  "judge": 2.47,
+  "total": 3.08
+ }
+}

@@ -1,0 +1,277 @@
+{
+ "call": {
+  "call_id": "dq__phantom_wan_1_3b__MRVG-Commutativity-29__path_a",
+  "model": "phantom_wan_1_3b",
+  "item": "MRVG-Commutativity-29",
+  "path_key": "path_a",
+  "task": "MRVG",
+  "video": "/home/user/videogear-models/phantom-wan-1.3b/outputs/tier_c_20261017_MRVG-Commutativity-29_A_seed0000.mp4",
+  "video_sha256": "a69d968e43bcd32c8a82d9d2aee610bbafaab379930d3524bd33f6c020291310",
+  "source": null,
+  "references": [
+   {
+    "slug": "coupe_and_martini_glass_on_dark_bar_table",
+    "path": "/home/user/videogear/data/batches/batch_029/input/MRVG/MRVG-Commutativity-29/coupe_and_martini_glass_on_dark_bar_table/image.jpg",
+    "sha256": "daadea8d982f0d19248e03bdd25b3f5e0f432db8ed4ac7b65ab8032b4017d50d",
+    "label": "reference image 1"
+   },
+   {
+    "slug": "hammered_copper_mug_with_brass_handle",
+    "path": "/home/user/videogear/data/batches/batch_029/input/MRVG/MRVG-Commutativity-29/hammered_copper_mug_with_brass_handle/image.jpg",
+    "sha256": "1d4501c942c0416dab694f54805b5b8381f98f3dcb8d0e8d33a1b502f9ed2c9b",
+    "label": "reference image 2"
+   }
+  ],
+  "prompt": "Render a video. Use one reference image each for the coupe and the martini glass on the dark bar table, and the hammered copper mug. Use the copper mug by itself and leave out its dark background. Construct this starting scene by matching the bar table image: on a dark wooden bar table, a coupe of amber cocktail with a pick garnish stands at the left and a martini glass of pale green drink with mint stands at the right; a dim bar with orange lamps is behind, blurred; the table at the left of the coupe is free, and the view stays fixed. First, a hand sets the copper mug upright on the free table at the left of the coupe and lets go. Then, a hand slides the martini glass to the right by about its own width and lets go."
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-05T18:22:17Z",
+ "template": "direct_question_v2",
+ "question": "Does this video follow the instruction \"Render a video. Use one reference image each for the coupe and the martini glass on the dark bar table, and the hammered copper mug. Use the copper mug by itself and leave out its dark background. Construct this starting scene by matching the bar table image: on a dark wooden bar table, a coupe of amber cocktail with a pick garnish stands at the left and a martini glass of pale green drink with mint stands at the right; a dim bar with orange lamps is behind, blurred; the table at the left of the coupe is free, and the view stays fixed. First, a hand sets the copper mug upright on the free table at the left of the coupe and lets go. Then, a hand slides the martini glass to the right by about its own width and lets go.\"? Please answer yes or no.",
+ "thinking": {
+  "enable_thinking": false
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "a69d968e43bcd32c8a82d9d2aee610bbafaab379930d3524bd33f6c020291310",
+   "native_frames": 81,
+   "native_fps": 16.0,
+   "native_width": 832,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "6a48a14e77cd791fea77a38a7be9203c09800a45822da3b6499ea587365204ce",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a9e5bb862a1b026b414b57e5dd708f0ba4931205e35aaf96887313e84b98cd6a",
+     "index": 4,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "98c3c1f4b6286e96c8c991005779528a32c11ae589c131b06cb68bd7045a9c8d",
+     "index": 8,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "88830392537282891faf99f62f3b8e3a5e90f6e066bc8a8353a99a116eadedc7",
+     "index": 12,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5a83a7094cdd243ec49ec9bb63864fb9c73bf84350e1bda7d1b0369a6e630363",
+     "index": 16,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c29e3875b4793c8811aa659f5b5dae87f4445772cb6e135c46773018ca53a5cb",
+     "index": 20,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "75178fa68663cf5d0b27ade413aaa6779d6ae5eda71b24276511ff22933ae5da",
+     "index": 24,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b265bf8a196049bb6f08763305eb6b95bcefad8d89cbfbffa2486ee0cd6f0de0",
+     "index": 28,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "8b5a7df461903b95c2bf42d7e839b321b9a7f81db2101bca372a3ec7edee5409",
+     "index": 32,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "cc07a695e66a87d8335761d98d14938c98ee104ef90fdbe871780de0d1bef6f8",
+     "index": 36,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a28ed9a4e9316a8d27683566257d075601a1d8f28c9a39bdf4fb656377435e8c",
+     "index": 40,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c9f0bc0a4f21f6f844e0b435f793437ab0e697c06321e80124b0b9019e5d27c6",
+     "index": 44,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "788e02cf342832f08323f5c718c25a047e8d7cc60b8a4657c8b67f6acde32b64",
+     "index": 48,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "7b0e25069228ca1089a7c2c8fe5826f8f5791c52c7d21133c81c462b149a71dc",
+     "index": 52,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c35857d6e632ff3a1e8b1a3c5b87152a41787f61221bcf7b641c2063765f3691",
+     "index": 56,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a25986841062b5a37c440fbc1d5be2f868f66ba0b3d89c62aca705cbf07ed1b0",
+     "index": 60,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "e189205e3cd2d2a2445adb0192db2c622f3e9c48e85b95a57a4b877a9620ea3f",
+     "index": 64,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "e543c574a068875633ecd06ab321a602172b738c73250dd99c30e87e4bb2721c",
+     "index": 68,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "fedc60fc05e9999d8bb9d1a366c5afd011eb1330ac95bccf9607dbf66b8865f2",
+     "index": 72,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "43ae35c8edf6744ccd8aca72b2688c888fea6ab8978105bdd44218d27ba6bcc5",
+     "index": 76,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "25855a9d2d5425891cc3d86bfa1ce37ab787adb80cf1171ad42f2401266a60fe",
+     "index": 80,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "6a48a14e77cd791fea77a38a7be9203c09800a45822da3b6499ea587365204ce",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "25855a9d2d5425891cc3d86bfa1ce37ab787adb80cf1171ad42f2401266a60fe",
+     "index": 80,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "bd3b782ad4ed2b038a8f51e1b4b8bf45fc9c25bbbede85938402675559991682",
+    "label": "reference image 1",
+    "file_sha256": "daadea8d982f0d19248e03bdd25b3f5e0f432db8ed4ac7b65ab8032b4017d50d",
+    "slug": "coupe_and_martini_glass_on_dark_bar_table"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "0b9e1dd97e96d008fd4f082ccabdbdc4dd0438e52f06dee7ad5a71a868c0b91f",
+    "label": "reference image 2",
+    "file_sha256": "1d4501c942c0416dab694f54805b5b8381f98f3dcb8d0e8d33a1b502f9ed2c9b",
+    "slug": "hammered_copper_mug_with_brass_handle"
+   }
+  ]
+ },
+ "prompt_tokens": 11819,
+ "answers": {
+  "text": "No",
+  "logprobs": {
+   "Yes": -5.131149768829346,
+   "No": -0.006149537395685911,
+   "yes": -13.756149291992188,
+   "no": -9.381149291992188
+  },
+  "p_yes": 0.005909761706126764,
+  "pass": false
+ },
+ "error": null,
+ "seconds": {
+  "judge": 1.34,
+  "total": 1.61
+ }
+}

@@ -1,0 +1,508 @@
+{
+ "call": {
+  "call_id": "wan2_1_vace_1_3b__MRVG-Commutativity-11__path_b",
+  "model": "wan2_1_vace_1_3b",
+  "item": "MRVG-Commutativity-11",
+  "path_key": "path_b",
+  "task": "MRVG",
+  "video": "/home/user/videogear-models/wan2.1-vace-1.3b/outputs/tier_b_20261017_MRVG-Commutativity-11_B_seed0000.mp4",
+  "video_sha256": "7658567bf47b60820ca50618a9910cbb51a6bfd21791d8f805e4bb2666fb3d8e",
+  "source": null,
+  "references": [
+   {
+    "slug": "three_tennis_rackets_resting_on_a_tennis_net",
+    "path": "/home/user/videogear/data/batches/batch_011/input/MRVG/MRVG-Commutativity-11/three_tennis_rackets_resting_on_a_tennis_net/image.jpg",
+    "sha256": "fba363b81d132eae6d7d9b9809408e48607e15fec5e9168b826a0c91783745f0",
+    "label": "reference image 1"
+   },
+   {
+    "slug": "close_up_of_a_single_yellow_tennis_ball",
+    "path": "/home/user/videogear/data/batches/batch_011/input/MRVG/MRVG-Commutativity-11/close_up_of_a_single_yellow_tennis_ball/image.jpg",
+    "sha256": "e7ae6acd496b5373624264fd0c12444ce2c28030e0ef4915fbc4ee08b33753c4",
+    "label": "reference image 2"
+   },
+   {
+    "slug": "orange_cone_beside_two_blue_water_cartons_on_grass",
+    "path": "/home/user/videogear/data/batches/batch_011/input/MRVG/MRVG-Commutativity-11/orange_cone_beside_two_blue_water_cartons_on_grass/image.jpg",
+    "sha256": "9478038877163f6f6137da3bbe853078b17ec2b5c602a59aa04c64ed688bffd9",
+    "label": "reference image 3"
+   }
+  ]
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-16T20:30:05Z",
+ "template": "stage1_template_v6",
+ "thinking": {
+  "enable_thinking": true,
+  "reasoning_effort": "medium"
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "7658567bf47b60820ca50618a9910cbb51a6bfd21791d8f805e4bb2666fb3d8e",
+   "native_frames": 81,
+   "native_fps": 16.0,
+   "native_width": 832,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "50b2d66a46b1d41e578cc7168cb20a3917a16d330aa79b54f599d66f735573c0",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5c769fe4c77ed8826464f910fc26a0c4a2f078caeddf5965772d1e493dcc45d9",
+     "index": 4,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d8af0aa691453eea6ac442119b536943892e4e8a65270ed407302a851b6f2302",
+     "index": 8,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "f2fc871e3e8d60ff12c683b8be5bfefa6c73b1f2c28db132e0554af8e584e922",
+     "index": 12,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "211c86a3f2f8e529798d9315c868f5299570f4425083d8aad67488259f86d155",
+     "index": 16,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a25d73ae2996f2d6bbc46982fe1accd44b922fbb796e8fa89af56e467b5b8d0c",
+     "index": 20,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "92b0061fe37919f18bda449d7bc5d4d7583fce9f118a7383e54b114d382fa324",
+     "index": 24,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "57ede13ef1907042e051ddd5e7150eecfc17948bb89f5a7735fff207915ef75d",
+     "index": 28,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "2e35df3c9108a2589e22d101c5ada074403e3fa2f04c2c1f0053779259a9e218",
+     "index": 32,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "908841e16b406d6067edefcd9fbf7c2c3e67f7116ff08d42b70ab41e836c6c3f",
+     "index": 36,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "99e20e91845741ad562f408fd51c59baaeae7831125714b5c12f587c8785afc0",
+     "index": 40,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "9d9596b032c04201c1f0952ec9b291a90808b18c38687726a1240356d869161a",
+     "index": 44,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "921b112346d62b9101c0b0c8c0ad93dc5ba1041f79a8df03288894752b979454",
+     "index": 48,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "01dc49cb82f2c9117f065f933bfdf531203c9e88f96c1d89a6eb4eadae96742a",
+     "index": 52,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "50fddb67689202b5aa0ad00187a99e8f551f164106c4b5b88750561378de3894",
+     "index": 56,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c829a0947355d1dcb05ec63b2855f9a8d5885fbc643cdd8226ad9e200787ccdc",
+     "index": 60,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a46979817adc2a8413b719b54e83a87f489956aaf500a51543bad703341f5dde",
+     "index": 64,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "9c56a005e10f2f311d3d5ea6daba3de3b7e51e516039b079b86433efd6566f06",
+     "index": 68,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4b38a770b27f8c77fe16bd50c0171704e902fbf554fe1d0091156d906f46e050",
+     "index": 72,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "752bcbee047c10e04e1a24c24b877a1234859579797f079fe93450ccb81bfc0e",
+     "index": 76,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "ef2c3f6b3e7e2ea63458f9af0b8b78cc86ffab4eb5fc9242ca406a8f7ba55f33",
+     "index": 80,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "50b2d66a46b1d41e578cc7168cb20a3917a16d330aa79b54f599d66f735573c0",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "ef2c3f6b3e7e2ea63458f9af0b8b78cc86ffab4eb5fc9242ca406a8f7ba55f33",
+     "index": 80,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "b0ea76f3b932e2524bd64be7622ce882a9a3d68aa77dbd36dfd1abb22487540b",
+    "label": "reference image 1",
+    "file_sha256": "fba363b81d132eae6d7d9b9809408e48607e15fec5e9168b826a0c91783745f0",
+    "slug": "three_tennis_rackets_resting_on_a_tennis_net"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "4250be4decf0bd3d35a300d4650c24cf12a322ead2ddda4e21dff846f2a0461f",
+    "label": "reference image 2",
+    "file_sha256": "e7ae6acd496b5373624264fd0c12444ce2c28030e0ef4915fbc4ee08b33753c4",
+    "slug": "close_up_of_a_single_yellow_tennis_ball"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "bbe473d97828cf29d628e894b75cb1af36f1278b261bf686690dcb4501d3b05e",
+    "label": "reference image 3",
+    "file_sha256": "9478038877163f6f6137da3bbe853078b17ec2b5c602a59aa04c64ed688bffd9",
+    "slug": "orange_cone_beside_two_blue_water_cartons_on_grass"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "key": "q01",
+   "qid": "start:ball"
+  },
+  {
+   "key": "q02",
+   "qid": "final:ball"
+  },
+  {
+   "key": "q03",
+   "qid": "start:cone"
+  },
+  {
+   "key": "q04",
+   "qid": "final:cone"
+  },
+  {
+   "key": "q05",
+   "qid": "event:ball"
+  },
+  {
+   "key": "q06",
+   "qid": "event:cone"
+  },
+  {
+   "key": "q07",
+   "qid": "order"
+  },
+  {
+   "key": "q08",
+   "qid": "stmt:scene"
+  },
+  {
+   "key": "q09",
+   "qid": "stmt:edges"
+  },
+  {
+   "key": "q10",
+   "qid": "stmt:cut"
+  },
+  {
+   "key": "q11",
+   "qid": "stmt:ref1"
+  },
+  {
+   "key": "q12",
+   "qid": "stmt:ref2"
+  },
+  {
+   "key": "q13",
+   "qid": "stmt:ref3"
+  },
+  {
+   "key": "q14",
+   "qid": "stmt:extra"
+  },
+  {
+   "key": "q15",
+   "qid": "visual:distortion"
+  },
+  {
+   "key": "q16",
+   "qid": "visual:broken_frames"
+  },
+  {
+   "key": "q17",
+   "qid": "visual:morph"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 0,
+   "raw": "Let me carefully analyze each frame and question.\n\nThe video shows a table with a tennis net in the background. On the table: two blue water cartons on the left, a yellow tennis ball in front-left, two rackets lying flat (a bright blue one and a red/orange one), and later an orange cone is placed on the right.\n\nLet me look at the frames:\n\n0.00s: table with net, two blue cartons left, yellow ball front-left, blue racket and red racket lying flat. No cone yet.\n\n0.25s: a hand brings in an orange cone from the right (blurred, in air).\n\n0.50s: hand placing the orange cone on the right side of the table, near the red racket's handle.\n\n0.75s-2.00s: hand holding/adjusting the orange cone standing on the right.\n\n2.25s: hand lifting a small orange cone piece? Actually there's a small cone on top of the big cone? Looks like hand is placing a small cone on top.\n\n2.50s-4.25s: cone standing on right, hand gone.\n\n4.50s: hand placing a small yellow ball on top of the cone.\n\n4.75s: hand lifting the cone (blurred) and the small yellow ball is in air (blurred) - the cone is being removed.\n\n5.00s: cone gone, small yellow ball gone. Back to original: cartons, ball, two rackets.\n\nNow the questions.\n\nq01: At start, where is the yellow tennis ball? It's at the left edge of the table (front-left). Option A \"at the left edge of the table\". The ball is in front-left, near the left edge. Yes A.\n\nq02: At end, where is the yellow tennis ball? Same position, left edge. A.\n\nq03: At start, where is the slotted orange cone? At start (0.00s) there is no cone on the table. The cone appears later. So at start it's not standing at right edge nor on strings. So \"something else\"? Hmm. The cone is not present at start. The options: A standing at right edge, B on strings of red racket, C something else, D cannot tell. Since the cone isn't there at start, the answer is C (something else) - it's not on the table. Actually \"something else\" means it's somewhere else / not as described. I'll go C.\n\nq04: At end, where is the slotted orange cone? At end (5.00s) the cone is gone. So not standing at right edge. So C something else.\n\nq05: Does a hand move the tennis ball onto the strings of the bright blue racket? No, the ball stays at left the whole time. The hand places a small ball on the cone, not on racket strings. So B no.\n\nq06: Does a hand stand the orange cone on the strings of the red racket? The cone is placed on the table at the right, near the red racket's handle, not on the strings. So B no.\n\nq07: Which happens earlier? Neither happens (both false). So C \"only one of them or neither\".\n\nq08: At start, is it true that on a table, a bright blue racket and a red racket lie flat side by side in the centre, the bright blue one on the left? Looking at start frame: blue racket on left, red/orange racket on right, lying flat. Yes. A.\n\nq09: At end, is it true both edges of the table are empty? At end, left edge has cartons and ball. So not empty. B no.\n\nq10: For whole video, is it true no dark-blue third racket, tennis net, water cartons, other cones or other balls appear? But there IS a tennis net, water cartons, and other balls (the small yellow ball on cone). So the statement is false. B no.\n\nq11: Whenever it can be seen, do the two rackets look like the bright blue and red racket in reference image 1? Reference image 1 shows three rackets: blue, red, blue. The video's rackets: a bright blue racket and a red/orange racket. Reference image 1's bright blue racket and red racket - yes they look similar (blue frame, red frame). The video rackets look like those. I'd say A yes.\n\nq12: Whenever seen, does the tennis ball look like the near yellow ball in reference image 2? Reference image 2 near ball is a fuzzy yellow tennis ball. The video ball is a yellow tennis ball. Yes A.\n\nq13: Whenever seen, does the cone look like the near slotted orange cone in reference image 3? Reference image 3 near cone is a slotted orange cone. The video cone is slotted orange. Yes A.\n\nq14: For whole video, apart from table, two rackets, ball, cone and a hand, no other object, person, animal or text appears? But there are water cartons and a tennis net and a small ball. So false. B no.\n\nq15: Worst warping/melting of hands etc. The hand looks mostly normal; at 4.75s the cone and ball are blurred (motion blur) but that's motion, not warping. The hand at 2.25s looks okay. I'd say A none or B minor. The hand fingers look fine. I'll say A none.\n\nq16: Worst noisy/blank/corrupted frames? None. A.\n\nq17: Worst case of object changing shape/turning into another without visible action? The small cone appearing on top at 2.25s? Actually at 2.25s there's a small cone on top of the big cone being placed by hand - that's a visible action. The small yellow ball appears on cone at 4.5s placed by hand. The cone removal at 4.75s is by hand. I think none. A.\n\nLet me double check q03 and q04. The phrasing \"Where is the slotted orange cone?\" At start it's not present. The reference image 3 shows the cone. In the video at start, no cone. So the location is \"something else\" (not on table). I'll keep C.\n\nFor q04 end, cone gone, so C.\n\nNow q01: ball at left edge of table. The ball is at front-left, near left edge. Yes A.\n\nq02 same A.\n\nLet me finalize.\n\nq07: C.\n\nNow produce JSON.\n</think>{\"q01\": \"A\", \"q02\": \"A\", \"q03\": \"C\", \"q04\": \"C\", \"q05\": \"B\", \"q06\": \"B\", \"q07\": \"C\", \"q08\": \"A\", \"q09\": \"B\", \"q10\": \"B\", \"q11\": \"A\", \"q12\": \"A\", \"q13\": \"A\", \"q14\": \"B\", \"q15\": \"A\", \"q16\": \"A\", \"q17\": \"A\"}",
+   "finish_reason": "stop",
+   "prompt_tokens": 13455,
+   "output_tokens": 1603,
+   "seconds": 22.83
+  }
+ ],
+ "answers": {
+  "start:ball": "at the left edge of the table",
+  "final:ball": "at the left edge of the table",
+  "start:cone": "something else",
+  "final:cone": "something else",
+  "event:ball": "no",
+  "event:cone": "no",
+  "order": "only one of them or neither",
+  "stmt:scene": "yes",
+  "stmt:edges": "no",
+  "stmt:cut": "no",
+  "stmt:ref1": "yes",
+  "stmt:ref2": "yes",
+  "stmt:ref3": "yes",
+  "stmt:extra": "no",
+  "visual:distortion": "none",
+  "visual:broken_frames": "none",
+  "visual:morph": "none"
+ },
+ "seconds": {
+  "decode": 0.57,
+  "judge": 22.83,
+  "total": 23.4
+ },
+ "gpu_free_gib": {
+  "before": 7.62,
+  "after": 7.62
+ },
+ "ram_reserve_gib": {
+  "before": 174.63,
+  "after": 174.49179458618164
+ },
+ "health": [
+  [
+   1794860983.1,
+   "72",
+   "1785 MHz",
+   "212.34 W",
+   "0x0000000000000000\n70",
+   "1785 MHz",
+   "332.99 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794860985.2,
+   "75",
+   "1410 MHz",
+   "397.72 W",
+   "0x0000000000000004\n70",
+   "1785 MHz",
+   "333.08 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794860987.3,
+   "75",
+   "1440 MHz",
+   "396.50 W",
+   "0x0000000000000004\n70",
+   "1785 MHz",
+   "337.88 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794860989.3,
+   "75",
+   "1470 MHz",
+   "396.25 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "337.71 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794860991.4,
+   "75",
+   "1470 MHz",
+   "397.13 W",
+   "0x0000000000000004\n71",
+   "1785 MHz",
+   "325.88 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794860993.5,
+   "75",
+   "1470 MHz",
+   "397.20 W",
+   "0x0000000000000004\n70",
+   "1785 MHz",
+   "352.12 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794860995.5,
+   "75",
+   "1500 MHz",
+   "395.61 W",
+   "0x0000000000000004\n71",
+   "1785 MHz",
+   "338.77 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794860997.6,
+   "75",
+   "1485 MHz",
+   "397.13 W",
+   "0x0000000000000004\n70",
+   "1785 MHz",
+   "340.05 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794860999.6,
+   "75",
+   "1470 MHz",
+   "397.19 W",
+   "0x0000000000000004\n71",
+   "1785 MHz",
+   "348.33 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794861001.7,
+   "75",
+   "1500 MHz",
+   "396.92 W",
+   "0x0000000000000004\n70",
+   "1785 MHz",
+   "334.52 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794861003.7,
+   "75",
+   "1500 MHz",
+   "397.23 W",
+   "0x0000000000000004\n70",
+   "1785 MHz",
+   "340.14 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794861005.8,
+   "75",
+   "1485 MHz",
+   "394.66 W",
+   "0x0000000000000004\n71",
+   "1785 MHz",
+   "344.48 W",
+   "0x0000000000000000"
+  ]
+ ]
+}

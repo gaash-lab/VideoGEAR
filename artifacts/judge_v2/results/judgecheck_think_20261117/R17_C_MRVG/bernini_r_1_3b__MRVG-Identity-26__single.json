@@ -1,0 +1,543 @@
+{
+ "call": {
+  "call_id": "bernini_r_1_3b__MRVG-Identity-26__single",
+  "model": "bernini_r_1_3b",
+  "item": "MRVG-Identity-26",
+  "path_key": "single",
+  "task": "MRVG",
+  "video": "/home/user/videogear-models/bernini-r-1.3b/outputs/tier_c_20261017_MRVG-Identity-26_single_seed0000.mp4",
+  "video_sha256": "2f2be1d54c2b52ac6242a769b12f4f368a94881114a476b391740c3352d1d18d",
+  "source": null,
+  "references": [
+   {
+    "slug": "white_bowl_of_tomato_and_spinach_salad",
+    "path": "/home/user/videogear/data/batches/batch_026/input/MRVG/MRVG-Identity-26/white_bowl_of_tomato_and_spinach_salad/image.jpg",
+    "sha256": "b5fbebf1f72c555ee6f841209ff0a9dea939b3c9438c097d68e0d53471f8a1ae",
+    "label": "reference image 1"
+   },
+   {
+    "slug": "round_crusty_loaf_with_floured_cross_cut",
+    "path": "/home/user/videogear/data/batches/batch_026/input/MRVG/MRVG-Identity-26/round_crusty_loaf_with_floured_cross_cut/image.jpg",
+    "sha256": "6071a840ce755309bd06d5c4a9aee643ab4ee4f49840b391643dd7f2b14f3fb5",
+    "label": "reference image 2"
+   },
+   {
+    "slug": "empty_wooden_tray_with_star_inlay",
+    "path": "/home/user/videogear/data/batches/batch_026/input/MRVG/MRVG-Identity-26/empty_wooden_tray_with_star_inlay/image.jpg",
+    "sha256": "7ec069fe4f2955ea3ce1fc66feb4df104338b19e5bd8f64d8e7da110b7f35593",
+    "label": "reference image 3"
+   }
+  ]
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-16T21:50:29Z",
+ "template": "stage1_template_v6",
+ "thinking": {
+  "enable_thinking": true,
+  "reasoning_effort": "medium"
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "2f2be1d54c2b52ac6242a769b12f4f368a94881114a476b391740c3352d1d18d",
+   "native_frames": 81,
+   "native_fps": 16.0,
+   "native_width": 848,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "1523672ccb911d915dabc500b7cda9dd83dda4adf72c256f307ad7ab8c344793",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "bd9b7563b8f20378d96e099f1c099a5ca40a8e630a6eaac7c0c25edd2c8360ca",
+     "index": 4,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "07e4dc67a6c32ce3154b5a30775919795bf164da961120048eb07f292b294b77",
+     "index": 8,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d250d43e433ef600fd082e03fd59dfe4bc0ec67caf00388df842d39269f9dc29",
+     "index": 12,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "033dc28e5e0258a37ba28cd8b51173ff53157d7a8df91c8e5b980f41b21658ed",
+     "index": 16,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "51af4d15f7f3592c1dc6d660a2f131364f3ef6eabd23eb2615b2a0f6999e9a62",
+     "index": 20,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "108f260c405d5cbb4975423edb61f1077703af2457cad727ed8e79753da6edc7",
+     "index": 24,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5c53ce15eb824e38556a01657a680109b36b73685e74dce68e67df51ccb93edc",
+     "index": 28,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "91f7e509acbe52d64396f05fb09c89bdb4463ab5bfc50de07980928959733700",
+     "index": 32,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "2c1ee9f31a8fea7fc48897e86a6ac70a176c9eac8ee670bb28ebcd7569c9f1a7",
+     "index": 36,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "930bed33405454bee37310f25825e6f91b5fe0a02b081338d1ce9e4ff51f06e1",
+     "index": 40,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "dc45e88b71500909353fb35b991726f2d304162718c58b58138db0b4e5bc3885",
+     "index": 44,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "67275fbec29238412d4dca9fc6b2eeef653155c905b7d231219f9bb797eb79ec",
+     "index": 48,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "3bc49c2d3fcc7513a5a042ae24c69623377ed079b0b0a410c2e84ff44e28e50c",
+     "index": 52,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "dc4776204decbff18d80e0f8fdb099318188f46c897978569d3c96a9ba9d7968",
+     "index": 56,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "65d1e728ed9248506d92c459b827b853881c6f85f58bf4236bc75c947d4f47e3",
+     "index": 60,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5560297e5b0ae52b683cf135bb10aee30ad3b9e929e714e1c48907db2b02e4cf",
+     "index": 64,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "ffd8a3292568dfb462bb2e493fba5afcee9dc1c45721e15c069651038679813a",
+     "index": 68,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d452c5a592fc872f4b89e1ef8a42e6be157e093a61243023e6c49fcfb97347cb",
+     "index": 72,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "bd6246a501e0cab8d4e9a380a5989d5c7416cbc361fc2e583d6f2f1eea9ae4e2",
+     "index": 76,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "97d9f8c768dfaa0c361911d678ea53a6b9b520feba3f80aec7abcebbaef9e624",
+     "index": 80,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "1523672ccb911d915dabc500b7cda9dd83dda4adf72c256f307ad7ab8c344793",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "97d9f8c768dfaa0c361911d678ea53a6b9b520feba3f80aec7abcebbaef9e624",
+     "index": 80,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 672,
+    "rgb_sha256": "c493517eca025678654fc89cd544de730d9b349a791632879bd0cb21566bd9f9",
+    "label": "reference image 1",
+    "file_sha256": "b5fbebf1f72c555ee6f841209ff0a9dea939b3c9438c097d68e0d53471f8a1ae",
+    "slug": "white_bowl_of_tomato_and_spinach_salad"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "739c7436d627593cca1cba7d987b93e69985837da7032d846b3b44d437052411",
+    "label": "reference image 2",
+    "file_sha256": "6071a840ce755309bd06d5c4a9aee643ab4ee4f49840b391643dd7f2b14f3fb5",
+    "slug": "round_crusty_loaf_with_floured_cross_cut"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "ee72eb121206dd7e5cf15a83d1f514efdecd42de9d200f25426ab4aa4d0fcbb9",
+    "label": "reference image 3",
+    "file_sha256": "7ec069fe4f2955ea3ce1fc66feb4df104338b19e5bd8f64d8e7da110b7f35593",
+    "slug": "empty_wooden_tray_with_star_inlay"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "key": "q01",
+   "qid": "start:tray"
+  },
+  {
+   "key": "q02",
+   "qid": "final:tray"
+  },
+  {
+   "key": "q03",
+   "qid": "stmt:still"
+  },
+  {
+   "key": "q04",
+   "qid": "stmt:keep"
+  },
+  {
+   "key": "q05",
+   "qid": "stmt:scene"
+  },
+  {
+   "key": "q06",
+   "qid": "stmt:cam"
+  },
+  {
+   "key": "q07",
+   "qid": "stmt:cut"
+  },
+  {
+   "key": "q08",
+   "qid": "stmt:ref1"
+  },
+  {
+   "key": "q09",
+   "qid": "stmt:ref2"
+  },
+  {
+   "key": "q10",
+   "qid": "stmt:ref3"
+  },
+  {
+   "key": "q11",
+   "qid": "stmt:extra"
+  },
+  {
+   "key": "q12",
+   "qid": "visual:distortion"
+  },
+  {
+   "key": "q13",
+   "qid": "visual:broken_frames"
+  },
+  {
+   "key": "q14",
+   "qid": "visual:morph"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 0,
+   "raw": "Let me carefully analyze the video frames and reference images.\n\nReference image 1: A white bowl with tomato and spinach salad on a gray surface.\nReference image 2: A round crusty loaf of bread with a floured cross cut on top, on a white surface.\nReference image 3: A wooden tray with inlaid star/geometric pattern on a white background.\n\nNow the video frames: I see two cooks in white aprons holding a wooden tray with an inlaid star pattern. On the left side of the frame, there's a white wavy-rim bowl with tomato and spinach salad sitting on the steel counter (NOT on the tray). The tray is empty - I don't see a loaf of bread anywhere in the video frames.\n\nLet me look carefully. In all frames, the bowl of salad is on the left, on the steel counter, not on the tray. The tray is held by the two cooks and is empty. There is no loaf of bread visible in any frame.\n\nSo the loaf is missing from the video. The reference image 2 shows a loaf, but it's not in the video.\n\nNow let's answer each question.\n\nq01. At the start: Where are the bowl and the loaf?\nOptions: A) bowl on left half of tray, loaf on right half. B) not in these places. C) something else. D) cannot tell.\nThe bowl is on the counter (left of frame), not on the tray. The loaf is not present at all. So they are not in these places (left/right half of tray). The bowl is on the counter, the loaf is absent. So \"not in these places\" = B. But wait, the loaf is missing entirely. The question names the loaf. Since the loaf is not in the video, for where it is, choose \"something else\"? The rule: \"a question or statement that names an object is about that kind of object only. If that object is not in the video... for where it is or what state it is in, choose 'something else'\". Hmm. But the question asks about both bowl and loaf together. The bowl is on the counter (not on tray). The loaf is missing. So the combined answer \"bowl on left half of tray, loaf on right half\" is false. The bowl is not on the tray. So it's \"not in these places\" (B) or \"something else\" (C)?\n\nThe rule about \"something else\" applies when the named object is missing and we're asked where it is. Here the loaf is missing. But the bowl is present but not on the tray. The statement in A is false. The bowl is on the counter, the loaf is absent. So they are \"not in these places\" (the places being left/right half of tray). I think B is appropriate because the bowl is clearly not on the tray (it's on the counter), and the loaf isn't on the tray either. So \"not in these places\" = B.\n\nHmm but the rule says if the named object (loaf) is missing, for where it is choose \"something else\". But the question is about both. This is tricky. Let's think: the question lists two objects and asks where they are. The bowl is on the counter (a place not listed in A). The loaf is missing. The answer A is wrong. Between B and C: B says \"not in these places\" meaning they are not on the left/right half of the tray. That's true for the bowl (on counter) and the loaf (not on tray). C \"something else\" would be if the named object is missing. Since the loaf is missing, perhaps C. But the bowl is present and its location is the counter, which is \"not these places\". \n\nI think the intended answer is B because the bowl is on the counter, not on the tray, and the loaf isn't on the tray. The phrase \"not in these places\" captures that neither is on the tray halves. Actually the loaf isn't anywhere. Hmm.\n\nLet's look at q02 similarly. At the end, same situation: bowl on counter, no loaf. So same answer.\n\nGiven the structure, I'll go with B for both q01 and q02, because the bowl is on the counter (not on tray) and the loaf is not on the tray. The \"these places\" = left/right half of tray. Neither is there.\n\nActually wait, re-reading rule: \"If that object is not in the video, or a different kind of object is in its place ... the named object is missing: for where it is or what state it is in, choose 'something else'\". This is for a question that names a single object. Here the question names two objects (bowl and loaf). The bowl is present. The loaf is missing. The combined location statement A is false. The bowl's location is the counter = \"not these places\". The loaf's location is missing = \"something else\". The question wants one answer. Since the bowl is present and clearly not on the tray, \"not in these places\" (B) is the most accurate overall description: they are not on the tray halves. I'll choose B.\n\nHmm, but maybe the test expects C because the loaf is missing. Let's think about typical design of these questions. The reference images show bowl, loaf, tray separately. The video shows bowl + tray but no loaf. The questions q05 explicitly describes the loaf on the right half of the tray - which is false. So q05 = B (no).\n\nFor q01/q02, the answer choices include \"not in these places\" which is a generic \"they're elsewhere\". Since the bowl is on the counter (elsewhere) and the loaf is absent (not on tray), \"not in these places\" fits. I'll commit to B.\n\nq03. Nothing moves, appears, disappears or changes during the video? Looking at frames, the tray and bowl shift slightly in position/angle across frames (the camera or tray moves a bit). Actually the framing changes slightly - the tray appears to move/rotate a little, the bowl position shifts a bit. There is some motion. So \"nothing moves\" is false. Answer B (no).\n\nLet's check: at 0.00s the tray is at a certain angle; by 5.00s the tray looks slightly different angle and the bowl moved a bit left. Yes there is movement. So q03 = B.\n\nq04. The cooks hold the tray still, and the bowl and the loaf stay in their places. The tray does move a bit (angle changes), and the loaf isn't there. So false. B.\n\nq05. The long statement: two cooks hold tray, bowl on left half of tray, loaf on right half. The bowl is NOT on the tray (it's on the counter), and there's no loaf. So false. B.\n\nq06. Fixed shot from slightly above, tray about half frame wide. The shot is fairly fixed, from slightly above. The tray occupies roughly the right-center, about half the frame width? The tray spans from about x=200 to x=850 in a 1000-wide frame, so ~65% width. \"about half\" maybe. The shot is fixed (camera doesn't move much; the tray moves slightly). Hmm \"fixed shot\" - the camera seems fixed, the tray is held and moves slightly. The tray is about half the frame wide - roughly yes. I'd say A (yes). But the tray moves a little, but the shot (camera) is fixed. The statement is about the shot being fixed and tray width. I'll say A.\n\nActually the framing does change slightly (zoom/position). But it's minor. The tray is about half to two-thirds width. \"about half\" is acceptable. I'll go A.\n\nq07. Whenever it can be seen, no white background appears behind the tray. In the video, behind the tray we see the cooks and a gray cabinet/counter, not white. The reference image 3 had white background, but in the video the background is the kitchen (gray). So no white background behind the tray. True. A.\n\nq08. The bowl of salad looks like reference image 1. Yes, white wavy-rim bowl with tomato and spinach. A.\n\nq09. The loaf looks like reference image 2. The loaf is not in the video. So \"whenever it can be seen\" - it never appears. The rule: \"a statement that begins 'Whenever it can be seen' is 'cannot tell' when the object never appears\". So q09 = C.\n\nq10. The tray looks like reference image 3. Yes, the inlaid star pattern tray matches. A.\n\nq11. Apart from kitchen, counter, tray, bowl of salad, loaf, two cooks, no other object/person/animal/text appears. But the loaf is not in the video. The statement lists the loaf as something that appears. Since the loaf doesn't appear, is the statement true? The statement says \"apart from [list], no other object appears\". The list includes the loaf which isn't there, but that's fine - it's just saying nothing else appears. The actual objects present: kitchen, counter, tray, bowl, two cooks. No loaf. No other objects. So the statement \"no other object appears apart from these\" is true (the loaf being listed but absent doesn't make it false; it's a superset). I think A (yes). There's no extra object. So A.\n\nq12. Warping/melting of hands/bodies/faces/objects? The hands look normal, no obvious warping. A (none).\n\nq13. Noisy/blank/corrupted frames? None. A.\n\nq14. Object changes shape without visible action? None. A.\n\nLet me double check q06 \"fixed shot\". The camera angle seems constant; the tray is moved by the cooks slightly. The shot is fixed. Yes A.\n\nNow q01/q02 final: B.\n\nLet me reconsider q01 with the rule about missing object. The question: \"Where are the bowl and the loaf?\" The bowl is on the counter (left of frame, in front of tray). The loaf is absent. Option A says bowl on left half of tray, loaf on right half - false. Option B \"not in these places\" - the bowl is not on the tray (correct, it's on counter), the loaf is not on the tray (correct, absent). So both are \"not in these places\". B is accurate. C \"something else\" would be if e.g. the bowl were a different object. I'll keep B.\n\nThus final answers:\nq01 B\nq02 B\nq03 B\nq04 B\nq05 B\nq06 A\nq07 A\nq08 A\nq09 C\nq10 A\nq11 A\nq12 A\nq13 A\nq14 A\n\nI'll output JSON.\n</think>{\"q01\": \"B\", \"q02\": \"B\", \"q03\": \"B\", \"q04\": \"B\", \"q05\": \"B\", \"q06\": \"A\", \"q07\": \"A\", \"q08\": \"A\", \"q09\": \"C\", \"q10\": \"A\", \"q11\": \"A\", \"q12\": \"A\", \"q13\": \"A\", \"q14\": \"A\"}",
+   "finish_reason": "stop",
+   "prompt_tokens": 13390,
+   "output_tokens": 2496,
+   "seconds": 34.62
+  }
+ ],
+ "answers": {
+  "start:tray": "not in these places",
+  "final:tray": "not in these places",
+  "stmt:still": "no",
+  "stmt:keep": "no",
+  "stmt:scene": "no",
+  "stmt:cam": "yes",
+  "stmt:cut": "yes",
+  "stmt:ref1": "yes",
+  "stmt:ref2": "cannot tell",
+  "stmt:ref3": "yes",
+  "stmt:extra": "yes",
+  "visual:distortion": "none",
+  "visual:broken_frames": "none",
+  "visual:morph": "none"
+ },
+ "seconds": {
+  "decode": 0.27,
+  "judge": 34.62,
+  "total": 34.89
+ },
+ "gpu_free_gib": {
+  "before": 7.07,
+  "after": 6.2
+ },
+ "ram_reserve_gib": {
+  "before": 175.0,
+  "after": 174.8705596923828
+ },
+ "health": [
+  [
+   1794865794.6,
+   "70",
+   "1770 MHz",
+   "313.98 W",
+   "0x0000000000000004\n68",
+   "1785 MHz",
+   "347.26 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865796.6,
+   "73",
+   "1485 MHz",
+   "393.87 W",
+   "0x0000000000000004\n67",
+   "1785 MHz",
+   "345.20 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865798.7,
+   "73",
+   "1515 MHz",
+   "396.33 W",
+   "0x0000000000000004\n66",
+   "1785 MHz",
+   "339.52 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865800.7,
+   "73",
+   "1485 MHz",
+   "396.10 W",
+   "0x0000000000000004\n68",
+   "1785 MHz",
+   "347.70 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865802.8,
+   "73",
+   "1515 MHz",
+   "396.48 W",
+   "0x0000000000000004\n67",
+   "1785 MHz",
+   "343.79 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865804.8,
+   "73",
+   "1485 MHz",
+   "396.83 W",
+   "0x0000000000000004\n68",
+   "1785 MHz",
+   "340.00 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865806.9,
+   "73",
+   "1515 MHz",
+   "396.54 W",
+   "0x0000000000000004\n68",
+   "1785 MHz",
+   "339.61 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865808.9,
+   "73",
+   "1515 MHz",
+   "396.84 W",
+   "0x0000000000000004\n68",
+   "1785 MHz",
+   "345.25 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865811.0,
+   "73",
+   "1515 MHz",
+   "397.05 W",
+   "0x0000000000000004\n67",
+   "1785 MHz",
+   "346.11 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865813.1,
+   "73",
+   "1515 MHz",
+   "396.84 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "346.77 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865815.1,
+   "73",
+   "1530 MHz",
+   "397.27 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "344.12 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865817.2,
+   "73",
+   "1500 MHz",
+   "396.54 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "342.52 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865819.2,
+   "73",
+   "1515 MHz",
+   "395.92 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "345.10 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865821.3,
+   "73",
+   "1515 MHz",
+   "396.73 W",
+   "0x0000000000000004\n68",
+   "1785 MHz",
+   "335.90 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865823.3,
+   "73",
+   "1530 MHz",
+   "396.60 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "340.86 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865825.4,
+   "73",
+   "1515 MHz",
+   "396.02 W",
+   "0x0000000000000004\n67",
+   "1785 MHz",
+   "349.88 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865827.4,
+   "73",
+   "1485 MHz",
+   "396.40 W",
+   "0x0000000000000004\n68",
+   "1785 MHz",
+   "341.99 W",
+   "0x0000000000000000"
+  ]
+ ]
+}

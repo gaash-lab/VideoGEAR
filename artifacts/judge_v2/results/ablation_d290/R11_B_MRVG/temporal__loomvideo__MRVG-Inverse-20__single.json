@@ -1,0 +1,360 @@
+{
+ "call": {
+  "call_id": "temporal__loomvideo__MRVG-Inverse-20__single",
+  "arm": "temporal",
+  "model": "loomvideo",
+  "item": "MRVG-Inverse-20",
+  "path_key": "single",
+  "task": "MRVG",
+  "video": "/home/user/videogear-models/loomvideo/outputs/ablation_d290_temporal_MRVG-Inverse-20_None_seed0000.mp4",
+  "video_sha256": "1b10f7dc6b5dfe008c7bc063029f792b8d9d14b47b5f453512bdae54614a8979",
+  "source": null,
+  "references": [
+   {
+    "slug": "two_abalone_shells_with_rosary_on_sand",
+    "path": "/home/user/videogear/data/batches/batch_020/input/MRVG/MRVG-Inverse-20/two_abalone_shells_with_rosary_on_sand/image.jpg",
+    "sha256": "5b488c83ba47271f3746dbcab91a55761842b21caa72ce9ef9a1122600b2d415",
+    "label": "reference image 1"
+   },
+   {
+    "slug": "pile_of_spotted_cowrie_shells",
+    "path": "/home/user/videogear/data/batches/batch_020/input/MRVG/MRVG-Inverse-20/pile_of_spotted_cowrie_shells/image.jpg",
+    "sha256": "510bf9a90b68318c45872860ed0e8204e638d75ec7f20b1522776d0cb2f6f8d0",
+    "label": "reference image 2"
+   },
+   {
+    "slug": "rocky_shore_with_tide_pools_and_cliff",
+    "path": "/home/user/videogear/data/batches/batch_020/input/MRVG/MRVG-Inverse-20/rocky_shore_with_tide_pools_and_cliff/image.jpg",
+    "sha256": "4baba4ef078769e32b55c5f753ab7c2d94dfe72cb6e7e4ba098e005696c180e5",
+    "label": "reference image 3"
+   }
+  ]
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-06T10:43:39Z",
+ "template": "stage1_template_v6",
+ "thinking": {
+  "enable_thinking": false
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "1b10f7dc6b5dfe008c7bc063029f792b8d9d14b47b5f453512bdae54614a8979",
+   "native_frames": 81,
+   "native_fps": 24.0,
+   "native_width": 832,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c634da10c211d3634bd920b1f60d6391d1a738b4198661bfdb51f857457c7725",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "6e92d2906382f17510c5575ea0013d9e01ea0530014ea683a6059dfca2fdc5fc",
+     "index": 6,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "abaf99eaf2e8894f9c0357da415dc29b7156a2a0973963a974477e623a1b9490",
+     "index": 12,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "f3abc7be6de295b4f5eec1d89fa6d54652f5b4774f515d8939a735493a440031",
+     "index": 18,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "9019ae443278a570603da82116f62e054895b8db5aaef0b07029f75d36071e47",
+     "index": 24,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "50b35943db54d49f0d2d3216717341d08e516213e66c4eea138351bd296586f5",
+     "index": 30,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "227a9a4986c8753aa92ce3e5c36f23675036a4952b9a8f3b92a327dfd95957dc",
+     "index": 36,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "76db1bbc14cb7b0dda64b93bd02342e79ad84c74e608612bcbf7e8eb267a9263",
+     "index": 42,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "266473297c9823ca59ffdaa79d7018cd2cd2a65bdd6a83d27832122aab69b5d0",
+     "index": 48,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5813f79af7d1e1f95a7c13769b8fd70be07217cb0e1b3193fc618603d6404bc6",
+     "index": 54,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "810bd745ca8f08f0d4c2ab12e7eef2986d61b06739a8ff096c33ea4210b20b71",
+     "index": 60,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4d851be7769afd32b8addd0cbd70eeb4f327313237be83f624563475041e1d1c",
+     "index": 66,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "463d48530cab20ce2168bda25c22c2e2987c43283d654e821952c09aff6608ec",
+     "index": 72,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5c1bfc9a6e37b3944f5e5fce83b99619cfd5823818c04ef5ab4a598e380ff1d5",
+     "index": 78,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d0b2b292a5d73d4101ad4f29766e941ae5cbb69fad11a5278989bdfc45858e21",
+     "index": 80,
+     "time_s": 3.3333
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c634da10c211d3634bd920b1f60d6391d1a738b4198661bfdb51f857457c7725",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d0b2b292a5d73d4101ad4f29766e941ae5cbb69fad11a5278989bdfc45858e21",
+     "index": 80,
+     "time_s": 3.3333
+    }
+   ]
+  },
+  "source": [],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "a6d75ab2a2d77bde84bbc1fa9f873f3ef9bc9625ca005eddbed90811c8b4d1c9",
+    "label": "reference image 1",
+    "file_sha256": "5b488c83ba47271f3746dbcab91a55761842b21caa72ce9ef9a1122600b2d415",
+    "slug": "two_abalone_shells_with_rosary_on_sand"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 672,
+    "rgb_sha256": "81a06237b79eb496884acf817c9a647f34497a393684d653be3f1300dbe9aea0",
+    "label": "reference image 2",
+    "file_sha256": "510bf9a90b68318c45872860ed0e8204e638d75ec7f20b1522776d0cb2f6f8d0",
+    "slug": "pile_of_spotted_cowrie_shells"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "f962fdd304dccea22f2d29a0fdb6ac242c8976cf9543ff28f75efddbc0214657",
+    "label": "reference image 3",
+    "file_sha256": "4baba4ef078769e32b55c5f753ab7c2d94dfe72cb6e7e4ba098e005696c180e5",
+    "slug": "rocky_shore_with_tide_pools_and_cliff"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "key": "q01",
+   "qid": "start:shells"
+  },
+  {
+   "key": "q02",
+   "qid": "final:shells"
+  },
+  {
+   "key": "q03",
+   "qid": "event:back"
+  },
+  {
+   "key": "q04",
+   "qid": "event:go"
+  },
+  {
+   "key": "q05",
+   "qid": "order"
+  },
+  {
+   "key": "q06",
+   "qid": "stmt:scene"
+  },
+  {
+   "key": "q07",
+   "qid": "stmt:size"
+  },
+  {
+   "key": "q08",
+   "qid": "stmt:cam"
+  },
+  {
+   "key": "q09",
+   "qid": "stmt:same"
+  },
+  {
+   "key": "q10",
+   "qid": "stmt:cut"
+  },
+  {
+   "key": "q11",
+   "qid": "stmt:ref1"
+  },
+  {
+   "key": "q12",
+   "qid": "stmt:ref2"
+  },
+  {
+   "key": "q13",
+   "qid": "stmt:ref3"
+  },
+  {
+   "key": "q14",
+   "qid": "stmt:extra"
+  },
+  {
+   "key": "q15",
+   "qid": "visual:distortion"
+  },
+  {
+   "key": "q16",
+   "qid": "visual:broken_frames"
+  },
+  {
+   "key": "q17",
+   "qid": "visual:morph"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 0,
+   "raw": "{\"q01\": \"B\", \"q02\": \"C\", \"q03\": \"B\", \"q04\": \"B\", \"q05\": \"C\", \"q06\": \"B\", \"q07\": \"B\", \"q08\": \"A\", \"q09\": \"B\", \"q10\": \"B\", \"q11\": \"C\", \"q12\": \"A\", \"q13\": \"A\", \"q14\": \"A\", \"q15\": \"A\", \"q16\": \"A\", \"q17\": \"A\"}",
+   "finish_reason": "stop",
+   "prompt_tokens": 10731,
+   "output_tokens": 137,
+   "seconds": 2.96
+  }
+ ],
+ "answers": {
+  "start:shells": "nothing; both are hidden under a broad strip of dark green seaweed",
+  "final:shells": "something else",
+  "event:back": "no",
+  "event:go": "no",
+  "order": "only one of them or neither",
+  "stmt:scene": "no",
+  "stmt:size": "no",
+  "stmt:cam": "yes",
+  "stmt:same": "no",
+  "stmt:cut": "no",
+  "stmt:ref1": "cannot tell",
+  "stmt:ref2": "yes",
+  "stmt:ref3": "yes",
+  "stmt:extra": "yes",
+  "visual:distortion": "none",
+  "visual:broken_frames": "none",
+  "visual:morph": "none"
+ },
+ "seconds": {
+  "decode": 0.29,
+  "judge": 2.96,
+  "total": 3.25
+ },
+ "gpu_free_gib": {
+  "before": 55.27,
+  "after": 55.27
+ },
+ "ram_reserve_gib": {
+  "before": 173.4,
+  "after": 173.31441497802734
+ },
+ "health": [
+  [
+   1793961816.1,
+   "73",
+   "1770 MHz",
+   "296.48 W",
+   "0x0000000000000004\n53",
+   "1785 MHz",
+   "187.80 W",
+   "0x0000000000000000"
+  ],
+  [
+   1793961818.2,
+   "76",
+   "1350 MHz",
+   "395.43 W",
+   "0x0000000000000004\n52",
+   "1785 MHz",
+   "190.53 W",
+   "0x0000000000000000"
+  ]
+ ]
+}

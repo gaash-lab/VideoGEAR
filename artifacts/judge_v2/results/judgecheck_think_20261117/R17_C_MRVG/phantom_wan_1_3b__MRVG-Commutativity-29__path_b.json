@@ -1,0 +1,663 @@
+{
+ "call": {
+  "call_id": "phantom_wan_1_3b__MRVG-Commutativity-29__path_b",
+  "model": "phantom_wan_1_3b",
+  "item": "MRVG-Commutativity-29",
+  "path_key": "path_b",
+  "task": "MRVG",
+  "video": "/home/user/videogear-models/phantom-wan-1.3b/outputs/tier_c_20261017_MRVG-Commutativity-29_B_seed0000.mp4",
+  "video_sha256": "3af3e00845203496b0e189d3aae7103320e52e1cdbbe5ca18c169239dd658a94",
+  "source": null,
+  "references": [
+   {
+    "slug": "coupe_and_martini_glass_on_dark_bar_table",
+    "path": "/home/user/videogear/data/batches/batch_029/input/MRVG/MRVG-Commutativity-29/coupe_and_martini_glass_on_dark_bar_table/image.jpg",
+    "sha256": "daadea8d982f0d19248e03bdd25b3f5e0f432db8ed4ac7b65ab8032b4017d50d",
+    "label": "reference image 1"
+   },
+   {
+    "slug": "hammered_copper_mug_with_brass_handle",
+    "path": "/home/user/videogear/data/batches/batch_029/input/MRVG/MRVG-Commutativity-29/hammered_copper_mug_with_brass_handle/image.jpg",
+    "sha256": "1d4501c942c0416dab694f54805b5b8381f98f3dcb8d0e8d33a1b502f9ed2c9b",
+    "label": "reference image 2"
+   }
+  ]
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-16T21:49:54Z",
+ "template": "stage1_template_v6",
+ "thinking": {
+  "enable_thinking": true,
+  "reasoning_effort": "medium"
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "3af3e00845203496b0e189d3aae7103320e52e1cdbbe5ca18c169239dd658a94",
+   "native_frames": 81,
+   "native_fps": 16.0,
+   "native_width": 832,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "17c337896010799e40989fd24f4c5c8dcc991ec8c7feef8f77670898cec1f861",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "e991df63ff4ae48ef4e5e40e05d7acc2cfbb68aa8097b518c271384ae700d851",
+     "index": 4,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "83aac9fce8ca1d46bfd8616f830070063c461252c8ca7e8e0ff8a380de501ec2",
+     "index": 8,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "cff976755b2f309f187815c8e22fbebb28c515014319d4d9a1f570b26632a8af",
+     "index": 12,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "83ad7ebd5a9d0cbabbe3388ddaab4ee7f42c65060f08c9c91a295a3aa7597c41",
+     "index": 16,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "00c6c4cd9f680f509d2a64023c7fb43d8e6aeb09672c469c71392a36c3d58f85",
+     "index": 20,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "54cfabc13ea998f760f0714874978c14912a9cd1f34bdeb6efc6f5a07279d32c",
+     "index": 24,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "ebaaa5d4d1c0ce9e164aa7650fe77c2a8b2e165b04a8cee030e3fe549b8bf4e4",
+     "index": 28,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "564ae133bb1dec6847eec35bcdf38ca19ecae80ed12b61f02f8a8f4b270880a8",
+     "index": 32,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "6aacd81ddd320acc998e7b6fb9750c0f8d5b002de3d4481b1b00a16b661b7c45",
+     "index": 36,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "53b6e5b5793020978e8404a8d69e0cf7762fa0a075761d6a9f64ecf4b38d01f0",
+     "index": 40,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "03ac117d16857ad7ac0209cf88ec79d4e473a28e7369964457a94737ff57c409",
+     "index": 44,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "9a9b07e8f3236f70467723254d541487dd64c8a20cb00500f494041831c2982f",
+     "index": 48,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "fa0ebf9a9f202a210187b6c339ea46d16bc8f7f3590c10c29bca1422b6c04ec4",
+     "index": 52,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4fbda65e5a4b771a9d6359be38a5d4f29ad3f4e5d902d6c254d8c639d48628d9",
+     "index": 56,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "dc72caf1b5e2198c1ee37dd3bb6b4810a167dbb2e6655cb0fcbe73c468c5de09",
+     "index": 60,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "05a74504782cb6f28c06f958a7dcd6c0f205b9642ab62bdf87090e3776164c8b",
+     "index": 64,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "de5d146e96e61ad352f4e03a92212db93fedeb1de31a33eccf2ba79e9b8b1232",
+     "index": 68,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d722eb96d702b3db47265855ed510a4106341eff91bc2e2cbf66ef3496ade336",
+     "index": 72,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "78e08212d463b600f0c057427296c0c282e86822b0b091d5e58767e6062be121",
+     "index": 76,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "35e4a848355fbd57f1c157303b237c19a0019c483f614b71651b768aab3b1e3e",
+     "index": 80,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "17c337896010799e40989fd24f4c5c8dcc991ec8c7feef8f77670898cec1f861",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "35e4a848355fbd57f1c157303b237c19a0019c483f614b71651b768aab3b1e3e",
+     "index": 80,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "bd3b782ad4ed2b038a8f51e1b4b8bf45fc9c25bbbede85938402675559991682",
+    "label": "reference image 1",
+    "file_sha256": "daadea8d982f0d19248e03bdd25b3f5e0f432db8ed4ac7b65ab8032b4017d50d",
+    "slug": "coupe_and_martini_glass_on_dark_bar_table"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "0b9e1dd97e96d008fd4f082ccabdbdc4dd0438e52f06dee7ad5a71a868c0b91f",
+    "label": "reference image 2",
+    "file_sha256": "1d4501c942c0416dab694f54805b5b8381f98f3dcb8d0e8d33a1b502f9ed2c9b",
+    "slug": "hammered_copper_mug_with_brass_handle"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "key": "q01",
+   "qid": "start:mug"
+  },
+  {
+   "key": "q02",
+   "qid": "final:mug"
+  },
+  {
+   "key": "q03",
+   "qid": "start:martini"
+  },
+  {
+   "key": "q04",
+   "qid": "final:martini"
+  },
+  {
+   "key": "q05",
+   "qid": "event:martini"
+  },
+  {
+   "key": "q06",
+   "qid": "event:mug"
+  },
+  {
+   "key": "q07",
+   "qid": "order"
+  },
+  {
+   "key": "q08",
+   "qid": "stmt:scene"
+  },
+  {
+   "key": "q09",
+   "qid": "stmt:cam"
+  },
+  {
+   "key": "q10",
+   "qid": "stmt:coupe"
+  },
+  {
+   "key": "q11",
+   "qid": "stmt:cut"
+  },
+  {
+   "key": "q12",
+   "qid": "stmt:ref1"
+  },
+  {
+   "key": "q13",
+   "qid": "stmt:ref2"
+  },
+  {
+   "key": "q14",
+   "qid": "stmt:extra"
+  },
+  {
+   "key": "q15",
+   "qid": "visual:distortion"
+  },
+  {
+   "key": "q16",
+   "qid": "visual:broken_frames"
+  },
+  {
+   "key": "q17",
+   "qid": "visual:morph"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 0,
+   "raw": "Let me carefully analyze the video frames to answer each question.\n\nLooking at the frames:\n- At 0.00s: Three drinks on a table - copper mug (left), coupe with amber drink (middle), martini glass with pale green drink (right). The table at the left of the coupe is occupied by the copper mug.\n- At 0.25s-2.25s: Same arrangement, no change.\n- At 2.50s: A hand appears on the left side.\n- At 2.75s: The hand is reaching for the copper mug.\n- At 3.00s: The hand is holding the copper mug, and the coupe (middle) is gone! Wait, let me look again. At 3.00s, I see the hand holding the copper mug, and the martini glass on the right. The coupe is gone.\n- At 3.25s: The hand is holding the copper mug on the left, martini glass on the right. Coupe is gone.\n- At 3.50s-4.75s: Similar - hand holding copper mug on left, martini glass on right.\n- At 5.00s: Copper mug on left (no hand), martini glass on right. Coupe is gone.\n\nWait, let me re-examine. At the start (0.00s), there are three items: copper mug, coupe, martini glass. The copper mug is at the left of the coupe.\n\nAt 3.00s, the coupe seems to have disappeared. The hand is holding the copper mug. Actually wait - looking more carefully at 3.00s, the hand is holding the copper mug and the coupe is no longer visible. The martini glass is still on the right.\n\nHmm, but actually looking at the frames more carefully:\n- 0.00s to 2.25s: copper mug (left), coupe (middle), martini glass (right)\n- 2.50s: hand appears, same three drinks\n- 2.75s: hand grabbing copper mug, same three drinks visible\n- 3.00s: hand holding copper mug, coupe is GONE, martini glass on right\n- 3.25s to 4.75s: hand holding copper mug on left, martini glass on right, no coupe\n- 5.00s: copper mug on left (no hand), martini glass on right, no coupe\n\nSo the coupe disappears between 2.75s and 3.00s. That's strange.\n\nWait, let me look at 3.00s more carefully. The hand is holding the copper mug. The martini glass is on the right. The coupe... I don't see it. It seems to have vanished.\n\nActually, looking at the reference images:\n- Reference image 1: Shows a coupe and a martini glass on a table (no copper mug visible in the main view, but the background is a bar)\n- Reference image 2: Shows a hammered copper mug on a dark background\n\nNow let me answer the questions:\n\nq01: At the start, where is the hammered copper mug?\nLooking at 0.00s: The copper mug is upright on the table at the left of the coupe. Answer: B\n\nq02: At the end (5.00s), where is the hammered copper mug?\nAt 5.00s: The copper mug is upright on the table at the left... but the coupe is gone. So it's at the left where the coupe was. The question says \"at the left of the coupe\" - but the coupe is gone. Hmm. Let me re-read the options.\nA) not on the table\nB) upright on the table at the left of the coupe\nC) something else\nD) cannot tell\n\nAt 5.00s, the copper mug is on the table. The coupe is not there. So \"at the left of the coupe\" doesn't quite apply since the coupe isn't there. But the mug is in roughly the same position as before (left side). Actually, looking at the position, the mug at 5.00s is in the same left position. The coupe is gone. So the mug is upright on the table, but the coupe isn't there to be \"at the left of.\" \n\nHmm, but the question is about where it is. It IS upright on the table. The \"at the left of the coupe\" part is a descriptor of position. Since the coupe is gone, maybe it's \"something else\"? Or maybe the position is still described as \"at the left of where the coupe was\"?\n\nActually, I think the answer should be B because the mug is in the same position (left side of the table) and the description \"at the left of the coupe\" refers to the spatial arrangement. But the coupe is gone... \n\nLet me reconsider. At 5.00s, the mug is on the left side of the table, and the martini glass is on the right. The coupe is missing. So the mug is NOT \"at the left of the coupe\" because the coupe isn't there. I'll go with C (something else) - it's upright on the table but the coupe isn't there.\n\nWait, actually, maybe I should look more carefully. Is the coupe really gone? Let me look at 5.00s again. I see the copper mug on the left and the martini glass on the right. The middle position (where the coupe was) is empty. Yes, the coupe is gone.\n\nSo for q02, the mug is upright on the table, but not \"at the left of the coupe\" since the coupe is absent. I'll say C (something else).\n\nHmm, but actually maybe the question is just asking about the general position. Let me think about this differently. The options are:\nA) not on the table - No, it IS on the table\nB) upright on the table at the left of the coupe - The mug is upright on the table, but the coupe isn't there\nC) something else\nD) cannot tell\n\nI think B is the closest answer because the mug is in the same position as at the start (left side), and the description is about the spatial layout. But strictly speaking, the coupe isn't there. I'll go with B since the mug is in the same left position on the table.\n\nActually wait - I need to reconsider. At 5.00s, the mug is on the left side of the table. The coupe is gone. The martini glass is on the right. So the mug is to the left of the martini glass, not to the left of the coupe (which doesn't exist). I think the answer is C (something else) because the specific description \"at the left of the coupe\" doesn't apply.\n\nHmm, but this is tricky. Let me just go with B because the mug is in the same physical position as before, and the \"left of the coupe\" is just describing that left position.\n\nActually, I'll reconsider the whole video. Let me look at what happens:\n- Start: mug (left), coupe (middle), martini (right)\n- Hand comes in, grabs the mug\n- The coupe disappears (between 2.75s and 3.00s)\n- End: mug (left), martini (right), no coupe\n\nSo the hand moved the mug? Or did the hand just grab it and the coupe disappeared?\n\nLooking at 2.75s: hand is on the mug, all three drinks visible\nLooking at 3.00s: hand is holding the mug (which appears to be in a slightly different position - more to the left/center), coupe is gone, martini is on the right\n\nIt seems like the hand picked up the mug and the coupe vanished. This is a weird video.\n\nFor q02, I'll go with B since the mug is upright on the table in the left position.\n\nq03: At the start, where is the martini glass?\nAt 0.00s: The martini glass is on the right side. Its \"starting place\" would be where it is at the start. So A) at its starting place at the right.\n\nq04: At the end, where is the martini glass?\nAt 5.00s: The martini glass is still on the right, in the same position. So A) at its starting place at the right.\n\nq05: Does a hand slide the martini glass to the right by about its own width?\nLooking at all frames, the martini glass stays in the same position throughout. No hand touches it. Answer: B (no)\n\nq06: Does a hand set the copper mug upright on the free table at the left of the coupe and let go?\nAt the start, the table at the left of the coupe is NOT free - the mug is already there. The hand grabs the mug and... at the end, the mug is on the table. But the coupe is gone. The hand did grab the mug and at 5.00s the mug is on the table without a hand. But the \"free table at the left of the coupe\" - at the start, the table at the left of the coupe is occupied by the mug. So the premise of \"free table\" doesn't hold.\n\nActually wait - looking at q08, it says \"the table at the left of the coupe is free.\" But at 0.00s, the copper mug IS at the left of the coupe. So the table at the left of the coupe is NOT free - it has the mug on it.\n\nHmm, but q08 is asking if this statement is true at the start. Let me re-read q08: \"On a dark wooden bar table, a coupe of amber cocktail with a pick garnish stands at the left and a martini glass of pale green drink with mint stands at the right; a dim bar with orange lamps is blurred behind, and the table at the left of the coupe is free.\"\n\nAt the start, the coupe is in the MIDDLE, not at the left. The copper mug is at the left. So the statement \"a coupe... stands at the left\" is false. Also \"the table at the left of the coupe is free\" - the table at the left of the coupe has the copper mug on it, so it's not free.\n\nSo q08 answer is B (no).\n\nBack to q06: \"A hand sets the copper mug upright on the free table at the left of the coupe and lets go.\" The table at the left of the coupe is not free (it has the mug). And the hand doesn't really \"set\" the mug there - the mug was already there. The hand grabs it and then it's back. But the coupe disappears. I don't think this action as described happens. Answer: B (no).\n\nq07: Which happens earlier?\nA) hand slides martini glass - doesn't happen\nB) hand sets copper mug on free table - doesn't happen (as described)\nC) only one of them or neither\nSince neither happens as described, answer: C\n\nq08: As analyzed above, the statement is false because the coupe is in the middle (not at the left), and the table at the left of the coupe is not free (it has the mug). Answer: B (no)\n\nq09: For the whole video, does the view stay fixed?\nLooking at all frames, the camera angle and background appear consistent. The framing looks the same throughout. Answer: A (yes)\n\nq10: For the whole video, does the coupe stay where it is?\nThe coupe is present from 0.00s to 2.75s in the middle position, then it's gone from 3.00s onwards. So it does NOT stay where it is - it disappears. Answer: B (no)\n\nq11: Whenever the mug can be seen, is it true that no dark background appears around the mug?\nLooking at the frames where the mug is visible: In the video frames, the background behind/around the mug is dark (the left side of the frame is dark/black). So a dark background DOES appear around the mug. Answer: B (no)\n\nWait, let me look more carefully. In the video frames, the left side is dark/black. The mug is on the left side of the table. Behind the mug, the background is dark. So yes, a dark background appears around the mug. The statement says \"No dark background appears around the mug\" - this is false. Answer: B (no)\n\nq12: Whenever the bar table, coupe, and martini glass can be seen, do they look like those in reference image 1?\nReference image 1 shows: a coupe with amber drink and a martini glass with pale green drink and mint, on a wooden table, with a bar background with orange/red lamps.\n\nIn the video, the table, coupe, and martini glass look similar to reference image 1. The table is dark wood, the coupe has amber drink with a pick garnish, the martini glass has pale green drink with mint. The background has orange lamps.\n\nHowever, in reference image 1, the background is more of a warm orange/red bar setting, while in the video the background is darker with some orange lights. But the objects themselves (table, coupe, martini glass) look similar.\n\nI think the answer is A (yes) - they look like those in reference image 1.\n\nq13: Whenever the mug can be seen, does it look like the hammered copper mug in reference image 2?\nReference image 2 shows a hammered copper mug with a gold handle on a dark background.\nIn the video, the mug is a hammered copper mug with a gold handle. It looks the same. Answer: A (yes)\n\nq14: For the whole video, apart from the bar with orange lamps, the table, the coupe, the martini glass, the copper mug, and a hand, no other object, person, animal, or text appears?\nLooking at all frames: I see the bar background with bottles and orange lamps, the wooden table, the coupe, the martini glass, the copper mug, and a hand. I don't see any other objects, people, animals, or text. The background has bottles on shelves which are part of the \"bar.\" Answer: A (yes)\n\nWait, are the bottles considered part of \"the bar with its orange lamps\"? I think so - they're part of the bar setting. So yes, A.\n\nq15: Worst warping or melting of hands, bodies, faces, or objects?\nLooking at the hand frames (2.50s to 4.75s), the hand looks reasonably natural. There might be some slight artifacts but nothing severe. The objects (drinks, mug) look consistent. I'd say A (none) or B (minor). Let me look more carefully... The hand at 2.75s looks a bit blurry but that's motion blur. At 3.00s-4.75s the hand looks okay. I'll go with A (none).\n\nActually, looking at the transition where the coupe disappears (between 2.75s and 3.00s), that's a significant object change. But that's more of a q17 issue. For warping/melting specifically, I don't see clear warping. Answer: A (none)\n\nq16: Worst noisy, blank, corrupted, or torn frames?\nAll frames look clean and well-formed. No blank or corrupted frames visible. Answer: A (none)\n\nq17: Worst case of an object changing shape or turning into another object without visible action?\nThe coupe disappears between 2.75s and 3.00s without any visible action causing it. The hand is on the mug, not the coupe. So the coupe just vanishes. This is an object disappearing without a visible cause. \n\nIs this \"changing shape or turning into another object\"? It's more like disappearing. But it could be considered as the object ceasing to exist without cause. I'd say this is a \"clear\" issue. Answer: C (clear)\n\nWait, let me reconsider. The options are: A) none, B) minor, C) clear, D) severe, E) broken, F) cannot tell.\n\nThe coupe simply vanishes. That's a clear object disappearance without cause. I'll go with C (clear).\n\nLet me finalize my answers:\nq01: B\nq02: B (the mug is upright on the table in the left position)\nq03: A\nq04: A\nq05: B\nq06: B\nq07: C\nq08: B\nq09: A\nq10: B\nq11: B\nq12: A\nq13: A\nq14: A\nq15: A\nq16: A\nq17: C\n\nWait, let me reconsider q02. At 5.00s, the mug is on the left side of the table. The coupe is gone. The option B says \"upright on the table at the left of the coupe.\" Since the coupe is not there, can we say the mug is \"at the left of the coupe\"? I think in the context of this question, it's asking about the spatial position, and the mug is in the same left position. But strictly, the coupe isn't there. \n\nHmm, I'll stick with B because the mug is in the same physical location (left side of table) and the description is about that position.\n\nActually, let me reconsider q08 more carefully. The statement says: \"a coupe of amber cocktail with a pick garnish stands at the left and a martini glass of pale green drink with mint stands at the right.\" In the video at the start, the coupe is in the MIDDLE, not at the left. The copper mug is at the left. So the statement is incorrect about the positions. Also \"the table at the left of the coupe is free\" - the table at the left of the coupe has the copper mug, so it's not free. Answer: B (no).\n\nLet me also reconsider q09. The view - does it stay fixed? Looking at all frames, the camera position and angle appear the same. The background elements are in the same positions. Yes, the view stays fixed. Answer: A.\n\nFor q11, let me look again. In the video frames, the mug is on the left side. The background to the left and behind the mug is dark/black. So a dark background does appear around the mug. The statement \"No dark background appears around the mug\" is false. Answer: B.\n\nI'm fairly confident in my answers. Let me finalize.\n</think>{\"q01\": \"B\", \"q02\": \"B\", \"q03\": \"A\", \"q04\": \"A\", \"q05\": \"B\", \"q06\": \"B\", \"q07\": \"C\", \"q08\": \"B\", \"q09\": \"A\", \"q10\": \"B\", \"q11\": \"B\", \"q12\": \"A\", \"q13\": \"A\", \"q14\": \"A\", \"q15\": \"A\", \"q16\": \"A\", \"q17\": \"C\"}",
+   "finish_reason": "stop",
+   "prompt_tokens": 12951,
+   "output_tokens": 4248,
+   "seconds": 57.8
+  }
+ ],
+ "answers": {
+  "start:mug": "upright on the table at the left of the coupe",
+  "final:mug": "upright on the table at the left of the coupe",
+  "start:martini": "at its starting place at the right",
+  "final:martini": "at its starting place at the right",
+  "event:martini": "no",
+  "event:mug": "no",
+  "order": "only one of them or neither",
+  "stmt:scene": "no",
+  "stmt:cam": "yes",
+  "stmt:coupe": "no",
+  "stmt:cut": "no",
+  "stmt:ref1": "yes",
+  "stmt:ref2": "yes",
+  "stmt:extra": "yes",
+  "visual:distortion": "none",
+  "visual:broken_frames": "none",
+  "visual:morph": "clear"
+ },
+ "seconds": {
+  "decode": 0.26,
+  "judge": 57.8,
+  "total": 58.06
+ },
+ "gpu_free_gib": {
+  "before": 7.07,
+  "after": 7.07
+ },
+ "ram_reserve_gib": {
+  "before": 175.12,
+  "after": 174.9971160888672
+ },
+ "health": [
+  [
+   1794865736.5,
+   "69",
+   "1770 MHz",
+   "311.68 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "347.21 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865738.6,
+   "72",
+   "1470 MHz",
+   "394.26 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "338.50 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865740.6,
+   "72",
+   "1500 MHz",
+   "396.42 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "343.99 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865742.7,
+   "72",
+   "1485 MHz",
+   "396.11 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "351.47 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865744.7,
+   "72",
+   "1515 MHz",
+   "396.31 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "351.21 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865746.8,
+   "72",
+   "1500 MHz",
+   "396.87 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "346.57 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865748.8,
+   "72",
+   "1515 MHz",
+   "396.92 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "349.92 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865750.9,
+   "72",
+   "1530 MHz",
+   "396.69 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "348.95 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865752.9,
+   "72",
+   "1515 MHz",
+   "397.13 W",
+   "0x0000000000000004\n70",
+   "1785 MHz",
+   "350.04 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865755.0,
+   "72",
+   "1545 MHz",
+   "396.81 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "342.63 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865757.1,
+   "72",
+   "1530 MHz",
+   "396.57 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "346.35 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865759.1,
+   "72",
+   "1485 MHz",
+   "397.44 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "342.32 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865761.2,
+   "72",
+   "1530 MHz",
+   "396.73 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "346.83 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865763.2,
+   "72",
+   "1530 MHz",
+   "396.62 W",
+   "0x0000000000000004\n70",
+   "1785 MHz",
+   "342.40 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865765.3,
+   "72",
+   "1530 MHz",
+   "396.57 W",
+   "0x0000000000000004\n70",
+   "1785 MHz",
+   "332.98 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865767.3,
+   "72",
+   "1530 MHz",
+   "397.33 W",
+   "0x0000000000000004\n67",
+   "1785 MHz",
+   "340.28 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865769.4,
+   "72",
+   "1515 MHz",
+   "396.82 W",
+   "0x0000000000000004\n68",
+   "1785 MHz",
+   "334.42 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865771.5,
+   "72",
+   "1515 MHz",
+   "397.17 W",
+   "0x0000000000000004\n68",
+   "1785 MHz",
+   "344.63 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865773.5,
+   "72",
+   "1515 MHz",
+   "396.34 W",
+   "0x0000000000000004\n67",
+   "1785 MHz",
+   "344.24 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865775.5,
+   "72",
+   "1530 MHz",
+   "396.32 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "341.87 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865777.6,
+   "72",
+   "1515 MHz",
+   "397.01 W",
+   "0x0000000000000004\n68",
+   "1785 MHz",
+   "346.72 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865779.7,
+   "73",
+   "1515 MHz",
+   "396.37 W",
+   "0x0000000000000004\n68",
+   "1785 MHz",
+   "346.84 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865781.7,
+   "73",
+   "1515 MHz",
+   "395.66 W",
+   "0x0000000000000004\n69",
+   "1785 MHz",
+   "348.58 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865783.8,
+   "73",
+   "1500 MHz",
+   "396.96 W",
+   "0x0000000000000004\n68",
+   "1785 MHz",
+   "343.73 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865785.8,
+   "73",
+   "1530 MHz",
+   "395.92 W",
+   "0x0000000000000004\n68",
+   "1785 MHz",
+   "339.11 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865787.9,
+   "73",
+   "1530 MHz",
+   "396.52 W",
+   "0x0000000000000004\n68",
+   "1785 MHz",
+   "330.60 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865789.9,
+   "73",
+   "1515 MHz",
+   "396.81 W",
+   "0x0000000000000004\n68",
+   "1785 MHz",
+   "334.44 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865792.0,
+   "73",
+   "1515 MHz",
+   "396.46 W",
+   "0x0000000000000004\n68",
+   "1785 MHz",
+   "340.36 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794865794.0,
+   "73",
+   "1500 MHz",
+   "396.25 W",
+   "0x0000000000000004\n68",
+   "1785 MHz",
+   "344.22 W",
+   "0x0000000000000000"
+  ]
+ ]
+}

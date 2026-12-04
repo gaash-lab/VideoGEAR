@@ -1,0 +1,434 @@
+{
+ "call": {
+  "call_id": "dq__loomvideo__RVE-NonCommutativity-15__path_b",
+  "model": "loomvideo",
+  "item": "RVE-NonCommutativity-15",
+  "path_key": "path_b",
+  "task": "RVE",
+  "video": "/home/user/videogear-models/loomvideo/outputs/tier_b_20261017_RVE-NonCommutativity-15_B_seed0000.mp4",
+  "video_sha256": "0aa0f6f67edebce88ef98dc4479aa0f8f2e487a6f49cbaf9b641022e96fac104",
+  "source": {
+   "path": "/home/user/videogear/data/batches/batch_015/input/RVE/RVE-NonCommutativity-15/pouring_syrup_over_waffle_with_strawberries/video.mp4",
+   "sha256": "4da82d36ca33bd5e87be9b007125db0d22d676bafcc2f640ceb0a2b1d7e830a8"
+  },
+  "references": [
+   {
+    "slug": "sifter_dusting_sugar_over_fruit_toast",
+    "path": "/home/user/videogear/data/batches/batch_015/input/RVE/RVE-NonCommutativity-15/sifter_dusting_sugar_over_fruit_toast/image.jpg",
+    "sha256": "7391c9315b90206a03f7036955ad41c890f36ef5c734442201a273916c8eb621",
+    "label": "reference image 1"
+   }
+  ],
+  "prompt": "Edit the source video. Use the sugar sifter reference image. Use the source: a waffle with a strawberry on top and a second strawberry beside it lies on a white plate while golden syrup pours onto it. First, place a plain opaque blue square, slightly bigger than that panel, in the upper-right part of the video, above whatever is there. Then, place the full sifter photo as a non-moving panel in the upper-right part of the video, a quarter of its width, above whatever is there."
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-05T18:20:29Z",
+ "template": "direct_question_v2",
+ "question": "Does this video follow the instruction \"Edit the source video. Use the sugar sifter reference image. Use the source: a waffle with a strawberry on top and a second strawberry beside it lies on a white plate while golden syrup pours onto it. First, place a plain opaque blue square, slightly bigger than that panel, in the upper-right part of the video, above whatever is there. Then, place the full sifter photo as a non-moving panel in the upper-right part of the video, a quarter of its width, above whatever is there.\"? Please answer yes or no.",
+ "thinking": {
+  "enable_thinking": false
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "0aa0f6f67edebce88ef98dc4479aa0f8f2e487a6f49cbaf9b641022e96fac104",
+   "native_frames": 121,
+   "native_fps": 24.0,
+   "native_width": 832,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "2c71daa63b4f2cc1ff275c4885cf90a1248d987e99705b12edeb5d92b99a379c",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "58f34d7ca2aa841619a794bab2af881279d999008bc1287f757374d78177f1a4",
+     "index": 6,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5feaf3a01a9d3c432ef873ea8c718f084f8dfa8f7cfe364716a04aa9bd5ca22a",
+     "index": 12,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "bfbcbd5d45217c58c577b668a89a739f04921fd09b0c291d2e7be5d3a5be21c4",
+     "index": 18,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "bafb5b5865c0025c539c25a1cd55cd2280e7036e56ffa64a4b0dea4ff668e1e8",
+     "index": 24,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "871f91808e4e2bca517840e60512d9e122eb65b97f3528146b11b712b0829ca5",
+     "index": 30,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "70dba74b525953ae33622fee5911bd7d4c0f7e195a74c5b5df72fc4cc05c1f73",
+     "index": 36,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "37a0018e17117948c28f7789f49141f46e707239261f33119f2e8cd2c353be83",
+     "index": 42,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c87691097370a204387e8466bb98dff241aaf0bfe43b2b977bcfa531494c4108",
+     "index": 48,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "ac52665f3095a3e7b958f00671b75fe9262d953a71655bc9794f475c4ae0f5c2",
+     "index": 54,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "9b6c8d536e7d6046f5861d3631deeddd1b9aa56edaa021593e354c94497d60ff",
+     "index": 60,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "faf996660ff03ce818804833d3dd225b2e949ab5d6fae5f98c7b3badd4153874",
+     "index": 66,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4294bb0863b58ea8de54b20b30bce94af5cf92c24865f702ad20cefc6d074400",
+     "index": 72,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "2b4ee83cedce5d7b37a3eea23b254e80a31f597eefb7a7fa4df35164d8e06f52",
+     "index": 78,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "0deb42e9d6cc80107690a752eb04eb1ef44c19134a108374ce37334893ab726f",
+     "index": 84,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "092102c403c9faabbfc5dd37eb74894c45fc8a2058f1984db8c8e6f9d60fa573",
+     "index": 90,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a4ccc24bf08430725552062433fec59ecdf48c458c033b95e50dabe8eecf0a24",
+     "index": 96,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "25cc87f37f84f06772702d3fab9bdd71bdad6f8b4d38d2bec3a34d20f02852e2",
+     "index": 102,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d708392ae86435c4d7c0c1abdc93ef3723840a37394f2598e496dee8c9d436b0",
+     "index": 108,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "e1592bad6ba5dd30b25b0f5eb0f3d428e926c59dfe21b21ba7c41e24716e0af0",
+     "index": 114,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "7c69badceefb2ae431564dd0587556a10a552c06e8f630fd103fe84c44118848",
+     "index": 120,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "2c71daa63b4f2cc1ff275c4885cf90a1248d987e99705b12edeb5d92b99a379c",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "7c69badceefb2ae431564dd0587556a10a552c06e8f630fd103fe84c44118848",
+     "index": 120,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "9499272fc6e274713de7c41a97c48469b050125d6d54876f510632aa6471580d",
+    "index": 0,
+    "time_s": 0.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "237fde7ed38e40dae9d1d87647ac89e29474b6d5930aee75a26e22abf61b02f1",
+    "index": 4,
+    "time_s": 0.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "8ca3fc3c672b98d223e569547fd7f128c18c1fa40314c82ece8e24060d62f2d1",
+    "index": 8,
+    "time_s": 0.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "f93d7b2f7111752443e034e45747b012a90f2f981a5c10dc2f0be858d03f5324",
+    "index": 12,
+    "time_s": 0.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "1413b95e703de25c71b2391307ae7ab2b825a31a1feae3cafbb258a852721276",
+    "index": 16,
+    "time_s": 1.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "7dc19ff08476ee1d9445f94ddbe3092bd10c1335cdf4438aed89807ee0c26a3d",
+    "index": 20,
+    "time_s": 1.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "b8250912ac1aafb1904935593741b85fd72de9ce7df4a7ffa05ad598b13b3cc3",
+    "index": 24,
+    "time_s": 1.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "70549563d284902e955e73b441d86a779fdb6f79c9cc3a8f8e00077169985d0e",
+    "index": 28,
+    "time_s": 1.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "6ba3a866a94571edaadef8c9d9822dd8c59e241a5d378f1395e45f19a0203e77",
+    "index": 32,
+    "time_s": 2.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "90870f9409d3de817edda33eb60dd51e070c9c073209e9599124f62e8a5bf4ae",
+    "index": 36,
+    "time_s": 2.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "05225ac17a77bd223404fb714d8cf51d0320ef4edb74155a020517a221ac27a2",
+    "index": 40,
+    "time_s": 2.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "0fcb0fbad89b3df2b76271b655afa69452b380d849a2910bd16c42da99f19f74",
+    "index": 44,
+    "time_s": 2.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "f9ec03cc66ed40147b59f45f6f16e03f0609a0642199e5e263cd670875452df7",
+    "index": 48,
+    "time_s": 3.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "5dfad76e987afef3ad0216be773655eaf8b561cc04d93d324d4fed701235fcd6",
+    "index": 52,
+    "time_s": 3.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "63995b7779e7d2bb0a1f965cb8a288ac31d9f35ed86df81cb25bcb2f4d8c1000",
+    "index": 56,
+    "time_s": 3.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "d5339fb5af156e51fc0c71eb22306f2d7253d7aefd872f57867ac7ce1a92da9a",
+    "index": 60,
+    "time_s": 3.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "48c60d71c417a8f36f4d15da5946fb90a621c1f1f6e5bdad5478f784ec94cbba",
+    "index": 64,
+    "time_s": 4.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "b9889e56cb164eeaaf92588667e1ac72f958179e0cc7224b0104eaea5fd5f105",
+    "index": 68,
+    "time_s": 4.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "b58799a43a934dbbca38265ab1b9941cf0e66621df22712ed82647dc3bdbec63",
+    "index": 72,
+    "time_s": 4.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "82255a7af948300e2b4ef23331664e0e3314e41b1c5a334d6c43209863355868",
+    "index": 76,
+    "time_s": 4.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "c46e78e206c6de58d733fc87cf0f633bf0de9e3418e94e3fdd5e53859d202635",
+    "index": 80,
+    "time_s": 5.0
+   }
+  ],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "96fec3d7dd2d96c5a6a823617488b895f46a88d5894c54708aec8da22f26b592",
+    "label": "reference image 1",
+    "file_sha256": "7391c9315b90206a03f7036955ad41c890f36ef5c734442201a273916c8eb621",
+    "slug": "sifter_dusting_sugar_over_fruit_toast"
+   }
+  ]
+ },
+ "prompt_tokens": 20858,
+ "answers": {
+  "text": "No",
+  "logprobs": {
+   "Yes": -9.12623119354248,
+   "No": -0.0012311505852267146,
+   "yes": -14.12623119354248,
+   "no": -6.8762311935424805
+  },
+  "p_yes": 0.00010877476459103678,
+  "pass": false
+ },
+ "error": null,
+ "seconds": {
+  "judge": 2.32,
+  "total": 2.73
+ }
+}

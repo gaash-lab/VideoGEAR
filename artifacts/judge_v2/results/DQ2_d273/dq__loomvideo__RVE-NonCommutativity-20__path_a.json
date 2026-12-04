@@ -1,0 +1,434 @@
+{
+ "call": {
+  "call_id": "dq__loomvideo__RVE-NonCommutativity-20__path_a",
+  "model": "loomvideo",
+  "item": "RVE-NonCommutativity-20",
+  "path_key": "path_a",
+  "task": "RVE",
+  "video": "/home/user/videogear-models/loomvideo/outputs/tier_b_20261017_RVE-NonCommutativity-20_A_seed0000.mp4",
+  "video_sha256": "8a348d513aa0c40ab050fe2456751a7994d78940aaf779d85fc10b21291a7756",
+  "source": {
+   "path": "/home/user/videogear/data/batches/batch_020/input/RVE/RVE-NonCommutativity-20/whitetip_reef_shark_in_lit_cave/video.mp4",
+   "sha256": "23d627a4adc22c9d3dff7f9e3d233db5258cdd3c88bc5e5bde2d60ed83a05cdb"
+  },
+  "references": [
+   {
+    "slug": "barrel_sponge_and_butterflyfish_on_reef_slope",
+    "path": "/home/user/videogear/data/batches/batch_020/input/RVE/RVE-NonCommutativity-20/barrel_sponge_and_butterflyfish_on_reef_slope/image.jpg",
+    "sha256": "9aa86b718c0c705d4f750750cc86ee32d883db21bdb5be9c8d933e177c7590bd",
+    "label": "reference image 1"
+   }
+  ],
+  "prompt": "Edit the source video. Use the barrel sponge and butterflyfish on a reef slope reference image, which shows a large purple barrel sponge with a white-and-yellow butterflyfish above it. Use the source: in a dark underwater cave lit by divers' torches, a whitetip reef shark swims over pale rocks toward the camera, passes close to it and swims away, while divers with torches appear at the right; keep the shark, the divers and the camera as filmed. First, put the whole reference image in the bottom-left corner of the frame as an opaque picture, a fifth of the frame wide. Then, put a plain solid yellow panel, a third of the frame wide, in the bottom-left corner of the frame, in front of anything already there."
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-05T18:20:37Z",
+ "template": "direct_question_v2",
+ "question": "Does this video follow the instruction \"Edit the source video. Use the barrel sponge and butterflyfish on a reef slope reference image, which shows a large purple barrel sponge with a white-and-yellow butterflyfish above it. Use the source: in a dark underwater cave lit by divers' torches, a whitetip reef shark swims over pale rocks toward the camera, passes close to it and swims away, while divers with torches appear at the right; keep the shark, the divers and the camera as filmed. First, put the whole reference image in the bottom-left corner of the frame as an opaque picture, a fifth of the frame wide. Then, put a plain solid yellow panel, a third of the frame wide, in the bottom-left corner of the frame, in front of anything already there.\"? Please answer yes or no.",
+ "thinking": {
+  "enable_thinking": false
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "8a348d513aa0c40ab050fe2456751a7994d78940aaf779d85fc10b21291a7756",
+   "native_frames": 121,
+   "native_fps": 24.0,
+   "native_width": 832,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b7fbe4e8be4c1c6d73f50b648f6df39667eb4743566a9223f1671a34b6e0b10e",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a02b3a973899c451632d39dba82d9c01ed14bcc12b1a8f4eb88896ebea592c2c",
+     "index": 6,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "3115164a5a05b50dcec3da2b769338470f1831ecc13afd755f21eb0acdc87a61",
+     "index": 12,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4ea05b40bba1038171a04104fe6bfa8b4f5965fa4a85ed4c4eeca9dfd8a7cdd9",
+     "index": 18,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "3f693d988a6fafda35b878cbca5e985de28116cb19e522c42acffcf2414b5e38",
+     "index": 24,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "913716668117a423b65f6b7d868799d6e22e7048462cbffe62c6cd75924c57e2",
+     "index": 30,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "541ee42918e9b50aea0bfeedcb0601a16d9dc06a5d7278d97638287caffee605",
+     "index": 36,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "f85dbced19feae72a3d2cb9e0e65ceb7ec678706d8e3619a54aa09fd93c0f817",
+     "index": 42,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "303302b37b00abd170e5d1a82ee934a1f46c9272d6bdafde3897fd10051dcde5",
+     "index": 48,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "f26710dc2f946f0d8d932d7a48d48c14536bf2ef3489d050ec047394d32c7c88",
+     "index": 54,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "79eb4e8c1951dee5b1cab356463e4db8885963b825a3dd3a5b430b31c70a3c5c",
+     "index": 60,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "510326ab8b9671f34dfdcc781da3181bdcdd2516746bc3ce196d5577fe2097b5",
+     "index": 66,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "2ba24b1b09df3609b493f928723718a553047d16ea4603e3a9b23fb6eb7a689a",
+     "index": 72,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "568788e2287dce6f1a745c379e2bb8eec1643154b8daf2edfd75878998dcace8",
+     "index": 78,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "f8627a7b878228ef9ce021cadbec6e14efaf918c5a106399944600d328865bb4",
+     "index": 84,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "2776ddad9fc0c538f55212fb7389161f18c9cd9a031899feb05f4abe30a486c0",
+     "index": 90,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4fb883784fcccaf94b059da8e9d592053b611c40882a98933d20d39a5ea14c0f",
+     "index": 96,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "2b40406a03db3585a97f163c4e215f4b2713e5ca6e95ba8a53a1bf88727c02a0",
+     "index": 102,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "2294add789b394e791ee20ba35f76fc71e882d62bd75224b32db546790ec1e21",
+     "index": 108,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d86a2ec1743c3d76bf26ee2889eb1ef7bedcd0386224f6fd08761e54aefcf7f1",
+     "index": 114,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "cec50e7aa3c9a2c0e93dd2c8b12eb6c21983eb55a4157675967b6bae9a1322d5",
+     "index": 120,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b7fbe4e8be4c1c6d73f50b648f6df39667eb4743566a9223f1671a34b6e0b10e",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "cec50e7aa3c9a2c0e93dd2c8b12eb6c21983eb55a4157675967b6bae9a1322d5",
+     "index": 120,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "fb983c1873cafbe9151283a21595b1e89b62a412248c7f097623c2b9529e6a8d",
+    "index": 0,
+    "time_s": 0.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "3b3fa321786510c8b23a03c10669cbbbd6c7b1ec961c7808f592d682afb9e04e",
+    "index": 4,
+    "time_s": 0.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "ccb98e38cee8bc77db59bdcc18a49526f451a1ffac3f6c5849d7db38754ba013",
+    "index": 8,
+    "time_s": 0.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "7113cff9082d258a4e8243ccd42bf593093485485cbe8e5196efb92a1424bf24",
+    "index": 12,
+    "time_s": 0.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "caaf0b95183ab3f34fc2abf4a8df9b975a8f24f31017658afd91ec3967a36654",
+    "index": 16,
+    "time_s": 1.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "549e1356886202cdee257062bc8df18b9cdd2efc06573fd1d93b0cce515fc378",
+    "index": 20,
+    "time_s": 1.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "b7f1c1c188a40ef88a8f3aa009ec19e0800288c51c1e03e1392b20ae4b39528c",
+    "index": 24,
+    "time_s": 1.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "937daee682baf6af8d91a81dfc6a43673c60b5bcbc5c9f370140ae1b3724ed1a",
+    "index": 28,
+    "time_s": 1.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "0eab37166bfc6cc01e55a36a5964a1a7c2f47ff5b332e6eca00e0becb205df9c",
+    "index": 32,
+    "time_s": 2.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "2fb466a57728641c3f997fc87ff4827955ee877e167d590073604107a539469c",
+    "index": 36,
+    "time_s": 2.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "2cff7d00aadf151780b8b6f90108ab9fcaf02bac0c626d77cd8d22430b9e4cd2",
+    "index": 40,
+    "time_s": 2.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "12092b481d4ddf22991e02a6d632de40cd193534c9cf7a20bd982ae7e0799999",
+    "index": 44,
+    "time_s": 2.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "300aa4885fda04cf12861d7b9908609ed2e1ef0ba0dfb61959f9b74be61f15a1",
+    "index": 48,
+    "time_s": 3.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "074bb590e9b4bdb591304aca81dc4314e4c1c908d33cc8c8f50179d4951b423f",
+    "index": 52,
+    "time_s": 3.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "665522d66d0acf95ef3e78127e02c3249d9fae746fb1cf97a9c028e436fa26a8",
+    "index": 56,
+    "time_s": 3.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "1d7f4fbf367814d358ba84124969f3e2143462bf7c60d801ddc6fe9fb8dbcb93",
+    "index": 60,
+    "time_s": 3.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "056e7e326ee155eae6e45f5c474355411f6cd79ec162f9b04f8d4001ebbef1eb",
+    "index": 64,
+    "time_s": 4.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "1ffd4fa42c0b5fca2bb11aead1479692b9deb8b96307b72a288e7a394ea81b46",
+    "index": 68,
+    "time_s": 4.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "79c7da972d755c6b5714b963be8a1668e3397a1b36f488d308332e7d0187a860",
+    "index": 72,
+    "time_s": 4.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "1dc971c1fe582425bdefc6951be80bb6816b0bc5b51a86b12c016d0d13aa3406",
+    "index": 76,
+    "time_s": 4.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "b4d45d3e2286db84c89765af8785ae4e979732e8ebffeb19756a933d35ae7710",
+    "index": 80,
+    "time_s": 5.0
+   }
+  ],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 864,
+    "rgb_sha256": "00d74cd9e440d13630a359345ac8efeeeff940aaef67a4a18ec688f029529224",
+    "label": "reference image 1",
+    "file_sha256": "9aa86b718c0c705d4f750750cc86ee32d883db21bdb5be9c8d933e177c7590bd",
+    "slug": "barrel_sponge_and_butterflyfish_on_reef_slope"
+   }
+  ]
+ },
+ "prompt_tokens": 21132,
+ "answers": {
+  "text": "No",
+  "logprobs": {
+   "Yes": -3.198089361190796,
+   "No": -0.07308933883905411,
+   "yes": -6.698089122772217,
+   "no": -5.573089122772217
+  },
+  "p_yes": 0.04084016027668525,
+  "pass": false
+ },
+ "error": null,
+ "seconds": {
+  "judge": 2.53,
+  "total": 3.02
+ }
+}

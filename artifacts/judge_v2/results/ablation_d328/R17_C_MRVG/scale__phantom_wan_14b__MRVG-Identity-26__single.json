@@ -1,0 +1,393 @@
+{
+ "call": {
+  "call_id": "scale__phantom_wan_14b__MRVG-Identity-26__single",
+  "arm": "scale",
+  "model": "phantom_wan_14b",
+  "item": "MRVG-Identity-26",
+  "path_key": "single",
+  "task": "MRVG",
+  "video": "/home/user/videogear-models/phantom-wan-14b/outputs/ablation_d328_scale_MRVG-Identity-26_None_seed0000.mp4",
+  "video_sha256": "1127e2676efb33dd72072c7c7778ae03351b2fcb098200c15f266b44033f297d",
+  "source": null,
+  "references": [
+   {
+    "slug": "white_bowl_of_tomato_and_spinach_salad",
+    "path": "/home/user/videogear/data/batches/batch_026/input/MRVG/MRVG-Identity-26/white_bowl_of_tomato_and_spinach_salad/image.jpg",
+    "sha256": "b5fbebf1f72c555ee6f841209ff0a9dea939b3c9438c097d68e0d53471f8a1ae",
+    "label": "reference image 1"
+   },
+   {
+    "slug": "round_crusty_loaf_with_floured_cross_cut",
+    "path": "/home/user/videogear/data/batches/batch_026/input/MRVG/MRVG-Identity-26/round_crusty_loaf_with_floured_cross_cut/image.jpg",
+    "sha256": "6071a840ce755309bd06d5c4a9aee643ab4ee4f49840b391643dd7f2b14f3fb5",
+    "label": "reference image 2"
+   },
+   {
+    "slug": "empty_wooden_tray_with_star_inlay",
+    "path": "/home/user/videogear/data/batches/batch_026/input/MRVG/MRVG-Identity-26/empty_wooden_tray_with_star_inlay/image.jpg",
+    "sha256": "7ec069fe4f2955ea3ce1fc66feb4df104338b19e5bd8f64d8e7da110b7f35593",
+    "label": "reference image 3"
+   }
+  ]
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-22T21:19:20Z",
+ "template": "stage1_template_v6",
+ "thinking": {
+  "enable_thinking": false
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "1127e2676efb33dd72072c7c7778ae03351b2fcb098200c15f266b44033f297d",
+   "native_frames": 81,
+   "native_fps": 16.0,
+   "native_width": 832,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "09899bcd2a8e14ed3fa40aa17e792139793c1618122540066c1fdbbe255ef385",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "61f961f161e3ef5294fceeab5037ab7fddd864830830c2993d2a0e6fff3cd2bf",
+     "index": 4,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "3114c75527628eae90a978c4abffe7ff39673a1603709e195fcfee24da25f30f",
+     "index": 8,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "abd62e4d120b9e1b7702a95f39b4eba342883ef029e857731380c07494cccfb9",
+     "index": 12,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "0241931faaf580ee60327c5f07308632926583b08bb192094f4970dfe7f9183f",
+     "index": 16,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c723f2fcb1dcc1d7e06de66ecfd1dee250dd5d6e77a89909c9c8c59d6e2711ef",
+     "index": 20,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "620e5373ba4c70369e3e43afb094eacc13c6e43809601cced5bb6855cfd9242f",
+     "index": 24,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "3eca5ffb33b895fe79dbe26b3b5eb123bc41c98bf9edd69bceb522cce29b7284",
+     "index": 28,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "8b851e243240803581933fa9e914223a81f5261d13908b969a8859e6582078a3",
+     "index": 32,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "380d358c45e0fdeb63d7796d980d811a4957c2627111bca6c8a2099b0615d4b9",
+     "index": 36,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "f26ec189877bb4494522179d98b863c082867cf55434cebc37d1a11a2a8e9fee",
+     "index": 40,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "32ab87d22cf6f8ba188b8c911caf366014f2e25e17ab6a02790dad15344b78e7",
+     "index": 44,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5a4c313e06647ba706c5a2de750f085e2f1c10cb2de909c440359d8108d7869d",
+     "index": 48,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "725db26b71659856bfa5f501e7a49df21892c95c4c327b042193c1d2be76b0c4",
+     "index": 52,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "a5ea29bf8ca8203503de6b8b36023fe61330b03c0e66ea982bc1aaad996b4dde",
+     "index": 56,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "2336de335bb24ce350870b55a298b8fec2010abfe53655ecb58a14b5d22db6ea",
+     "index": 60,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c8e1adc20e9d45404424018a28a45b04724c6d0b607d6009dfdb91f4d1e26414",
+     "index": 64,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b1fdae0f6e299beb249097f06203291af95ff065115353342a4f780e83db148a",
+     "index": 68,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "637bc2594b60bb34aeb5013eec08f369c8a0060b05d3746dd0540d2e59dbd141",
+     "index": 72,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "40a5bf13dbbdba6185e7a981614ebd0edaa0a28948930d6fcea1fb3ff865c301",
+     "index": 76,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "1905d386e397572cc8ea1dc4266b3637d47ebd0c0f9be55614518e9ebefd09ee",
+     "index": 80,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "09899bcd2a8e14ed3fa40aa17e792139793c1618122540066c1fdbbe255ef385",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "1905d386e397572cc8ea1dc4266b3637d47ebd0c0f9be55614518e9ebefd09ee",
+     "index": 80,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 672,
+    "rgb_sha256": "c493517eca025678654fc89cd544de730d9b349a791632879bd0cb21566bd9f9",
+    "label": "reference image 1",
+    "file_sha256": "b5fbebf1f72c555ee6f841209ff0a9dea939b3c9438c097d68e0d53471f8a1ae",
+    "slug": "white_bowl_of_tomato_and_spinach_salad"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "739c7436d627593cca1cba7d987b93e69985837da7032d846b3b44d437052411",
+    "label": "reference image 2",
+    "file_sha256": "6071a840ce755309bd06d5c4a9aee643ab4ee4f49840b391643dd7f2b14f3fb5",
+    "slug": "round_crusty_loaf_with_floured_cross_cut"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "ee72eb121206dd7e5cf15a83d1f514efdecd42de9d200f25426ab4aa4d0fcbb9",
+    "label": "reference image 3",
+    "file_sha256": "7ec069fe4f2955ea3ce1fc66feb4df104338b19e5bd8f64d8e7da110b7f35593",
+    "slug": "empty_wooden_tray_with_star_inlay"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "key": "q01",
+   "qid": "start:tray"
+  },
+  {
+   "key": "q02",
+   "qid": "final:tray"
+  },
+  {
+   "key": "q03",
+   "qid": "stmt:still"
+  },
+  {
+   "key": "q04",
+   "qid": "stmt:keep"
+  },
+  {
+   "key": "q05",
+   "qid": "stmt:scene"
+  },
+  {
+   "key": "q06",
+   "qid": "stmt:cam"
+  },
+  {
+   "key": "q07",
+   "qid": "stmt:cut"
+  },
+  {
+   "key": "q08",
+   "qid": "stmt:ref1"
+  },
+  {
+   "key": "q09",
+   "qid": "stmt:ref2"
+  },
+  {
+   "key": "q10",
+   "qid": "stmt:ref3"
+  },
+  {
+   "key": "q11",
+   "qid": "stmt:extra"
+  },
+  {
+   "key": "q12",
+   "qid": "visual:distortion"
+  },
+  {
+   "key": "q13",
+   "qid": "visual:broken_frames"
+  },
+  {
+   "key": "q14",
+   "qid": "visual:morph"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 0,
+   "raw": "{\"q01\": \"A\", \"q02\": \"A\", \"q03\": \"A\", \"q04\": \"A\", \"q05\": \"B\", \"q06\": \"B\", \"q07\": \"A\", \"q08\": \"A\", \"q09\": \"B\", \"q10\": \"B\", \"q11\": \"A\", \"q12\": \"A\", \"q13\": \"A\", \"q14\": \"A\"}",
+   "finish_reason": "stop",
+   "prompt_tokens": 13392,
+   "output_tokens": 113,
+   "seconds": 3.03
+  }
+ ],
+ "answers": {
+  "start:tray": "the bowl on the left half of the tray, the loaf on the right half",
+  "final:tray": "the bowl on the left half of the tray, the loaf on the right half",
+  "stmt:still": "yes",
+  "stmt:keep": "yes",
+  "stmt:scene": "no",
+  "stmt:cam": "no",
+  "stmt:cut": "yes",
+  "stmt:ref1": "yes",
+  "stmt:ref2": "no",
+  "stmt:ref3": "no",
+  "stmt:extra": "yes",
+  "visual:distortion": "none",
+  "visual:broken_frames": "none",
+  "visual:morph": "none"
+ },
+ "seconds": {
+  "decode": 0.19,
+  "judge": 3.03,
+  "total": 3.22
+ },
+ "gpu_free_gib": {
+  "before": 54.5,
+  "after": 53.63
+ },
+ "ram_reserve_gib": {
+  "before": 101.86,
+  "after": 101.37032699584961
+ },
+ "health": [
+  [
+   1795382357.0,
+   "60",
+   "1770 MHz",
+   "326.03 W",
+   "0x0000000000000004\n43",
+   "1785 MHz",
+   "90.47 W",
+   "0x0000000000000000"
+  ],
+  [
+   1795382359.1,
+   "65",
+   "1770 MHz",
+   "388.81 W",
+   "0x0000000000000004\n43",
+   "1785 MHz",
+   "90.40 W",
+   "0x0000000000000000"
+  ]
+ ]
+}

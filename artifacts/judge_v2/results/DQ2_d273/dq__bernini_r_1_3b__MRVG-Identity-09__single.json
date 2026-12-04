@@ -1,0 +1,292 @@
+{
+ "call": {
+  "call_id": "dq__bernini_r_1_3b__MRVG-Identity-09__single",
+  "model": "bernini_r_1_3b",
+  "item": "MRVG-Identity-09",
+  "path_key": "single",
+  "task": "MRVG",
+  "video": "/home/user/videogear-models/bernini-r-1.3b/outputs/tier_a_20261010_MRVG-Identity-09_single_seed0000.mp4",
+  "video_sha256": "30118c70507e33daaedc05da4aec44bb7c4ceb9488b7af0d583d93f5c8cb899b",
+  "source": null,
+  "references": [
+   {
+    "slug": "emperor_penguin_on_ice",
+    "path": "/home/user/videogear/data/batches/batch_009/input/MRVG/MRVG-Identity-09/emperor_penguin_on_ice/image.jpg",
+    "sha256": "f15ea7d4d2fa3f80f59f21a451997b1183c4dcfaf6e735ca63bf4e202502a9cd",
+    "label": "reference image 1"
+   },
+   {
+    "slug": "arctic_fox_in_snow",
+    "path": "/home/user/videogear/data/batches/batch_009/input/MRVG/MRVG-Identity-09/arctic_fox_in_snow/image.jpg",
+    "sha256": "345df2781a214293dea5515746d4cee2deed98bb6119d06500226c35d25c43ff",
+    "label": "reference image 2"
+   },
+   {
+    "slug": "harp_seal_on_ice",
+    "path": "/home/user/videogear/data/batches/batch_009/input/MRVG/MRVG-Identity-09/harp_seal_on_ice/image.jpg",
+    "sha256": "3512d8aae73b297831e43cca8a4347d9b25144738faac32cefdd7f84835748eb",
+    "label": "reference image 3"
+   }
+  ],
+  "prompt": "Render a video. Use one reference image each for the arctic fox, the emperor penguin and the harp seal. On one snowy arctic shore in sunlight, the white arctic fox stands on the snow on the left, the emperor penguin lies on its belly on the ice in the middle, and the grey harp seal with dark patches rests on an ice floe beside dark water on the right. Keep the three animals, their poses and places, the snow, the light and the camera unchanged for the entire video."
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-05T18:15:33Z",
+ "template": "direct_question_v2",
+ "question": "Does this video follow the instruction \"Render a video. Use one reference image each for the arctic fox, the emperor penguin and the harp seal. On one snowy arctic shore in sunlight, the white arctic fox stands on the snow on the left, the emperor penguin lies on its belly on the ice in the middle, and the grey harp seal with dark patches rests on an ice floe beside dark water on the right. Keep the three animals, their poses and places, the snow, the light and the camera unchanged for the entire video.\"? Please answer yes or no.",
+ "thinking": {
+  "enable_thinking": false
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "30118c70507e33daaedc05da4aec44bb7c4ceb9488b7af0d583d93f5c8cb899b",
+   "native_frames": 81,
+   "native_fps": 16.0,
+   "native_width": 848,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "bdaa1262dc6bf7394fe7736b37f70e40bd6de2f0a5ef831d867f0341a43f5636",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "072059afea050ef18c8bdfd51b6dc53ccd0929c8add96e0504b611d8b424e2f5",
+     "index": 4,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "1dd647e499e26ee6b604630236a9c218b8481832f11f12e5f7d92bfad1342162",
+     "index": 8,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "6d2be2a4a8eeab889e86a97492ea8438ccd7201d4486471d166742b62e1e7933",
+     "index": 12,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "74f2f1509f34c2b0989982fe2c7dfa3fa4a6f1ecf0ab6b2a6a70bae4c0e07547",
+     "index": 16,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b84eb8098ac06d650df96d3fcce11d357bc6d2f614b8043c18be3c8d0f16ca5a",
+     "index": 20,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "df22489275ab1f91ba479242e816c9368a5fa258bf0b13000f7feac7b948f3ff",
+     "index": 24,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "e7c717edf7aed301cf48902d9485686427e971a3eb1730e460031a34f5289b14",
+     "index": 28,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "9d243c9cd7117618fea542be6652bdd2692b6c5f672b8d9afa3532bef8108c26",
+     "index": 32,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "12a2cc7029b6e5f81129d55732bd88fd988647f5f5cd6163bb854867e23264cd",
+     "index": 36,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "0e5086af0eb9fba9ec668b11d29abc3e4cbd5bc55e26e92781981ebad90feff7",
+     "index": 40,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "6b594d14836d08682f8f73e598fca0e9127c6553f80b1bcd3c577251ccf81878",
+     "index": 44,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "ceda546ac12f7b650eb7300e760d239498af8126b7c48cfb25b2f76115cc7a71",
+     "index": 48,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "bac743efee5a272ea1fc2362d1bc892b1211567e1839680b95111e0ec3471465",
+     "index": 52,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "1c69399aa0459e514e1672b1ad5bd18ec991b2a482d3fc6fca1b82d791ae8f76",
+     "index": 56,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "96867aac226757fadd36a4e5cc4e30c00cfd5ae373d8e26b82d1345f7aeeb0bf",
+     "index": 60,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "dd59afc63177803a97b2465e1b0b7d8b517f238f2b53698fa89efe9d63fc10f3",
+     "index": 64,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "c0fef2afd65c4ddb5a98c4d04bc4e68da7ec25906c8b49f2c453cff93092e723",
+     "index": 68,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b701a32554cae62a73402961c72828d49725cde03bdd96526600974f71d4acd1",
+     "index": 72,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b471d9cfa61186370ece436bf38871aa2a6c720d4a6d014a23767a67e2af09d2",
+     "index": 76,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "77b780775f6cdefb6c7eac7510304a91941048f862058357a8ca1e5cafd17bf5",
+     "index": 80,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "bdaa1262dc6bf7394fe7736b37f70e40bd6de2f0a5ef831d867f0341a43f5636",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "77b780775f6cdefb6c7eac7510304a91941048f862058357a8ca1e5cafd17bf5",
+     "index": 80,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "29389c10aded8972b5c36de69ebaef1b0a3e06b7258b671162f047c80cb7ce4f",
+    "label": "reference image 1",
+    "file_sha256": "f15ea7d4d2fa3f80f59f21a451997b1183c4dcfaf6e735ca63bf4e202502a9cd",
+    "slug": "emperor_penguin_on_ice"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "76f889ad53d5d905d4c18f44c8e42a1ec0d02a8c1adc9df2ddf530cf996c85ff",
+    "label": "reference image 2",
+    "file_sha256": "345df2781a214293dea5515746d4cee2deed98bb6119d06500226c35d25c43ff",
+    "slug": "arctic_fox_in_snow"
+   },
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "611a3c01bf1200aad08cc5051c2101d4a12b84705a20904b94e710f25f58f3b0",
+    "label": "reference image 3",
+    "file_sha256": "3512d8aae73b297831e43cca8a4347d9b25144738faac32cefdd7f84835748eb",
+    "slug": "harp_seal_on_ice"
+   }
+  ]
+ },
+ "prompt_tokens": 12220,
+ "answers": {
+  "text": "No",
+  "logprobs": {
+   "Yes": -9.250609397888184,
+   "No": -0.0006090931710787117,
+   "yes": -18.000608444213867,
+   "no": -10.875609397888184
+  },
+  "p_yes": 9.605309966626364e-05,
+  "pass": false
+ },
+ "error": null,
+ "seconds": {
+  "judge": 1.35,
+  "total": 1.72
+ }
+}

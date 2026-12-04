@@ -1,0 +1,695 @@
+{
+ "call": {
+  "call_id": "joyai_video_edit__RVE-Commutativity-18__path_b",
+  "model": "joyai_video_edit",
+  "item": "RVE-Commutativity-18",
+  "path_key": "path_b",
+  "task": "RVE",
+  "video": "/home/user/videogear-models/joyai-video-edit/outputs/tier_b_20261017_RVE-Commutativity-18_B_seed0000.mp4",
+  "video_sha256": "64b36c28ddd93219d7494c5d90f387e2ed47b37441d9c7883e9860201fcf8666",
+  "source": {
+   "path": "/home/user/videogear/data/batches/batch_018/input/RVE/RVE-Commutativity-18/athlete_with_prosthetic_leg_tying_a_shoe/video.mp4",
+   "sha256": "47c512dc87dc3726579792bd58695d8c36f6a01efee23922a1b96a9f48247c31"
+  },
+  "references": [
+   {
+    "slug": "black_smartwatch_on_dark_fabric",
+    "path": "/home/user/videogear/data/batches/batch_018/input/RVE/RVE-Commutativity-18/black_smartwatch_on_dark_fabric/image.jpg",
+    "sha256": "aad80110705da14d2578d3ad16811523254787faf415715323316bb30b6f049a",
+    "label": "reference image 1"
+   }
+  ]
+ },
+ "status": "complete",
+ "finished_at_utc": "2026-11-16T22:21:34Z",
+ "template": "stage1_template_v6",
+ "thinking": {
+  "enable_thinking": true,
+  "reasoning_effort": "medium"
+ },
+ "frames": {
+  "version": "frames_v1",
+  "step_s": 0.25,
+  "grid_long_side": 896,
+  "still_long_side": 896,
+  "rounding": "half up; short side to a multiple of 32",
+  "interpolation": "cv2.INTER_AREA",
+  "decoder": "opencv 5.0.0",
+  "source": "same times, 81 frames at 16 fps, last frame past its end"
+ },
+ "inputs": {
+  "output": {
+   "file_sha256": "64b36c28ddd93219d7494c5d90f387e2ed47b37441d9c7883e9860201fcf8666",
+   "native_frames": 81,
+   "native_fps": 16.0,
+   "native_width": 840,
+   "native_height": 480,
+   "images": [
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5a0fd121712eff8724d8d2ae98eb5c6555fc0771a5763fa86e8e68de0539ec50",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "ccdee14aa806c3b887c437c01a3fd47a43b5fcaf9599e4bdae30ca05771c04e5",
+     "index": 4,
+     "time_s": 0.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "53dd2a6f60daa6d230a484f8ea11d25b74a9cd0980170ccbf84f4be6f84f421a",
+     "index": 8,
+     "time_s": 0.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "e2231f51a724aa719c48d23404a62b0461ee4486035c2c7b4cdac967e5fb18aa",
+     "index": 12,
+     "time_s": 0.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "7349d6afbdf5e01ac2bdc84657a5cc970e1786b478d3ffe7e15d00fa6a35e0f2",
+     "index": 16,
+     "time_s": 1.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5c1f68b529edb50ed4fc4b128baf73c82985707d951a48edb092a6ae5c2e23da",
+     "index": 20,
+     "time_s": 1.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "7ce9828cb08402e213823e143c81fbf4cc9b92b57c8bc22124ff5d7f3648bf0b",
+     "index": 24,
+     "time_s": 1.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "dda0b020cc083baf80bec3104438dda1054c0e55310903891cd1c3b54fe13ec8",
+     "index": 28,
+     "time_s": 1.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "e7b12fc5491975bec67d4f301e039cb01739c1c40b18f77bce9151e3d23c8580",
+     "index": 32,
+     "time_s": 2.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "044ff38ad8580c499189917f28f01a0298496a465d5818d70aff3d40634eaef2",
+     "index": 36,
+     "time_s": 2.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "9dd2e72cc4b0f307bd6fae56c31c3e3a8d1f6a6884cc2e046d9aa1b0963cee86",
+     "index": 40,
+     "time_s": 2.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4050b5b35f004efdb5c8c689f2b72835fe114545a482012d4ba6daaa4e0cee9a",
+     "index": 44,
+     "time_s": 2.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "bb06d3619af385c9f91e49a166a4791116117a295970e0382f7e989c4dd37f9a",
+     "index": 48,
+     "time_s": 3.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "ac7bd0e2dc3d3656104bb591e9cee8bc675c5d5825a4a6900230cf0870dc25db",
+     "index": 52,
+     "time_s": 3.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "bb46b7d3a2c95f328123c1c44755ea7aa7ef3a1260e1055be4575fa95c6f883a",
+     "index": 56,
+     "time_s": 3.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "67c9569403821c54ad45d3308ca05a5d444fa192142c41d5ca1352b1a94317db",
+     "index": 60,
+     "time_s": 3.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "b3e1c357a7d3721a429f2ab6267f075ef9cfb9ee0fa0b6fe9c3dc905ceb77466",
+     "index": 64,
+     "time_s": 4.0
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "89f0ce3a7ed54e7e9754c3038854a998fbd15c64c7e33514c35fbee766471e9c",
+     "index": 68,
+     "time_s": 4.25
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "4d13dc0b119faad79cb5e7dc9fc0611417e2dc634dddd7ca82b80808d7652725",
+     "index": 72,
+     "time_s": 4.5
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "d3e4c5dadc4dbe9492cfd748e71e2e875f7d3f29918b1b5395a0f9b2a5450421",
+     "index": 76,
+     "time_s": 4.75
+    },
+    {
+     "kind": "output_frame",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "27c60178aadd9fe748c518a8f8e2ee184126329c6de591f2c363cff98230238d",
+     "index": 80,
+     "time_s": 5.0
+    },
+    {
+     "kind": "output_first_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "5a0fd121712eff8724d8d2ae98eb5c6555fc0771a5763fa86e8e68de0539ec50",
+     "index": 0,
+     "time_s": 0.0
+    },
+    {
+     "kind": "output_last_still",
+     "width": 896,
+     "height": 512,
+     "rgb_sha256": "27c60178aadd9fe748c518a8f8e2ee184126329c6de591f2c363cff98230238d",
+     "index": 80,
+     "time_s": 5.0
+    }
+   ]
+  },
+  "source": [
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "8af11e659730db2221b5dcf7d824485b6f97f515e6f2321d61339cdd25bba10c",
+    "index": 0,
+    "time_s": 0.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "bfe332d8b30867c20105807a9a314ea202e494bb115b735670ce9ed4422d4f9e",
+    "index": 4,
+    "time_s": 0.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "4e795a2dfe2c467a1dddd05696f295faa4480bd50992cfef2c5e2a38d08da54d",
+    "index": 8,
+    "time_s": 0.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "784b640657004bca9b8ab1ecbfb64bc96058aab4f0434af96e987b260fc59f3a",
+    "index": 12,
+    "time_s": 0.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "67d2c9fb55f4f03a10a1931e43b3f1075695101bedb5ef348a5c7655504ff91e",
+    "index": 16,
+    "time_s": 1.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "af15cb1d8de722aa23da570ab3d017b7bebca8a9b5d10e58f8fc896c740ba5fb",
+    "index": 20,
+    "time_s": 1.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "6fdd53f3cd96c8e6f48a5893276284a745c33a4990266bd80a0691605b0bbbdd",
+    "index": 24,
+    "time_s": 1.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "4c80fe3ab3b1b06e332c0e99dc90b291a853e2eac0b0327ac82d6b906ca1d52f",
+    "index": 28,
+    "time_s": 1.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "d9f191263b6fc81f5df1c3dfac8b8080bb7c13220bc221cf9b59c9a86c128b60",
+    "index": 32,
+    "time_s": 2.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "fa894c0a7ca24837d1208b1abade37855719cfaad5696d7bd374faa5b01abc36",
+    "index": 36,
+    "time_s": 2.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "c8bc618a64f0860729d3d50dde7c5ac28106f561c0143d9faf402ee3134bebd4",
+    "index": 40,
+    "time_s": 2.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "9b195cba8905e00706febc962c7aa8fabae902299279441857d9e1d2f229e29d",
+    "index": 44,
+    "time_s": 2.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "2d5ff2a5440908441b2d01defefc74b544f9efd7b669d64eb481572697edf07f",
+    "index": 48,
+    "time_s": 3.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "5ba3aca060a412ab84029828b8db0cca460806ae72a9d43094a99bf3507cbda0",
+    "index": 52,
+    "time_s": 3.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "a237428e92545ca73a045577129a449bd15e3bcb50e7414efb8abc44e54e8f9a",
+    "index": 56,
+    "time_s": 3.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "826d1b275e794f5ebeefad015d23640d82f42607e396957b5d30226548185cca",
+    "index": 60,
+    "time_s": 3.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "108b6dd72fde419a04e93d52e7568db508ff0e90ecb1a2e7224e2c6cb737d15c",
+    "index": 64,
+    "time_s": 4.0
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "0f15fc37a754992a18f5fc209910eeb5d1841b78a63610d5fe37193f87754f2b",
+    "index": 68,
+    "time_s": 4.25
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "26ebf1e58ef050c7dad830e650c39440b0e3f55d1ae74f0f6cb1c35aca3958d4",
+    "index": 72,
+    "time_s": 4.5
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "99499b5fe6a583e126693835cf0a40be4a9f18871d42e48f347dabdbbe1ab54f",
+    "index": 76,
+    "time_s": 4.75
+   },
+   {
+    "kind": "source_frame",
+    "width": 896,
+    "height": 512,
+    "rgb_sha256": "160e659633b56523832361e58f6bc34ddf71dd10d438051703fddcfbff481b4e",
+    "index": 80,
+    "time_s": 5.0
+   }
+  ],
+  "references": [
+   {
+    "kind": "reference",
+    "width": 896,
+    "height": 608,
+    "rgb_sha256": "c5a6b358ff8f6e2f89d4d5d6a9bb74d254e668c978dd6c769cb2f000a2ff58ea",
+    "label": "reference image 1",
+    "file_sha256": "aad80110705da14d2578d3ad16811523254787faf415715323316bb30b6f049a",
+    "slug": "black_smartwatch_on_dark_fabric"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "key": "q01",
+   "qid": "start:tr"
+  },
+  {
+   "key": "q02",
+   "qid": "final:tr"
+  },
+  {
+   "key": "q03",
+   "qid": "start:track"
+  },
+  {
+   "key": "q04",
+   "qid": "final:track"
+  },
+  {
+   "key": "q05",
+   "qid": "event:tr"
+  },
+  {
+   "key": "q06",
+   "qid": "detail:tr:d1"
+  },
+  {
+   "key": "q07",
+   "qid": "event:track"
+  },
+  {
+   "key": "q08",
+   "qid": "order"
+  },
+  {
+   "key": "q09",
+   "qid": "stmt:src"
+  },
+  {
+   "key": "q10",
+   "qid": "stmt:ref"
+  },
+  {
+   "key": "q11",
+   "qid": "stmt:extra"
+  },
+  {
+   "key": "q12",
+   "qid": "visual:distortion"
+  },
+  {
+   "key": "q13",
+   "qid": "visual:broken_frames"
+  },
+  {
+   "key": "q14",
+   "qid": "visual:morph"
+  }
+ ],
+ "attempts": [
+  {
+   "attempt": 0,
+   "raw": "Let me analyze the video frames carefully.\n\nThe video to check shows a man with a tattooed arm tying a white lace on a running shoe on his prosthetic leg. In the top-right corner there's a panel showing a smartwatch (white band, black screen with colorful icons). The track surface in the edited video is solid blue (whereas the source was rust red).\n\nLet me go through each question.\n\nq01: At start, top-right corner shows a photo of a smartwatch. The reference image 1 is a black smartwatch (black band, black screen showing 10:00). But the panel in the video shows a white-banded smartwatch with colorful icons. The question options: A) only track scene, B) a photo of a black smartwatch, C) something else, D) cannot tell. The panel shows a smartwatch but it's white-banded with a different screen, not the black smartwatch from reference image 1. Hmm. The question asks \"what is shown in the top-right corner\". It's a photo of a smartwatch. Is it \"a black smartwatch\"? The watch face/screen is black, but the band is white. The reference image 1 is a black smartwatch (black band). The panel watch has a white band. So it's not exactly the black smartwatch. But the option B says \"a photo of a black smartwatch\". The screen is black. Hmm.\n\nLet's think about the intent. The reference image 1 is a black smartwatch. The panel in the video is a different smartwatch (white band). So the panel does NOT show reference image 1. For q10 they ask \"Whenever it can be seen, is this true? The panel shows the whole of reference image 1.\" That would be no, because the panel shows a white-banded watch, not the black one.\n\nFor q01, the top-right shows a smartwatch photo. The options are limited. \"a photo of a black smartwatch\" - the watch in the panel has a black screen/face but white band. Is it a \"black smartwatch\"? The reference is described as black smartwatch. The panel watch is white. So I'd say it's \"something else\" (C) because it's a white smartwatch, not the black one. But the question is just asking what's shown, not comparing to reference. Hmm.\n\nActually the question phrasing: \"What is shown in the top-right corner of the frame?\" Options: only track scene, a photo of a black smartwatch, something else, cannot tell. The thing shown is a photo of a smartwatch. Is it black? The body/screen is black, band white. I think the intended answer is B \"a photo of a black smartwatch\" because the watch face is black and it's a smartwatch photo. But the band is white which differs from reference.\n\nHmm, this is tricky. Let's look at the panel more carefully. The watch has a white band and a black square screen with colorful icons (pink, teal). The reference image 1 watch has a black band and black screen showing white \"10:00\". So they are different watches.\n\nThe question q01 likely expects us to recognize it's a smartwatch photo. The option B says \"black smartwatch\". The watch in panel is mostly white band. I'd lean to C \"something else\" if they want exact match to reference, but the question isn't about reference.\n\nLet's consider the design of these questions. They often have a \"reference image\" that is the source of an inserted object. Here reference image 1 is a black smartwatch. The inserted panel in the video is a smartwatch but a different one (white). So the editing did NOT use reference image 1; it used a different smartwatch image. Therefore q10 (panel shows whole of reference image 1) = no.\n\nFor q01, the top-right shows a smartwatch photo. The closest option is B \"a photo of a black smartwatch\". But it's not black, it's white-banded. However the screen is black. I think the safe answer given the options is B, because it is indeed a photo of a smartwatch and the dominant color of the watch face is black. But the band is white...\n\nHmm, let's think about typical ground truth. The reference image is a black smartwatch. The video panel is a white smartwatch. The question q01 might be testing whether we notice the panel is a smartwatch photo (yes) vs track scene. The color descriptor \"black\" might be a trap. But option C \"something else\" would be correct if it's a white smartwatch.\n\nI'll reason: The panel clearly shows a smartwatch with a white band. The reference is a black smartwatch. So the panel is NOT the black smartwatch. Thus \"a photo of a black smartwatch\" is false. So the answer is C \"something else\" (a photo of a white smartwatch). That seems consistent with q10 being no.\n\nBut wait, q01's option B might just be loosely describing \"a smartwatch photo\" and the test expects B. Hard.\n\nLet's look at the panel watch color again across frames: white band, black screen. The reference watch: black band, black screen. The difference is the band color. A \"black smartwatch\" typically refers to the band+case color. The panel watch is white. So I'll go C for q01 and q02.\n\nHmm but then q05 \"Does this happen? The whole smartwatch photo is shown as a still panel in the top-right corner.\" That's yes, there is a smartwatch photo panel. So q05 = A (yes). That's about a smartwatch photo generally, fine.\n\nq06: panel about a quarter of frame width. The panel occupies roughly the right ~25% of the frame. Yes, about a quarter. So A.\n\nq07: rust-red track made solid blue. In source it's rust red; in edited it's blue. So yes, A.\n\nq08: which happens earlier? Both the panel and the blue track are present from the start (0.00s). They happen simultaneously / both at start. The question \"which happens earlier\" - both are present at the very first frame. So \"only one of them or neither\"? Actually both are present from start, so neither is earlier; they're simultaneous. The options: A) panel, B) blue track, C) only one or neither, D) cannot tell. Since both appear at the same time (start), the answer is C (neither is earlier; they're simultaneous). Hmm but \"only one of them or neither\" - if both happen at same time, then neither is earlier, so C.\n\nq09: At start, close view shows man with tattooed arm tying white lace of running shoe on prosthetic leg, on red running track in sunlight. But in the edited video the track is blue, not red! So the statement says \"on a red running track\" which is false in the edited video (it's blue). So q09 = B (no). Because the edited video's track is blue.\n\nWait but the source had red track. The question is about \"the video to check\" (edited). At start of edited video, track is blue. So the statement \"on a red running track\" is false. So B.\n\nq10: panel shows whole of reference image 1? No, it's a different watch. So B (no).\n\nq11: For whole video, apart from source content and smartwatch panel, no other object/person/animal/text appears. Looking at frames, I see only the man, the shoe, the track, and the panel. No extra text or objects. So A (yes).\n\nq12: worst warping/melting of hands/bodies/objects. The hands look a bit blurry/motion-blurred but not severely warped. There's some motion blur. I'd say minor (B) or none (A). The hands in some frames look slightly distorted due to motion blur but it's natural. I'll say B minor? Or A none? The frames look fairly clean; motion blur is normal. I'll go A none? Hmm. The question asks worst warping/melting. I see no obvious AI melting. So A none.\n\nq13: worst noisy/blank/corrupted/torn frames. None obvious. A none.\n\nq14: object changes shape/turns into another without visible action. The track color change is an edit but that's a color change not shape. The panel is static. I don't see shape morphing. So A none.\n\nNow back to q01/q02. Let's decide. The panel watch: white band. The reference: black band. The question options include \"a photo of a black smartwatch\". Since the panel watch is white-banded, it's not a black smartwatch. So C something else.\n\nBut maybe the test considers the watch face black and calls it black smartwatch. The reference image is literally a black smartwatch (the whole thing black). The panel is white. I think the intended distinction is that the panel is NOT the reference black smartwatch, hence \"something else\". This aligns with q10 = no.\n\nThus q01 = C, q02 = C.\n\nHold on, but q05 says \"the whole smartwatch photo is shown as a still panel\" = yes. That's consistent: there is a smartwatch photo (a white one) as a panel. Good.\n\nNow q03: at start track surface color in edited video = solid blue. So B.\nq04: at end = solid blue. B.\n\nq06: panel about quarter width. Looking, the blue panel on right occupies maybe 25-30% width. Yes about a quarter. A.\n\nq08: both present at start simultaneously, so neither earlier => C.\n\nLet's double check q08 wording: \"Which of these happens earlier in the video? A) panel shown. B) rust-red made blue. C) only one of them or neither. D) cannot tell.\" Since both are true from the first frame, they happen at the same time, so neither is earlier. So C.\n\nNow finalize:\nq01 C\nq02 C\nq03 B\nq04 B\nq05 A\nq06 A\nq07 A\nq08 C\nq09 B\nq10 B\nq11 A\nq12 A\nq13 A\nq14 A\n\nLet me reconsider q12. The hands in some frames (e.g., 3.00s, 3.25s) look a bit odd but it's motion blur. I'll keep A none. Actually there is noticeable motion blur making hands look smeared, but that's not \"warping or melting\". So none.\n\nq13 none.\n\nq14 none.\n\nI'm fairly confident. Provide JSON.\n</think>{\"q01\": \"C\", \"q02\": \"C\", \"q03\": \"B\", \"q04\": \"B\", \"q05\": \"A\", \"q06\": \"A\", \"q07\": \"A\", \"q08\": \"C\", \"q09\": \"B\", \"q10\": \"B\", \"q11\": \"A\", \"q12\": \"A\", \"q13\": \"A\", \"q14\": \"A\"}",
+   "finish_reason": "stop",
+   "prompt_tokens": 21820,
+   "output_tokens": 2488,
+   "seconds": 36.01
+  }
+ ],
+ "answers": {
+  "start:tr": "something else",
+  "final:tr": "something else",
+  "start:track": "solid blue",
+  "final:track": "solid blue",
+  "event:tr": "yes",
+  "detail:tr:d1": "yes",
+  "event:track": "yes",
+  "order": "only one of them or neither",
+  "stmt:src": "no",
+  "stmt:ref": "no",
+  "stmt:extra": "yes",
+  "visual:distortion": "none",
+  "visual:broken_frames": "none",
+  "visual:morph": "none"
+ },
+ "seconds": {
+  "decode": 0.48,
+  "judge": 36.01,
+  "total": 36.49
+ },
+ "gpu_free_gib": {
+  "before": 5.72,
+  "after": 5.72
+ },
+ "ram_reserve_gib": {
+  "before": 174.33,
+  "after": 173.92108535766602
+ },
+ "health": [
+  [
+   1794867659.0,
+   "68",
+   "1785 MHz",
+   "257.15 W",
+   "0x0000000000000000\n67",
+   "1785 MHz",
+   "332.97 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867661.0,
+   "74",
+   "930 MHz",
+   "390.66 W",
+   "0x0000000000000004\n66",
+   "1785 MHz",
+   "337.20 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867663.1,
+   "71",
+   "1515 MHz",
+   "395.33 W",
+   "0x0000000000000004\n67",
+   "1785 MHz",
+   "334.71 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867665.1,
+   "72",
+   "1515 MHz",
+   "396.99 W",
+   "0x0000000000000004\n67",
+   "1785 MHz",
+   "335.06 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867667.2,
+   "72",
+   "1530 MHz",
+   "397.06 W",
+   "0x0000000000000004\n67",
+   "1785 MHz",
+   "331.74 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867669.2,
+   "72",
+   "1515 MHz",
+   "396.63 W",
+   "0x0000000000000004\n66",
+   "1785 MHz",
+   "328.77 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867671.3,
+   "72",
+   "1530 MHz",
+   "397.05 W",
+   "0x0000000000000004\n68",
+   "1785 MHz",
+   "344.89 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867673.3,
+   "72",
+   "1500 MHz",
+   "396.91 W",
+   "0x0000000000000004\n68",
+   "1785 MHz",
+   "336.99 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867675.4,
+   "72",
+   "1500 MHz",
+   "397.93 W",
+   "0x0000000000000004\n66",
+   "1785 MHz",
+   "334.51 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867677.4,
+   "72",
+   "1500 MHz",
+   "397.04 W",
+   "0x0000000000000004\n67",
+   "1785 MHz",
+   "342.88 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867679.5,
+   "72",
+   "1500 MHz",
+   "397.15 W",
+   "0x0000000000000004\n67",
+   "1785 MHz",
+   "341.74 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867681.5,
+   "72",
+   "1515 MHz",
+   "396.96 W",
+   "0x0000000000000004\n67",
+   "1785 MHz",
+   "341.91 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867683.6,
+   "72",
+   "1500 MHz",
+   "397.38 W",
+   "0x0000000000000004\n67",
+   "1785 MHz",
+   "334.37 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867685.6,
+   "72",
+   "1500 MHz",
+   "397.31 W",
+   "0x0000000000000004\n67",
+   "1785 MHz",
+   "335.97 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867687.7,
+   "72",
+   "1500 MHz",
+   "397.67 W",
+   "0x0000000000000004\n67",
+   "1785 MHz",
+   "332.69 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867689.7,
+   "72",
+   "1530 MHz",
+   "397.33 W",
+   "0x0000000000000004\n67",
+   "1785 MHz",
+   "336.19 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867691.8,
+   "72",
+   "1485 MHz",
+   "397.05 W",
+   "0x0000000000000004\n67",
+   "1785 MHz",
+   "337.43 W",
+   "0x0000000000000000"
+  ],
+  [
+   1794867693.8,
+   "72",
+   "1530 MHz",
+   "396.91 W",
+   "0x0000000000000004\n67",
+   "1785 MHz",
+   "339.27 W",
+   "0x0000000000000000"
+  ]
+ ]
+}
