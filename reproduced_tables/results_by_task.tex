@@ -1,0 +1,84 @@
+\begin{table*}[t]
+  \caption{The judge's ranking of the models within each task, by Overall. Bold marks the best value in each
+  column within a task; Scene and Visual, in grey, did not pass the validation gate; $\pm$ is half the width of the 95\% item-bootstrap interval, and Rank is the 95\% bootstrap
+  interval of the model's rank. The tinted row is the judge's first place.}
+  \label{tab:results_by_task}
+  % Table 2 left-aligned; Tables 3, 4 and 5 (human check, agreement, ablations) stacked on its right, each with its
+  % own caption, all at \scriptsize and full column width (curator_A, 2026-11-17; order as curator_B set it on 2026-11-10).
+  % Both blocks are centred on each other ([c]), so the right stack has the same space above and below.
+  \begin{minipage}[c]{0.59\textwidth}
+  \scriptsize
+  \setlength{\tabcolsep}{3pt}
+% --- generated body: begin (do not edit by hand) ---
+% --- generated body: end ---
+  \end{minipage}\hfill
+  \begin{minipage}[c]{0.39\textwidth}
+  \captionsetup{skip=4pt}
+  \centering
+  % ---------------------------------------------------------------- Table 3
+  \caption{Human check per task: mean human and judge Overall, and their Spearman $\rho_s$.}
+  \label{tab:human_by_task}
+  \scriptsize
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lcccc@{}}
+  \toprule
+  Task & Units & $\bar{O}_{\text{Human}}$ & $\bar{O}_{\text{Judge}}$ & $\rho_s$ \\
+  \midrule
+  T2V  & 48 & .292 & .330 & .761 \\
+  SRVG & 36 & .260 & .296 & .541 \\
+  MRVG & 36 & .210 & .241 & .714 \\
+  TVE  & 36 & .209 & .232 & .485 \\
+  RVE  & 36 & .269 & .253 & .451 \\
+  TAE  & 36 & .278 & .246 & .775 \\
+  \bottomrule
+  \end{tabular*}
+
+  \vspace{8pt}
+  % ---------------------------------------------------------------- Table 4
+  \caption{Judge--reference agreement per score, against rater--rater agreement; grey
+  scores fail the validation gate; $\alpha$: Krippendorff ($\kappa$ for Success).}
+  \label{tab:agreement}
+  \setlength{\tabcolsep}{4pt}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccccc@{}}
+  \toprule
+  & \multicolumn{2}{c}{Judge--human (228)} & \multicolumn{2}{c}{Human--human (72)} & \\
+  \cmidrule(lr){2-3}\cmidrule(lr){4-5}
+  Score & Agreement & $\rho_s$ & Agreement & $\alpha$ & Gate \\
+  \midrule
+  Law       & 75.0\% & 0.40 & 87.5\% & 0.88 & judge \\
+  Operation & 68.9\% & 0.68 & 80.6\% & 0.75 & judge \\
+  \textcolor{rvmuted}{Scene}  & \textcolor{rvmuted}{50.4\%} & \textcolor{rvmuted}{0.50} & \textcolor{rvmuted}{62.5\%} & \textcolor{rvmuted}{0.74} & \textcolor{rvmuted}{human} \\
+  \textcolor{rvmuted}{Visual} & \textcolor{rvmuted}{47.4\%} & \textcolor{rvmuted}{0.29} & \textcolor{rvmuted}{55.6\%} & \textcolor{rvmuted}{0.74} & \textcolor{rvmuted}{human} \\
+  Overall   & --     & 0.65 & --     & 0.85 & --    \\
+  Success   & 93.9\% & --   & 98.6\% & 0.93 & --    \\
+  \bottomrule
+  \end{tabular*}
+
+  \vspace{8pt}
+  % ---------------------------------------------------------------- Table 5
+  \caption{Ablations on the same paths: the rate with the change (Abl.) and with the
+  seed~0 call (Base); rows are defined in \cref{sec:results_ablations}. Paired,
+  item-clustered bootstrap; Holm-corrected $p$; judge answers.}
+  \label{tab:ablations}
+  \setlength{\tabcolsep}{2pt}
+  \adjustbox{max width=\linewidth}{%
+% --- generated body: begin (do not edit by hand) ---
+\begin{tabular}{@{}llrrrlr@{}}
+\toprule
+Change & Outcome & Paths & Abl. & Base & Diff.\ (95\% CI) & $p_{\mathrm{Holm}}$ \\
+\midrule
+Seeds & finals right & 672 & .501 & .479 & +.022 ($-$.017, .063) & -- \\
+\addlinespace
+Step 1 & end state & 289 & .529 & .412 & +.118 (.063, .177) & $<$.001 \\
+ & step seen & 287 & .335 & .286 & +.049 (.011, .087) & .031 \\
+\addlinespace
+Temporal & end state & 294 & .418 & .435 & $-$.017 ($-$.064, .030) & .516 \\
+ & step seen & 294 & .197 & .184 & +.014 ($-$.020, .046) & .465 \\
+ & start+final & 252 & .171 & .135 & +.036 (.000, .073) & .056 \\
+\addlinespace
+Chain & 2nd reading & 156 & .353 & .301 & +.051 ($-$.019, .123) & .330 \\
+\bottomrule
+\end{tabular}%
+% --- generated body: end ---
+  }
+  \end{minipage}
+\end{table*}
