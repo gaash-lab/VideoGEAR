@@ -62,19 +62,18 @@ the law.
 
 ### Six laws
 
-Let *x* be the scene's semantic state (the described initial scene for generation, the source video for editing),
-*f* and *g* operations, *w<sub>a</sub>* and *w<sub>b</sub>* two writes to the same property, and *I* the identity
-operation. *u* ≈ *v* means that *u* and *v* agree on the item's declared visible attributes; pixel equality is not
-required.
+Let $x$ be the scene's semantic state (the described initial scene for generation, the source video for editing),
+$f$ and $g$ operations, $w_a$ and $w_b$ two writes to the same property, and $I$ the identity operation. $u \approx v$
+means that $u$ and $v$ agree on the item's declared visible attributes; pixel equality is not required.
 
 | Law | Form | Paths | The Law score checks |
 |---|---|:---:|---|
-| **Identity** | *I*(*x*) ≈ *x* | 1 | The declared state holds, unchanged, in every frame. |
-| **Idempotence** | *f*(*f*(*x*)) ≈ *f*(*x*) | 1 | The repeated operation adds no further change. |
-| **Inverse** | *f*<sup>−1</sup>(*f*(*x*)) ≈ *x* | 1 | The end state equals the start state. |
-| **Commutativity** | *g*(*f*(*x*)) ≈ *f*(*g*(*x*)) | 2 | Both paths end in the same state. |
-| **Non-commutativity** | *g*(*f*(*x*)) ≉ *f*(*g*(*x*)) | 2 | The paths end in different states, each with its later step on top. |
-| **Last-write-wins** | *w<sub>b</sub>*(*w<sub>a</sub>*(*x*)) ≈ *w<sub>b</sub>*(*x*) | 1 | Only the last write remains, with no trace of the earlier one. |
+| **Identity** | $I(x) \approx x$ | 1 | The declared state holds, unchanged, in every frame. |
+| **Idempotence** | $f(f(x)) \approx f(x)$ | 1 | The repeated operation adds no further change. |
+| **Inverse** | $f^{-1}(f(x)) \approx x$ | 1 | The end state equals the start state. |
+| **Commutativity** | $g(f(x)) \approx f(g(x))$ | 2 | Both paths end in the same state. |
+| **Non-commutativity** | $g(f(x)) \not\approx f(g(x))$ | 2 | The paths end in different states, each with its later step on top. |
+| **Last-write-wins** | $w_b(w_a(x)) \approx w_b(x)$ | 1 | Only the last write remains, with no trace of the earlier one. |
 
 Every operation must keep what the item declares as preserved, and every required intermediate event must be
 visible: a correct final frame does not excuse a missing step.
@@ -231,9 +230,14 @@ environments ([The judge](#the-judge), [Run the evaluated generators](#run-the-e
 ## Quick start
 
 ```bash
-python check_videogear.py                      # the benchmark checks on the manifest (seconds)
-python pipeline/judge/reproduce_scores.py      # every score of the ten models from the stored judge answers (minutes)
-python get_videogear.py --batch 11 --view      # one batch of media, built and verified; open view/batch_011.html
+# the benchmark checks on the manifest (seconds)
+python check_videogear.py
+
+# every score of the ten models, from the stored judge answers (minutes)
+python pipeline/judge/reproduce_scores.py
+
+# one batch of media, built and verified; then open view/batch_011.html
+python get_videogear.py --batch 11 --view
 ```
 
 Then open `sample/index.html`: batch 11 in full, with every open model's output and the judge's verdict. The
@@ -308,10 +312,17 @@ settings.
 **2. Judge and score.**
 
 ```bash
-python get_videogear.py                                                 # inputs of TVE, RVE, TAE, SRVG, MRVG
-python evaluate_model.py plan  --model my_model --outputs my_outputs    # checks the folder, writes the judge plans
-python evaluate_model.py judge --model my_model                         # runs the judge (GPU); resumes if stopped
-python evaluate_model.py score --model my_model                         # writes eval/my_model/scores.json
+# the inputs of TVE, RVE, TAE, SRVG and MRVG
+python get_videogear.py
+
+# checks the folder and writes the judge plans
+python evaluate_model.py plan --model my_model --outputs my_outputs
+
+# runs the judge (GPU); run it again after any stop, finished calls are kept
+python evaluate_model.py judge --model my_model
+
+# writes eval/my_model/scores.json
+python evaluate_model.py score --model my_model
 ```
 
 `score` uses the paper's own Stage 2 and bootstrap code and prints Overall, Success, Law and Operation with their
@@ -342,8 +353,11 @@ law, the prompt, the expected answers or the other path. **Stage 2** applies the
 it outperforms a direct-question baseline (Cohen's κ = 0.65 against 0.29). One judge call per output video:
 
 ```bash
-python pipeline/judge/judge_v2.py --plan calls.json --records pipeline/configs/rule_records_v2/<batch>.json \
-    --frozen pipeline/configs/rule_records_v2/FROZEN.json --out <result dir> \
+python pipeline/judge/judge_v2.py \
+    --plan calls.json \
+    --records pipeline/configs/rule_records_v2/<batch>.json \
+    --frozen pipeline/configs/rule_records_v2/FROZEN.json \
+    --out <result dir> \
     --template stage1_template_v6 --grid-side 896 --share-gib 36.36 --stop-gib 1
 ```
 
@@ -351,23 +365,101 @@ python pipeline/judge/judge_v2.py --plan calls.json --records pipeline/configs/r
 
 Every number comes from the stored judge answers and human ratings; no GPU is needed.
 
-| Paper | Command | Check |
-|---|---|---|
-| Model scores (all tables of model results) | `python pipeline/judge/reproduce_scores.py` | Stage 2 and the table code rerun on the stored answers; every item and table must be identical |
-| Tables (results by task and law, human check by task, second reading, ablations, tasks, Law against doing nothing) | `python -X utf8 tools/paper_tables/make_results_tables.py` | fills `reproduced_tables/*.tex`, identical to the paper's tables |
-| Human check (reference label, validation gate, baseline comparison) | `python pipeline/judge/human_check_d273.py final artifacts/judge_v2/ratings/d273 <out>` | identical to `artifacts/judge_v2/analysis/human_check_d273/final.json` |
-| Per-model human checks, operation pairs | `python -X utf8 pipeline/judge/human_check_models.py` | rewrites `model_checks.json`, `operation_pairs.json` (identical) |
-| Failure analyses (where the chain breaks, operation kinds) | `python -X utf8 pipeline/judge/failure_analyses.py` | rewrites `failure_analyses_d290.json` (identical) |
-| Law score of a video in which nothing happens | `python -X utf8 pipeline/judge/law_floor_d323.py` | rewrites `law_floor_d323.json` (identical) |
-| Closed model: scores on the subset | `python -X utf8 pipeline/judge/report_gemini.py --round gemini_s2 --arm native --known-failed-items TVE-Commutativity-27` (also `--arm 480p`; `--open-only --known-failed-items TVE-Commutativity-27` for the open models on the same items) | rewrites `gemini_s2/native.json`, `480p.json`, `open_models_only.json` (identical) |
-| Closed model: paired comparison and its two tables | `python -X utf8 pipeline/judge/gemini_paper.py` | rewrites `gemini_s2/paper_numbers.json` (identical) and fills `reproduced_tables/supp_closed_*.tex` |
-| Closed model: human check | `python -X utf8 pipeline/judge/human_check_gemini.py final artifacts/judge_v2/ratings/d327 <out>` | identical to `artifacts/judge_v2/analysis/human_check_gemini/final.json` |
-| Ablations | `python -X utf8 pipeline/judge/ablation_analysis.py` | rewrites `ablation_d290.json` (identical) |
-| Judge check: chained calls scored strictly | `python -X utf8 pipeline/judge/chain_strict.py` | rewrites `chain_strict.json` (identical) |
-| Judge check: frame rate and thinking | `python -X utf8 pipeline/judge/judgecheck_compare.py` | rewrites `judgecheck_20261117.json` (identical) |
-| Judge check: videos built to pass | `python -X utf8 pipeline/judge/known_pass_score.py --score` | rewrites `known_pass_g896.json` (identical; 9 of 13 items pass) |
-| Static edits: SSIM of TVE and TAE outputs against their source | `python -X utf8 pipeline/judge/a6_ssim.py` (needs the model outputs) | rewrites `a6_ssim.json` |
-| Prompt enhancers and model size | `python -X utf8 pipeline/judge/d328_analysis.py`, then `python -X utf8 tools/paper_tables/make_d328_tables.py` | rewrites `d328/readout.json` (identical) and fills `reproduced_tables/supp_d328_*.tex` |
+**Model scores** (every table of model results): Stage 2 and the table code run again on the stored answers; every item and table must be identical.
+
+```bash
+python pipeline/judge/reproduce_scores.py
+```
+
+**Paper tables** (results by task and law, human check by task, second reading, ablations, tasks, Law against doing nothing): fills `reproduced_tables/*.tex`, identical to the paper's tables.
+
+```bash
+python -X utf8 tools/paper_tables/make_results_tables.py
+```
+
+**Human check** (reference label, validation gate, baseline comparison): identical to `artifacts/judge_v2/analysis/human_check_d273/final.json`.
+
+```bash
+python pipeline/judge/human_check_d273.py final artifacts/judge_v2/ratings/d273 <out>
+```
+
+**Per-model human checks and operation pairs**: rewrites `model_checks.json` and `operation_pairs.json` (identical).
+
+```bash
+python -X utf8 pipeline/judge/human_check_models.py
+```
+
+**Failure analyses** (where the chain breaks, operation kinds): rewrites `failure_analyses_d290.json` (identical).
+
+```bash
+python -X utf8 pipeline/judge/failure_analyses.py
+```
+
+**Law score of a video in which nothing happens**: rewrites `law_floor_d323.json` (identical).
+
+```bash
+python -X utf8 pipeline/judge/law_floor_d323.py
+```
+
+**Closed model, scores on the subset**: rewrites `gemini_s2/native.json`, `480p.json` and `open_models_only.json` (the open models on the same items), all identical.
+
+```bash
+python -X utf8 pipeline/judge/report_gemini.py --round gemini_s2 --arm native \
+    --known-failed-items TVE-Commutativity-27
+python -X utf8 pipeline/judge/report_gemini.py --round gemini_s2 --arm 480p \
+    --known-failed-items TVE-Commutativity-27
+python -X utf8 pipeline/judge/report_gemini.py --open-only \
+    --known-failed-items TVE-Commutativity-27
+```
+
+**Closed model, paired comparison and its two tables**: rewrites `gemini_s2/paper_numbers.json` (identical) and fills `reproduced_tables/supp_closed_*.tex`.
+
+```bash
+python -X utf8 pipeline/judge/gemini_paper.py
+```
+
+**Closed model, human check**: identical to `artifacts/judge_v2/analysis/human_check_gemini/final.json`.
+
+```bash
+python -X utf8 pipeline/judge/human_check_gemini.py final artifacts/judge_v2/ratings/d327 <out>
+```
+
+**Ablations**: rewrites `ablation_d290.json` (identical).
+
+```bash
+python -X utf8 pipeline/judge/ablation_analysis.py
+```
+
+**Judge check, chained calls scored strictly**: rewrites `chain_strict.json` (identical).
+
+```bash
+python -X utf8 pipeline/judge/chain_strict.py
+```
+
+**Judge check, frame rate and thinking**: rewrites `judgecheck_20261117.json` (identical).
+
+```bash
+python -X utf8 pipeline/judge/judgecheck_compare.py
+```
+
+**Judge check, videos built to pass**: rewrites `known_pass_g896.json` (identical; 9 of 13 items pass).
+
+```bash
+python -X utf8 pipeline/judge/known_pass_score.py --score
+```
+
+**Static edits** (SSIM of TVE and TAE outputs against their source; needs the model outputs): rewrites `a6_ssim.json`.
+
+```bash
+python -X utf8 pipeline/judge/a6_ssim.py
+```
+
+**Prompt enhancers and model size**: rewrites `d328/readout.json` (identical) and fills `reproduced_tables/supp_d328_*.tex`.
+
+```bash
+python -X utf8 pipeline/judge/d328_analysis.py
+python -X utf8 tools/paper_tables/make_d328_tables.py
+```
 
 The videos built to pass are drawn on the benchmark's source media, so they are not shipped:
 `python -X utf8 pipeline/judge/known_pass.py` rebuilds them after `python get_videogear.py`.
@@ -388,7 +480,8 @@ The videos built to pass are drawn on the benchmark's source media, so they are 
 | Wan2.1-VACE-1.3B | T2V, SRVG, MRVG | [Wan-Video/Wan2.1](https://github.com/Wan-Video/Wan2.1) | [Wan-AI/Wan2.1-VACE-1.3B](https://huggingface.co/Wan-AI/Wan2.1-VACE-1.3B) |
 
 ```bash
-python pipeline/shared/run_call.py --model <model> --plan <plan.jsonl> --job-id <id> --artifact-root <root>
+python pipeline/shared/run_call.py --model <model> --plan <plan.jsonl> \
+    --job-id <id> --artifact-root <root>
 ```
 
 Each model has its official checkpoint and code pinned in `pipeline/models/<model>/setup.sh` and `weights.json`. Its
