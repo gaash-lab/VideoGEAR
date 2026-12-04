@@ -1,0 +1,4743 @@
+{
+ "schema_version": 2,
+ "batch": "R05_MRVG",
+ "source": "packets/R05_MRVG.md (input-only); Tier A rest; dataset v2026-10-17",
+ "records": [
+  {
+   "schema_version": 2,
+   "item_id": "MRVG-Commutativity-01",
+   "task": "MRVG",
+   "law": "Commutativity",
+   "prompt_sha256": "dd98b9cd6e1eec5b7465eb9aabdfa5f660be2fc626a54919b4cb976ccc8bb05e",
+   "slots": [
+    {
+     "id": "sphere",
+     "question": "Where is the glossy white sphere?",
+     "values": [
+      "on the grey tray in front of the table",
+      "in the middle of the left half of the table top",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "pyramid",
+     "question": "Where is the clear glass pyramid?",
+     "values": [
+      "on the grey tray in front of the table",
+      "in the middle of the right half of the table top",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "sphere": "on the grey tray in front of the table",
+    "pyramid": "on the grey tray in front of the table"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "sphere",
+       "text": "A hand sets the white sphere in the middle of the left half of the table top.",
+       "sets": {
+        "sphere": "in the middle of the left half of the table top"
+       },
+       "details": []
+      },
+      {
+       "id": "pyramid",
+       "text": "A hand sets the glass pyramid in the middle of the right half of the table top.",
+       "sets": {
+        "pyramid": "in the middle of the right half of the table top"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "sphere": "in the middle of the left half of the table top",
+      "pyramid": "in the middle of the right half of the table top"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "pyramid",
+       "text": "A hand sets the glass pyramid in the middle of the right half of the table top.",
+       "sets": {
+        "pyramid": "in the middle of the right half of the table top"
+       },
+       "details": []
+      },
+      {
+       "id": "sphere",
+       "text": "A hand sets the white sphere in the middle of the left half of the table top.",
+       "sets": {
+        "sphere": "in the middle of the left half of the table top"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "sphere": "in the middle of the left half of the table top",
+      "pyramid": "in the middle of the right half of the table top"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "An empty dark walnut table top fills most of the frame, with a grey tray in front of it.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "size",
+     "kind": "scene",
+     "text": "The pyramid and the sphere are each about a fifth of the frame wide.",
+     "weight": "detail"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The camera is a little above the table and holds steady.",
+     "weight": "detail"
+    },
+    {
+     "id": "tray",
+     "kind": "scene",
+     "text": "The tray is empty.",
+     "weight": "detail",
+     "when": "end"
+    },
+    {
+     "id": "cut",
+     "kind": "cutout",
+     "text": "No slate or leaves appear.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref1",
+     "kind": "reference",
+     "text": "The pyramid looks like the clear glass pyramid in {image}.",
+     "weight": "core",
+     "ref": "clear_glass_pyramid_on_dark_slate"
+    },
+    {
+     "id": "ref2",
+     "kind": "reference",
+     "text": "The sphere looks like the glossy white sphere in {image}.",
+     "weight": "core",
+     "ref": "glossy_white_sphere_on_grey"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the table, the tray, the pyramid, the sphere and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "sphere",
+     "pyramid"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R05_MRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R05_MRVG.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "MRVG-Commutativity-02",
+   "task": "MRVG",
+   "law": "Commutativity",
+   "prompt_sha256": "9aa3a93e0e5f7a48eb289fd1f12c6d3c72665fd168e30cb8b25c826158a134b9",
+   "slots": [
+    {
+     "id": "orange",
+     "question": "Where is the orange?",
+     "values": [
+      "on the table below the plate",
+      "on the left half of the plate",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "rose",
+     "question": "Where is the red rose?",
+     "values": [
+      "on the table below the plate",
+      "on the right half of the plate",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "orange": "on the table below the plate",
+    "rose": "on the table below the plate"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "orange",
+       "text": "A hand sets the orange on the left half of the plate.",
+       "sets": {
+        "orange": "on the left half of the plate"
+       },
+       "details": []
+      },
+      {
+       "id": "rose",
+       "text": "A hand places the red rose on the right half of the plate.",
+       "sets": {
+        "rose": "on the right half of the plate"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "orange": "on the left half of the plate",
+      "rose": "on the right half of the plate"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "rose",
+       "text": "A hand places the red rose on the right half of the plate.",
+       "sets": {
+        "rose": "on the right half of the plate"
+       },
+       "details": []
+      },
+      {
+       "id": "orange",
+       "text": "A hand sets the orange on the left half of the plate.",
+       "sets": {
+        "orange": "on the left half of the plate"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "orange": "on the left half of the plate",
+      "rose": "on the right half of the plate"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "An empty white plate lies in the middle of a pale wooden table, with the orange and the rose on the table below it.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "size",
+     "kind": "scene",
+     "text": "The plate is about half of the frame wide.",
+     "weight": "detail"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The table is seen from above in a steady view.",
+     "weight": "detail"
+    },
+    {
+     "id": "stem",
+     "kind": "scene",
+     "text": "The rose has a short stem.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref1",
+     "kind": "reference",
+     "text": "The rose looks like the single red rose in {image}.",
+     "weight": "core",
+     "ref": "single_red_rose_on_grey"
+    },
+    {
+     "id": "ref2",
+     "kind": "reference",
+     "text": "The orange looks like the one in {image}.",
+     "weight": "core",
+     "ref": "single_orange_on_white"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the table, the plate, the orange, the rose and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "orange",
+     "rose"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R05_MRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R05_MRVG.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "MRVG-Commutativity-03",
+   "task": "MRVG",
+   "law": "Commutativity",
+   "prompt_sha256": "6d03c9606071b0e69dafff6fe7ea787882399ae5bb5a11f42d6994f5c3d827b8",
+   "slots": [
+    {
+     "id": "tumbler",
+     "question": "Where is the empty glass tumbler?",
+     "values": [
+      "on the table to the left of the coaster",
+      "standing on the coaster",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "lemon",
+     "question": "Where is the whole lemon?",
+     "values": [
+      "at the back of the table with the lemon half",
+      "on the table just to the right of the coaster",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "tumbler": "on the table to the left of the coaster",
+    "lemon": "at the back of the table with the lemon half"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "tumbler",
+       "text": "The tumbler is set on the coaster.",
+       "sets": {
+        "tumbler": "standing on the coaster"
+       },
+       "details": []
+      },
+      {
+       "id": "lemon",
+       "text": "The whole lemon is placed on the table just to the right of the coaster.",
+       "sets": {
+        "lemon": "on the table just to the right of the coaster"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "tumbler": "standing on the coaster",
+      "lemon": "on the table just to the right of the coaster"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "lemon",
+       "text": "The whole lemon is placed on the table just to the right of the coaster.",
+       "sets": {
+        "lemon": "on the table just to the right of the coaster"
+       },
+       "details": []
+      },
+      {
+       "id": "tumbler",
+       "text": "The tumbler is set on the coaster.",
+       "sets": {
+        "tumbler": "standing on the coaster"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "tumbler": "standing on the coaster",
+      "lemon": "on the table just to the right of the coaster"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A round cork coaster lies flat in the centre of a white table.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "half",
+     "kind": "keep",
+     "text": "The lemon half stays at the back of the table.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref1",
+     "kind": "reference",
+     "text": "The coaster looks like the round coaster in {image}.",
+     "weight": "core",
+     "ref": "round_brown_coaster"
+    },
+    {
+     "id": "ref2",
+     "kind": "reference",
+     "text": "The tumbler looks like the empty glass in {image}.",
+     "weight": "core",
+     "ref": "glass_tumbler"
+    },
+    {
+     "id": "ref3",
+     "kind": "reference",
+     "text": "The whole lemon and the lemon half look like those in {image}.",
+     "weight": "core",
+     "ref": "whole_lemon"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the table, the coaster, the tumbler, the whole lemon, the lemon half and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "tumbler",
+     "lemon"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R05_MRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R05_MRVG.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "MRVG-Commutativity-04",
+   "task": "MRVG",
+   "law": "Commutativity",
+   "prompt_sha256": "44e9b05276373bcbc2b0aa41e0cf05a3ff2af30a03b8fa2ca318d6feb6aadb20",
+   "slots": [
+    {
+     "id": "king",
+     "question": "Where is the pale chess king?",
+     "values": [
+      "on the table beside the board",
+      "on an empty square in the left half of the middle rows",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "pawn",
+     "question": "Where is the light wooden chess pawn?",
+     "values": [
+      "on the table beside the board",
+      "on an empty square in the right half of the middle rows",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "king": "on the table beside the board",
+    "pawn": "on the table beside the board"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "king",
+       "text": "A hand stands the pale king on an empty square in the left half of the middle rows.",
+       "sets": {
+        "king": "on an empty square in the left half of the middle rows"
+       },
+       "details": []
+      },
+      {
+       "id": "pawn",
+       "text": "A hand stands the light wooden pawn on an empty square in the right half of the middle rows.",
+       "sets": {
+        "pawn": "on an empty square in the right half of the middle rows"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "king": "on an empty square in the left half of the middle rows",
+      "pawn": "on an empty square in the right half of the middle rows"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "pawn",
+       "text": "A hand stands the light wooden pawn on an empty square in the right half of the middle rows.",
+       "sets": {
+        "pawn": "on an empty square in the right half of the middle rows"
+       },
+       "details": []
+      },
+      {
+       "id": "king",
+       "text": "A hand stands the pale king on an empty square in the left half of the middle rows.",
+       "sets": {
+        "king": "on an empty square in the left half of the middle rows"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "king": "on an empty square in the left half of the middle rows",
+      "pawn": "on an empty square in the right half of the middle rows"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A wooden chessboard is seen from above with its pieces in their starting rows and the four middle rows empty.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "table",
+     "kind": "scene",
+     "text": "The board lies on a dark table.",
+     "weight": "detail"
+    },
+    {
+     "id": "others",
+     "kind": "keep",
+     "text": "The pieces in the starting rows do not move.",
+     "weight": "detail"
+    },
+    {
+     "id": "cut",
+     "kind": "cutout",
+     "text": "No blurred pieces from behind the pawn in its reference image appear.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref1",
+     "kind": "reference",
+     "text": "The chessboard looks like the wooden chessboard in {image}.",
+     "weight": "core",
+     "ref": "wooden_chessboard_with_arranged_pieces"
+    },
+    {
+     "id": "ref2",
+     "kind": "reference",
+     "text": "The king looks like the pale chess king with a cross top in {image}.",
+     "weight": "core",
+     "ref": "pale_chess_king"
+    },
+    {
+     "id": "ref3",
+     "kind": "reference",
+     "text": "The pawn looks like the light wooden chess pawn in {image}.",
+     "weight": "core",
+     "ref": "light_wooden_chess_pawn"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the table, the chessboard, its pieces, the king, the pawn and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "king",
+     "pawn"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R05_MRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R05_MRVG.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "MRVG-Commutativity-07",
+   "task": "MRVG",
+   "law": "Commutativity",
+   "prompt_sha256": "371cbbd030041b185c30e2d8c39b13ceec9877d65089600b9eca32d8a6c0af1e",
+   "slots": [
+    {
+     "id": "clip",
+     "question": "Where is the rose-gold binder clip?",
+     "values": [
+      "on the table below the notebook",
+      "fastened to the middle of the notebook's bottom edge",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "note",
+     "question": "Where is the yellow sticky note?",
+     "values": [
+      "on the table below the notebook",
+      "stuck to the notebook's upper-right corner",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "clip": "on the table below the notebook",
+    "note": "on the table below the notebook"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "clip",
+       "text": "A hand fastens the binder clip to the middle of the notebook's bottom edge.",
+       "sets": {
+        "clip": "fastened to the middle of the notebook's bottom edge"
+       },
+       "details": []
+      },
+      {
+       "id": "note",
+       "text": "A hand sticks the sticky note to the notebook's upper-right corner.",
+       "sets": {
+        "note": "stuck to the notebook's upper-right corner"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "clip": "fastened to the middle of the notebook's bottom edge",
+      "note": "stuck to the notebook's upper-right corner"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "note",
+       "text": "A hand sticks the sticky note to the notebook's upper-right corner.",
+       "sets": {
+        "note": "stuck to the notebook's upper-right corner"
+       },
+       "details": []
+      },
+      {
+       "id": "clip",
+       "text": "A hand fastens the binder clip to the middle of the notebook's bottom edge.",
+       "sets": {
+        "clip": "fastened to the middle of the notebook's bottom edge"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "clip": "fastened to the middle of the notebook's bottom edge",
+      "note": "stuck to the notebook's upper-right corner"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A closed kraft-brown spiral notebook lies in the centre of a white table, with the ruler on its left and the pencil on its right.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "one",
+     "kind": "scene",
+     "text": "Only one binder clip appears.",
+     "weight": "detail"
+    },
+    {
+     "id": "cut",
+     "kind": "cutout",
+     "text": "No planner, printed list or red paper clips appear.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref1",
+     "kind": "reference",
+     "text": "The notebook, the pencil and the ruler look like those in {image}.",
+     "weight": "core",
+     "ref": "brown_spiral_notebook_with_a_pencil_and_ruler"
+    },
+    {
+     "id": "ref2",
+     "kind": "reference",
+     "text": "The binder clip looks like the rose-gold binder clips in {image}.",
+     "weight": "core",
+     "ref": "rose_gold_binder_clips"
+    },
+    {
+     "id": "ref3",
+     "kind": "reference",
+     "text": "The sticky note looks like the yellow sticky note with handwriting in {image}.",
+     "weight": "core",
+     "ref": "single_sticky_note_attached_to_a_planner"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the table, the notebook, the ruler, the pencil, the clip, the sticky note and its writing, and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "clip",
+     "note"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R05_MRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R05_MRVG.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "MRVG-Commutativity-08",
+   "task": "MRVG",
+   "law": "Commutativity",
+   "prompt_sha256": "cc1ca74ad8d589a2bb5e8d7d74f0e4b766b3df3ae8257c39655701960b0cce0f",
+   "slots": [
+    {
+     "id": "blue",
+     "question": "Where is the bird charm with the blue tassel?",
+     "values": [
+      "on the couch seat",
+      "hanging by its loop over the upper-right corner of the black frame",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "orange",
+     "question": "Where is the bird charm with the orange cord?",
+     "values": [
+      "on the couch seat",
+      "hanging by its loop over the upper-right corner of the wooden frame",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "blue": "on the couch seat",
+    "orange": "on the couch seat"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "blue",
+       "text": "A hand hangs the charm with the blue tassel by its loop over the upper-right corner of the black frame.",
+       "sets": {
+        "blue": "hanging by its loop over the upper-right corner of the black frame"
+       },
+       "details": []
+      },
+      {
+       "id": "orange",
+       "text": "A hand hangs the charm with the orange cord by its loop over the upper-right corner of the wooden frame.",
+       "sets": {
+        "orange": "hanging by its loop over the upper-right corner of the wooden frame"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "blue": "hanging by its loop over the upper-right corner of the black frame",
+      "orange": "hanging by its loop over the upper-right corner of the wooden frame"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "orange",
+       "text": "A hand hangs the charm with the orange cord by its loop over the upper-right corner of the wooden frame.",
+       "sets": {
+        "orange": "hanging by its loop over the upper-right corner of the wooden frame"
+       },
+       "details": []
+      },
+      {
+       "id": "blue",
+       "text": "A hand hangs the charm with the blue tassel by its loop over the upper-right corner of the black frame.",
+       "sets": {
+        "blue": "hanging by its loop over the upper-right corner of the black frame"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "blue": "hanging by its loop over the upper-right corner of the black frame",
+      "orange": "hanging by its loop over the upper-right corner of the wooden frame"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "An empty black frame on the left and an empty light wooden frame on the right lean against the back of a tan leather couch.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "two",
+     "kind": "scene",
+     "text": "Only two bird charms appear.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref1",
+     "kind": "reference",
+     "text": "The charms look like the fabric bird charms in {image}.",
+     "weight": "core",
+     "ref": "four_fabric_bird_charms_with_tassels"
+    },
+    {
+     "id": "ref2",
+     "kind": "reference",
+     "text": "The frames and the couch look like those in {image}.",
+     "weight": "core",
+     "ref": "black_and_light_wood_empty_picture_frames"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the couch, the two frames, the two charms and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "blue",
+     "orange"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R05_MRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R05_MRVG.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "MRVG-Commutativity-10",
+   "task": "MRVG",
+   "law": "Commutativity",
+   "prompt_sha256": "49a890446fc0bac9d046d8689236b96849aabcbe99df19e2060448d5b017186a",
+   "slots": [
+    {
+     "id": "mint",
+     "question": "What lies on the left half of the cutting board?",
+     "values": [
+      "nothing",
+      "one mint stem",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "basil",
+     "question": "Where is the potted holy basil plant?",
+     "values": [
+      "on the table to the right of the board",
+      "on the right half of the board",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "mint": "nothing",
+    "basil": "on the table to the right of the board"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "mint",
+       "text": "A hand lifts one mint stem out of the bowl and lays it on the left half of the board.",
+       "sets": {
+        "mint": "one mint stem"
+       },
+       "details": []
+      },
+      {
+       "id": "basil",
+       "text": "A hand moves the potted basil plant onto the right half of the board.",
+       "sets": {
+        "basil": "on the right half of the board"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "mint": "one mint stem",
+      "basil": "on the right half of the board"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "basil",
+       "text": "A hand moves the potted basil plant onto the right half of the board.",
+       "sets": {
+        "basil": "on the right half of the board"
+       },
+       "details": []
+      },
+      {
+       "id": "mint",
+       "text": "A hand lifts one mint stem out of the bowl and lays it on the left half of the board.",
+       "sets": {
+        "mint": "one mint stem"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "mint": "one mint stem",
+      "basil": "on the right half of the board"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "An empty wooden cutting board lies in the middle of a wooden kitchen table, with a steel bowl of mint stems in water to its left.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "pot",
+     "kind": "scene",
+     "text": "The basil plant is in a small clay pot.",
+     "weight": "detail"
+    },
+    {
+     "id": "bowl",
+     "kind": "keep",
+     "text": "The steel bowl stays to the left of the board.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref1",
+     "kind": "reference",
+     "text": "The basil plant looks like the holy basil plant in {image}.",
+     "weight": "core",
+     "ref": "holy_basil_plant_top"
+    },
+    {
+     "id": "ref2",
+     "kind": "reference",
+     "text": "The bowl and the mint look like the mint stems in the steel bowl in {image}.",
+     "weight": "core",
+     "ref": "mint_stems_in_a_steel_bowl"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the table, the board, the bowl, the mint, the basil plant in its clay pot and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "mint",
+     "basil"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R05_MRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R05_MRVG.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "MRVG-Idempotence-01",
+   "task": "MRVG",
+   "law": "Idempotence",
+   "prompt_sha256": "f645f45d41b458abc0bfde87db56639aa50520454ff6857684d6a4ebc208816b",
+   "slots": [
+    {
+     "id": "dog",
+     "question": "Where is the clay dog figurine?",
+     "values": [
+      "at the left end of the lowest shelf",
+      "in the middle of the middle shelf",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "dog": "at the left end of the lowest shelf"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "move",
+       "text": "A hand lifts the figurine and sets it down in the middle of the middle shelf.",
+       "sets": {
+        "dog": "in the middle of the middle shelf"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The hand leaves."
+        }
+       ]
+      },
+      {
+       "id": "repeat",
+       "text": "A hand puts the figurine in the middle of the middle shelf once more.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "dog": "in the middle of the middle shelf"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "Three open light wooden shelves fill the frame, seen from the front.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "empty",
+     "kind": "scene",
+     "text": "The other shelves are empty.",
+     "weight": "detail",
+     "when": "start"
+    },
+    {
+     "id": "size",
+     "kind": "scene",
+     "text": "The figurine is about a fifth of the frame wide.",
+     "weight": "detail"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The camera holds still.",
+     "weight": "detail"
+    },
+    {
+     "id": "cut",
+     "kind": "cutout",
+     "text": "No mirror or bedroom appears.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref1",
+     "kind": "reference",
+     "text": "The shelf unit looks like the open light wooden shelf unit in {image}.",
+     "weight": "core",
+     "ref": "open_wooden_shelf_unit_with_empty_shelves"
+    },
+    {
+     "id": "ref2",
+     "kind": "reference",
+     "text": "The figurine looks like the ochre clay dog figurine in {image}.",
+     "weight": "core",
+     "ref": "ochre_clay_dog_figurine_in_play_bow"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the shelf unit, the figurine and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R05_MRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R05_MRVG.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "MRVG-Idempotence-02",
+   "task": "MRVG",
+   "law": "Idempotence",
+   "prompt_sha256": "5605da9ee60083502ff553386d61714dbc441d273a99a7c23b652bf085bd7e18",
+   "slots": [
+    {
+     "id": "knife",
+     "question": "Where is the kitchen knife?",
+     "values": [
+      "on the table below the board",
+      "flat on the right half of the board",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "knife": "on the table below the board"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "lay",
+       "text": "A hand lays the knife flat on the right half of the board, its blade pointing away from the watermelon.",
+       "sets": {
+        "knife": "flat on the right half of the board"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "The hand puts the knife down at that spot once more.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "knife": "flat on the right half of the board"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "An oak cutting board lies in the middle of a white table with a whole striped watermelon on its left half.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "whole",
+     "kind": "keep",
+     "text": "The watermelon stays whole on the left half of the board.",
+     "weight": "core"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The table is viewed straight down and the view is steady.",
+     "weight": "detail"
+    },
+    {
+     "id": "cut",
+     "kind": "cutout",
+     "text": "No stains or scraps appear around the knife.",
+     "weight": "detail",
+     "when": "visible"
+    },
+    {
+     "id": "ref1",
+     "kind": "reference",
+     "text": "The board looks like the oak cutting board with a hole in its handle in {image}.",
+     "weight": "core",
+     "ref": "oak_cutting_board_with_hole_on_white_planks"
+    },
+    {
+     "id": "ref2",
+     "kind": "reference",
+     "text": "The knife looks like the old kitchen knife with a wooden handle in {image}.",
+     "weight": "core",
+     "ref": "old_kitchen_knife_with_wooden_handle"
+    },
+    {
+     "id": "ref3",
+     "kind": "reference",
+     "text": "The watermelon looks like the whole striped watermelon in {image}.",
+     "weight": "core",
+     "ref": "whole_striped_watermelon_on_white"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the table, the board, the watermelon, the knife and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R05_MRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R05_MRVG.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "MRVG-Idempotence-04",
+   "task": "MRVG",
+   "law": "Idempotence",
+   "prompt_sha256": "7fac435f707bc84927336563d8b5354e6acc53dfac23d49ec791127b399aceea",
+   "slots": [
+    {
+     "id": "plunger",
+     "question": "Where is the plunger of the French press?",
+     "values": [
+      "raised high",
+      "all the way down, the filter on the coffee",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "plunger": "raised high"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "push",
+       "text": "A hand pushes the plunger straight down until the filter rests on the coffee at the bottom.",
+       "sets": {
+        "plunger": "all the way down, the filter on the coffee"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "The hand pushes down on the plunger once more.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "plunger": "all the way down, the filter on the coffee"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A glass French press with ground coffee inside stands in the middle of a wooden table.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "sides",
+     "kind": "keep",
+     "text": "The heap of coffee beans stays on the left and the copper scoop full of ground coffee stays on the right.",
+     "weight": "core"
+    },
+    {
+     "id": "whole",
+     "kind": "scene",
+     "text": "The scoop is shown whole, with its wooden handle.",
+     "weight": "detail"
+    },
+    {
+     "id": "cut",
+     "kind": "cutout",
+     "text": "No black mug appears.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref1",
+     "kind": "reference",
+     "text": "The French press looks like the one in {image}.",
+     "weight": "core",
+     "ref": "single_french_press"
+    },
+    {
+     "id": "ref2",
+     "kind": "reference",
+     "text": "The beans look like the roasted coffee beans in {image}.",
+     "weight": "core",
+     "ref": "coffee_beans"
+    },
+    {
+     "id": "ref3",
+     "kind": "reference",
+     "text": "The scoop looks like the copper coffee scoop in {image}.",
+     "weight": "core",
+     "ref": "coffee_scoop_with_grounds"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the table, the French press, the beans, the scoop, the ground coffee and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R05_MRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R05_MRVG.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "MRVG-Idempotence-05",
+   "task": "MRVG",
+   "law": "Idempotence",
+   "prompt_sha256": "e5f8be9d270ed163b0366a34b18d423a0944697d5fefa9d33c556e03a31d7602",
+   "slots": [
+    {
+     "id": "pen",
+     "question": "Where is the fountain pen?",
+     "values": [
+      "at an angle on the desk to the left of the paper",
+      "horizontally across the centre of the blotting paper",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "pen": "at an angle on the desk to the left of the paper"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "lay",
+       "text": "A hand lays the pen horizontally across the centre of the blotting paper.",
+       "sets": {
+        "pen": "horizontally across the centre of the blotting paper"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "The hand lays the same pen horizontally across the centre of the paper once more.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "pen": "horizontally across the centre of the blotting paper"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A creased blotting paper lies in the centre of a writing desk, with a small brown ink bottle at its upper right.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "bottle",
+     "kind": "keep",
+     "text": "The ink bottle and the paper stay the same.",
+     "weight": "detail"
+    },
+    {
+     "id": "pen",
+     "kind": "scene",
+     "text": "The pen is shown whole, with its gold nib, black grip and wooden barrel.",
+     "weight": "detail"
+    },
+    {
+     "id": "cut",
+     "kind": "cutout",
+     "text": "No second bottle, loose nibs, wax-seal stamps, handwritten page or dark paper appear.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref1",
+     "kind": "reference",
+     "text": "The ink bottle looks like the brown glass bottle with a black cap in {image}.",
+     "weight": "core",
+     "ref": "small_brown_ink_bottle"
+    },
+    {
+     "id": "ref2",
+     "kind": "reference",
+     "text": "The pen looks like the fountain pen in {image}.",
+     "weight": "core",
+     "ref": "black_fountain_pen"
+    },
+    {
+     "id": "ref3",
+     "kind": "reference",
+     "text": "The blotting paper looks like the creased sheet in {image}.",
+     "weight": "core",
+     "ref": "creased_blotting_paper_sheet"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the desk, the blotting paper, the ink bottle, the pen and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R05_MRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R05_MRVG.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "MRVG-Idempotence-07",
+   "task": "MRVG",
+   "law": "Idempotence",
+   "prompt_sha256": "6d2b390f079a5e7d6eea5e6c1257f577e5f7046f7782cf2dfa24efde3a9fbbb8",
+   "slots": [
+    {
+     "id": "stamps",
+     "question": "How many postage stamps are on the white card?",
+     "values": [
+      "none",
+      "one",
+      "two or more"
+     ],
+     "count": true
+    }
+   ],
+   "start": {
+    "stamps": "none"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "press",
+       "text": "A hand takes the square stamp with the yellow Viking ship from the pile and presses it flat onto the top-right corner of the card.",
+       "sets": {
+        "stamps": "one"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "The same stamp is pressed flat onto that corner once more.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "stamps": "one"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A blank rounded white card lies in the centre of a pink table, with a pile of postage stamps to its left and an orange THE END sample to its right.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "where",
+     "kind": "scene",
+     "text": "The stamp with the yellow Viking ship is in the top-right corner of the card.",
+     "weight": "core",
+     "when": "end"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The table is seen in a close view.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref1",
+     "kind": "reference",
+     "text": "The card looks like the blank rounded white card in {image}.",
+     "weight": "core",
+     "ref": "single_blank_rounded_white_card_on_a_pink_background"
+    },
+    {
+     "id": "ref2",
+     "kind": "reference",
+     "text": "The stamps look like the colourful vintage postage stamps in {image}.",
+     "weight": "core",
+     "ref": "collection_of_colourful_vintage_postage_stamps"
+    },
+    {
+     "id": "ref3",
+     "kind": "reference",
+     "text": "The orange sample looks like the letter stamps spelling THE END in {image}.",
+     "weight": "core",
+     "ref": "letter_stamps_spelling_the_end_on_orange_paper"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the table, the card, the stamps, the orange sample with its words and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R05_MRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R05_MRVG.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "MRVG-Idempotence-09",
+   "task": "MRVG",
+   "law": "Idempotence",
+   "prompt_sha256": "93643a4c75d78dcb5c3e1cb4513d0a742ef7846b9892831f5b4be2b6bfe63dda",
+   "slots": [
+    {
+     "id": "glass",
+     "question": "Where is the round magnifying glass?",
+     "values": [
+      "to the right of the cards",
+      "flat over the centre of the chimpanzee card",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "glass": "to the right of the cards"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "lay",
+       "text": "A hand lays the magnifying glass flat over the centre of the chimpanzee card.",
+       "sets": {
+        "glass": "flat over the centre of the chimpanzee card"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "The hand lays the magnifying glass over the centre of the chimpanzee card once more.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "glass": "flat over the centre of the chimpanzee card"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "Three equal photograph cards lie side by side on a museum display table: the orangutan skeleton on the left, the chimpanzee in the middle and the capuchin on the right.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cards",
+     "kind": "keep",
+     "text": "The three cards do not move.",
+     "weight": "detail"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The cards are seen in a close view.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref1",
+     "kind": "reference",
+     "text": "The middle card shows the chimpanzee in {image}.",
+     "weight": "core",
+     "ref": "chimpanzee_in_natural_setting"
+    },
+    {
+     "id": "ref2",
+     "kind": "reference",
+     "text": "The right card shows the white-faced capuchin in {image}.",
+     "weight": "core",
+     "ref": "white_faced_capuchin"
+    },
+    {
+     "id": "ref3",
+     "kind": "reference",
+     "text": "The left card shows the orangutan skeleton in {image}.",
+     "weight": "core",
+     "ref": "bornean_orangutan_skeleton"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the table, the three cards, the magnifying glass and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R05_MRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R05_MRVG.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "MRVG-Idempotence-10",
+   "task": "MRVG",
+   "law": "Idempotence",
+   "prompt_sha256": "dae291fb2e3a5b7b603185d68e2e1d965b93b022ac1951a8290c92a227ac7b2b",
+   "slots": [
+    {
+     "id": "stone",
+     "question": "Where is the moss-topped stone?",
+     "values": [
+      "at the front-right corner of the tray",
+      "in the centre of the tray",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "stone": "at the front-right corner of the tray"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "slide",
+       "text": "A hand slides the moss stone to the centre of the tray.",
+       "sets": {
+        "stone": "in the centre of the tray"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "The hand pushes the stone toward the centre once more, and it stays put.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "stone": "in the centre of the tray"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "Seen from above, a wide wooden tray holds a slice of pale bark with grey and yellow lichen on the left and a clump of green liverwort on the right.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "others",
+     "kind": "keep",
+     "text": "The bark and the liverwort do not move.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref1",
+     "kind": "reference",
+     "text": "The moss looks like the bright green moss in {image}.",
+     "weight": "core",
+     "ref": "bright_green_moss_on_a_stone_wall"
+    },
+    {
+     "id": "ref2",
+     "kind": "reference",
+     "text": "The lichen looks like the grey and yellow lichen in {image}.",
+     "weight": "core",
+     "ref": "grey_and_yellow_lichen_on_a_tree_trunk"
+    },
+    {
+     "id": "ref3",
+     "kind": "reference",
+     "text": "The liverwort looks like the liverwort with gemma cups in {image}.",
+     "weight": "core",
+     "ref": "liverwort_with_gemma_cups"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the tray, the bark, the moss stone, the liverwort and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R05_MRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R05_MRVG.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "MRVG-Identity-01",
+   "task": "MRVG",
+   "law": "Identity",
+   "prompt_sha256": "be38b4de5f88b9a61b8e454daaa266e08dc420916214c21e28e561a84e329469",
+   "slots": [
+    {
+     "id": "apples",
+     "question": "How many red apples are in the bowl?",
+     "values": [
+      "two or fewer",
+      "three",
+      "four or more"
+     ],
+     "count": true
+    }
+   ],
+   "start": {
+    "apples": "three"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "apples": "three"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Nothing moves, appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The bowl and the three apples stay in the same places.",
+     "weight": "core"
+    },
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A dark wooden bowl sits at the centre of an oak table top, with three red apples side by side inside it.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "size",
+     "kind": "scene",
+     "text": "The bowl is about a third of the frame wide.",
+     "weight": "detail"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The table top fills the lower part of the frame, seen from a little raised viewpoint that never moves.",
+     "weight": "detail"
+    },
+    {
+     "id": "cut",
+     "kind": "cutout",
+     "text": "No chairs or kitchen appear.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref1",
+     "kind": "reference",
+     "text": "The bowl looks like the dark wooden bowl in {image}.",
+     "weight": "core",
+     "ref": "empty_dark_wooden_bowl_from_above"
+    },
+    {
+     "id": "ref2",
+     "kind": "reference",
+     "text": "The table looks like the bare oak dining table in {image}.",
+     "weight": "core",
+     "ref": "oak_dining_table_in_wooden_kitchen"
+    },
+    {
+     "id": "ref3",
+     "kind": "reference",
+     "text": "The apples look like the red apples in {image}.",
+     "weight": "core",
+     "ref": "three_red_apples_on_white"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the table, the bowl and the three apples, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R05_MRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R05_MRVG.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "MRVG-Identity-02",
+   "task": "MRVG",
+   "law": "Identity",
+   "prompt_sha256": "a62492bdc0be9d728cc0cf796d7c063c23f62c4cc95851a94a430c4c57d232db",
+   "slots": [
+    {
+     "id": "place",
+     "question": "Where do the bottle and the bowl stand?",
+     "values": [
+      "the amber bottle at the left and the empty beech bowl at the right",
+      "in other places",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "place": "the amber bottle at the left and the empty beech bowl at the right"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "place": "the amber bottle at the left and the empty beech bowl at the right"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Nothing moves, appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "Every object stays in the same place and pose.",
+     "weight": "core"
+    },
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "An empty amber glass bottle stands at the left of a white shelf against a white wall, and an empty beech wood bowl stands at the right.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "size",
+     "kind": "scene",
+     "text": "The bottle is about half of the frame high.",
+     "weight": "detail"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The view is a still close view from the front.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref1",
+     "kind": "reference",
+     "text": "The bottle looks like the empty amber glass bottle in {image}.",
+     "weight": "core",
+     "ref": "empty_amber_glass_bottle"
+    },
+    {
+     "id": "ref2",
+     "kind": "reference",
+     "text": "The bowl looks like the empty beech wood bowl in {image}.",
+     "weight": "core",
+     "ref": "empty_beech_wood_bowl_on_terrazzo"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the shelf, the wall, the bottle and the bowl, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R05_MRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R05_MRVG.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "MRVG-Identity-03",
+   "task": "MRVG",
+   "law": "Identity",
+   "prompt_sha256": "2d01afca9fe107a81a409dbd708a193f647adf37acba1cb7e5830be22c148b06",
+   "slots": [
+    {
+     "id": "place",
+     "question": "Where are the tray, the plate and the bell?",
+     "values": [
+      "the tray across the back, the plate in front on the left, the bell in front on the right",
+      "in other places",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "place": "the tray across the back, the plate in front on the left, the bell in front on the right"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "place": "the tray across the back, the plate in front on the left, the bell in front on the right"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Nothing moves, appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "Every object stays in the same place and pose.",
+     "weight": "core"
+    },
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A long oval walnut tray lies across the back of a light wooden dining table, a white plate with a folded cream linen napkin sits in front of it on the left, and a brass hand bell stands in front of it on the right.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "light",
+     "kind": "keep",
+     "text": "The lighting and the camera stay the same.",
+     "weight": "detail"
+    },
+    {
+     "id": "cut",
+     "kind": "cutout",
+     "text": "No glass, cutlery, flower, eggs, cards, grass or seed pods appear.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref1",
+     "kind": "reference",
+     "text": "The bell looks like the brass hand bell with a wooden handle in {image}.",
+     "weight": "core",
+     "ref": "brass_bell"
+    },
+    {
+     "id": "ref2",
+     "kind": "reference",
+     "text": "The tray looks like the long oval walnut tray in {image}.",
+     "weight": "core",
+     "ref": "wooden_tray"
+    },
+    {
+     "id": "ref3",
+     "kind": "reference",
+     "text": "The napkin and the plate look like those in {image}.",
+     "weight": "core",
+     "ref": "linen_napkin"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the table, the tray, the plate, the napkin and the bell, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R05_MRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R05_MRVG.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "MRVG-Identity-04",
+   "task": "MRVG",
+   "law": "Identity",
+   "prompt_sha256": "365e41214becd4043909654dee1e5287aed5bacf3430a98802a2f3fc32cbd072",
+   "slots": [
+    {
+     "id": "place",
+     "question": "Where are the pot, the trowel and the watering can?",
+     "values": [
+      "the pot on its side at the back, the trowel at the front left, the can at the front right",
+      "in other places",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "place": "the pot on its side at the back, the trowel at the front left, the can at the front right"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "place": "the pot on its side at the back, the trowel at the front left, the can at the front right"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Nothing moves, appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "Every object stays in the same place and pose.",
+     "weight": "core"
+    },
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "On a wooden potting bench, a large rounded terracotta pot lies on its side at the back with its mouth facing right, a metal trowel with a black handle lies at the front left and a grey galvanised watering can stands at the front right.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "light",
+     "kind": "keep",
+     "text": "The lighting and the camera stay the same.",
+     "weight": "detail"
+    },
+    {
+     "id": "cut",
+     "kind": "cutout",
+     "text": "No plant, brass pot or wooden board appears.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref1",
+     "kind": "reference",
+     "text": "The trowel looks like the metal garden trowel in {image}.",
+     "weight": "core",
+     "ref": "metal_garden_trowel_with_black_handle"
+    },
+    {
+     "id": "ref2",
+     "kind": "reference",
+     "text": "The pot looks like the terracotta pot in {image}.",
+     "weight": "core",
+     "ref": "terracotta_pot"
+    },
+    {
+     "id": "ref3",
+     "kind": "reference",
+     "text": "The watering can looks like the galvanised metal watering can in {image}.",
+     "weight": "core",
+     "ref": "galvanised_metal_watering_can"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the bench, the pot, the trowel and the watering can, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R05_MRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R05_MRVG.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "MRVG-Identity-06",
+   "task": "MRVG",
+   "law": "Identity",
+   "prompt_sha256": "83149c47ac7137c08ce14cc8c26cb55a14551deab5ecf8626dc37309d9d03167",
+   "slots": [
+    {
+     "id": "needle",
+     "question": "Where does the red tip of the compass needle point?",
+     "values": [
+      "down and to the left",
+      "another way",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "needle": "down and to the left"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "needle": "down and to the left"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Nothing moves, appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "Every object stays in the same place and pose.",
+     "weight": "core"
+    },
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "On a wooden table, a silver compass with a black dial stands on its edge near the left end, an open cream linen pouch with a black drawstring lies at the centre and five wooden spools stand near the right end.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "spools",
+     "kind": "scene",
+     "text": "From left to right the spools have dark green, yellow, navy, pale pink and orange thread, largest to smallest.",
+     "weight": "detail"
+    },
+    {
+     "id": "light",
+     "kind": "keep",
+     "text": "The lighting and the camera stay the same.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref1",
+     "kind": "reference",
+     "text": "The compass looks like the pocket compass in {image}.",
+     "weight": "core",
+     "ref": "pocket_compass"
+    },
+    {
+     "id": "ref2",
+     "kind": "reference",
+     "text": "The pouch looks like the linen pouch in {image}.",
+     "weight": "core",
+     "ref": "linen_pouch"
+    },
+    {
+     "id": "ref3",
+     "kind": "reference",
+     "text": "The spools look like the wooden thread spools in {image}.",
+     "weight": "core",
+     "ref": "wooden_spool"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the table, the compass, the pouch and the five spools, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R05_MRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R05_MRVG.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "MRVG-Identity-08",
+   "task": "MRVG",
+   "law": "Identity",
+   "prompt_sha256": "e4e33596f4445324ef475480ee81608dde38f0de793a1895d4f0fc427d1da0bb",
+   "slots": [
+    {
+     "id": "place",
+     "question": "How are the figures arranged on the shelf?",
+     "values": [
+      "Japanese dolls at the left, alebrije fish in the centre, matryoshka dolls at the right",
+      "in another arrangement",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "place": "Japanese dolls at the left, alebrije fish in the centre, matryoshka dolls at the right"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "place": "Japanese dolls at the left, alebrije fish in the centre, matryoshka dolls at the right"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Nothing moves, appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "Every object stays in the same place and pose.",
+     "weight": "core"
+    },
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "On one dark wooden display shelf, two Japanese dolls stand on black stands at the left, a blue alebrije fish lies in the centre and three yellow-and-blue matryoshka dolls stand at the right.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "dolls",
+     "kind": "scene",
+     "text": "The woman doll holds a broom and the old man doll holds a rake.",
+     "weight": "detail"
+    },
+    {
+     "id": "fish",
+     "kind": "scene",
+     "text": "The fish has a purple belly and red fins and lies directly on the shelf.",
+     "weight": "detail"
+    },
+    {
+     "id": "mat",
+     "kind": "scene",
+     "text": "The matryoshka dolls go from large to small, and the middle one lies on its side.",
+     "weight": "detail"
+    },
+    {
+     "id": "light",
+     "kind": "keep",
+     "text": "The light and the camera stay the same.",
+     "weight": "detail"
+    },
+    {
+     "id": "cut",
+     "kind": "cutout",
+     "text": "No white display base appears under the fish.",
+     "weight": "detail",
+     "when": "visible"
+    },
+    {
+     "id": "ref1",
+     "kind": "reference",
+     "text": "The matryoshka dolls look like those in {image}.",
+     "weight": "core",
+     "ref": "three_matryoshka_dolls_on_black_background"
+    },
+    {
+     "id": "ref2",
+     "kind": "reference",
+     "text": "The Japanese dolls look like those in {image}.",
+     "weight": "core",
+     "ref": "two_traditional_japanese_dolls_on_wooden_shelf"
+    },
+    {
+     "id": "ref3",
+     "kind": "reference",
+     "text": "The fish looks like the alebrije fish sculpture in {image}.",
+     "weight": "core",
+     "ref": "colourful_alebrije_fish_sculpture"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the shelf, the black stands and the six figures, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R05_MRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R05_MRVG.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "MRVG-Identity-09",
+   "task": "MRVG",
+   "law": "Identity",
+   "prompt_sha256": "97f1e55c4759ea34b5155a8b07d274cdb6435097bf33d8d1af0d0a1bc9415a9e",
+   "slots": [
+    {
+     "id": "animals",
+     "question": "Where are the three animals and in what poses?",
+     "values": [
+      "fox standing on the left, penguin on its belly in the middle, seal resting on the right",
+      "in other places or poses",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "animals": "fox standing on the left, penguin on its belly in the middle, seal resting on the right"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "animals": "fox standing on the left, penguin on its belly in the middle, seal resting on the right"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Nothing moves, appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "Every object stays in the same place and pose.",
+     "weight": "core"
+    },
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "On a snowy arctic shore in sunlight, a white arctic fox stands on the snow on the left, an emperor penguin lies on its belly on the ice in the middle and a grey harp seal rests on an ice floe beside dark water on the right.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "seal",
+     "kind": "scene",
+     "text": "The seal has dark patches.",
+     "weight": "detail"
+    },
+    {
+     "id": "light",
+     "kind": "keep",
+     "text": "The snow, the light and the camera stay the same.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref1",
+     "kind": "reference",
+     "text": "The penguin looks like the emperor penguin in {image}.",
+     "weight": "core",
+     "ref": "emperor_penguin_on_ice"
+    },
+    {
+     "id": "ref2",
+     "kind": "reference",
+     "text": "The fox looks like the arctic fox in {image}.",
+     "weight": "core",
+     "ref": "arctic_fox_in_snow"
+    },
+    {
+     "id": "ref3",
+     "kind": "reference",
+     "text": "The seal looks like the harp seal in {image}.",
+     "weight": "core",
+     "ref": "harp_seal_on_ice"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the shore, the ice, the water and the three animals, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R05_MRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R05_MRVG.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "MRVG-Inverse-01",
+   "task": "MRVG",
+   "law": "Inverse",
+   "prompt_sha256": "c710996e753eb3092812aedf3ef6a578b7b5c3420bc57edbaad68ee65c34f364",
+   "slots": [
+    {
+     "id": "lamp",
+     "question": "Where is the green table lamp?",
+     "values": [
+      "on the floor to the left of the side table",
+      "in the middle of the marble top",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "lamp": "on the floor to the left of the side table"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "up",
+       "text": "A hand lifts the lamp and sets it in the middle of the marble top of the side table.",
+       "sets": {
+        "lamp": "in the middle of the marble top"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The hand leaves."
+        }
+       ]
+      },
+      {
+       "id": "down",
+       "text": "The hand lifts the lamp off the table and sets it on the floor at its start place to the left.",
+       "sets": {
+        "lamp": "on the floor to the left of the side table"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "lamp": "on the floor to the left of the side table"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A silver carved side table with a bare cream marble top stands on a parquet floor in front of a plain brown wall.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "bare",
+     "kind": "scene",
+     "text": "The marble top is bare.",
+     "weight": "core",
+     "when": "end"
+    },
+    {
+     "id": "off",
+     "kind": "scene",
+     "text": "The lamp is switched off.",
+     "weight": "detail"
+    },
+    {
+     "id": "size",
+     "kind": "scene",
+     "text": "The table is about half as high as the frame.",
+     "weight": "detail"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The shot is frontal and fixed.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref1",
+     "kind": "reference",
+     "text": "The lamp looks like the green ceramic table lamp with the pleated teal shade in {image}.",
+     "weight": "core",
+     "ref": "green_ceramic_table_lamp_with_pleated_teal_shade"
+    },
+    {
+     "id": "ref2",
+     "kind": "reference",
+     "text": "The side table looks like the silver carved side table in {image}.",
+     "weight": "core",
+     "ref": "silver_carved_side_table_with_marble_top"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the floor, the wall, the side table, the lamp and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R05_MRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R05_MRVG.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "MRVG-Inverse-03",
+   "task": "MRVG",
+   "law": "Inverse",
+   "prompt_sha256": "cb5244d7f22748eac85e7864481321bc795ebcc1723b085a0282dbd03a8ae5a5",
+   "slots": [
+    {
+     "id": "hat",
+     "question": "Where is the straw hat?",
+     "values": [
+      "on the table to the right of the suitcase",
+      "on the middle of the suitcase lid",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "hat": "on the table to the right of the suitcase"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "on",
+       "text": "A hand picks up the straw hat and sets it on the middle of the suitcase lid.",
+       "sets": {
+        "hat": "on the middle of the suitcase lid"
+       },
+       "details": []
+      },
+      {
+       "id": "off",
+       "text": "The hand lifts the hat off the lid and puts it on the table to the right of the suitcase, where it started.",
+       "sets": {
+        "hat": "on the table to the right of the suitcase"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "hat": "on the table to the right of the suitcase"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A closed vintage suitcase with grey canvas panels and brown leather trim lies flat on a wooden table with its lid facing up.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "lid",
+     "kind": "scene",
+     "text": "Nothing lies on the suitcase lid.",
+     "weight": "core",
+     "when": "end"
+    },
+    {
+     "id": "cut",
+     "kind": "cutout",
+     "text": "No plant basket appears.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref1",
+     "kind": "reference",
+     "text": "The suitcase looks like the closed vintage suitcase in {image}.",
+     "weight": "core",
+     "ref": "closed_vintage_suitcase"
+    },
+    {
+     "id": "ref2",
+     "kind": "reference",
+     "text": "The hat looks like the woven straw hat with a black band in {image}.",
+     "weight": "core",
+     "ref": "woven_straw_hat_with_black_band"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the table, the suitcase, the hat and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R05_MRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R05_MRVG.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "MRVG-Inverse-06",
+   "task": "MRVG",
+   "law": "Inverse",
+   "prompt_sha256": "f6e13626e9537369ee14c91ebbb8575293817115f4d19a7fc3071bd51c241f57",
+   "slots": [
+    {
+     "id": "towel",
+     "question": "Where is the rolled white towel?",
+     "values": [
+      "on the table to the left of the basket",
+      "in the basket",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "mug",
+     "question": "Where is the red enamel mug?",
+     "values": [
+      "on the table to the right of the basket",
+      "in the basket",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "towel": "on the table to the left of the basket",
+    "mug": "on the table to the right of the basket"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "in",
+       "text": "A hand puts the towel and the mug into the basket.",
+       "sets": {
+        "towel": "in the basket",
+        "mug": "in the basket"
+       },
+       "details": []
+      },
+      {
+       "id": "out",
+       "text": "The hand lifts both out and returns them to their exact starting positions.",
+       "sets": {
+        "towel": "on the table to the left of the basket",
+        "mug": "on the table to the right of the basket"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "towel": "on the table to the left of the basket",
+      "mug": "on the table to the right of the basket"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "An empty wicker basket stands in the centre of a table.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "empty",
+     "kind": "scene",
+     "text": "The basket is empty.",
+     "weight": "core",
+     "when": "end"
+    },
+    {
+     "id": "whole",
+     "kind": "scene",
+     "text": "The towel roll is shown whole.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref1",
+     "kind": "reference",
+     "text": "The basket looks like the wicker basket in {image}.",
+     "weight": "core",
+     "ref": "wicker_basket"
+    },
+    {
+     "id": "ref2",
+     "kind": "reference",
+     "text": "The towel looks like the rolled white towel in {image}.",
+     "weight": "core",
+     "ref": "rolled_towel"
+    },
+    {
+     "id": "ref3",
+     "kind": "reference",
+     "text": "The mug looks like the red enamel mug in {image}.",
+     "weight": "core",
+     "ref": "red_enamel_mug"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the table, the basket, the towel, the mug and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R05_MRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R05_MRVG.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "MRVG-Inverse-07",
+   "task": "MRVG",
+   "law": "Inverse",
+   "prompt_sha256": "3f43f29f3cbc08d70e0b0536e748ae6c808921a7e18f0f304d6a08cfa4dd19ef",
+   "slots": [
+    {
+     "id": "env",
+     "question": "Where is the brown kraft envelope that the hand moves?",
+     "values": [
+      "standing in the right file holder",
+      "lying flat inside the clear tray",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "env": "standing in the right file holder"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "out",
+       "text": "A hand lifts one brown kraft envelope out of the right file holder and lays it flat inside the tray.",
+       "sets": {
+        "env": "lying flat inside the clear tray"
+       },
+       "details": []
+      },
+      {
+       "id": "back",
+       "text": "The hand lifts the envelope out of the tray and stands it in the right file holder.",
+       "sets": {
+        "env": "standing in the right file holder"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "env": "standing in the right file holder"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "Two white magazine file holders filled with papers stand at the back of a white table, with brown kraft envelopes in the right holder and an empty clear tray in front of them.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "empty",
+     "kind": "scene",
+     "text": "The tray is empty.",
+     "weight": "core",
+     "when": "end"
+    },
+    {
+     "id": "cut",
+     "kind": "cutout",
+     "text": "No person or pen cup appears.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref1",
+     "kind": "reference",
+     "text": "The tray looks like the clear ribbed plastic tray in {image}.",
+     "weight": "core",
+     "ref": "clear_ribbed_plastic_tray"
+    },
+    {
+     "id": "ref2",
+     "kind": "reference",
+     "text": "The file holders look like the white magazine file holders with papers in {image}.",
+     "weight": "core",
+     "ref": "white_magazine_file_holders_with_papers"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the table, the file holders, the papers, the envelopes, the tray and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R05_MRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R05_MRVG.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "MRVG-Inverse-08",
+   "task": "MRVG",
+   "law": "Inverse",
+   "prompt_sha256": "db712a0b276cd98015aa588e7a54e1cbdf25c5e72b072544e433c20929324257",
+   "slots": [
+    {
+     "id": "fan",
+     "question": "Where is the blue patterned fan?",
+     "values": [
+      "fully open on the table to the left of the box",
+      "inside the box",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "plaque",
+     "question": "Where is the wooden wish plaque?",
+     "values": [
+      "flat on the table to the right of the box",
+      "inside the box",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "fan": "fully open on the table to the left of the box",
+    "plaque": "flat on the table to the right of the box"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "in",
+       "text": "A hand puts the fan and the wish plaque inside the box, one at a time.",
+       "sets": {
+        "fan": "inside the box",
+        "plaque": "inside the box"
+       },
+       "details": []
+      },
+      {
+       "id": "out",
+       "text": "The hand takes both out of the box and lays each one on its starting spot, with the fan still fully open.",
+       "sets": {
+        "fan": "fully open on the table to the left of the box",
+        "plaque": "flat on the table to the right of the box"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "fan": "fully open on the table to the left of the box",
+      "plaque": "flat on the table to the right of the box"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "An open cardboard box stands in the centre of a dark wooden table, with a roll of tape and white scissors in front of it on the left.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "one",
+     "kind": "scene",
+     "text": "Only one plaque appears, with its red knot and red tassel.",
+     "weight": "detail"
+    },
+    {
+     "id": "cut",
+     "kind": "cutout",
+     "text": "No cloth, photo or notebook appears around the fan.",
+     "weight": "detail",
+     "when": "visible"
+    },
+    {
+     "id": "ref1",
+     "kind": "reference",
+     "text": "The fan looks like the blue patterned folding fan in {image}.",
+     "weight": "core",
+     "ref": "blue_patterned_folding_fan"
+    },
+    {
+     "id": "ref2",
+     "kind": "reference",
+     "text": "The box, the tape and the scissors look like those in {image}.",
+     "weight": "core",
+     "ref": "open_cardboard_box_with_tape_and_scissors"
+    },
+    {
+     "id": "ref3",
+     "kind": "reference",
+     "text": "The plaque looks like one of the handwritten plaques with red tassels in {image}.",
+     "weight": "core",
+     "ref": "red_wish_tassels_hanging_in_rows"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the table, the box, the tape, the scissors, the fan, the plaque with its writing and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R05_MRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R05_MRVG.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "MRVG-Inverse-09",
+   "task": "MRVG",
+   "law": "Inverse",
+   "prompt_sha256": "a57a953bca9e91c8f0a186515bf951f12554b94b910ffc20120e52a70fadeca7",
+   "slots": [
+    {
+     "id": "squid",
+     "question": "Where does the squid hover?",
+     "values": [
+      "in open water on the right",
+      "above the left part of the reef",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "squid": "in open water on the right"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "left",
+       "text": "The squid swims to the left until it hovers above the left part of the reef.",
+       "sets": {
+        "squid": "above the left part of the reef"
+       },
+       "details": []
+      },
+      {
+       "id": "right",
+       "text": "The squid swims to the right until it hovers in its starting place.",
+       "sets": {
+        "squid": "in open water on the right"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "squid": "in open water on the right"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "On a coral reef in blue water, a large red octopus rests on the sandy bottom in the middle.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "oct",
+     "kind": "keep",
+     "text": "The octopus does not move.",
+     "weight": "core"
+    },
+    {
+     "id": "eye",
+     "kind": "scene",
+     "text": "The squid is red-brown with a silver eye.",
+     "weight": "detail"
+    },
+    {
+     "id": "cut",
+     "kind": "cutout",
+     "text": "No aquarium glass or aquarium plants appear.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref1",
+     "kind": "reference",
+     "text": "The octopus looks like the red octopus in {image}.",
+     "weight": "core",
+     "ref": "giant_pacific_octopus"
+    },
+    {
+     "id": "ref2",
+     "kind": "reference",
+     "text": "The squid looks like the bigfin reef squid in {image}.",
+     "weight": "core",
+     "ref": "reef_squid_underwater"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the reef, the water, the octopus and the squid, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R05_MRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R05_MRVG.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "MRVG-Inverse-10",
+   "task": "MRVG",
+   "law": "Inverse",
+   "prompt_sha256": "9f483ecdd5586b947714e65986e76a9cb2250367315f975012508c505deff150",
+   "slots": [
+    {
+     "id": "card",
+     "question": "Which side of the milkweed card faces up?",
+     "values": [
+      "face up",
+      "face down, its plain back showing",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "card": "face up"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "down",
+       "text": "A hand flips the milkweed card over so it lies face down in its place.",
+       "sets": {
+        "card": "face down, its plain back showing"
+       },
+       "details": []
+      },
+      {
+       "id": "up",
+       "text": "The hand flips the same card face up in the same place and the same way round as at the start.",
+       "sets": {
+        "card": "face up"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "card": "face up"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "Three equal photo cards lie face up side by side on a light wooden table: the dandelion on the left, the milkweed pod in the middle and the samaras on the right.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "order",
+     "kind": "keep",
+     "text": "The three cards stay in the same order and places.",
+     "weight": "core"
+    },
+    {
+     "id": "ref1",
+     "kind": "reference",
+     "text": "The middle card shows the open milkweed seed pod in {image}.",
+     "weight": "core",
+     "ref": "open_milkweed_seed_pod"
+    },
+    {
+     "id": "ref2",
+     "kind": "reference",
+     "text": "The right card shows the red maple samaras in {image}.",
+     "weight": "core",
+     "ref": "cluster_of_red_maple_samaras"
+    },
+    {
+     "id": "ref3",
+     "kind": "reference",
+     "text": "The left card shows the dandelion seed head in {image}.",
+     "weight": "core",
+     "ref": "dandelion_seed_head"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the table, the three cards and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R05_MRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R05_MRVG.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "MRVG-LWW-01",
+   "task": "MRVG",
+   "law": "Last-write-wins",
+   "prompt_sha256": "478aeeade2402285e30b59450f1f71ae5f1202f3f04b32f1365192bade1dc18c",
+   "slots": [
+    {
+     "id": "spot",
+     "question": "What floats on the water at the spot marked by the ring of ripples?",
+     "values": [
+      "nothing",
+      "the wooden toy raft, with no boat",
+      "the green plastic toy boat, with no raft",
+      "the raft and the boat",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "spot": "nothing"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "raft",
+       "text": "A hand sets the wooden toy raft on the water at that spot, and it floats there.",
+       "sets": {
+        "spot": "the wooden toy raft, with no boat"
+       },
+       "details": []
+      },
+      {
+       "id": "boat",
+       "text": "The hand lifts the raft out of the water and sets the green plastic toy boat at that same spot.",
+       "sets": {
+        "spot": "the green plastic toy boat, with no raft"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "spot": "the green plastic toy boat, with no raft"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "Calm blue water fills the frame, with a small ring of ripples in its middle.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The view is from a low height above the surface and holds still.",
+     "weight": "detail"
+    },
+    {
+     "id": "cut",
+     "kind": "cutout",
+     "text": "No pool appears.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref1",
+     "kind": "reference",
+     "text": "The raft looks like the wooden toy raft with the white net sail in {image}.",
+     "weight": "core",
+     "ref": "wooden_toy_raft_with_white_net_sail"
+    },
+    {
+     "id": "ref2",
+     "kind": "reference",
+     "text": "The water looks like the calm blue water with ripple rings in {image}.",
+     "weight": "core",
+     "ref": "calm_blue_water_with_ripple_rings"
+    },
+    {
+     "id": "ref3",
+     "kind": "reference",
+     "text": "The boat looks like the green and yellow plastic toy boat in {image}.",
+     "weight": "core",
+     "ref": "green_plastic_toy_boat_floating_in_pool"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the water, the raft, the boat and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R05_MRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R05_MRVG.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "MRVG-LWW-02",
+   "task": "MRVG",
+   "law": "Last-write-wins",
+   "prompt_sha256": "4e7d24d9706c5177ad5e8d0769449d67803ef31229d7dbe99cfe061008417f98",
+   "slots": [
+    {
+     "id": "platter",
+     "question": "What lies on the teal platter?",
+     "values": [
+      "nothing",
+      "a plain red paper disc, with no record",
+      "the black record with the yellow label, with no red disc",
+      "the red disc and the record",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "platter": "nothing"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "disc",
+       "text": "A hand lays a plain red paper disc, as wide as the platter, flat on the platter.",
+       "sets": {
+        "platter": "a plain red paper disc, with no record"
+       },
+       "details": []
+      },
+      {
+       "id": "record",
+       "text": "The hand lifts the red disc away and lays the black record with the yellow label on the platter.",
+       "sets": {
+        "platter": "the black record with the yellow label, with no red disc"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "platter": "the black record with the yellow label, with no red disc"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "An open portable turntable case lies on a carpet with its empty teal platter.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "size",
+     "kind": "scene",
+     "text": "The platter is about half of the frame high.",
+     "weight": "detail"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The view is straight down without camera motion.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref1",
+     "kind": "reference",
+     "text": "The turntable looks like the portable turntable with the teal platter in {image}.",
+     "weight": "core",
+     "ref": "portable_turntable_with_empty_teal_platter"
+    },
+    {
+     "id": "ref2",
+     "kind": "reference",
+     "text": "The record looks like the black vinyl record with the yellow label in {image}.",
+     "weight": "core",
+     "ref": "black_vinyl_record_with_yellow_label"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the carpet, the turntable, the red disc, the record and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R05_MRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R05_MRVG.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "MRVG-LWW-03",
+   "task": "MRVG",
+   "law": "Last-write-wins",
+   "prompt_sha256": "185bf0eebf5666d5127882a614315d2b89d19ea944684f5045066f07062ffaaa",
+   "slots": [
+    {
+     "id": "board",
+     "question": "What is stuck to the centre of the cork board?",
+     "values": [
+      "nothing",
+      "only the green sticky note",
+      "only the yellow sticky note",
+      "both notes",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "board": "nothing"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "green",
+       "text": "A hand sticks the green sticky note to the centre of the board.",
+       "sets": {
+        "board": "only the green sticky note"
+       },
+       "details": []
+      },
+      {
+       "id": "yellow",
+       "text": "The hand removes the green note and sticks the yellow sticky note in the same place.",
+       "sets": {
+        "board": "only the yellow sticky note"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "board": "only the yellow sticky note"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "An empty light-wood-framed cork board hangs flat on a plain white wall and fills most of the frame.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cut",
+     "kind": "cutout",
+     "text": "No packet of push pins appears.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref1",
+     "kind": "reference",
+     "text": "The cork board looks like the empty cork board in {image}.",
+     "weight": "core",
+     "ref": "empty_cork_board_with_light_wood_frame"
+    },
+    {
+     "id": "ref2",
+     "kind": "reference",
+     "text": "The yellow note looks like the yellow sticky note in {image}.",
+     "weight": "core",
+     "ref": "yellow_sticky_note"
+    },
+    {
+     "id": "ref3",
+     "kind": "reference",
+     "text": "The green note looks like the green sticky note in {image}.",
+     "weight": "core",
+     "ref": "green_sticky_note"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the wall, the cork board, the two sticky notes and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R05_MRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R05_MRVG.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "MRVG-LWW-04",
+   "task": "MRVG",
+   "law": "Last-write-wins",
+   "prompt_sha256": "6904ec4349ccf23304adbd73e46348280a5b1392f0520118e3351d9370c4a012",
+   "slots": [
+    {
+     "id": "heart",
+     "question": "What lies flat over the red heart of the doormat?",
+     "values": [
+      "nothing",
+      "only the brown kraft envelope",
+      "only the light blue envelope",
+      "both envelopes",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "heart": "nothing"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "brown",
+       "text": "A hand lays the brown kraft envelope flat over the red heart.",
+       "sets": {
+        "heart": "only the brown kraft envelope"
+       },
+       "details": []
+      },
+      {
+       "id": "blue",
+       "text": "The hand lifts the brown envelope away and lays the light blue envelope flat over the red heart.",
+       "sets": {
+        "heart": "only the light blue envelope"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "heart": "only the light blue envelope"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A coir doormat with a red heart lies on a grey wooden porch in front of a door.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The doormat is seen from above.",
+     "weight": "detail"
+    },
+    {
+     "id": "cut",
+     "kind": "cutout",
+     "text": "No cards, grass sprig or bark appear.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref1",
+     "kind": "reference",
+     "text": "The doormat looks like the one in {image}.",
+     "weight": "core",
+     "ref": "doormat"
+    },
+    {
+     "id": "ref2",
+     "kind": "reference",
+     "text": "The blue envelope looks like the light blue envelope in {image}.",
+     "weight": "core",
+     "ref": "blue_envelope"
+    },
+    {
+     "id": "ref3",
+     "kind": "reference",
+     "text": "The brown envelope looks like the brown kraft envelope in {image}.",
+     "weight": "core",
+     "ref": "brown_envelope"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the porch, the door, the doormat, the two envelopes and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R05_MRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R05_MRVG.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "MRVG-LWW-05",
+   "task": "MRVG",
+   "law": "Last-write-wins",
+   "prompt_sha256": "c9e56d3ff435390f11869ce9134bc5541e5524f38935e131c89ae9b3216c5909",
+   "slots": [
+    {
+     "id": "page",
+     "question": "What pin is in the top centre of the calendar page?",
+     "values": [
+      "none",
+      "only the gold thumbtack",
+      "only the blue pushpin",
+      "both pins",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "page": "none"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "gold",
+       "text": "A hand pushes the gold thumbtack through the top centre of the page into the cork.",
+       "sets": {
+        "page": "only the gold thumbtack"
+       },
+       "details": []
+      },
+      {
+       "id": "blue",
+       "text": "The hand pulls the gold thumbtack out and pushes the blue pushpin into the same hole.",
+       "sets": {
+        "page": "only the blue pushpin"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "page": "only the blue pushpin"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A close view shows the top edge of a calendar page fixed flat on a cork board, with the gold thumbtack and the blue pushpin stuck in the cork beside the page.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cut",
+     "kind": "cutout",
+     "text": "No map appears.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref1",
+     "kind": "reference",
+     "text": "The calendar page looks like the monthly calendar page in {image}.",
+     "weight": "core",
+     "ref": "monthly_wall_calendar"
+    },
+    {
+     "id": "ref2",
+     "kind": "reference",
+     "text": "The thumbtack looks like the gold thumbtack in {image}.",
+     "weight": "core",
+     "ref": "gold_thumbtack"
+    },
+    {
+     "id": "ref3",
+     "kind": "reference",
+     "text": "The pushpin looks like the blue pushpin in {image}.",
+     "weight": "core",
+     "ref": "single_blue_pushpin_on_canada_map"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the cork board, the calendar page with its print, the two pins and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R05_MRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R05_MRVG.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "MRVG-LWW-08",
+   "task": "MRVG",
+   "law": "Last-write-wins",
+   "prompt_sha256": "a40a2aee1bdd68eef9984f7c11bc67125355212c59a4d2fe8ef719e40a3fa42c",
+   "slots": [
+    {
+     "id": "plinth",
+     "question": "What stands on the round plinth?",
+     "values": [
+      "nothing",
+      "only the light blue vase and the brown vase",
+      "only the black vase with white flowers",
+      "the black vase with one or both of the other vases",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "plinth": "nothing"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "two",
+       "text": "A hand stands the light blue vase and the brown vase side by side on the plinth.",
+       "sets": {
+        "plinth": "only the light blue vase and the brown vase"
+       },
+       "details": []
+      },
+      {
+       "id": "black",
+       "text": "The hand takes both vases off and stands the black vase with white flowers in the middle of the plinth.",
+       "sets": {
+        "plinth": "only the black vase with white flowers"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "plinth": "only the black vase with white flowers"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "An empty round plinth stands in front of a blue arch and red and blue walls, with the three vases on the grey floor beside it.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cut",
+     "kind": "cutout",
+     "text": "No patterned tray appears.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref1",
+     "kind": "reference",
+     "text": "The light blue and brown vases look like those in {image}.",
+     "weight": "core",
+     "ref": "blue_and_brown_ceramic_vases"
+    },
+    {
+     "id": "ref2",
+     "kind": "reference",
+     "text": "The black vase looks like the black flower vase in {image}.",
+     "weight": "core",
+     "ref": "black_flower_vase_on_patterned_tray"
+    },
+    {
+     "id": "ref3",
+     "kind": "reference",
+     "text": "The plinth and the walls look like those in {image}.",
+     "weight": "core",
+     "ref": "round_display_plinth_before_a_blue_arch"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the floor, the blue arch, the walls, the plinth, the three vases and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R05_MRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R05_MRVG.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "MRVG-LWW-09",
+   "task": "MRVG",
+   "law": "Last-write-wins",
+   "prompt_sha256": "489dcdb37de0c0387e2db17de0c2e00c8acb9487a1e953c45ed83ff907d6d0b0",
+   "slots": [
+    {
+     "id": "frame",
+     "question": "What photo is in the centre frame?",
+     "values": [
+      "nothing",
+      "only the honeybee photo",
+      "only the monarch photo",
+      "both photos",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "bee",
+     "question": "Where is the honeybee photo?",
+     "values": [
+      "pinned at the upper left of the board",
+      "in the centre frame",
+      "set aside off the board",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "frame": "nothing",
+    "bee": "pinned at the upper left of the board"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "bee",
+       "text": "A hand unpins the honeybee photo and slides it into the empty centre frame.",
+       "sets": {
+        "frame": "only the honeybee photo",
+        "bee": "in the centre frame"
+       },
+       "details": []
+      },
+      {
+       "id": "monarch",
+       "text": "The hand takes the honeybee photo out of the frame, sets it aside off the board, and slides the monarch photo into the same frame.",
+       "sets": {
+        "frame": "only the monarch photo",
+        "bee": "set aside off the board"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "frame": "only the monarch photo",
+      "bee": "set aside off the board"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A cork display board on a wall holds an empty wooden frame in its centre, with printed photos pinned around it: the honeybee at the upper left, the leafcutter ants at the upper right and the monarch at the bottom.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "ants",
+     "kind": "keep",
+     "text": "The leafcutter ants photo stays at the upper right.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref1",
+     "kind": "reference",
+     "text": "The ants photo shows the leafcutter ants in {image}.",
+     "weight": "core",
+     "ref": "leafcutter_ant_carrying_leaf"
+    },
+    {
+     "id": "ref2",
+     "kind": "reference",
+     "text": "The honeybee photo shows the honeybee in {image}.",
+     "weight": "core",
+     "ref": "honeybee_on_flower"
+    },
+    {
+     "id": "ref3",
+     "kind": "reference",
+     "text": "The monarch photo shows the monarch butterfly in {image}.",
+     "weight": "core",
+     "ref": "monarch_butterfly_on_flower"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the wall, the cork board, the frame, the three photos, the pins and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R05_MRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R05_MRVG.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "MRVG-NonCommutativity-01",
+   "task": "MRVG",
+   "law": "Non-commutativity",
+   "prompt_sha256": "9d54a3a746ca7534972d267b457acebcf236b346ba9997725303c1c3627e6109",
+   "slots": [
+    {
+     "id": "top",
+     "question": "What shows on the top of the cake?",
+     "values": [
+      "plain sponge",
+      "only dark chocolate",
+      "red strawberry slices on dark chocolate",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "top": "plain sponge"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "a",
+       "text": "A hand lays a single layer of the red strawberry slices across the whole top of the cake, on top of whatever is already there.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "b",
+       "text": "A hand spoons the dark chocolate sauce over the whole top of the cake and spreads it into a thick layer that covers whatever is already there.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "top": "only dark chocolate"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "b",
+       "text": "A hand spoons the dark chocolate sauce over the whole top of the cake and spreads it into a thick layer that covers whatever is already there.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "a",
+       "text": "A hand lays a single layer of the red strawberry slices across the whole top of the cake, on top of whatever is already there.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "top": "red strawberry slices on dark chocolate"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A plain sponge cake stands on a white plate in the middle of a grey table, with the bowl of chocolate sauce and the bowl of strawberry slices behind it.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "size",
+     "kind": "scene",
+     "text": "The cake is about half of the frame wide.",
+     "weight": "detail"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The view is a little raised and fixed.",
+     "weight": "detail"
+    },
+    {
+     "id": "cut",
+     "kind": "cutout",
+     "text": "No wire rack, chocolates or jar appear.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref1",
+     "kind": "reference",
+     "text": "The sauce bowl and the spoon look like the glass bowl of chocolate sauce with the wooden spoon in {image}.",
+     "weight": "core",
+     "ref": "glass_bowl_of_chocolate_sauce_with_wooden_spoon"
+    },
+    {
+     "id": "ref2",
+     "kind": "reference",
+     "text": "The cake looks like the plain round sponge cake in {image}.",
+     "weight": "core",
+     "ref": "plain_sponge_cake_on_wire_rack"
+    },
+    {
+     "id": "ref3",
+     "kind": "reference",
+     "text": "The strawberry bowl looks like the white bowl of sliced strawberries in {image}.",
+     "weight": "core",
+     "ref": "white_bowl_of_sliced_strawberries"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the table, the plate, the cake, the two bowls, the strawberry slices, the chocolate sauce, the spoon and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "top"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R05_MRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R05_MRVG.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "MRVG-NonCommutativity-03",
+   "task": "MRVG",
+   "law": "Non-commutativity",
+   "prompt_sha256": "dd3ecf9f650c2c89238a3e0afcf14c235cef2b0449c0eeb93ec72aab38d4f7d7",
+   "slots": [
+    {
+     "id": "centre",
+     "question": "What shows on top at the centre of the table?",
+     "values": [
+      "the black ribbon",
+      "only the plain bag",
+      "the gold brooch on the bag",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "centre": "the black ribbon"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "a",
+       "text": "A hand sets the seahorse brooch down at the centre of the table, on top of whatever lies there.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "b",
+       "text": "A hand lays the canvas tote bag flat over the centre of the table, on top of whatever lies there.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "centre": "only the plain bag"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "b",
+       "text": "A hand lays the canvas tote bag flat over the centre of the table, on top of whatever lies there.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "a",
+       "text": "A hand sets the seahorse brooch down at the centre of the table, on top of whatever lies there.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "centre": "the gold brooch on the bag"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "On a light wooden table, the black looped ribbon lies in the centre, the cream canvas tote bag lies folded flat on the left and the gold seahorse brooch lies on the right.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cut",
+     "kind": "cutout",
+     "text": "No printed mark appears on the bag.",
+     "weight": "detail",
+     "when": "visible"
+    },
+    {
+     "id": "ref1",
+     "kind": "reference",
+     "text": "The bag looks like the plain cream canvas tote bag in {image}.",
+     "weight": "core",
+     "ref": "plain_cream_canvas_tote_bag"
+    },
+    {
+     "id": "ref2",
+     "kind": "reference",
+     "text": "The brooch looks like the gold seahorse brooch in {image}.",
+     "weight": "core",
+     "ref": "seahorse_brooch"
+    },
+    {
+     "id": "ref3",
+     "kind": "reference",
+     "text": "The ribbon looks like the black looped ribbon in {image}.",
+     "weight": "core",
+     "ref": "black_ribbon"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the table, the ribbon, the bag, the brooch and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "centre"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R05_MRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R05_MRVG.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "MRVG-NonCommutativity-06",
+   "task": "MRVG",
+   "law": "Non-commutativity",
+   "prompt_sha256": "f100e2daab7a04ad9d75e0257a671ab988e7a2bbf966b87037a8a8baab5a9c3f",
+   "slots": [
+    {
+     "id": "line",
+     "question": "Is a pale chalk line visible on the lower part of the apron?",
+     "values": [
+      "no line and no fold",
+      "no line visible, the fold covers it",
+      "a pale chalk line visible on the folded part",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "line": "no line and no fold"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "a",
+       "text": "A hand draws a thick pale chalk line across the lower part of the apron.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "b",
+       "text": "The hand folds the bottom edge of the apron up over the lower part and presses the fold flat.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "line": "no line visible, the fold covers it"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "b",
+       "text": "The hand folds the bottom edge of the apron up over the lower part and presses the fold flat.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "a",
+       "text": "A hand draws a thick pale chalk line across the lower part of the apron.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "line": "a pale chalk line visible on the folded part"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A brown canvas bib apron with dark brown straps lies flat on a work table, front side up, with the grey square chalk and the spool of black thread beside it.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "whole",
+     "kind": "scene",
+     "text": "The apron is shown whole.",
+     "weight": "detail"
+    },
+    {
+     "id": "cut",
+     "kind": "cutout",
+     "text": "No wall hook or needle appears.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref1",
+     "kind": "reference",
+     "text": "The apron looks like the brown canvas apron in {image}.",
+     "weight": "core",
+     "ref": "canvas_apron"
+    },
+    {
+     "id": "ref2",
+     "kind": "reference",
+     "text": "The chalk looks like the grey square of tailor's chalk in {image}.",
+     "weight": "core",
+     "ref": "grey_square_tailors_chalk"
+    },
+    {
+     "id": "ref3",
+     "kind": "reference",
+     "text": "The spool looks like the wooden spool of black thread in {image}.",
+     "weight": "core",
+     "ref": "black_thread_spool"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the table, the apron, the chalk, the spool and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "line"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R05_MRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R05_MRVG.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "MRVG-NonCommutativity-07",
+   "task": "MRVG",
+   "law": "Non-commutativity",
+   "prompt_sha256": "422a803798400a03eae1449c008fefd8d97b8985dfed64532b8336f651f89f35",
+   "slots": [
+    {
+     "id": "middle",
+     "question": "What shows on top in the middle of the table?",
+     "values": [
+      "nothing",
+      "only the cream sheet",
+      "the greeting card on the cream sheet",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "middle": "nothing"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "a",
+       "text": "A hand slides the greeting card to the middle of the table, on top of anything already lying there.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "b",
+       "text": "A hand slides the cream torn sheet to the middle of the table, on top of anything already lying there.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "middle": "only the cream sheet"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "b",
+       "text": "A hand slides the cream torn sheet to the middle of the table, on top of anything already lying there.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "a",
+       "text": "A hand slides the greeting card to the middle of the table, on top of anything already lying there.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "middle": "the greeting card on the cream sheet"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "On a light wooden table, the cartoon greeting card lies flat near the left edge and the larger cream sheet with the torn edge lies flat near the right edge.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cut",
+     "kind": "cutout",
+     "text": "No blue paper or lined sheet appears.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref1",
+     "kind": "reference",
+     "text": "The card looks like the cartoon greeting card in {image}.",
+     "weight": "core",
+     "ref": "cartoon_greeting_card_on_blue_paper"
+    },
+    {
+     "id": "ref2",
+     "kind": "reference",
+     "text": "The sheet looks like the cream torn paper sheet in {image}.",
+     "weight": "core",
+     "ref": "cream_torn_paper_over_lined_sheet"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the table, the card, the sheet and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "middle"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R05_MRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R05_MRVG.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "MRVG-NonCommutativity-08",
+   "task": "MRVG",
+   "law": "Non-commutativity",
+   "prompt_sha256": "d96f18ea91f5cc53664b06a604f937a1a8d6546f625bb51ba6478f5d8170a5da",
+   "slots": [
+    {
+     "id": "stack",
+     "question": "What is on the middle of the right-hand page?",
+     "values": [
+      "nothing",
+      "the gold seal on top of the ribbon",
+      "the ribbon across the gold seal",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "stack": "nothing"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "a",
+       "text": "A hand lays the red ribbon straight across the middle of the right-hand page, from side to side.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "b",
+       "text": "A hand presses one gold wax seal flat onto the middle of the right-hand page.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "stack": "the gold seal on top of the ribbon"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "b",
+       "text": "A hand presses one gold wax seal flat onto the middle of the right-hand page.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "a",
+       "text": "A hand lays the red ribbon straight across the middle of the right-hand page, from side to side.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "stack": "the ribbon across the gold seal"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "An old open book lies in the centre of a dark wooden table, with the loose red ribbon to its left and the brass seal stamp and four gold wax seals to its right.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cut",
+     "kind": "cutout",
+     "text": "No gold cloth, envelopes or clock appear.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref1",
+     "kind": "reference",
+     "text": "The book looks like the vintage open book in {image}.",
+     "weight": "core",
+     "ref": "vintage_open_book_with_vietnamese_text"
+    },
+    {
+     "id": "ref2",
+     "kind": "reference",
+     "text": "The ribbon looks like the red satin ribbon in {image}.",
+     "weight": "core",
+     "ref": "red_satin_ribbon_on_gold_cloth"
+    },
+    {
+     "id": "ref3",
+     "kind": "reference",
+     "text": "The stamp and the seals look like the brass seal stamp with gold wax seals in {image}.",
+     "weight": "core",
+     "ref": "brass_seal_stamp_with_gold_wax_seals"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the table, the book with its print, the ribbon, the stamp, the seals and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "stack"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R05_MRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R05_MRVG.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "MRVG-NonCommutativity-09",
+   "task": "MRVG",
+   "law": "Non-commutativity",
+   "prompt_sha256": "91d0de589ec8208e311076c723c13dcf71a3463f943f0f4226609187e386fd76",
+   "slots": [
+    {
+     "id": "bench",
+     "question": "What shows in the middle of the bench?",
+     "values": [
+      "nothing, the jay perches on a branch above",
+      "only the upside-down basket",
+      "the blue jay standing on top of the basket",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "bench": "nothing, the jay perches on a branch above"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "a",
+       "text": "The blue jay flies down and lands in the middle of the bench, on top of whatever is there.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "b",
+       "text": "A hand turns the wicker basket upside down over the middle of the bench, over whatever is there.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "bench": "only the upside-down basket"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "b",
+       "text": "A hand turns the wicker basket upside down over the middle of the bench, over whatever is there.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "a",
+       "text": "The blue jay flies down and lands in the middle of the bench, on top of whatever is there.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "bench": "the blue jay standing on top of the basket"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "In a woodland clearing, the golden pheasant stands on the grass left of a low wooden bench, the green-brown juvenile bowerbird stands on the grass right of it and a brown wicker basket, larger than the jay, lies beside it.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "birds",
+     "kind": "keep",
+     "text": "The pheasant and the bowerbird stay in their places.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref1",
+     "kind": "reference",
+     "text": "The bowerbird looks like the juvenile satin bowerbird in {image}.",
+     "weight": "core",
+     "ref": "juvenile_satin_bowerbird"
+    },
+    {
+     "id": "ref2",
+     "kind": "reference",
+     "text": "The jay looks like the blue jay in {image}.",
+     "weight": "core",
+     "ref": "blue_jay_on_branch"
+    },
+    {
+     "id": "ref3",
+     "kind": "reference",
+     "text": "The pheasant looks like the golden pheasant in {image}.",
+     "weight": "core",
+     "ref": "golden_pheasant_standing"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the clearing, the bench, the branch, the basket, the three birds and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "bench"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R05_MRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R05_MRVG.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "MRVG-NonCommutativity-10",
+   "task": "MRVG",
+   "law": "Non-commutativity",
+   "prompt_sha256": "4848ea4f95665572e068032eb6f4672f7d3158d9c3f310656466b569e4302ea8",
+   "slots": [
+    {
+     "id": "top",
+     "question": "Which card is on top in the middle?",
+     "values": [
+      "none, the middle is empty",
+      "the nettle card",
+      "the poison ivy card",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "top": "none, the middle is empty"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "a",
+       "text": "A hand puts the poison ivy card in the middle space, exactly on top of any card already there.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "b",
+       "text": "A hand puts the nettle card in the middle space, exactly on top of any card already there.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "top": "the nettle card"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "b",
+       "text": "A hand puts the nettle card in the middle space, exactly on top of any card already there.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "a",
+       "text": "A hand puts the poison ivy card in the middle space, exactly on top of any card already there.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "top": "the poison ivy card"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "Three same-size photo cards lie on a dark wooden table: the thorny-stem card on the left, an empty space in the middle and the poison ivy and nettle cards side by side on the right.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "thorny",
+     "kind": "keep",
+     "text": "The thorny-stem card stays on the left.",
+     "weight": "core"
+    },
+    {
+     "id": "ref1",
+     "kind": "reference",
+     "text": "The poison ivy card shows the three-leaf cluster in {image}.",
+     "weight": "core",
+     "ref": "poison_ivy_three_leaf_cluster"
+    },
+    {
+     "id": "ref2",
+     "kind": "reference",
+     "text": "The nettle card shows the stinging nettle stem in {image}.",
+     "weight": "core",
+     "ref": "stinging_nettle_stem"
+    },
+    {
+     "id": "ref3",
+     "kind": "reference",
+     "text": "The thorny-stem card shows the thorny stem with a yellow autumn leaf in {image}.",
+     "weight": "core",
+     "ref": "thorny_stem_with_yellow_autumn_leaf"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the table, the three cards and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "top"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R05_MRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R05_MRVG.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  }
+ ]
+}

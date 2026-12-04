@@ -1,0 +1,5166 @@
+{
+ "schema_version": 2,
+ "batch": "R15_C_T2V",
+ "source": "packets/R15_C_T2V.md (input-only); Tier C; dataset v2026-10-17",
+ "records": [
+  {
+   "schema_version": 2,
+   "item_id": "T2V-Commutativity-21",
+   "task": "T2V",
+   "law": "Commutativity",
+   "prompt_sha256": "755aaf81a1f96ab63f587e868a744a85e32e3930e8325f207accefe5726adf5e",
+   "slots": [
+    {
+     "id": "left",
+     "question": "What is the athlete's left arm, on the right of the frame, doing?",
+     "values": [
+      "hanging straight at the side",
+      "raised out to the side until it is horizontal",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "right",
+     "question": "What is the athlete's right arm, on the left of the frame, doing?",
+     "values": [
+      "hanging straight at the side",
+      "raised out to the side until it is horizontal",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "left": "hanging straight at the side",
+    "right": "hanging straight at the side"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "left",
+       "text": "The athlete raises the left arm, on the right of the frame, out to the side until it is horizontal, parallel to the floor.",
+       "sets": {
+        "left": "raised out to the side until it is horizontal"
+       },
+       "details": []
+      },
+      {
+       "id": "right",
+       "text": "The athlete raises the right arm, on the left of the frame, out to the side until it is horizontal, parallel to the floor.",
+       "sets": {
+        "right": "raised out to the side until it is horizontal"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "left": "raised out to the side until it is horizontal",
+      "right": "raised out to the side until it is horizontal"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "right",
+       "text": "The athlete raises the right arm, on the left of the frame, out to the side until it is horizontal, parallel to the floor.",
+       "sets": {
+        "right": "raised out to the side until it is horizontal"
+       },
+       "details": []
+      },
+      {
+       "id": "left",
+       "text": "The athlete raises the left arm, on the right of the frame, out to the side until it is horizontal, parallel to the floor.",
+       "sets": {
+        "left": "raised out to the side until it is horizontal"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "left": "raised out to the side until it is horizontal",
+      "right": "raised out to the side until it is horizontal"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "An athlete stands upright, facing the camera, with feet together and arms hanging straight at the sides, in the centre of a spacious fitness studio under bright overhead lights, framed from the thighs up.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The camera stays still.",
+     "weight": "detail"
+    },
+    {
+     "id": "feet",
+     "kind": "scene",
+     "text": "The athlete still stands upright with feet together.",
+     "weight": "detail",
+     "when": "end"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the studio and the athlete, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "left",
+     "right"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-Commutativity-22",
+   "task": "T2V",
+   "law": "Commutativity",
+   "prompt_sha256": "31ab94ad11840ed58f356ae0f78e003cefa212d3619f543d00249cd56773330e",
+   "slots": [
+    {
+     "id": "ltray",
+     "question": "What lies on the left brass tray, in front of the magenta ball?",
+     "values": [
+      "nothing",
+      "the yellow wooden star",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "rtray",
+     "question": "What lies on the right brass tray, in front of the green cube?",
+     "values": [
+      "nothing",
+      "the blue ceramic egg",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "ltray": "nothing",
+    "rtray": "nothing"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "ltray",
+       "text": "A hand places the yellow wooden star on the left brass tray.",
+       "sets": {
+        "ltray": "the yellow wooden star"
+       },
+       "details": []
+      },
+      {
+       "id": "rtray",
+       "text": "A hand places the blue ceramic egg on the right brass tray.",
+       "sets": {
+        "rtray": "the blue ceramic egg"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "ltray": "the yellow wooden star",
+      "rtray": "the blue ceramic egg"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "rtray",
+       "text": "A hand places the blue ceramic egg on the right brass tray.",
+       "sets": {
+        "rtray": "the blue ceramic egg"
+       },
+       "details": []
+      },
+      {
+       "id": "ltray",
+       "text": "A hand places the yellow wooden star on the left brass tray.",
+       "sets": {
+        "ltray": "the yellow wooden star"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "ltray": "the yellow wooden star",
+      "rtray": "the blue ceramic egg"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "On a grey tabletop seen in a close view, a magenta ball stands on the left and a green cube on the right, each with an empty round brass tray in front of it, and a yellow wooden star and a blue ceramic egg lie at the front edge of the table.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the tabletop, the ball, the cube, the two trays, the star, the egg and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "ltray",
+     "rtray"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-Commutativity-23",
+   "task": "T2V",
+   "law": "Commutativity",
+   "prompt_sha256": "69532e92d702575805421129c6cfb030bb2f0b56022aa562d110256b65f0cbde",
+   "slots": [
+    {
+     "id": "lb",
+     "question": "What colour is the water in the left beaker?",
+     "values": [
+      "clear",
+      "bright red",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "rb",
+     "question": "What colour is the water in the right beaker?",
+     "values": [
+      "clear",
+      "vivid blue",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "lb": "clear",
+    "rb": "clear"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "lb",
+       "text": "A pipette adds a few drops of crimson red dye to the left beaker, and all the water in that beaker turns bright red.",
+       "sets": {
+        "lb": "bright red"
+       },
+       "details": []
+      },
+      {
+       "id": "rb",
+       "text": "A pipette adds a few drops of cobalt blue dye to the right beaker, and all the water in that beaker turns vivid blue.",
+       "sets": {
+        "rb": "vivid blue"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "lb": "bright red",
+      "rb": "vivid blue"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "rb",
+       "text": "A pipette adds a few drops of cobalt blue dye to the right beaker, and all the water in that beaker turns vivid blue.",
+       "sets": {
+        "rb": "vivid blue"
+       },
+       "details": []
+      },
+      {
+       "id": "lb",
+       "text": "A pipette adds a few drops of crimson red dye to the left beaker, and all the water in that beaker turns bright red.",
+       "sets": {
+        "lb": "bright red"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "lb": "bright red",
+      "rb": "vivid blue"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "On a chemistry laboratory bench, two identical glass beakers of still clear water stand side by side in a close view, one on the left and one on the right, each about a quarter of the frame wide.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the bench, the two beakers, the water, the dye and a pipette, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "lb",
+     "rb"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-Commutativity-24",
+   "task": "T2V",
+   "law": "Commutativity",
+   "prompt_sha256": "8fe83b41886ccd30365d4e502d9650cc6e3b0c1febb38c882028e1e565042435",
+   "slots": [
+    {
+     "id": "ltray",
+     "question": "What is in the left felt-lined tray?",
+     "values": [
+      "nothing",
+      "the blue wooden cube",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "rtray",
+     "question": "What is in the right felt-lined tray?",
+     "values": [
+      "nothing",
+      "the red wooden cylinder",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "ltray": "nothing",
+    "rtray": "nothing"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "ltray",
+       "text": "A hand puts the blue cube into the left tray.",
+       "sets": {
+        "ltray": "the blue wooden cube"
+       },
+       "details": []
+      },
+      {
+       "id": "rtray",
+       "text": "A hand puts the red cylinder into the right tray.",
+       "sets": {
+        "rtray": "the red wooden cylinder"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "ltray": "the blue wooden cube",
+      "rtray": "the red wooden cylinder"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "rtray",
+       "text": "A hand puts the red cylinder into the right tray.",
+       "sets": {
+        "rtray": "the red wooden cylinder"
+       },
+       "details": []
+      },
+      {
+       "id": "ltray",
+       "text": "A hand puts the blue cube into the left tray.",
+       "sets": {
+        "ltray": "the blue wooden cube"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "ltray": "the blue wooden cube",
+      "rtray": "the red wooden cylinder"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "Two empty square wooden trays lined with green felt stand side by side on a polished table in a close view, with a blue wooden cube in front of the left tray and a red wooden cylinder in front of the right tray.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the table, the two trays, the cube, the cylinder and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "ltray",
+     "rtray"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-Commutativity-25",
+   "task": "T2V",
+   "law": "Commutativity",
+   "prompt_sha256": "d2d9801293231cb0f593f6a8e98df55d48ce3a05096e3eda259b14b805a61cb1",
+   "slots": [
+    {
+     "id": "lhook",
+     "question": "What hangs on the left hook of the pegboard?",
+     "values": [
+      "nothing",
+      "the red-handled saw",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "rhook",
+     "question": "What hangs on the right hook of the pegboard?",
+     "values": [
+      "nothing",
+      "the blue-handled claw hammer",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "lhook": "nothing",
+    "rhook": "nothing"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "lhook",
+       "text": "A hand lifts the red-handled saw from the bench and hangs it on the left hook of the pegboard.",
+       "sets": {
+        "lhook": "the red-handled saw"
+       },
+       "details": []
+      },
+      {
+       "id": "rhook",
+       "text": "A hand lifts the blue-handled claw hammer from the bench and hangs it on the right hook of the pegboard.",
+       "sets": {
+        "rhook": "the blue-handled claw hammer"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "lhook": "the red-handled saw",
+      "rhook": "the blue-handled claw hammer"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "rhook",
+       "text": "A hand lifts the blue-handled claw hammer from the bench and hangs it on the right hook of the pegboard.",
+       "sets": {
+        "rhook": "the blue-handled claw hammer"
+       },
+       "details": []
+      },
+      {
+       "id": "lhook",
+       "text": "A hand lifts the red-handled saw from the bench and hangs it on the left hook of the pegboard.",
+       "sets": {
+        "lhook": "the red-handled saw"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "lhook": "the red-handled saw",
+      "rhook": "the blue-handled claw hammer"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "An empty pegboard with two bare metal hooks, one near its left end and one near its right end, hangs on a white workshop wall above a wooden bench and fills most of the frame, and a red-handled saw and a blue-handled claw hammer lie side by side on the bench.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "A steady camera films from the front.",
+     "weight": "detail"
+    },
+    {
+     "id": "bench",
+     "kind": "scene",
+     "text": "The bench is empty.",
+     "weight": "detail",
+     "when": "end"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the wall, the pegboard, the hooks, the bench, the saw, the hammer and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "lhook",
+     "rhook"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-Commutativity-26",
+   "task": "T2V",
+   "law": "Commutativity",
+   "prompt_sha256": "e7b630d872b621cfde85e5f37cdc608dea3db4533454c243b020a021b526e096",
+   "slots": [
+    {
+     "id": "box",
+     "question": "Where is the red toolbox?",
+     "values": [
+      "on the bench in front of the mechanic at the left",
+      "on the bench in front of the mechanic at the right",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "hat",
+     "question": "Where is the yellow hard hat?",
+     "values": [
+      "on the bench in front of the mechanic at the left",
+      "on the head of the mechanic at the right",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "box": "on the bench in front of the mechanic at the left",
+    "hat": "on the bench in front of the mechanic at the left"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "box",
+       "text": "The mechanic at the left pushes the red toolbox across the bench to the mechanic at the right, who leaves it standing in front of himself.",
+       "sets": {
+        "box": "on the bench in front of the mechanic at the right"
+       },
+       "details": []
+      },
+      {
+       "id": "hat",
+       "text": "The mechanic at the left hands the yellow hard hat to the mechanic at the right, who puts it on his head.",
+       "sets": {
+        "hat": "on the head of the mechanic at the right"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "box": "on the bench in front of the mechanic at the right",
+      "hat": "on the head of the mechanic at the right"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "hat",
+       "text": "The mechanic at the left hands the yellow hard hat to the mechanic at the right, who puts it on his head.",
+       "sets": {
+        "hat": "on the head of the mechanic at the right"
+       },
+       "details": []
+      },
+      {
+       "id": "box",
+       "text": "The mechanic at the left pushes the red toolbox across the bench to the mechanic at the right, who leaves it standing in front of himself.",
+       "sets": {
+        "box": "on the bench in front of the mechanic at the right"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "box": "on the bench in front of the mechanic at the right",
+      "hat": "on the head of the mechanic at the right"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "Two mechanics face each other across an oak workbench in a workshop, one at the left and one at the right, with a red toolbox and a yellow hard hat on the bench in front of the mechanic at the left.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The view is a fixed medium view.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the workshop, the workbench, the two mechanics, the toolbox and the hard hat, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "box",
+     "hat"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-Commutativity-27",
+   "task": "T2V",
+   "law": "Commutativity",
+   "prompt_sha256": "57236a3e9ca408122fd99591337d46057f7e746f45a23bd07cb5941e86965a58",
+   "slots": [
+    {
+     "id": "orange",
+     "question": "Where is the orange dancer?",
+     "values": [
+      "in the row, on the right",
+      "inside the left chalk circle",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "turq",
+     "question": "Where is the turquoise dancer?",
+     "values": [
+      "in the row, on the left",
+      "inside the right chalk circle",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "orange": "in the row, on the right",
+    "turq": "in the row, on the left"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "orange",
+       "text": "The orange dancer walks along the back of the row to the left chalk circle and stands inside it.",
+       "sets": {
+        "orange": "inside the left chalk circle"
+       },
+       "details": []
+      },
+      {
+       "id": "turq",
+       "text": "The turquoise dancer walks along the front of the row to the right chalk circle and stands inside it.",
+       "sets": {
+        "turq": "inside the right chalk circle"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "orange": "inside the left chalk circle",
+      "turq": "inside the right chalk circle"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "turq",
+       "text": "The turquoise dancer walks along the front of the row to the right chalk circle and stands inside it.",
+       "sets": {
+        "turq": "inside the right chalk circle"
+       },
+       "details": []
+      },
+      {
+       "id": "orange",
+       "text": "The orange dancer walks along the back of the row to the left chalk circle and stands inside it.",
+       "sets": {
+        "orange": "inside the left chalk circle"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "orange": "inside the left chalk circle",
+      "turq": "inside the right chalk circle"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "On a grey concrete plaza, three hip hop dancers in bright tracksuits stand in a row in the middle, turquoise on the left, magenta in the centre and orange on the right, and two big white chalk circles mark the ground, one near the left edge of the frame and one near the right edge.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "A fixed camera looks at the plaza from the front.",
+     "weight": "detail"
+    },
+    {
+     "id": "mag",
+     "kind": "scene",
+     "text": "The magenta dancer stays in the centre.",
+     "weight": "detail",
+     "when": "end"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the plaza, the chalk circles and the three dancers, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "orange",
+     "turq"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-Commutativity-28",
+   "task": "T2V",
+   "law": "Commutativity",
+   "prompt_sha256": "f757d448a19d532a91dfa946b5045705cf358993d73de8c4e4adb105e7da476b",
+   "slots": [
+    {
+     "id": "lcup",
+     "question": "What stands in the left egg cup?",
+     "values": [
+      "nothing",
+      "the brown egg",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "rcup",
+     "question": "What stands in the right egg cup?",
+     "values": [
+      "nothing",
+      "the white egg",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "lcup": "nothing",
+    "rcup": "nothing"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "lcup",
+       "text": "A left hand picks up the brown egg and stands it in the left egg cup.",
+       "sets": {
+        "lcup": "the brown egg"
+       },
+       "details": []
+      },
+      {
+       "id": "rcup",
+       "text": "A right hand picks up the white egg and stands it in the right egg cup.",
+       "sets": {
+        "rcup": "the white egg"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "lcup": "the brown egg",
+      "rcup": "the white egg"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "rcup",
+       "text": "A right hand picks up the white egg and stands it in the right egg cup.",
+       "sets": {
+        "rcup": "the white egg"
+       },
+       "details": []
+      },
+      {
+       "id": "lcup",
+       "text": "A left hand picks up the brown egg and stands it in the left egg cup.",
+       "sets": {
+        "lcup": "the brown egg"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "lcup": "the brown egg",
+      "rcup": "the white egg"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A wooden table is seen in a close view with two empty white egg cups next to each other, a brown egg on the table to their left and a white egg to their right.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the table, the egg cups, the two eggs and the hands, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "lcup",
+     "rcup"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-Commutativity-29",
+   "task": "T2V",
+   "law": "Commutativity",
+   "prompt_sha256": "19529acbe93bb2c4dd9c56c970e7630fc6f01c131276da3a2a7ac1545ebdfdd5",
+   "slots": [
+    {
+     "id": "lg",
+     "question": "How full is the left tumbler?",
+     "values": [
+      "empty",
+      "half full of orange juice",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "rg",
+     "question": "How full is the right tumbler?",
+     "values": [
+      "empty",
+      "half full of orange juice",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "lg": "empty",
+    "rg": "empty"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "lg",
+       "text": "The hand pours orange juice from the pitcher into the left glass until it is half full and sets the pitcher back.",
+       "sets": {
+        "lg": "half full of orange juice"
+       },
+       "details": []
+      },
+      {
+       "id": "rg",
+       "text": "The hand pours orange juice from the pitcher into the right glass until it is half full and sets the pitcher back.",
+       "sets": {
+        "rg": "half full of orange juice"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "lg": "half full of orange juice",
+      "rg": "half full of orange juice"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "rg",
+       "text": "The hand pours orange juice from the pitcher into the right glass until it is half full and sets the pitcher back.",
+       "sets": {
+        "rg": "half full of orange juice"
+       },
+       "details": []
+      },
+      {
+       "id": "lg",
+       "text": "The hand pours orange juice from the pitcher into the left glass until it is half full and sets the pitcher back.",
+       "sets": {
+        "lg": "half full of orange juice"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "lg": "half full of orange juice",
+      "rg": "half full of orange juice"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "On a grey granite countertop, two empty clear tumblers stand next to each other, one at the left and one at the right, a glass pitcher full of orange juice stands behind them in the middle, and a hand rests beside the pitcher.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The camera films from the front at table height and does not move.",
+     "weight": "detail"
+    },
+    {
+     "id": "pitcher",
+     "kind": "scene",
+     "text": "The pitcher stands back in its place behind the glasses.",
+     "weight": "detail",
+     "when": "end"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the countertop, the two tumblers, the pitcher, the juice and the hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "lg",
+     "rg"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-Commutativity-30",
+   "task": "T2V",
+   "law": "Commutativity",
+   "prompt_sha256": "8463761ec808d788b66935f653da9a062bee477b3f0e5459086052dbf39babef",
+   "slots": [
+    {
+     "id": "lc",
+     "question": "What is in the left compartment of the cleaning caddy?",
+     "values": [
+      "nothing",
+      "the yellow sponge",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "rc",
+     "question": "What is in the right compartment of the cleaning caddy?",
+     "values": [
+      "nothing",
+      "the folded blue cloth",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "lc": "nothing",
+    "rc": "nothing"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "lc",
+       "text": "A hand places the yellow sponge inside the left compartment of the caddy.",
+       "sets": {
+        "lc": "the yellow sponge"
+       },
+       "details": []
+      },
+      {
+       "id": "rc",
+       "text": "A hand places the folded blue cloth inside the right compartment of the caddy.",
+       "sets": {
+        "rc": "the folded blue cloth"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "lc": "the yellow sponge",
+      "rc": "the folded blue cloth"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "rc",
+       "text": "A hand places the folded blue cloth inside the right compartment of the caddy.",
+       "sets": {
+        "rc": "the folded blue cloth"
+       },
+       "details": []
+      },
+      {
+       "id": "lc",
+       "text": "A hand places the yellow sponge inside the left compartment of the caddy.",
+       "sets": {
+        "lc": "the yellow sponge"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "lc": "the yellow sponge",
+      "rc": "the folded blue cloth"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "An empty white cleaning caddy with a left compartment and a right compartment stands on a wooden floor, seen close up and a little from above, with a yellow sponge and a folded blue cloth on the floor in front of it.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the floor, the caddy, the sponge, the cloth and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "lc",
+     "rc"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-Idempotence-21",
+   "task": "T2V",
+   "law": "Idempotence",
+   "prompt_sha256": "dd87f5bbc12a43040b04ad51e5de145aafc73c81413149b396adf69bbe24292d",
+   "slots": [
+    {
+     "id": "arms",
+     "question": "Where are the person's arms?",
+     "values": [
+      "resting at the sides",
+      "straight overhead with the palms pressed together",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "arms": "resting at the sides"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "The person raises both arms straight overhead until the palms press together above the head.",
+       "sets": {
+        "arms": "straight overhead with the palms pressed together"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "The person does the same raise once more.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "arms": "straight overhead with the palms pressed together"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "An athletic person stands upright in mountain pose with feet parallel and hands resting at the sides on a polished hardwood studio floor under warm morning light, seen whole from head to feet.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The camera stays still.",
+     "weight": "detail"
+    },
+    {
+     "id": "posture",
+     "kind": "scene",
+     "text": "The person still stands upright.",
+     "weight": "detail",
+     "when": "end"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the studio and the person, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-Idempotence-22",
+   "task": "T2V",
+   "law": "Idempotence",
+   "prompt_sha256": "5a9fb55f789dda6a0ef9ce91fbc0b83deb65ff268c204e0cd37044e7c0e68119",
+   "slots": [
+    {
+     "id": "mug",
+     "question": "Where is the white ceramic mug?",
+     "values": [
+      "on the desk at the right",
+      "on the cork coaster",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "mug": "on the desk at the right"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "A hand lifts the white mug and sets it down on the cork coaster.",
+       "sets": {
+        "mug": "on the cork coaster"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "The hand reaches for the mug to set it on the coaster once more and lets go.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "mug": "on the cork coaster"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "In a close view of a pale wooden desk, a cyan metal desk lamp stands on the left, a round cork coaster lies in the middle and a plain white ceramic mug stands on the right.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the desk, the lamp, the coaster, the mug and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-Idempotence-23",
+   "task": "T2V",
+   "law": "Idempotence",
+   "prompt_sha256": "d764e6b7a76f50ed67176a205d5406ffb77f5a55a838122dd58c4924e2076853",
+   "slots": [
+    {
+     "id": "water",
+     "question": "What does the water in the flask do?",
+     "values": [
+      "lies flat and still",
+      "turns in a deep funnel-shaped vortex around the spinning stir bar",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "water": "lies flat and still"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "A hand turns the black knob to the right as far as it goes, the stir bar spins and a deep funnel-shaped vortex forms in the water.",
+       "sets": {
+        "water": "turns in a deep funnel-shaped vortex around the spinning stir bar"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "The hand turns the knob to the right once more.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "water": "turns in a deep funnel-shaped vortex around the spinning stir bar"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "On a laboratory benchtop, a conical flask of clear water stands on the round plate of a white magnetic stirrer, a white stir bar rests on the bottom of the flask, the water surface is flat, and the large black knob on the front of the stirrer is turned fully to the left.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The close view stays still.",
+     "weight": "detail"
+    },
+    {
+     "id": "knob",
+     "kind": "scene",
+     "text": "The knob stays at its right stop, the vortex keeps its depth and the flask stays in its place.",
+     "weight": "detail",
+     "when": "end"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the bench, the stirrer, the flask, the water, the stir bar and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-Idempotence-24",
+   "task": "T2V",
+   "law": "Idempotence",
+   "prompt_sha256": "4d3b2f92d4225e47a53495d16fb2f53e36a341e8467ac83d56109762f48291e1",
+   "slots": [
+    {
+     "id": "lid",
+     "question": "What is the state of the sliding lid of the pencil box?",
+     "values": [
+      "slid half open, with pencils in view",
+      "slid fully shut",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "lid": "slid half open, with pencils in view"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "A hand slides the lid along its grooves until it shuts the box completely.",
+       "sets": {
+        "lid": "slid fully shut"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "The hand presses the lid toward the shut end once more.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "lid": "slid fully shut"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A wooden pencil box with a sliding lid lies on an office desk in a close view, the lid slid half open so that pencils show inside.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the desk, the pencil box, the pencils and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-Idempotence-25",
+   "task": "T2V",
+   "law": "Idempotence",
+   "prompt_sha256": "d720ecf2fce2e735ab34f174335afaa8e3eff625e8bebf0aac683706c50aae10",
+   "slots": [
+    {
+     "id": "lid",
+     "question": "What is the state of the red toolbox?",
+     "values": [
+      "its lid standing wide open",
+      "fully closed",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "lid": "its lid standing wide open"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "A hand pushes the lid down until the toolbox is fully closed.",
+       "sets": {
+        "lid": "fully closed"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "The hand pushes the lid down once more.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "lid": "fully closed"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A red metal toolbox with its hinged lid standing wide open sits in the middle of a pale wooden workbench, about half of the frame wide.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "A steady camera films from the front.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the workbench, the toolbox and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-Idempotence-26",
+   "task": "T2V",
+   "law": "Idempotence",
+   "prompt_sha256": "107c0fcb2a542de27c235ef1b4393402b292681889d1ba7c4a21503a191cd057",
+   "slots": [
+    {
+     "id": "tote",
+     "question": "Where is the blue plastic tote?",
+     "values": [
+      "held by the two couriers just above the empty middle shelf",
+      "standing on the middle shelf",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "tote": "held by the two couriers just above the empty middle shelf"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "The two couriers lower the tote together and set it on the middle shelf.",
+       "sets": {
+        "tote": "standing on the middle shelf"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "They grip the handles to set the tote on that shelf once more and let go.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "tote": "standing on the middle shelf"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "Two couriers in work gloves stand at a metal storage rack in a warehouse and hold a blue plastic storage tote between them by its side handles, just above the empty middle shelf.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The view is close and fixed.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the warehouse, the rack, the two couriers and the tote, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-Idempotence-27",
+   "task": "T2V",
+   "law": "Idempotence",
+   "prompt_sha256": "8e031a0824c6fea654e0a1bc72da5a0b0057ca38eab02e6e692f18c27d1040bb",
+   "slots": [
+    {
+     "id": "dancers",
+     "question": "Where do the three dancers stand?",
+     "values": [
+      "in a row on the left half of the floor",
+      "on the yellow marks: teal on the left mark, coral on the middle mark, violet on the right mark",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "dancers": "in a row on the left half of the floor"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "The dancers walk to the right and each one stands on one yellow mark: the teal dancer on the left mark, the coral dancer on the middle mark and the violet dancer on the right mark.",
+       "sets": {
+        "dancers": "on the yellow marks: teal on the left mark, coral on the middle mark, violet on the right mark"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "The dancers step onto those yellow marks once more.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "dancers": "on the yellow marks: teal on the left mark, coral on the middle mark, violet on the right mark"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "In a bright dance studio with a pale wooden floor, three contemporary dancers in bright teal, coral and violet outfits stand in a row on the left half of the floor, and three large yellow square marks are taped in a row on the right half.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "A fixed camera shows the whole floor from the front.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the studio, the floor, the yellow marks and the three dancers, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-Idempotence-28",
+   "task": "T2V",
+   "law": "Idempotence",
+   "prompt_sha256": "8b68d1309555c2d4666cfcc6131d5af9850c179f40ee8e5da0bfd1eadacabb5c",
+   "slots": [
+    {
+     "id": "knob",
+     "question": "Where is the red slider knob?",
+     "values": [
+      "at the left end of the slot",
+      "at the right end of the slot",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "knob": "at the left end of the slot"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "A hand pushes the red knob along the slot to its right end.",
+       "sets": {
+        "knob": "at the right end of the slot"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "The hand pushes the knob toward the right end once more.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "knob": "at the right end of the slot"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A grey metal control box stands on a workbench in a close view, and on its front a large red slider knob sits at the left end of a long horizontal slot.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the workbench, the control box, the knob and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-Idempotence-29",
+   "task": "T2V",
+   "law": "Idempotence",
+   "prompt_sha256": "1dc1acc2bae2a2129638b0016f93f91372004a9eafa138b05ad764eb0ca9d6bf",
+   "slots": [
+    {
+     "id": "stopper",
+     "question": "How does the red rubber stopper sit in the jar opening?",
+     "values": [
+      "loose and tilted, one side higher than the rim",
+      "pressed in, its top level with the glass rim all around",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "stopper": "loose and tilted, one side higher than the rim"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "The hand presses the red stopper straight down into the opening until its top is level with the glass rim all around.",
+       "sets": {
+        "stopper": "pressed in, its top level with the glass rim all around"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "The hand presses the stopper straight down once more.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "stopper": "pressed in, its top level with the glass rim all around"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A clear cylindrical glass jar full of still water stands on a light wooden counter, seen close from the front and a little above, with a red rubber stopper sitting loosely and tilted in its opening and a hand waiting beside the jar.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The frame stays locked.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the counter, the jar, the water, the stopper and the hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-Idempotence-30",
+   "task": "T2V",
+   "law": "Idempotence",
+   "prompt_sha256": "31bb71f6aa0888664b2d9dc633a4ec4f28aa57b141a76088370698e212885070",
+   "slots": [
+    {
+     "id": "door",
+     "question": "What is the state of the round glass door of the washing machine?",
+     "values": [
+      "standing wide open",
+      "shut, flat in the front of the machine",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "door": "standing wide open"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "A hand pushes the round door shut until it sits flat in the front of the machine.",
+       "sets": {
+        "door": "shut, flat in the front of the machine"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "The hand presses the middle of the shut door once more.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "door": "shut, flat in the front of the machine"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A white front-loading washing machine fills most of the frame, seen from the front, with its round glass door, hinged at the left, standing wide open and the drum empty.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the washing machine and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-Identity-21",
+   "task": "T2V",
+   "law": "Identity",
+   "prompt_sha256": "e56c3f61ec5ba7b649eb99e8f752ed670d6d9a25eb8f2ed732aa3d286e25e602",
+   "slots": [
+    {
+     "id": "pose",
+     "question": "What is the woman doing?",
+     "values": [
+      "holding a forearm plank with her body in one straight line",
+      "in another pose",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "pose": "holding a forearm plank with her body in one straight line"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "pose": "holding a forearm plank with her body in one straight line"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Nothing moves, appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "She keeps her plank pose, and the blue mat, the sunlight on the floor and the camera stay the same.",
+     "weight": "core"
+    },
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "In a sunlit studio with a wooden floor, a woman in a grey top and black leggings holds a forearm plank on a blue exercise mat, her forearms and toes on the mat and her body in one straight line, seen from the side.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The view is a fixed medium view.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the studio, the mat and the woman, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-Identity-22",
+   "task": "T2V",
+   "law": "Identity",
+   "prompt_sha256": "f4ab337db06250256c8532773ac7a179e470da358bda8edc6a031e53ec02207e",
+   "slots": [
+    {
+     "id": "vase",
+     "question": "What colour is the vase, and what does it hold?",
+     "values": [
+      "electric blue, filled with yellow sunflowers",
+      "another colour or other flowers",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "vase": "electric blue, filled with yellow sunflowers"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "vase": "electric blue, filled with yellow sunflowers"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Nothing moves, appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The blue glaze of the vase, the yellow petals, the crimson lacquer of the tray, the soft shadows and the camera angle stay the same.",
+     "weight": "core"
+    },
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "On a bright art studio tabletop, an electric blue ceramic vase filled with fresh yellow sunflowers stands directly beside a glossy crimson red lacquered tray under clear natural window light, all of them whole in a close view.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The camera stays steady.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the tabletop, the vase, the sunflowers and the tray, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-Identity-23",
+   "task": "T2V",
+   "law": "Identity",
+   "prompt_sha256": "042df3161a19ef1ca8c32fdfb91635ce529ef2ab29f53a8c4d83513781fcdc28",
+   "slots": [
+    {
+     "id": "liquid",
+     "question": "What colour is the liquid in the beaker?",
+     "values": [
+      "bright blue",
+      "another colour",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "liquid": "bright blue"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "liquid": "bright blue"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Nothing moves, appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The blue liquid, the beaker, the rod, the balance, the light and the camera stay the same.",
+     "weight": "core"
+    },
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "On a white laboratory bench, a glass beaker of bright blue liquid stands in the middle with a glass stirring rod resting in it, and a small digital balance with an empty steel pan stands to its right.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The view is close and fixed.",
+     "weight": "detail"
+    },
+    {
+     "id": "pan",
+     "kind": "scene",
+     "text": "The steel pan of the balance stays empty.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the bench, the beaker, the liquid, the rod and the balance, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-Identity-24",
+   "task": "T2V",
+   "law": "Identity",
+   "prompt_sha256": "59b35f29addc9b2e3e4af01ddefe97ea2f09a1635b79f6b4b9cad78b4ed9d398",
+   "slots": [
+    {
+     "id": "beam",
+     "question": "What is the beam of the balance scale doing?",
+     "values": [
+      "level, with the two pans hanging still at equal height",
+      "tilted to one side",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "beam": "level, with the two pans hanging still at equal height"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "beam": "level, with the two pans hanging still at equal height"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Nothing moves, appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The level beam, the still pans, the row of weights, the brass reflections and the camera stay the same.",
+     "weight": "core"
+    },
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "An antique brass equal-arm balance scale stands motionless on a dark polished wooden table, its beam level and its two pans hanging still at equal height, with a row of small cylindrical brass weights, from the largest to the smallest, in front of it under warm indoor light.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The fixed camera looks at the scale up close from the front, so it takes up most of the frame.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the table, the balance scale and the weights, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-Identity-25",
+   "task": "T2V",
+   "law": "Identity",
+   "prompt_sha256": "e64321d4c5e7415e8d65d386ff7ad063c5a44740897352285844f30ff6bfd432",
+   "slots": [
+    {
+     "id": "tip",
+     "question": "Where is the tip of the fine screwdriver?",
+     "values": [
+      "resting in a brass screw of the clockwork frame",
+      "away from the frame",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "tip": "resting in a brass screw of the clockwork frame"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "tip": "resting in a brass screw of the clockwork frame"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Nothing moves, appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "Both hands, the clockwork frame, the screwdriver, the light and the camera stay the same.",
+     "weight": "core"
+    },
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "In a close view of a wooden workbench, the left hand steadies a small brass clockwork frame with visible gears, and the right hand holds a fine screwdriver with its tip resting in a brass screw of the frame.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The camera is fixed.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the workbench, the two hands, the clockwork frame and the screwdriver, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-Identity-26",
+   "task": "T2V",
+   "law": "Identity",
+   "prompt_sha256": "0f476222a11ddac6b5323f2c6ae03f3aa01f09788a61ccd874a854d576d0c044",
+   "slots": [
+    {
+     "id": "bowl",
+     "question": "Where is the large white bowl of green salad?",
+     "values": [
+      "on the middle of the counter, held by both cooks",
+      "somewhere else",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "bowl": "on the middle of the counter, held by both cooks"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "bowl": "on the middle of the counter, held by both cooks"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Nothing moves, appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The two cooks, their hands on the bowl, the salad, the counter and the camera stay the same.",
+     "weight": "core"
+    },
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "Two cooks in white aprons stand at the two ends of a stainless steel kitchen counter and hold one large white bowl of green salad between them, each with both hands on its rim, the bowl resting on the middle of the counter and about a third of the frame wide.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "A fixed camera frames them closely, face on.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the kitchen counter, the two cooks, the bowl and the salad, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-Identity-27",
+   "task": "T2V",
+   "law": "Identity",
+   "prompt_sha256": "945dd3508e1c599c693efe52ab27320b3cf5867c16fe5faf70ac28e3a941e96f",
+   "slots": [
+    {
+     "id": "line",
+     "question": "How do the three dancers stand?",
+     "values": [
+      "in a slanting line: yellow nearest at the front left, red in the middle, blue farthest at the back right",
+      "in another arrangement",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "line": "in a slanting line: yellow nearest at the front left, red in the middle, blue farthest at the back right"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "line": "in a slanting line: yellow nearest at the front left, red in the middle, blue farthest at the back right"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Nothing moves, appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The three dancers, their places, their standing poses, the light and the camera stay the same.",
+     "weight": "core"
+    },
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "On a polished wooden dance floor in a bright studio, three dancers stand still in a slanting line from the front left to the back right, the nearest in a yellow tunic, the middle one in a red tunic and the farthest in a blue tunic, seen from head to foot.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The camera is fixed.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the studio, the floor and the three dancers, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-Identity-28",
+   "task": "T2V",
+   "law": "Identity",
+   "prompt_sha256": "0ada16374337af900ef2d74ea34d1b3dd90880664f7d2481855aabcf5a1a5ab7",
+   "slots": [
+    {
+     "id": "chisel",
+     "question": "What is the flat wood chisel doing?",
+     "values": [
+      "resting with its edge on the top of the block, not cutting",
+      "cutting into the block",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "chisel": "resting with its edge on the top of the block, not cutting"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "chisel": "resting with its edge on the top of the block, not cutting"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Nothing moves, appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "Both hands, the block, the chisel, the shavings and the camera stay the same.",
+     "weight": "core"
+    },
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "On a pale pine workbench, seen close from the front and a little above, a left hand holds a rectangular block of light wood flat on the bench, a right hand holds a flat wood chisel with its edge resting on the top of the block, and a few curled wood shavings lie beside the block.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The view is fixed.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the workbench, the hands, the block, the chisel and the shavings, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-Identity-29",
+   "task": "T2V",
+   "law": "Identity",
+   "prompt_sha256": "961021e0d4c8d6c27bb5adf831311b8a70d1016d94d8ab47e4b59319c6399d7a",
+   "slots": [
+    {
+     "id": "surface",
+     "question": "What is the surface of the blue liquid doing?",
+     "values": [
+      "still, with a flat horizontal meniscus",
+      "moving",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "surface": "still, with a flat horizontal meniscus"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "surface": "still, with a flat horizontal meniscus"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Nothing moves, appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The beaker, the calm blue surface, the bench and the eye-level framing stay the same.",
+     "weight": "core"
+    },
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A clear cylindrical glass beaker, half filled with still blue liquid with a flat horizontal meniscus, stands on a matte black laboratory bench.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The framing is steady and at eye level.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the bench, the beaker and the blue liquid, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-Identity-30",
+   "task": "T2V",
+   "law": "Identity",
+   "prompt_sha256": "d0b82ee36770bd846e4b7023d0abdd7f6371e894c51f6e309ce190c2e978e218",
+   "slots": [
+    {
+     "id": "bottle",
+     "question": "Where is the spray bottle of blue glass cleaner?",
+     "values": [
+      "standing upright beside the empty drinking glass",
+      "moved or tipped over",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "bottle": "standing upright beside the empty drinking glass"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "bottle": "standing upright beside the empty drinking glass"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Nothing moves, appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The spray bottle, the level of the blue liquid, the drinking glass and the camera stay the same.",
+     "weight": "core"
+    },
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A spray bottle of blue glass cleaner with a white trigger stands upright on a dark grey stone countertop beside an empty clear drinking glass, in soft daylight and in a close view.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the countertop, the spray bottle and the drinking glass, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-Inverse-21",
+   "task": "T2V",
+   "law": "Inverse",
+   "prompt_sha256": "dc48ade331cec8213914e42e259bc42e042bc70f1cfddd16b4f3c5831a4a1126",
+   "slots": [
+    {
+     "id": "pose",
+     "question": "What pose does the woman hold?",
+     "values": [
+      "a deep lunge, front knee bent, both arms straight up overhead",
+      "standing with the front leg straight and both hands on the hips",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "pose": "a deep lunge, front knee bent, both arms straight up overhead"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "go",
+       "text": "She straightens her front leg and lowers both hands onto her hips.",
+       "sets": {
+        "pose": "standing with the front leg straight and both hands on the hips"
+       },
+       "details": []
+      },
+      {
+       "id": "back",
+       "text": "She bends her front knee and stretches both arms straight up overhead, back in the lunge pose.",
+       "sets": {
+        "pose": "a deep lunge, front knee bent, both arms straight up overhead"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "pose": "a deep lunge, front knee bent, both arms straight up overhead"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "In a studio, a woman stands in a deep lunge on a green exercise mat with her front knee bent and both arms stretched straight up overhead, seen from the side.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The full-body view is fixed.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the studio, the mat and the woman, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-Inverse-22",
+   "task": "T2V",
+   "law": "Inverse",
+   "prompt_sha256": "c3972934ddd4147348304d2c1aa65ae8941a94b27b65a213531265d80255536a",
+   "slots": [
+    {
+     "id": "left",
+     "question": "What colour is the cup on the left?",
+     "values": [
+      "canary yellow",
+      "royal blue",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "right",
+     "question": "What colour is the cup on the right?",
+     "values": [
+      "royal blue",
+      "canary yellow",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "left": "canary yellow",
+    "right": "royal blue"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "swap",
+       "text": "Two hands lift the cups and swap their places, so the royal blue cup stands on the left and the canary yellow cup on the right.",
+       "sets": {
+        "left": "royal blue",
+        "right": "canary yellow"
+       },
+       "details": []
+      },
+      {
+       "id": "back",
+       "text": "The hands swap the two cups back, so the canary yellow cup stands on the left and the royal blue cup on the right, and the hands leave the frame.",
+       "sets": {
+        "left": "canary yellow",
+        "right": "royal blue"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "left": "canary yellow",
+      "right": "royal blue"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "Two smooth porcelain tea cups stand side by side on a clean studio table in a close view, each about a fifth of the frame wide, the left one glazed canary yellow and the right one royal blue, under bright diffuse light.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "nohand",
+     "kind": "scene",
+     "text": "No hand is in view.",
+     "weight": "detail",
+     "when": "end"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the table, the two cups and the hands, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-Inverse-23",
+   "task": "T2V",
+   "law": "Inverse",
+   "prompt_sha256": "6a3532c974e864689804d2ea44c06d42fa2906f73c7d73673f31225c37a4d984",
+   "slots": [
+    {
+     "id": "funnel",
+     "question": "Where is the white plastic funnel?",
+     "values": [
+      "lying on the table to the right of the flask",
+      "standing upright in the mouth of the flask",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "funnel": "lying on the table to the right of the flask"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "go",
+       "text": "A gloved hand picks up the funnel and sets it upright in the mouth of the flask.",
+       "sets": {
+        "funnel": "standing upright in the mouth of the flask"
+       },
+       "details": []
+      },
+      {
+       "id": "back",
+       "text": "The hand lifts the funnel out of the flask and lays it back on the table to the right of the flask.",
+       "sets": {
+        "funnel": "lying on the table to the right of the flask"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "funnel": "lying on the table to the right of the flask"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A conical glass flask of green liquid stands in the middle of a pale grey lab table, filmed from close by, and a white plastic funnel lies on the table to its right.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the table, the flask, the green liquid, the funnel and a gloved hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-Inverse-24",
+   "task": "T2V",
+   "law": "Inverse",
+   "prompt_sha256": "afd36e71d407b0a4f3b0d56e2c4d450c59a6fa8f1a3fd0165f5ba4fd28c951c2",
+   "slots": [
+    {
+     "id": "red",
+     "question": "Where are the four red beads of the middle rod?",
+     "values": [
+      "all at the bottom of the rod, away from the beam",
+      "three pushed up against the beam, one at the bottom",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "red": "all at the bottom of the rod, away from the beam"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "go",
+       "text": "A fingertip slides three of the red beads of the middle rod up until they touch the beam.",
+       "sets": {
+        "red": "three pushed up against the beam, one at the bottom"
+       },
+       "details": []
+      },
+      {
+       "id": "back",
+       "text": "The fingertip slides those three red beads back down to the bottom of the rod.",
+       "sets": {
+        "red": "all at the bottom of the rod, away from the beam"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "red": "all at the bottom of the rod, away from the beam"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A soroban abacus with a dark wooden frame and brown beads lies flat on a pale desk and fills most of the frame; on every rod all lower beads rest at the bottom, away from the horizontal beam, and the four lower beads of the middle rod are bright red.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The camera looks straight down and does not move.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the desk, the abacus and a fingertip, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-Inverse-25",
+   "task": "T2V",
+   "law": "Inverse",
+   "prompt_sha256": "793b8c2f149102455c00b98108f429c9cd973f2a11c3f841e16b7d12e14221af",
+   "slots": [
+    {
+     "id": "drawer",
+     "question": "What is the state of the top drawer?",
+     "values": [
+      "pulled far out, with the heap of silver screws in view",
+      "pushed in, its front flush with the other drawers",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "drawer": "pulled far out, with the heap of silver screws in view"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "go",
+       "text": "A hand pushes the top drawer in until its front is flush with the other drawers.",
+       "sets": {
+        "drawer": "pushed in, its front flush with the other drawers"
+       },
+       "details": []
+      },
+      {
+       "id": "back",
+       "text": "The hand pulls that drawer out as far as at the start, so that the screws show.",
+       "sets": {
+        "drawer": "pulled far out, with the heap of silver screws in view"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "drawer": "pulled far out, with the heap of silver screws in view"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A small grey metal drawer cabinet stands on a workbench in a close view, its top drawer pulled far out with a heap of silver screws inside.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the workbench, the cabinet, the screws and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-Inverse-26",
+   "task": "T2V",
+   "law": "Inverse",
+   "prompt_sha256": "551018d4ef25c65363717eee36052a6816580e558c0b1b5b9b5aec9e80e4bc64",
+   "slots": [
+    {
+     "id": "bottle",
+     "question": "Who holds the red metal water bottle?",
+     "values": [
+      "only the person on the left, at waist height",
+      "only the person on the right, at waist height",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "bottle": "only the person on the left, at waist height"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "go",
+       "text": "The person on the left hands the red bottle to the person on the right, who takes it and holds it at waist height.",
+       "sets": {
+        "bottle": "only the person on the right, at waist height"
+       },
+       "details": []
+      },
+      {
+       "id": "back",
+       "text": "The person on the right gives the red bottle back, and the person on the left holds it at waist height.",
+       "sets": {
+        "bottle": "only the person on the left, at waist height"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "bottle": "only the person on the left, at waist height"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "Two people in sports clothes stand face to face on a grey exercise mat, both in view from the knees up; the person on the left holds a bright red metal water bottle at waist height and the person on the right has empty hands.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "A fixed camera films them up close from the side.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the mat, the two people and the bottle, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-Inverse-27",
+   "task": "T2V",
+   "law": "Inverse",
+   "prompt_sha256": "e44a54fe4e61ed71cb497cfb467205df02fa995bca529834b18fce2149e23594",
+   "slots": [
+    {
+     "id": "left",
+     "question": "Which dancer stands at the left?",
+     "values": [
+      "the dancer in green",
+      "the dancer in red",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "left": "the dancer in green"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "go",
+       "text": "The two dancers walk past each other and swap sides, so that the red dancer stands at the left and the green dancer at the right.",
+       "sets": {
+        "left": "the dancer in red"
+       },
+       "details": []
+      },
+      {
+       "id": "back",
+       "text": "They walk past each other, each back to the side where she started.",
+       "sets": {
+        "left": "the dancer in green"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "left": "the dancer in green"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "On a bright stage, a dancer in a green costume stands at the left and a dancer in a red costume stands at the right.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "A fixed camera films from the front.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the stage and the two dancers, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-Inverse-28",
+   "task": "T2V",
+   "law": "Inverse",
+   "prompt_sha256": "34546718d1fbc5211aa8367e46609dab471892fc92555796a92ca3ac12e7ded7",
+   "slots": [
+    {
+     "id": "driver",
+     "question": "Where is the yellow-handled screwdriver?",
+     "values": [
+      "lying flat on the bench at the left",
+      "standing upright in the tin cup, blade down",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "driver": "lying flat on the bench at the left"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "go",
+       "text": "The hand picks up the screwdriver and stands it upright in the tin cup, blade down, with the yellow handle sticking up out of the cup.",
+       "sets": {
+        "driver": "standing upright in the tin cup, blade down"
+       },
+       "details": []
+      },
+      {
+       "id": "back",
+       "text": "The hand takes the screwdriver out of the cup and lays it flat on the bench at the left, in its start place.",
+       "sets": {
+        "driver": "lying flat on the bench at the left"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "driver": "lying flat on the bench at the left"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "On a light wooden workbench seen from the front, a large screwdriver with a bright yellow handle lies flat at the left, an empty grey tin cup stands upright at the right, and a right hand rests on the bench between them.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The view stays fixed.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the workbench, the screwdriver, the tin cup and the hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-Inverse-29",
+   "task": "T2V",
+   "law": "Inverse",
+   "prompt_sha256": "7ef54f4f763476d2ceb4ec42c627a4282920314221a37755afc3d9153d2ef960",
+   "slots": [
+    {
+     "id": "ball",
+     "question": "Where is the steel ball?",
+     "values": [
+      "hanging on its wire just above the water",
+      "resting on the bottom of the cylinder under the water",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "ball": "hanging on its wire just above the water"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "go",
+       "text": "The hand lowers the ball into the cylinder until it rests on the bottom under the water.",
+       "sets": {
+        "ball": "resting on the bottom of the cylinder under the water"
+       },
+       "details": []
+      },
+      {
+       "id": "back",
+       "text": "The hand pulls the ball up until it hangs above the water.",
+       "sets": {
+        "ball": "hanging on its wire just above the water"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "ball": "hanging on its wire just above the water"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A tall clear glass cylinder, half full of still water, stands on a white table in a close view, and a hand holds a thin wire from which a steel ball, a little narrower than the cylinder, hangs just above the water.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the table, the cylinder, the water, the ball, the wire and the hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-Inverse-30",
+   "task": "T2V",
+   "law": "Inverse",
+   "prompt_sha256": "f0154c19a552519b5d6908d39d64d2ecf61336fd14ec575c201b10ed3beb60cf",
+   "slots": [
+    {
+     "id": "sponge",
+     "question": "Where is the yellow sponge with the green scouring pad?",
+     "values": [
+      "on the white draining board at the left of the sink",
+      "on the dark worktop at the right of the sink",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "sponge": "on the white draining board at the left of the sink"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "go",
+       "text": "A hand in a pink rubber glove picks up the sponge and lays it on the dark worktop to the right of the sink.",
+       "sets": {
+        "sponge": "on the dark worktop at the right of the sink"
+       },
+       "details": []
+      },
+      {
+       "id": "back",
+       "text": "The hand picks the sponge up, lays it back on the white draining board at the left and leaves the frame.",
+       "sets": {
+        "sponge": "on the white draining board at the left of the sink"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "sponge": "on the white draining board at the left of the sink"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A kitchen worktop is seen from above, with a steel sink in the middle, a white draining board to its left and a dark stone worktop to its right, and a yellow sponge with a green scouring pad lies on the draining board.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "nohand",
+     "kind": "scene",
+     "text": "No hand is in view.",
+     "weight": "detail",
+     "when": "end"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the worktop, the sink, the draining board, the sponge and a gloved hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-LWW-21",
+   "task": "T2V",
+   "law": "Last-write-wins",
+   "prompt_sha256": "7fb48e73c1619709d5636d932c96abe9d748cfc33ed6b24d928af1b7140754e4",
+   "slots": [
+    {
+     "id": "pose",
+     "question": "What pose does the practitioner hold?",
+     "values": [
+      "an inverted V downward facing dog",
+      "a low runner's lunge with the torso leaning over the front thigh",
+      "a crescent moon backbend: back knee down, chest upright, arms swept back",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "pose": "an inverted V downward facing dog"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "The practitioner steps the right foot forward between the hands into a low runner's lunge, with the torso leaning over the front thigh.",
+       "sets": {
+        "pose": "a low runner's lunge with the torso leaning over the front thigh"
+       },
+       "details": []
+      },
+      {
+       "id": "two",
+       "text": "The practitioner drops the back knee down, lifts the chest upright and sweeps both arms backward into a full crescent moon backbend.",
+       "sets": {
+        "pose": "a crescent moon backbend: back knee down, chest upright, arms swept back"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "pose": "a crescent moon backbend: back knee down, chest upright, arms swept back"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A practitioner holds an inverted V downward facing dog pose, palms and feet pressing into an exercise mat on a wooden studio floor, seen whole from the side.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The camera stays still.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the studio, the mat and the practitioner, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-LWW-22",
+   "task": "T2V",
+   "law": "Last-write-wins",
+   "prompt_sha256": "a4673cd7da5b21ca28bcef599bb216716dd3f24194c7b18fc10bd7da01d64bea",
+   "slots": [
+    {
+     "id": "mid",
+     "question": "What is on the middle of the wooden panel?",
+     "values": [
+      "nothing, bare wood",
+      "a round yellow felt disc, with no blue hexagonal tile",
+      "a blue hexagonal tile, with no yellow felt disc",
+      "both the disc and the tile",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "mid": "nothing, bare wood"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "A hand sticks a round yellow felt disc onto the middle of the panel.",
+       "sets": {
+        "mid": "a round yellow felt disc, with no blue hexagonal tile"
+       },
+       "details": []
+      },
+      {
+       "id": "two",
+       "text": "The hand peels the yellow disc off and sticks a blue hexagonal tile onto the very place where the disc was.",
+       "sets": {
+        "mid": "a blue hexagonal tile, with no yellow felt disc"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "mid": "a blue hexagonal tile, with no yellow felt disc"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A plain square wooden panel stands on a small tabletop easel in a close view under even light.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the easel, the panel, the disc, the tile and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-LWW-23",
+   "task": "T2V",
+   "law": "Last-write-wins",
+   "prompt_sha256": "95b5426dca7115217e012fafa77d0f80759858e19d41bbd76e218f38a6f0c1ed",
+   "slots": [
+    {
+     "id": "well",
+     "question": "What is in the central well of the spotting tile?",
+     "values": [
+      "nothing, an empty white well",
+      "a glossy amber pool",
+      "only a matte black pool",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "well": "nothing, an empty white well"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "A glass dropper fills the central well with amber iron chloride solution, so a glossy amber pool covers the floor of that well.",
+       "sets": {
+        "well": "a glossy amber pool"
+       },
+       "details": []
+      },
+      {
+       "id": "two",
+       "text": "Another dropper adds opaque black activated carbon suspension to the same central well until it covers the amber liquid completely.",
+       "sets": {
+        "well": "only a matte black pool"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "well": "only a matte black pool"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A clean white ceramic spotting tile with shallow round wells rests on a black laboratory bench under bright studio light, in a close view from above in which the central well is about a sixth of the frame wide.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "noamber",
+     "kind": "scene",
+     "text": "No amber shows in the central well.",
+     "weight": "detail",
+     "when": "end"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the bench, the tile, the liquids in the central well and the droppers, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-LWW-24",
+   "task": "T2V",
+   "law": "Last-write-wins",
+   "prompt_sha256": "2a13440e18768c10b2908bb4265e4ad7d6467a0b6e35c0f9c1777a74d5e53ca1",
+   "slots": [
+    {
+     "id": "mid",
+     "question": "What is on the middle of the white magnetic board?",
+     "values": [
+      "nothing",
+      "only a round red magnet disc",
+      "only a square black magnet plate",
+      "both magnets",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "mid": "nothing"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "A hand presses a round red magnet disc onto the middle of the board.",
+       "sets": {
+        "mid": "only a round red magnet disc"
+       },
+       "details": []
+      },
+      {
+       "id": "two",
+       "text": "The hand lifts the red disc off and sticks a square black magnet plate on the place where the disc was.",
+       "sets": {
+        "mid": "only a square black magnet plate"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "mid": "only a square black magnet plate"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A white magnetic board lies flat on a pale wooden desk and fills most of the picture, filmed straight down.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the desk, the board, the magnets and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-LWW-25",
+   "task": "T2V",
+   "law": "Last-write-wins",
+   "prompt_sha256": "88abe281e89a4631bd6c17bb3a9e31ba56a2cd0b2b4da0532496af2ef62fe862",
+   "slots": [
+    {
+     "id": "circle",
+     "question": "What stands on the painted white circle?",
+     "values": [
+      "nothing",
+      "the tall red paint can",
+      "the green plastic bucket",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "circle": "nothing"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "A hand lifts the red paint can and stands it on the white circle.",
+       "sets": {
+        "circle": "the tall red paint can"
+       },
+       "details": []
+      },
+      {
+       "id": "two",
+       "text": "A hand takes the red can off the circle, puts it back at the left end and stands the green bucket on the white circle in its place.",
+       "sets": {
+        "circle": "the green plastic bucket"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "circle": "the green plastic bucket"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A dark grey workbench has a round white circle painted in the middle of its top, about a quarter of the frame wide, a tall red paint can at its left end and a green plastic bucket at its right end.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "A steady camera films from the front and a little above.",
+     "weight": "detail"
+    },
+    {
+     "id": "can",
+     "kind": "scene",
+     "text": "The red paint can stands at the left end of the bench.",
+     "weight": "detail",
+     "when": "end"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the workbench, the circle, the paint can, the bucket and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-LWW-26",
+   "task": "T2V",
+   "law": "Last-write-wins",
+   "prompt_sha256": "d2524181a52efe151c3c3618eba9c258197419545953638fa08aa9b7c38a23cf",
+   "slots": [
+    {
+     "id": "mid",
+     "question": "What stands on the middle of the table?",
+     "values": [
+      "nothing, the bare white cloth",
+      "the red soup tureen",
+      "the wicker bread basket",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "mid": "nothing, the bare white cloth"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "The server at the left sets the red tureen on the middle of the table.",
+       "sets": {
+        "mid": "the red soup tureen"
+       },
+       "details": []
+      },
+      {
+       "id": "two",
+       "text": "The server at the left lifts the tureen off the table, and the server at the right sets the bread basket on that middle spot.",
+       "sets": {
+        "mid": "the wicker bread basket"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "mid": "the wicker bread basket"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "Two servers stand at a dining table with a white cloth, one at the left end holding a red soup tureen and one at the right end holding a wicker bread basket.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The view is a fixed medium view.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the dining table, the cloth, the two servers, the tureen and the basket, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-LWW-27",
+   "task": "T2V",
+   "law": "Last-write-wins",
+   "prompt_sha256": "1741c7b7f32b8afa21ba97ad4d951c6fb0073692ce2d81e15ee488e8e832bf2b",
+   "slots": [
+    {
+     "id": "spot",
+     "question": "Who stands in the spotlight circle?",
+     "values": [
+      "nobody",
+      "the dancer in the red dress",
+      "the dancer in the yellow dress, alone",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "spot": "nobody"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "The dancer in the red dress walks forward into the spotlight circle and stands in its middle.",
+       "sets": {
+        "spot": "the dancer in the red dress"
+       },
+       "details": []
+      },
+      {
+       "id": "two",
+       "text": "The dancer in the yellow dress walks into the spotlight circle while the dancer in the red dress steps out of it and goes back to the left end of the row.",
+       "sets": {
+        "spot": "the dancer in the yellow dress, alone"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "spot": "the dancer in the yellow dress, alone"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "On a dark stage, three dancers stand in a row along the back, red dress on the left, yellow dress in the middle and blue dress on the right, and one round circle of bright white spotlight lies on the empty floor at the front centre.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "A fixed camera shows the whole stage from the front.",
+     "weight": "detail"
+    },
+    {
+     "id": "red",
+     "kind": "scene",
+     "text": "The dancer in red stands at the left end of the row.",
+     "weight": "detail",
+     "when": "end"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the stage, the spotlight and the three dancers, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-LWW-28",
+   "task": "T2V",
+   "law": "Last-write-wins",
+   "prompt_sha256": "24cd5a8da4def16a69f9244d43991a1257dcd879c80d01dc3e44c6db82912169",
+   "slots": [
+    {
+     "id": "mid",
+     "question": "What is stuck on the middle of the white cardstock?",
+     "values": [
+      "nothing",
+      "only the round green sticker",
+      "only the square red sticker",
+      "both stickers",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "mid": "nothing"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "One hand presses the round green sticker onto the middle of the sheet.",
+       "sets": {
+        "mid": "only the round green sticker"
+       },
+       "details": []
+      },
+      {
+       "id": "two",
+       "text": "The hand pulls the round sticker off the sheet and presses the square red sticker onto the place where it was.",
+       "sets": {
+        "mid": "only the square red sticker"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "mid": "only the square red sticker"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A sheet of white cardstock lies on a desk and nearly fills the downward view, with two hands at its lower edge and a round green sticker and a square red sticker, each about as wide as three fingers, on the desk beside it.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the desk, the sheet, the stickers and the hands, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-LWW-29",
+   "task": "T2V",
+   "law": "Last-write-wins",
+   "prompt_sha256": "3eb51deb3a9c731beae9a6859a7a12f54084d8fb57ef2d07cb0cb440944d5048",
+   "slots": [
+    {
+     "id": "dish",
+     "question": "What floats in the centre of the dish of water?",
+     "values": [
+      "nothing",
+      "the yellow rubber duck",
+      "the small blue plastic boat",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "dish": "nothing"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "The hand floats the yellow duck in the centre of the water and lets go.",
+       "sets": {
+        "dish": "the yellow rubber duck"
+       },
+       "details": []
+      },
+      {
+       "id": "two",
+       "text": "The hand lifts the duck out, puts it back on the table at the left and floats the blue boat in that same centre place.",
+       "sets": {
+        "dish": "the small blue plastic boat"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "dish": "the small blue plastic boat"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A shallow round white dish of clear water stands on a dark slate table, seen at a slight angle from above, with a yellow rubber duck and a small blue plastic boat on the table at its left and a hand at its right.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The camera stays still.",
+     "weight": "detail"
+    },
+    {
+     "id": "duck",
+     "kind": "scene",
+     "text": "The duck lies on the table at the left of the dish.",
+     "weight": "detail",
+     "when": "end"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the table, the dish, the water, the duck, the boat and the hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-LWW-30",
+   "task": "T2V",
+   "law": "Last-write-wins",
+   "prompt_sha256": "f6bb10fe27c6a56d46b71017d33728731d9c2bba6f685d24366e39160d714c68",
+   "slots": [
+    {
+     "id": "hook",
+     "question": "What hangs on the steel hook?",
+     "values": [
+      "nothing",
+      "only the folded green towel",
+      "only the red towel",
+      "both towels",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "hook": "nothing"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "A hand hangs the green towel on the hook.",
+       "sets": {
+        "hook": "only the folded green towel"
+       },
+       "details": []
+      },
+      {
+       "id": "two",
+       "text": "The hand takes the green towel off the hook, puts it back on the shelf and hangs the red towel on the hook in its place.",
+       "sets": {
+        "hook": "only the red towel"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "hook": "only the red towel"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A white tiled bathroom wall is seen in a close view with one empty steel hook in the middle of the frame, and a folded green towel and a folded red towel lie on a wooden shelf below it.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "green",
+     "kind": "scene",
+     "text": "The green towel lies on the shelf.",
+     "weight": "detail",
+     "when": "end"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the wall, the hook, the shelf, the two towels and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-NonCommutativity-21",
+   "task": "T2V",
+   "law": "Non-commutativity",
+   "prompt_sha256": "52cae025ef23357422b5d261b75665dff9f4f5282d0c38807dd618b2253ea0ab",
+   "slots": [
+    {
+     "id": "mid",
+     "question": "What is seen on top in the middle of the floor?",
+     "values": [
+      "the empty floor",
+      "the small red towel, lying on the blue mat",
+      "only the blue yoga mat",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "mid": "the empty floor"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "mat",
+       "text": "The person unrolls the blue yoga mat flat across the middle of the floor, on top of anything lying there.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "towel",
+       "text": "The person spreads the small red towel flat in the middle of the floor, on top of anything lying there.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "mid": "the small red towel, lying on the blue mat"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "towel",
+       "text": "The person spreads the small red towel flat in the middle of the floor, on top of anything lying there.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "mat",
+       "text": "The person unrolls the blue yoga mat flat across the middle of the floor, on top of anything lying there.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "mid": "only the blue yoga mat"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A pale wooden studio floor is seen from above at a slight angle, with a rolled-up blue yoga mat at the left edge, a small folded red towel at the right edge, a person kneeling at the lower edge and nothing in the middle.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the floor, the mat, the towel and the person, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "mid"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-NonCommutativity-22",
+   "task": "T2V",
+   "law": "Non-commutativity",
+   "prompt_sha256": "5e10c7c7434244ba799eeb197cc537464cb2d7b45801a5b5426ea9f1e0dbb37e",
+   "slots": [
+    {
+     "id": "left",
+     "question": "What colour is the sphere on the left?",
+     "values": [
+      "crimson red",
+      "electric cyan",
+      "emerald green",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "right",
+     "question": "What colour is the sphere on the right?",
+     "values": [
+      "crimson red",
+      "electric cyan",
+      "emerald green",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "left": "crimson red",
+    "right": "electric cyan"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "swap",
+       "text": "A hand swaps the places of the two spheres, so each sphere rests where the other one was.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "green",
+       "text": "A hand takes away the sphere that is on the left at that moment and sets an emerald green glass sphere of the same size in its place.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "left": "emerald green",
+      "right": "crimson red"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "green",
+       "text": "A hand takes away the sphere that is on the left at that moment and sets an emerald green glass sphere of the same size in its place.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "swap",
+       "text": "A hand swaps the places of the two spheres, so each sphere rests where the other one was.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "left": "electric cyan",
+      "right": "emerald green"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A polished white marble countertop holds two glass spheres of equal size side by side in a close view under bright gallery lighting, a crimson red sphere on the left and an electric cyan sphere on the right, each about a fifth of the frame wide.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "two",
+     "kind": "scene",
+     "text": "Exactly two spheres stand on the countertop.",
+     "weight": "detail",
+     "when": "end"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the countertop, the spheres and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "left",
+     "right"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-NonCommutativity-23",
+   "task": "T2V",
+   "law": "Non-commutativity",
+   "prompt_sha256": "4c5c4442a391fcc07503b65a07805c74190997fb067dda1b1f5999d406e7ade9",
+   "slots": [
+    {
+     "id": "stopper",
+     "question": "Where is the orange rubber stopper?",
+     "values": [
+      "lying to the left of the mat",
+      "under the upturned beaker, on the mat",
+      "on top of the upturned beaker",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "stopper": "lying to the left of the mat"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "stopper",
+       "text": "A gloved hand sets the orange rubber stopper down at the centre of the black mat, on top of whatever already stands there.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "beaker",
+       "text": "A gloved hand turns the empty glass beaker upside down and stands it at the centre of the black mat, over whatever already lies there.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "stopper": "under the upturned beaker, on the mat"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "beaker",
+       "text": "A gloved hand turns the empty glass beaker upside down and stands it at the centre of the black mat, over whatever already lies there.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "stopper",
+       "text": "A gloved hand sets the orange rubber stopper down at the centre of the black mat, on top of whatever already stands there.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "stopper": "on top of the upturned beaker"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A square black rubber mat lies in the middle of a white laboratory bench in a close view, with an orange rubber stopper to its left and a large empty glass beaker standing to its right.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the bench, the mat, the stopper, the beaker and a gloved hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "stopper"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-NonCommutativity-24",
+   "task": "T2V",
+   "law": "Non-commutativity",
+   "prompt_sha256": "30e84da80a9c6974b1d53b7245536e2583eba34bc69d777c517d712675e1d334",
+   "slots": [
+    {
+     "id": "mid",
+     "question": "What is in the middle of the chalkboard?",
+     "values": [
+      "dark and clean",
+      "a large white chalk circle",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "mid": "dark and clean"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "circle",
+       "text": "A hand takes the white chalk and draws one large white circle in the middle of the board, about a third of the board high.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "wipe",
+       "text": "A hand takes the felt eraser and wipes the whole middle of the board until it is dark and clean.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "mid": "dark and clean"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "wipe",
+       "text": "A hand takes the felt eraser and wipes the whole middle of the board until it is dark and clean.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "circle",
+       "text": "A hand takes the white chalk and draws one large white circle in the middle of the board, about a third of the board high.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "mid": "a large white chalk circle"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A clean dark slate chalkboard hangs on a classroom wall and covers nearly the whole frame, with a stick of white chalk and a felt eraser on the wooden ledge below it.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "A steady camera faces the board from close by.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the wall, the chalkboard, the ledge, the chalk, the eraser and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "mid"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-NonCommutativity-25",
+   "task": "T2V",
+   "law": "Non-commutativity",
+   "prompt_sha256": "511586909cdc8f71f585462adfc3dc58b617e2db9233c547c418914d08007f7c",
+   "slots": [
+    {
+     "id": "driver",
+     "question": "Where is the yellow-handled screwdriver?",
+     "values": [
+      "on the bench in front of the toolbox",
+      "inside the shut toolbox, out of view",
+      "flat on top of the shut lid",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "lid",
+     "question": "What is the state of the toolbox lid?",
+     "values": [
+      "standing open",
+      "shut",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "driver": "on the bench in front of the toolbox",
+    "lid": "standing open"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "driver",
+       "text": "A hand lays the yellow-handled screwdriver on the toolbox: down inside the box if its lid stands open, flat on top of the lid if the lid is shut.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "lid",
+       "text": "A hand swings the lid of the toolbox down until the box is shut.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "driver": "inside the shut toolbox, out of view",
+      "lid": "shut"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "lid",
+       "text": "A hand swings the lid of the toolbox down until the box is shut.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "driver",
+       "text": "A hand lays the yellow-handled screwdriver on the toolbox: down inside the box if its lid stands open, flat on top of the lid if the lid is shut.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "driver": "flat on top of the shut lid",
+      "lid": "shut"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A red metal toolbox stands on a workbench in a close view with its hinged lid standing open, and a yellow-handled screwdriver lies on the bench in front of it.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the workbench, the toolbox, the screwdriver and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "driver"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-NonCommutativity-26",
+   "task": "T2V",
+   "law": "Non-commutativity",
+   "prompt_sha256": "1577493c7cf0a7db97308eb0d4c340278fd852a0634eabe7ac6b7234335cb7df",
+   "slots": [
+    {
+     "id": "sponge",
+     "question": "Where is the yellow kitchen sponge?",
+     "values": [
+      "in the hand of the coworker on the right",
+      "on top of the closed box",
+      "inside the closed box, out of view",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "flaps",
+     "question": "What is the state of the box flaps?",
+     "values": [
+      "standing up, the box open",
+      "folded down, the box closed",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "sponge": "in the hand of the coworker on the right",
+    "flaps": "standing up, the box open"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "close",
+       "text": "The coworker on the left folds the four top flaps down and closes the box.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "drop",
+       "text": "The coworker on the right drops the yellow sponge from just above the middle of the box.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "sponge": "on top of the closed box",
+      "flaps": "folded down, the box closed"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "drop",
+       "text": "The coworker on the right drops the yellow sponge from just above the middle of the box.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "close",
+       "text": "The coworker on the left folds the four top flaps down and closes the box.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "sponge": "inside the closed box, out of view",
+      "flaps": "folded down, the box closed"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "Two coworkers stand at the two ends of a pale wooden packing desk; an open brown cardboard box with its four top flaps standing up is in the middle of the desk, about a third of the frame wide, and the coworker on the right holds a bright yellow kitchen sponge.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "A fixed camera films them up close from the front.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the desk, the two coworkers, the box and the sponge, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "sponge"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-NonCommutativity-27",
+   "task": "T2V",
+   "law": "Non-commutativity",
+   "prompt_sha256": "07076ba81c6213d65aff09d0f2bb8b71c87ac0a0da246db79f7449ce936acd07",
+   "slots": [
+    {
+     "id": "top",
+     "question": "Who stands on the wooden platform?",
+     "values": [
+      "nobody",
+      "the dancer in scarlet",
+      "the dancer in blue",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "kneel",
+     "question": "Who kneels on the floor in front of the platform?",
+     "values": [
+      "nobody",
+      "the dancer in blue",
+      "the dancer in scarlet",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "top": "nobody",
+    "kneel": "nobody"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "scarlet",
+       "text": "The dancer in scarlet walks to the platform, steps up onto it if nobody stands on it, and otherwise kneels down on the floor in front of it.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "blue",
+       "text": "The dancer in blue walks to the platform, steps up onto it if nobody stands on it, and otherwise kneels down on the floor in front of it.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "top": "the dancer in scarlet",
+      "kneel": "the dancer in blue"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "blue",
+       "text": "The dancer in blue walks to the platform, steps up onto it if nobody stands on it, and otherwise kneels down on the floor in front of it.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "scarlet",
+       "text": "The dancer in scarlet walks to the platform, steps up onto it if nobody stands on it, and otherwise kneels down on the floor in front of it.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "top": "the dancer in blue",
+      "kneel": "the dancer in scarlet"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "On a bright stage seen from the front, a low wooden platform, wide enough for one person, stands in the middle, with a dancer in a scarlet dress at the left edge of the stage and a dancer in a blue tunic at the right edge.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the stage, the platform and the two dancers, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "top",
+     "kneel"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-NonCommutativity-28",
+   "task": "T2V",
+   "law": "Non-commutativity",
+   "prompt_sha256": "86d7cd7890632d8592a66cc37cbe2891d901b9ea2614337ae975b5a02153d2db",
+   "slots": [
+    {
+     "id": "mid",
+     "question": "What is seen on top in the middle of the black sheet?",
+     "values": [
+      "the bare black sheet",
+      "only the white square",
+      "the gold star, lying on the white square",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "mid": "the bare black sheet"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "star",
+       "text": "The hand lays the gold star flat in the middle of the black sheet, above whatever the sheet holds.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "square",
+       "text": "The hand lays the white square flat in the middle of the black sheet, so that it hides anything under it.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "mid": "only the white square"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "square",
+       "text": "The hand lays the white square flat in the middle of the black sheet, so that it hides anything under it.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "star",
+       "text": "The hand lays the gold star flat in the middle of the black sheet, above whatever the sheet holds.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "mid": "the gold star, lying on the white square"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "On a desk, a square sheet of black paper lies in the middle, a small gold paper star, about a tenth of the sheet wide, lies at its left, a white paper square, about half of the sheet wide, lies at its right, and a hand rests at the bottom edge of the frame.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "A still camera films from directly overhead.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the desk, the black sheet, the star, the white square and the hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "mid"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-NonCommutativity-29",
+   "task": "T2V",
+   "law": "Non-commutativity",
+   "prompt_sha256": "da6ead5a4e9bf5f44aebaeafe220f2764058feb1ce7ed136ddecd64e9015c81f",
+   "slots": [
+    {
+     "id": "lime",
+     "question": "Where is the green lime?",
+     "values": [
+      "on the table to the right of the tumbler",
+      "on top of the cork coaster over the mouth",
+      "inside the tumbler, under the coaster",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "lime": "on the table to the right of the tumbler"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "coaster",
+       "text": "A hand lays the cork coaster flat over the mouth of the tumbler.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "lime",
+       "text": "A hand drops the lime into the tumbler if its mouth is open, and otherwise rests the lime on top of whatever covers the mouth.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "lime": "on top of the cork coaster over the mouth"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "lime",
+       "text": "A hand drops the lime into the tumbler if its mouth is open, and otherwise rests the lime on top of whatever covers the mouth.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "coaster",
+       "text": "A hand lays the cork coaster flat over the mouth of the tumbler.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "lime": "inside the tumbler, under the coaster"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "An empty clear glass tumbler stands in the middle of a wooden table in a close view, with a round cork coaster, wider than the tumbler, to its left and a green lime to its right.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cover",
+     "kind": "scene",
+     "text": "The coaster lies over the mouth of the tumbler.",
+     "weight": "detail",
+     "when": "end"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the table, the tumbler, the coaster, the lime and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "lime"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-NonCommutativity-30",
+   "task": "T2V",
+   "law": "Non-commutativity",
+   "prompt_sha256": "f7bc0fe74b70094be769e45f19e545199d16772725bb502e7713fdd7f64f343b",
+   "slots": [
+    {
+     "id": "sponge",
+     "question": "Where is the yellow sponge?",
+     "values": [
+      "on the floor to the right of the bucket",
+      "inside the closed bucket, out of view",
+      "on top of the lid",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "sponge": "on the floor to the right of the bucket"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "drop",
+       "text": "A hand holds the yellow sponge over the middle of the bucket and lets it drop straight down.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "lid",
+       "text": "A hand lays the flat dark blue lid on the bucket so that it closes the bucket.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "sponge": "inside the closed bucket, out of view"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "lid",
+       "text": "A hand lays the flat dark blue lid on the bucket so that it closes the bucket.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "drop",
+       "text": "A hand holds the yellow sponge over the middle of the bucket and lets it drop straight down.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "sponge": "on top of the lid"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "An open, empty red plastic bucket stands in the middle of a grey tiled floor in a close view from above at a slant, with its flat dark blue lid on the floor to its left and a yellow sponge on the floor to its right.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "closed",
+     "kind": "scene",
+     "text": "The lid closes the bucket.",
+     "weight": "detail",
+     "when": "end"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the floor, the bucket, the lid, the sponge and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "sponge"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R15_C_T2V.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R15_C_T2V.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R15_C_T2V); prompts unchanged"
+   }
+  }
+ ]
+}

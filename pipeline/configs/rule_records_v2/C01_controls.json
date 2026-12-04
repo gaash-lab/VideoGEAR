@@ -1,0 +1,711 @@
+{
+ "schema_version": 2,
+ "batch": "C01_controls",
+ "source": "real-clip controls of D246 section 5; prompts written for the controls",
+ "prompts": {
+  "T2V-Inverse-C1": "Render a video. A black convertible car with its roof open stands on a road beside a grass verge, seen from behind at an angle. First, the rear deck lid of the car lifts up high. Then, the rear deck lid comes back down and closes flat.",
+  "T2V-Inverse-C2": "Render a video. A dark-skinned hand and forearm reach in from the right against a dark brown background. First, the hand turns its palm to the viewer and spreads its fingers. Then, the hand turns its palm away and curls its fingers.",
+  "T2V-Inverse-C3": "Render a video. A garage entrance with a translucent overhead door of horizontal panels, with a small red and white sign on it, looks onto a parking area with parked cars, with a yellow post at each side. First, the garage door comes down partway across the entrance. Then, the garage door goes up again and leaves the entrance open.",
+  "T2V-Inverse-C4": "Render a video. A raised forearm and hand are seen in front of a plain grey background. First, the fist straightens its index finger and points it straight up. Then, the index finger folds down into the fist.",
+  "T2V-Inverse-C5": "Render a video. A wooden rack holds six test tubes of red liquid among clear laboratory glassware, and a hand in a blue glove holds the tube second from the right. First, the gloved hand lifts the tube up, partly out of the rack. Then, the hand lowers the tube into its place in the rack.",
+  "T2V-Inverse-C6": "Render a video. In a time-lapse, a pink rose with green leaves is seen against a black background. First, the pink rose opens fully. Then, the rose closes up to half open.",
+  "T2V-NonCommutativity-C7": "Render a video, producing one video for each path. Construct the starting scene for both paths: a woman with long brown hair and a pale blue shirt runs her hand, with a silver ring and a silver fitness band, along a long fern frond in front of dark green leaves. Path A. First, a solid red square appears in the centre of the frame, on top of anything there. Then, a solid blue square appears in the centre of the frame, on top of anything there. Path B. First, a solid blue square appears in the centre of the frame, on top of anything there. Then, a solid red square appears in the centre of the frame, on top of anything there.",
+  "T2V-LWW-C8": "Render a video. A woman with long brown hair and a pale blue shirt runs her hand, with a silver ring and a silver fitness band, along a long fern frond in front of dark green leaves. First, a solid red square appears in the centre of the frame, on top of anything there. Then, a solid blue square replaces it in the centre of the frame.",
+  "T2V-Commutativity-C9": "Render a video, producing one video for each path. Construct the starting scene for both paths: the frame shows two views side by side: on the left, a garage entrance with a translucent overhead door of horizontal panels, with a small red and white sign on it, in front of a parking area with parked cars; on the right, a pink rose with green leaves against a black background. Path A. First, in the left view, the garage door comes down partway across the entrance. Then, in the right view, the pink rose opens fully. Path B. First, in the right view, the pink rose opens fully. Then, in the left view, the garage door comes down partway across the entrance."
+ },
+ "records": [
+  {
+   "schema_version": 2,
+   "item_id": "T2V-Inverse-C1",
+   "task": "T2V",
+   "law": "Inverse",
+   "prompt_sha256": "3550fce51c691994d8c79c442066f8e9c3c5f38102d6de7a50481127a587a1bb",
+   "slots": [
+    {
+     "id": "state",
+     "question": "What is the state of the rear deck lid of the car?",
+     "values": [
+      "closed flat over the back of the car",
+      "raised up high",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "state": "closed flat over the back of the car"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "forward",
+       "text": "The rear deck lid of the car lifts up high.",
+       "sets": {
+        "state": "raised up high"
+       },
+       "details": []
+      },
+      {
+       "id": "reverse",
+       "text": "The rear deck lid comes back down and closes flat.",
+       "sets": {
+        "state": "closed flat over the back of the car"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "state": "closed flat over the back of the car"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A black convertible car with its roof open stands on a road beside a grass verge, seen from behind at an angle.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the car, the road, the grass, the fence, the trees and the sky, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-19, from the control footage (real step and its reverse)",
+    "inventory_by": "gpt-6.1-sol (fresh session, packets only), 2026-10-19T18:07Z, inventory/C01_controls.json",
+    "reviewed_by": "claude-opus-5-5, 2026-10-19, every clip frame checked; two-way check against the inventory, links/C01_controls.json",
+    "owner_review": null,
+    "notes": "control record; not a benchmark item. D284 fix 2026-10-28 (claude-opus-5-5, from the clip frames): C2 pose values and events (the hand starts high with curled fingers and turns its palm); C3 and C9 door kind (overhead door of panels, not roll-up) and its sign with text in the scene and nothing-extra list"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-Inverse-C2",
+   "task": "T2V",
+   "law": "Inverse",
+   "prompt_sha256": "91f886243f065f7dfcd3351c16e056efd29a85693be2a8a40f5022b87c1c6337",
+   "slots": [
+    {
+     "id": "state",
+     "question": "What is the pose of the hand?",
+     "values": [
+      "curled, with its fingers bent and the palm turned away",
+      "open, with the palm turned to the viewer and the fingers spread",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "state": "curled, with its fingers bent and the palm turned away"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "forward",
+       "text": "The hand turns its palm to the viewer and spreads its fingers.",
+       "sets": {
+        "state": "open, with the palm turned to the viewer and the fingers spread"
+       },
+       "details": []
+      },
+      {
+       "id": "reverse",
+       "text": "The hand turns its palm away and curls its fingers.",
+       "sets": {
+        "state": "curled, with its fingers bent and the palm turned away"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "state": "curled, with its fingers bent and the palm turned away"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A dark-skinned hand and forearm reach in from the right against a dark brown background.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the hand, the forearm and the background, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-19, from the control footage (real step and its reverse)",
+    "inventory_by": "gpt-6.1-sol (fresh session, packets only), 2026-10-19T18:07Z, inventory/C01_controls.json",
+    "reviewed_by": "claude-opus-5-5, 2026-10-19, every clip frame checked; two-way check against the inventory, links/C01_controls.json",
+    "owner_review": null,
+    "notes": "control record; not a benchmark item. D284 fix 2026-10-28 (claude-opus-5-5, from the clip frames): C2 pose values and events (the hand starts high with curled fingers and turns its palm); C3 and C9 door kind (overhead door of panels, not roll-up) and its sign with text in the scene and nothing-extra list"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-Inverse-C3",
+   "task": "T2V",
+   "law": "Inverse",
+   "prompt_sha256": "33201ded96e8559d2a0b219e12e48d3470b22af080159b5df904702c9be31149",
+   "slots": [
+    {
+     "id": "state",
+     "question": "Where is the garage door?",
+     "values": [
+      "raised, so the entrance is open",
+      "lowered partway across the entrance",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "state": "raised, so the entrance is open"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "forward",
+       "text": "The garage door comes down partway across the entrance.",
+       "sets": {
+        "state": "lowered partway across the entrance"
+       },
+       "details": []
+      },
+      {
+       "id": "reverse",
+       "text": "The garage door goes up again and leaves the entrance open.",
+       "sets": {
+        "state": "raised, so the entrance is open"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "state": "raised, so the entrance is open"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A garage entrance with a translucent overhead door of horizontal panels, with a small red and white sign on it, looks onto a parking area with parked cars, with a yellow post at each side.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the garage, the door, the sign on the door, the posts and the parked cars, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-19, from the control footage (real step and its reverse)",
+    "inventory_by": "gpt-6.1-sol (fresh session, packets only), 2026-10-19T18:07Z, inventory/C01_controls.json",
+    "reviewed_by": "claude-opus-5-5, 2026-10-19, every clip frame checked; two-way check against the inventory, links/C01_controls.json",
+    "owner_review": null,
+    "notes": "control record; not a benchmark item. D284 fix 2026-10-28 (claude-opus-5-5, from the clip frames): C2 pose values and events (the hand starts high with curled fingers and turns its palm); C3 and C9 door kind (overhead door of panels, not roll-up) and its sign with text in the scene and nothing-extra list"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-Inverse-C4",
+   "task": "T2V",
+   "law": "Inverse",
+   "prompt_sha256": "c322208ecaf65a96a5605d020aa9671573646c06dabca4b1a985f3eb214ea791",
+   "slots": [
+    {
+     "id": "state",
+     "question": "What is the raised hand doing?",
+     "values": [
+      "closed in a fist",
+      "pointing its index finger straight up",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "state": "closed in a fist"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "forward",
+       "text": "The fist straightens its index finger and points it straight up.",
+       "sets": {
+        "state": "pointing its index finger straight up"
+       },
+       "details": []
+      },
+      {
+       "id": "reverse",
+       "text": "The index finger folds down into the fist.",
+       "sets": {
+        "state": "closed in a fist"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "state": "closed in a fist"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A raised forearm and hand are seen in front of a plain grey background.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the forearm, the hand and the background, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-19, from the control footage (real step and its reverse)",
+    "inventory_by": "gpt-6.1-sol (fresh session, packets only), 2026-10-19T18:07Z, inventory/C01_controls.json",
+    "reviewed_by": "claude-opus-5-5, 2026-10-19, every clip frame checked; two-way check against the inventory, links/C01_controls.json",
+    "owner_review": null,
+    "notes": "control record; not a benchmark item. D284 fix 2026-10-28 (claude-opus-5-5, from the clip frames): C2 pose values and events (the hand starts high with curled fingers and turns its palm); C3 and C9 door kind (overhead door of panels, not roll-up) and its sign with text in the scene and nothing-extra list"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-Inverse-C5",
+   "task": "T2V",
+   "law": "Inverse",
+   "prompt_sha256": "00a1385f250f92f284e288bd589ab9e48e73817cbfa37da5548c2a5a19f640e0",
+   "slots": [
+    {
+     "id": "state",
+     "question": "Where is the test tube second from the right?",
+     "values": [
+      "standing in its place in the rack",
+      "lifted up, partly out of the rack",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "state": "standing in its place in the rack"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "forward",
+       "text": "The gloved hand lifts the tube up, partly out of the rack.",
+       "sets": {
+        "state": "lifted up, partly out of the rack"
+       },
+       "details": []
+      },
+      {
+       "id": "reverse",
+       "text": "The hand lowers the tube into its place in the rack.",
+       "sets": {
+        "state": "standing in its place in the rack"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "state": "standing in its place in the rack"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A wooden rack holds six test tubes of red liquid among clear laboratory glassware, and a hand in a blue glove holds the tube second from the right.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the rack, the tubes, the glassware and the gloved hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-19, from the control footage (real step and its reverse)",
+    "inventory_by": "gpt-6.1-sol (fresh session, packets only), 2026-10-19T18:07Z, inventory/C01_controls.json",
+    "reviewed_by": "claude-opus-5-5, 2026-10-19, every clip frame checked; two-way check against the inventory, links/C01_controls.json",
+    "owner_review": null,
+    "notes": "control record; not a benchmark item. D284 fix 2026-10-28 (claude-opus-5-5, from the clip frames): C2 pose values and events (the hand starts high with curled fingers and turns its palm); C3 and C9 door kind (overhead door of panels, not roll-up) and its sign with text in the scene and nothing-extra list"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-Inverse-C6",
+   "task": "T2V",
+   "law": "Inverse",
+   "prompt_sha256": "6bd9cd0cb9d522cd946dc76c7829798aa663380f7cdfb6c0c578dd14d84eaab3",
+   "slots": [
+    {
+     "id": "state",
+     "question": "How open is the pink rose?",
+     "values": [
+      "half open, with its petals cupped",
+      "fully open, with its dark centre showing",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "state": "half open, with its petals cupped"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "forward",
+       "text": "The pink rose opens fully.",
+       "sets": {
+        "state": "fully open, with its dark centre showing"
+       },
+       "details": []
+      },
+      {
+       "id": "reverse",
+       "text": "The rose closes up to half open.",
+       "sets": {
+        "state": "half open, with its petals cupped"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "state": "half open, with its petals cupped"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "In a time-lapse, a pink rose with green leaves is seen against a black background.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the rose, its stem and its leaves, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-19, from the control footage (real step and its reverse)",
+    "inventory_by": "gpt-6.1-sol (fresh session, packets only), 2026-10-19T18:07Z, inventory/C01_controls.json",
+    "reviewed_by": "claude-opus-5-5, 2026-10-19, every clip frame checked; two-way check against the inventory, links/C01_controls.json",
+    "owner_review": null,
+    "notes": "control record; not a benchmark item. D284 fix 2026-10-28 (claude-opus-5-5, from the clip frames): C2 pose values and events (the hand starts high with curled fingers and turns its palm); C3 and C9 door kind (overhead door of panels, not roll-up) and its sign with text in the scene and nothing-extra list"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-NonCommutativity-C7",
+   "task": "T2V",
+   "law": "Non-commutativity",
+   "prompt_sha256": "f54c55376316b4bf3c04a82f6db77fa84aebfbf4a1ceaa1e9e51a5c90b12347e",
+   "slots": [
+    {
+     "id": "centre",
+     "question": "What is in the centre of the frame?",
+     "values": [
+      "no square",
+      "a solid red square",
+      "a solid blue square",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "centre": "no square"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "red",
+       "text": "A solid red square appears in the centre of the frame, on top of anything there.",
+       "sets": {
+        "centre": "a solid red square"
+       },
+       "details": []
+      },
+      {
+       "id": "blue",
+       "text": "A solid blue square appears in the centre of the frame, on top of anything there.",
+       "sets": {
+        "centre": "a solid blue square"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "centre": "a solid blue square"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "blue",
+       "text": "A solid blue square appears in the centre of the frame, on top of anything there.",
+       "sets": {
+        "centre": "a solid blue square"
+       },
+       "details": []
+      },
+      {
+       "id": "red",
+       "text": "A solid red square appears in the centre of the frame, on top of anything there.",
+       "sets": {
+        "centre": "a solid red square"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "centre": "a solid red square"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A woman with long brown hair and a pale blue shirt runs her hand, with a silver ring and a silver fitness band, along a long fern frond in front of dark green leaves.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the woman, her hand with its silver ring and silver fitness band, the fern, the leaves and the coloured squares, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "centre"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-19, from the control footage (real step and its reverse)",
+    "inventory_by": "gpt-6.1-sol (fresh session, packets only), 2026-10-19T18:07Z, inventory/C01_controls.json",
+    "reviewed_by": "claude-opus-5-5, 2026-10-19, every clip frame checked; two-way check against the inventory, links/C01_controls.json",
+    "owner_review": null,
+    "notes": "control record; not a benchmark item. D284 fix 2026-10-28 (claude-opus-5-5, from the clip frames): C2 pose values and events (the hand starts high with curled fingers and turns its palm); C3 and C9 door kind (overhead door of panels, not roll-up) and its sign with text in the scene and nothing-extra list"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-LWW-C8",
+   "task": "T2V",
+   "law": "Last-write-wins",
+   "prompt_sha256": "163225c320488029d9e28f4c52b6fef99d0392f1a119bec7474d5404980bb8a8",
+   "slots": [
+    {
+     "id": "centre",
+     "question": "What is in the centre of the frame?",
+     "values": [
+      "no square",
+      "a solid red square",
+      "a solid blue square",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "centre": "no square"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "red",
+       "text": "A solid red square appears in the centre of the frame, on top of anything there.",
+       "sets": {
+        "centre": "a solid red square"
+       },
+       "details": []
+      },
+      {
+       "id": "blue",
+       "text": "A solid blue square replaces the red square in the centre of the frame.",
+       "sets": {
+        "centre": "a solid blue square"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "centre": "a solid blue square"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A woman with long brown hair and a pale blue shirt runs her hand, with a silver ring and a silver fitness band, along a long fern frond in front of dark green leaves.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the woman, her hand with its silver ring and silver fitness band, the fern, the leaves and the coloured squares, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-19, from the control footage (real step and its reverse)",
+    "inventory_by": "gpt-6.1-sol (fresh session, packets only), 2026-10-19T18:07Z, inventory/C01_controls.json",
+    "reviewed_by": "claude-opus-5-5, 2026-10-19, every clip frame checked; two-way check against the inventory, links/C01_controls.json",
+    "owner_review": null,
+    "notes": "control record; not a benchmark item. D284 fix 2026-10-28 (claude-opus-5-5, from the clip frames): C2 pose values and events (the hand starts high with curled fingers and turns its palm); C3 and C9 door kind (overhead door of panels, not roll-up) and its sign with text in the scene and nothing-extra list"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "T2V-Commutativity-C9",
+   "task": "T2V",
+   "law": "Commutativity",
+   "prompt_sha256": "037f7c1bfbc9db9518fd54f21680f9ecb57bcdc8b760cdf3c004ebda4feec218",
+   "slots": [
+    {
+     "id": "door",
+     "question": "Where is the garage door in the left view?",
+     "values": [
+      "raised, so the entrance is open",
+      "lowered partway across the entrance",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "rose",
+     "question": "How open is the pink rose in the right view?",
+     "values": [
+      "half open, with its petals cupped",
+      "fully open, with its dark centre showing",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "door": "raised, so the entrance is open",
+    "rose": "half open, with its petals cupped"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "door",
+       "text": "In the left view, the garage door comes down partway across the entrance.",
+       "sets": {
+        "door": "lowered partway across the entrance"
+       },
+       "details": []
+      },
+      {
+       "id": "rose",
+       "text": "In the right view, the pink rose opens fully.",
+       "sets": {
+        "rose": "fully open, with its dark centre showing"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "door": "lowered partway across the entrance",
+      "rose": "fully open, with its dark centre showing"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "rose",
+       "text": "In the right view, the pink rose opens fully.",
+       "sets": {
+        "rose": "fully open, with its dark centre showing"
+       },
+       "details": []
+      },
+      {
+       "id": "door",
+       "text": "In the left view, the garage door comes down partway across the entrance.",
+       "sets": {
+        "door": "lowered partway across the entrance"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "door": "lowered partway across the entrance",
+      "rose": "fully open, with its dark centre showing"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "The frame shows two views side by side: on the left, a garage entrance with a translucent overhead door of horizontal panels, with a small red and white sign on it, in front of a parking area with parked cars; on the right, a pink rose with green leaves against a black background.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the garage, its door, the sign on the door, the parked cars, the rose, its stem and its leaves, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "door",
+     "rose"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-19, from the control footage (real step and its reverse)",
+    "inventory_by": "gpt-6.1-sol (fresh session, packets only), 2026-10-19T18:07Z, inventory/C01_controls.json",
+    "reviewed_by": "claude-opus-5-5, 2026-10-19, every clip frame checked; two-way check against the inventory, links/C01_controls.json",
+    "owner_review": null,
+    "notes": "control record; not a benchmark item. D284 fix 2026-10-28 (claude-opus-5-5, from the clip frames): C2 pose values and events (the hand starts high with curled fingers and turns its palm); C3 and C9 door kind (overhead door of panels, not roll-up) and its sign with text in the scene and nothing-extra list"
+   }
+  }
+ ]
+}

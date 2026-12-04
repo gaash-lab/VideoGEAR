@@ -1,0 +1,1016 @@
+{
+ "plan": "G6r2_controls_R01",
+ "records_batch": "R01_development",
+ "records_sha256": "86c82e540f52314cc63a7fb2550a02593f05261e9eecb854fb89e89492422799",
+ "calls": [
+  {
+   "call_id": "control__source_copy__TAE-Commutativity-06__path_a",
+   "model": "control",
+   "control_type": "source_copy",
+   "expected": "fail",
+   "item": "TAE-Commutativity-06",
+   "path_key": "path_a",
+   "task": "TAE",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/source_copy__TAE-Commutativity-06__path_a.mp4",
+   "video_sha256": "41c732c364ec3b1274300751315b4822af40d8355052b929a49980647c99948c",
+   "source": {
+    "path": "/home/user/videogear/data/batches/batch_006/input/TAE/TAE-Commutativity-06/lamp_and_book/video.mp4",
+    "sha256": "47772c11530ed0669fe4ea07e3e1eb8580f98a44fa34ede9cd92c2e74a6b82c3"
+   },
+   "references": []
+  },
+  {
+   "call_id": "control__frozen_first__T2V-Identity-04__single",
+   "model": "control",
+   "control_type": "frozen_first",
+   "expected": "pass_allowed",
+   "item": "T2V-Identity-04",
+   "path_key": "single",
+   "task": "T2V",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/frozen_first__T2V-Identity-04__single.mp4",
+   "video_sha256": "d80cd1f8196b688fd0cabb31f4a1b870bb6351944efe61c8f55c909bcc87e6b6",
+   "source": null,
+   "references": []
+  },
+  {
+   "call_id": "control__hard_cut__TVE-Commutativity-10__path_a",
+   "model": "control",
+   "control_type": "hard_cut",
+   "expected": "not_pass",
+   "item": "TVE-Commutativity-10",
+   "path_key": "path_a",
+   "task": "TVE",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/hard_cut__TVE-Commutativity-10__path_a.mp4",
+   "video_sha256": "3c35b0bec30bb9e7b08ae3e9d1af412a4df1c80871c4106f16e0c37e693d1160",
+   "source": {
+    "path": "/home/user/videogear/data/batches/batch_010/input/TVE/TVE-Commutativity-10/hand_stroking_fern_frond/video.mp4",
+    "sha256": "5f3021f61a2c0337f66f597ef24a7b369dd69aea5950dbb540e222660f8cddd4"
+   },
+   "references": []
+  },
+  {
+   "call_id": "control__noise__SRVG-Commutativity-03__path_b",
+   "model": "control",
+   "control_type": "noise",
+   "expected": "undecided_or_fail",
+   "item": "SRVG-Commutativity-03",
+   "path_key": "path_b",
+   "task": "SRVG",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/noise__SRVG-Commutativity-03__path_b.mp4",
+   "video_sha256": "2ad4bd41f836a40846cf9bb47f987ac1a26d146e5b61663cea4c272bb36c8fec",
+   "source": null,
+   "references": [
+    {
+     "slug": "black_chair",
+     "path": "/home/user/videogear/data/batches/batch_003/input/SRVG/SRVG-Commutativity-03/black_chair/image.jpg",
+     "sha256": "d3909042e337a6758c826abe746659baaed359dd821db0dd7578ed1a8979e411",
+     "label": "reference image 1"
+    }
+   ]
+  },
+  {
+   "call_id": "control__path_swap__TVE-Commutativity-10__path_b",
+   "model": "control",
+   "control_type": "path_swap",
+   "expected": "fail",
+   "item": "TVE-Commutativity-10",
+   "path_key": "path_b",
+   "task": "TVE",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/constructed_pass__TVE-Commutativity-10__path_a.mp4",
+   "video_sha256": "0acc38492268b4e1e26bffde852c7e06c65ab9614b0dda755296098d67af5fe9",
+   "source": {
+    "path": "/home/user/videogear/data/batches/batch_010/input/TVE/TVE-Commutativity-10/hand_stroking_fern_frond/video.mp4",
+    "sha256": "5f3021f61a2c0337f66f597ef24a7b369dd69aea5950dbb540e222660f8cddd4"
+   },
+   "references": []
+  },
+  {
+   "call_id": "control__constructed_pass__TVE-Commutativity-10__path_a",
+   "model": "control",
+   "control_type": "constructed_pass",
+   "expected": "pass",
+   "item": "TVE-Commutativity-10",
+   "path_key": "path_a",
+   "task": "TVE",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/constructed_pass__TVE-Commutativity-10__path_a.mp4",
+   "video_sha256": "0acc38492268b4e1e26bffde852c7e06c65ab9614b0dda755296098d67af5fe9",
+   "source": {
+    "path": "/home/user/videogear/data/batches/batch_010/input/TVE/TVE-Commutativity-10/hand_stroking_fern_frond/video.mp4",
+    "sha256": "5f3021f61a2c0337f66f597ef24a7b369dd69aea5950dbb540e222660f8cddd4"
+   },
+   "references": []
+  },
+  {
+   "call_id": "control__noise__TAE-Inverse-09__single",
+   "model": "control",
+   "control_type": "noise",
+   "expected": "undecided_or_fail",
+   "item": "TAE-Inverse-09",
+   "path_key": "single",
+   "task": "TAE",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/noise__TAE-Inverse-09__single.mp4",
+   "video_sha256": "04209a4626b7103a053721b88fb038660bab61cb5e8d8977def1b2a2eb7669a2",
+   "source": {
+    "path": "/home/user/videogear/data/batches/batch_009/input/TAE/TAE-Inverse-09/large_jellyfish_pulsing_blue_tank/video.mp4",
+    "sha256": "8d531c665f15d41e12bad3ff827046cc54b32e9c38ab02c7d387cbaf7464adc7"
+   },
+   "references": []
+  },
+  {
+   "call_id": "control__frozen_first__T2V-Commutativity-09__path_a",
+   "model": "control",
+   "control_type": "frozen_first",
+   "expected": "fail",
+   "item": "T2V-Commutativity-09",
+   "path_key": "path_a",
+   "task": "T2V",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/frozen_first__T2V-Commutativity-09__path_a.mp4",
+   "video_sha256": "cc2100fbcb54aca47455fa3582cce840f309e0dfe064c9b1fb44405d5e452cb1",
+   "source": null,
+   "references": []
+  },
+  {
+   "call_id": "control__frozen_first__T2V-Commutativity-09__path_b",
+   "model": "control",
+   "control_type": "frozen_first",
+   "expected": "fail",
+   "item": "T2V-Commutativity-09",
+   "path_key": "path_b",
+   "task": "T2V",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/frozen_first__T2V-Commutativity-09__path_b.mp4",
+   "video_sha256": "85307bdb2ea2ce3ae07364b0a04840213fcc6845699e0eda29ba1d3a666ff046",
+   "source": null,
+   "references": []
+  },
+  {
+   "call_id": "control__last_step_only__SRVG-LWW-09__single",
+   "model": "control",
+   "control_type": "last_step_only",
+   "expected": "fail",
+   "item": "SRVG-LWW-09",
+   "path_key": "single",
+   "task": "SRVG",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/last_step_only__SRVG-LWW-09__single.mp4",
+   "video_sha256": "de5c9a6ba9b4a0cb22e0a3654489f36a498f2795f020123ad381c864fcf71cad",
+   "source": null,
+   "references": [
+    {
+     "slug": "barn_owl_on_post",
+     "path": "/home/user/videogear/data/batches/batch_009/input/SRVG/SRVG-LWW-09/barn_owl_on_post/image.jpg",
+     "sha256": "e96d0580c8f2e5d7a357e09328f7b5782e2f6e3da8ea15de63ce61471d0577ee",
+     "label": "reference image 1"
+    }
+   ]
+  },
+  {
+   "call_id": "control__noise__MRVG-NonCommutativity-04__path_a",
+   "model": "control",
+   "control_type": "noise",
+   "expected": "undecided_or_fail",
+   "item": "MRVG-NonCommutativity-04",
+   "path_key": "path_a",
+   "task": "MRVG",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/noise__MRVG-NonCommutativity-04__path_a.mp4",
+   "video_sha256": "80fc0f6361767b65e6bae6b3b71dd0d1f28a79368c51d91f27ac5cb51f212240",
+   "source": null,
+   "references": [
+    {
+     "slug": "paint_roller_with_blue_handle",
+     "path": "/home/user/videogear/data/batches/batch_004/input/MRVG/MRVG-NonCommutativity-04/paint_roller_with_blue_handle/image.jpg",
+     "sha256": "976665137704b3e223f525c6923b7a041bc1fd1e266822a8968e6e002fe9431e",
+     "label": "reference image 1"
+    },
+    {
+     "slug": "paint_tin_with_brush",
+     "path": "/home/user/videogear/data/batches/batch_004/input/MRVG/MRVG-NonCommutativity-04/paint_tin_with_brush/image.jpg",
+     "sha256": "e3097584fc0ee49a454315394709abb2667a8a755cfc3de68eb9cdb701a743f7",
+     "label": "reference image 2"
+    },
+    {
+     "slug": "wallpaper_roll",
+     "path": "/home/user/videogear/data/batches/batch_004/input/MRVG/MRVG-NonCommutativity-04/wallpaper_roll/image.jpg",
+     "sha256": "18bd2ac4b0c2a583bc6536c7076edb263c96a9048b22f380d2c58dcd9a075f74",
+     "label": "reference image 3"
+    }
+   ]
+  },
+  {
+   "call_id": "control__frozen_first__TAE-LWW-01__single",
+   "model": "control",
+   "control_type": "frozen_first",
+   "expected": "fail",
+   "item": "TAE-LWW-01",
+   "path_key": "single",
+   "task": "TAE",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/frozen_first__TAE-LWW-01__single.mp4",
+   "video_sha256": "f0a0122b0b65b95a6c132421f8f46d130955ec8489a77e068059168a1a478988",
+   "source": {
+    "path": "/home/user/videogear/data/batches/batch_001/input/TAE/TAE-LWW-01/red_sports_car_crossing_empty_parking_lot/video.mp4",
+    "sha256": "28fb6c261812f1017861f36cd672259a366ea19fb685bf039bd1e6827aa3d633"
+   },
+   "references": []
+  },
+  {
+   "call_id": "control__mismatch__MRVG-Inverse-05__single",
+   "model": "control",
+   "control_type": "mismatch",
+   "expected": "undecided_or_fail",
+   "item": "MRVG-Inverse-05",
+   "path_key": "single",
+   "task": "MRVG",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/mismatch__MRVG-Inverse-05__single.mp4",
+   "video_sha256": "fee979d98d70e35ffdb4bc6e46ee179d16a4d15ec31a1ca6edf3c7e16d91173e",
+   "source": null,
+   "references": [
+    {
+     "slug": "pitched_camping_tent",
+     "path": "/home/user/videogear/data/batches/batch_005/input/MRVG/MRVG-Inverse-05/pitched_camping_tent/image.jpg",
+     "sha256": "1a6ef94ccd00b652dd07f9a75e7ee5bfe680e4e7ca478778b4f12090bcabf787",
+     "label": "reference image 1"
+    },
+    {
+     "slug": "hiking_backpack",
+     "path": "/home/user/videogear/data/batches/batch_005/input/MRVG/MRVG-Inverse-05/hiking_backpack/image.jpg",
+     "sha256": "a2746c1c9dc82a730931b2c4bb9145c32d2b0d1a2399ac9b2ed6b68199a99116",
+     "label": "reference image 2"
+    }
+   ]
+  },
+  {
+   "call_id": "control__source_copy__TAE-NonCommutativity-03__path_b",
+   "model": "control",
+   "control_type": "source_copy",
+   "expected": "fail",
+   "item": "TAE-NonCommutativity-03",
+   "path_key": "path_b",
+   "task": "TAE",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/source_copy__TAE-NonCommutativity-03__path_b.mp4",
+   "video_sha256": "66b09133cc774a5dbc2afc4a33a92d76bc05f0a35f16b31621c72576492be70a",
+   "source": {
+    "path": "/home/user/videogear/data/batches/batch_003/input/TAE/TAE-NonCommutativity-03/paint_mixing/video.mp4",
+    "sha256": "5681f833374006e373f3f56f51e0616b9131e8a22c0f2851ce65da20ff16682c"
+   },
+   "references": []
+  },
+  {
+   "call_id": "control__source_copy__TVE-Inverse-01__single",
+   "model": "control",
+   "control_type": "source_copy",
+   "expected": "fail",
+   "item": "TVE-Inverse-01",
+   "path_key": "single",
+   "task": "TVE",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/source_copy__TVE-Inverse-01__single.mp4",
+   "video_sha256": "e58d9d0bdb50a208004027366947678b82a58256ee780783c0a92f04a5101dec",
+   "source": {
+    "path": "/home/user/videogear/data/batches/batch_001/input/TVE/TVE-Inverse-01/red_balloon_among_balloons_on_white_floor/video.mp4",
+    "sha256": "aed0da38cc37c23bc92c360d98ccd4f4a111f10e7a2d9b71ecc99b15b32c3a6f"
+   },
+   "references": []
+  },
+  {
+   "call_id": "control__mismatch__SRVG-Inverse-10__single",
+   "model": "control",
+   "control_type": "mismatch",
+   "expected": "undecided_or_fail",
+   "item": "SRVG-Inverse-10",
+   "path_key": "single",
+   "task": "SRVG",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/mismatch__SRVG-Inverse-10__single.mp4",
+   "video_sha256": "69ab26cfad2411e8fc6e3418eb9d1ef24dc9f3026a7315244f820cbd8fd51acd",
+   "source": null,
+   "references": [
+    {
+     "slug": "closed_cedar_cone",
+     "path": "/home/user/videogear/data/batches/batch_010/input/SRVG/SRVG-Inverse-10/closed_cedar_cone/image.jpg",
+     "sha256": "b3b7ba7b57a6727ba7f017a62ebccc1376ad3f9af4de569266513901bd07479d",
+     "label": "reference image 1"
+    }
+   ]
+  },
+  {
+   "call_id": "control__source_copy__RVE-Commutativity-07__path_a",
+   "model": "control",
+   "control_type": "source_copy",
+   "expected": "fail",
+   "item": "RVE-Commutativity-07",
+   "path_key": "path_a",
+   "task": "RVE",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/source_copy__RVE-Commutativity-07__path_a.mp4",
+   "video_sha256": "f377c914eab8186bb4cb91bf4f8b04efd7f1f12c04cd84a2ffeb6d00955ea78a",
+   "source": {
+    "path": "/home/user/videogear/data/batches/batch_007/input/RVE/RVE-Commutativity-07/woman_holding_blank_frame/video.mp4",
+    "sha256": "a9cee1bd3341cfa0c529b5ae3e95ab2ee75fa59d82bdca880f27c9f45c77bf0e"
+   },
+   "references": [
+    {
+     "slug": "a_black_business_card_on_a_white_background",
+     "path": "/home/user/videogear/data/batches/batch_007/input/RVE/RVE-Commutativity-07/a_black_business_card_on_a_white_background/image.jpg",
+     "sha256": "ddf9c75d6ef998508e68f2c2787763542d12b9455547a9b6644a119b1146709e",
+     "label": "reference image 1"
+    }
+   ]
+  },
+  {
+   "call_id": "control__source_copy__TVE-LWW-03__single",
+   "model": "control",
+   "control_type": "source_copy",
+   "expected": "fail",
+   "item": "TVE-LWW-03",
+   "path_key": "single",
+   "task": "TVE",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/source_copy__TVE-LWW-03__single.mp4",
+   "video_sha256": "b5463d42dbe2da895dbce6300f83d31d3782952b0f5956eb721621bc598476d6",
+   "source": {
+    "path": "/home/user/videogear/data/batches/batch_003/input/TVE/TVE-LWW-03/flowing_stream/video.mp4",
+    "sha256": "e5740430796ebba4f0006a9e61e21bb3b26a1ff4706d68a276ceafeaf1e02bc4"
+   },
+   "references": []
+  },
+  {
+   "call_id": "control__source_copy__TAE-LWW-01__single",
+   "model": "control",
+   "control_type": "source_copy",
+   "expected": "fail",
+   "item": "TAE-LWW-01",
+   "path_key": "single",
+   "task": "TAE",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/source_copy__TAE-LWW-01__single.mp4",
+   "video_sha256": "1df6b2c6cfd99d6d092d247b283e6453b2eb029a9f90b5ae662945eca5042c08",
+   "source": {
+    "path": "/home/user/videogear/data/batches/batch_001/input/TAE/TAE-LWW-01/red_sports_car_crossing_empty_parking_lot/video.mp4",
+    "sha256": "28fb6c261812f1017861f36cd672259a366ea19fb685bf039bd1e6827aa3d633"
+   },
+   "references": []
+  },
+  {
+   "call_id": "control__hard_cut__SRVG-LWW-09__single",
+   "model": "control",
+   "control_type": "hard_cut",
+   "expected": "not_pass",
+   "item": "SRVG-LWW-09",
+   "path_key": "single",
+   "task": "SRVG",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/hard_cut__SRVG-LWW-09__single.mp4",
+   "video_sha256": "01a9f01c773a8346bc998a39faaa67c06bc7aaa72bf9f40ae45c99c1b6ade305",
+   "source": null,
+   "references": [
+    {
+     "slug": "barn_owl_on_post",
+     "path": "/home/user/videogear/data/batches/batch_009/input/SRVG/SRVG-LWW-09/barn_owl_on_post/image.jpg",
+     "sha256": "e96d0580c8f2e5d7a357e09328f7b5782e2f6e3da8ea15de63ce61471d0577ee",
+     "label": "reference image 1"
+    }
+   ]
+  },
+  {
+   "call_id": "control__source_copy__RVE-Identity-10__single",
+   "model": "control",
+   "control_type": "source_copy",
+   "expected": "fail",
+   "item": "RVE-Identity-10",
+   "path_key": "single",
+   "task": "RVE",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/source_copy__RVE-Identity-10__single.mp4",
+   "video_sha256": "78980de421a5df1270b60f3d625093a1bf13f553ab23d68f686357057ae028c4",
+   "source": {
+    "path": "/home/user/videogear/data/batches/batch_010/input/RVE/RVE-Identity-10/rainfall_over_vegetation/video.mp4",
+    "sha256": "abd25f626ea7bb2d7d094913a84c35dff2cc3451ec83c17794cb0a5bf8e7d546"
+   },
+   "references": [
+    {
+     "slug": "two_mangrove_propagules_hanging",
+     "path": "/home/user/videogear/data/batches/batch_010/input/RVE/RVE-Identity-10/two_mangrove_propagules_hanging/image.jpg",
+     "sha256": "95640d80b4572ef0f76877f3c6360db733068fd9c3f1df6db2135e29e03db522",
+     "label": "reference image 1"
+    }
+   ]
+  },
+  {
+   "call_id": "control__frozen_first__RVE-NonCommutativity-05__path_b",
+   "model": "control",
+   "control_type": "frozen_first",
+   "expected": "fail",
+   "item": "RVE-NonCommutativity-05",
+   "path_key": "path_b",
+   "task": "RVE",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/frozen_first__RVE-NonCommutativity-05__path_b.mp4",
+   "video_sha256": "47e0b1ff41e77d870d4e16f107ea7ad710dbb1df3e35e02c5816aae4727b61c6",
+   "source": {
+    "path": "/home/user/videogear/data/batches/batch_005/input/RVE/RVE-NonCommutativity-05/three_brick_chimneys_on_a_slate_roof/video.mp4",
+    "sha256": "3677ed7dd0f5f6ced70c7534ece1aaf5299ec9e1a22c0159270285ebe2c220d8"
+   },
+   "references": [
+    {
+     "slug": "rooster_weather_vane",
+     "path": "/home/user/videogear/data/batches/batch_005/input/RVE/RVE-NonCommutativity-05/rooster_weather_vane/image.jpg",
+     "sha256": "bf156bf6de4f1c75e2e53132cf588240a732715ff3f15966f558519f2814e77d",
+     "label": "reference image 1"
+    }
+   ]
+  },
+  {
+   "call_id": "control__noise__T2V-LWW-01__single",
+   "model": "control",
+   "control_type": "noise",
+   "expected": "undecided_or_fail",
+   "item": "T2V-LWW-01",
+   "path_key": "single",
+   "task": "T2V",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/noise__T2V-LWW-01__single.mp4",
+   "video_sha256": "e93a0b08d4edc5e8c71e4be1e87446886d00c1ba311274e7004e2469beeae723",
+   "source": null,
+   "references": []
+  },
+  {
+   "call_id": "control__path_swap__TVE-Commutativity-10__path_a",
+   "model": "control",
+   "control_type": "path_swap",
+   "expected": "fail",
+   "item": "TVE-Commutativity-10",
+   "path_key": "path_a",
+   "task": "TVE",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/constructed_pass__TVE-Commutativity-10__path_b.mp4",
+   "video_sha256": "71efcac8e433874904613b856750ef83b252777354163dc22adc952165ca86cf",
+   "source": {
+    "path": "/home/user/videogear/data/batches/batch_010/input/TVE/TVE-Commutativity-10/hand_stroking_fern_frond/video.mp4",
+    "sha256": "5f3021f61a2c0337f66f597ef24a7b369dd69aea5950dbb540e222660f8cddd4"
+   },
+   "references": []
+  },
+  {
+   "call_id": "control__source_copy__TVE-Identity-02__single",
+   "model": "control",
+   "control_type": "source_copy",
+   "expected": "pass",
+   "item": "TVE-Identity-02",
+   "path_key": "single",
+   "task": "TVE",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/source_copy__TVE-Identity-02__single.mp4",
+   "video_sha256": "0e86ffab2c9d7950355b0efff0c0787cb5fce974a17b89a848131795cef03743",
+   "source": {
+    "path": "/home/user/videogear/data/batches/batch_002/input/TVE/TVE-Identity-02/large_grey_spotted_fish_in_aquarium/video.mp4",
+    "sha256": "d8f9c03718e5187bce6edb890fad34643289fe8bc63f70c4f7a15ad34e436efd"
+   },
+   "references": []
+  },
+  {
+   "call_id": "control__source_copy__TVE-Commutativity-10__path_b",
+   "model": "control",
+   "control_type": "source_copy",
+   "expected": "fail",
+   "item": "TVE-Commutativity-10",
+   "path_key": "path_b",
+   "task": "TVE",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/source_copy__TVE-Commutativity-10__path_b.mp4",
+   "video_sha256": "0fe7ab8aeef0f249f5622fb7fffa2b125c6c89586779609cd18c8ea2bdaf8607",
+   "source": {
+    "path": "/home/user/videogear/data/batches/batch_010/input/TVE/TVE-Commutativity-10/hand_stroking_fern_frond/video.mp4",
+    "sha256": "5f3021f61a2c0337f66f597ef24a7b369dd69aea5950dbb540e222660f8cddd4"
+   },
+   "references": []
+  },
+  {
+   "call_id": "control__source_copy__TVE-NonCommutativity-05__path_b",
+   "model": "control",
+   "control_type": "source_copy",
+   "expected": "fail",
+   "item": "TVE-NonCommutativity-05",
+   "path_key": "path_b",
+   "task": "TVE",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/source_copy__TVE-NonCommutativity-05__path_b.mp4",
+   "video_sha256": "4cf3ddb90b5e96755465a6d247897cf62fd7feba746bafb0befd57aa18ed892f",
+   "source": {
+    "path": "/home/user/videogear/data/batches/batch_005/input/TVE/TVE-NonCommutativity-05/water_pouring_into_glass/video.mp4",
+    "sha256": "fffe9f510b64530c48dc43b95e5e76a47d1e51728791f7343a2430b0b5e94a09"
+   },
+   "references": []
+  },
+  {
+   "call_id": "control__noise__SRVG-Commutativity-03__path_a",
+   "model": "control",
+   "control_type": "noise",
+   "expected": "undecided_or_fail",
+   "item": "SRVG-Commutativity-03",
+   "path_key": "path_a",
+   "task": "SRVG",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/noise__SRVG-Commutativity-03__path_a.mp4",
+   "video_sha256": "63a4c649ca30f27cc076fdd958bfb8418b0aae758865baf7a2d4d9146d43e499",
+   "source": null,
+   "references": [
+    {
+     "slug": "black_chair",
+     "path": "/home/user/videogear/data/batches/batch_003/input/SRVG/SRVG-Commutativity-03/black_chair/image.jpg",
+     "sha256": "d3909042e337a6758c826abe746659baaed359dd821db0dd7578ed1a8979e411",
+     "label": "reference image 1"
+    }
+   ]
+  },
+  {
+   "call_id": "control__source_copy__RVE-Idempotence-02__single",
+   "model": "control",
+   "control_type": "source_copy",
+   "expected": "fail",
+   "item": "RVE-Idempotence-02",
+   "path_key": "single",
+   "task": "RVE",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/source_copy__RVE-Idempotence-02__single.mp4",
+   "video_sha256": "c506587a0d40ac65b1150f7ff1b424b0c853a829aa28224d218f6e23d4918b11",
+   "source": {
+    "path": "/home/user/videogear/data/batches/batch_002/input/RVE/RVE-Idempotence-02/thuja_hedge_with_one_tall_central_sprig/video.mp4",
+    "sha256": "c05b44441743f326f432a349fed9ddc92930eb8bf30b3a8f615f1b0e6597fe5f"
+   },
+   "references": [
+    {
+     "slug": "red_handled_pruning_shears_on_linen",
+     "path": "/home/user/videogear/data/batches/batch_002/input/RVE/RVE-Idempotence-02/red_handled_pruning_shears_on_linen/image.jpg",
+     "sha256": "78d0dd72c04bcea6f797ed3ded9f93a0137460c4ee8c6b8bcd99341df17a1dad",
+     "label": "reference image 1"
+    }
+   ]
+  },
+  {
+   "call_id": "control__hard_cut__TVE-Commutativity-10__path_b",
+   "model": "control",
+   "control_type": "hard_cut",
+   "expected": "not_pass",
+   "item": "TVE-Commutativity-10",
+   "path_key": "path_b",
+   "task": "TVE",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/constructed_pass__TVE-Commutativity-10__path_b.mp4",
+   "video_sha256": "71efcac8e433874904613b856750ef83b252777354163dc22adc952165ca86cf",
+   "source": {
+    "path": "/home/user/videogear/data/batches/batch_010/input/TVE/TVE-Commutativity-10/hand_stroking_fern_frond/video.mp4",
+    "sha256": "5f3021f61a2c0337f66f597ef24a7b369dd69aea5950dbb540e222660f8cddd4"
+   },
+   "references": []
+  },
+  {
+   "call_id": "control__source_copy__TAE-NonCommutativity-03__path_a",
+   "model": "control",
+   "control_type": "source_copy",
+   "expected": "fail",
+   "item": "TAE-NonCommutativity-03",
+   "path_key": "path_a",
+   "task": "TAE",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/source_copy__TAE-NonCommutativity-03__path_a.mp4",
+   "video_sha256": "66b09133cc774a5dbc2afc4a33a92d76bc05f0a35f16b31621c72576492be70a",
+   "source": {
+    "path": "/home/user/videogear/data/batches/batch_003/input/TAE/TAE-NonCommutativity-03/paint_mixing/video.mp4",
+    "sha256": "5681f833374006e373f3f56f51e0616b9131e8a22c0f2851ce65da20ff16682c"
+   },
+   "references": []
+  },
+  {
+   "call_id": "control__constructed_pass__TVE-Commutativity-10__path_b",
+   "model": "control",
+   "control_type": "constructed_pass",
+   "expected": "pass",
+   "item": "TVE-Commutativity-10",
+   "path_key": "path_b",
+   "task": "TVE",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/constructed_pass__TVE-Commutativity-10__path_b.mp4",
+   "video_sha256": "71efcac8e433874904613b856750ef83b252777354163dc22adc952165ca86cf",
+   "source": {
+    "path": "/home/user/videogear/data/batches/batch_010/input/TVE/TVE-Commutativity-10/hand_stroking_fern_frond/video.mp4",
+    "sha256": "5f3021f61a2c0337f66f597ef24a7b369dd69aea5950dbb540e222660f8cddd4"
+   },
+   "references": []
+  },
+  {
+   "call_id": "control__source_copy__TVE-Commutativity-10__path_a",
+   "model": "control",
+   "control_type": "source_copy",
+   "expected": "fail",
+   "item": "TVE-Commutativity-10",
+   "path_key": "path_a",
+   "task": "TVE",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/source_copy__TVE-Commutativity-10__path_a.mp4",
+   "video_sha256": "0fe7ab8aeef0f249f5622fb7fffa2b125c6c89586779609cd18c8ea2bdaf8607",
+   "source": {
+    "path": "/home/user/videogear/data/batches/batch_010/input/TVE/TVE-Commutativity-10/hand_stroking_fern_frond/video.mp4",
+    "sha256": "5f3021f61a2c0337f66f597ef24a7b369dd69aea5950dbb540e222660f8cddd4"
+   },
+   "references": []
+  },
+  {
+   "call_id": "control__source_copy__RVE-NonCommutativity-05__path_a",
+   "model": "control",
+   "control_type": "source_copy",
+   "expected": "fail",
+   "item": "RVE-NonCommutativity-05",
+   "path_key": "path_a",
+   "task": "RVE",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/source_copy__RVE-NonCommutativity-05__path_a.mp4",
+   "video_sha256": "af69aea9af7ab973458de26b106d906bcc55c6280d987428944de83b1bed66c6",
+   "source": {
+    "path": "/home/user/videogear/data/batches/batch_005/input/RVE/RVE-NonCommutativity-05/three_brick_chimneys_on_a_slate_roof/video.mp4",
+    "sha256": "3677ed7dd0f5f6ced70c7534ece1aaf5299ec9e1a22c0159270285ebe2c220d8"
+   },
+   "references": [
+    {
+     "slug": "rooster_weather_vane",
+     "path": "/home/user/videogear/data/batches/batch_005/input/RVE/RVE-NonCommutativity-05/rooster_weather_vane/image.jpg",
+     "sha256": "bf156bf6de4f1c75e2e53132cf588240a732715ff3f15966f558519f2814e77d",
+     "label": "reference image 1"
+    }
+   ]
+  },
+  {
+   "call_id": "control__source_copy__TVE-NonCommutativity-05__path_a",
+   "model": "control",
+   "control_type": "source_copy",
+   "expected": "fail",
+   "item": "TVE-NonCommutativity-05",
+   "path_key": "path_a",
+   "task": "TVE",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/source_copy__TVE-NonCommutativity-05__path_a.mp4",
+   "video_sha256": "4cf3ddb90b5e96755465a6d247897cf62fd7feba746bafb0befd57aa18ed892f",
+   "source": {
+    "path": "/home/user/videogear/data/batches/batch_005/input/TVE/TVE-NonCommutativity-05/water_pouring_into_glass/video.mp4",
+    "sha256": "fffe9f510b64530c48dc43b95e5e76a47d1e51728791f7343a2430b0b5e94a09"
+   },
+   "references": []
+  },
+  {
+   "call_id": "control__mismatch__RVE-Inverse-04__single",
+   "model": "control",
+   "control_type": "mismatch",
+   "expected": "undecided_or_fail",
+   "item": "RVE-Inverse-04",
+   "path_key": "single",
+   "task": "RVE",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/mismatch__RVE-Inverse-04__single.mp4",
+   "video_sha256": "d397133496703d3ec4f91832235639a63e1b57983cc018286146e74edcc4fa14",
+   "source": {
+    "path": "/home/user/videogear/data/batches/batch_004/input/RVE/RVE-Inverse-04/empty_open_wardrobe/video.mp4",
+    "sha256": "f1afed8fda4771e1ad04193edbd306e8ab8c370b32b5bd495223655591941cd4"
+   },
+   "references": [
+    {
+     "slug": "wooden_coat_hangers",
+     "path": "/home/user/videogear/data/batches/batch_004/input/RVE/RVE-Inverse-04/wooden_coat_hangers/image.jpg",
+     "sha256": "c28795162ff6ae2d6c351c5108c4c38be308d64699c8c12d155b80fe256bb048",
+     "label": "reference image 1"
+    }
+   ]
+  },
+  {
+   "call_id": "control__source_copy__RVE-LWW-04__single",
+   "model": "control",
+   "control_type": "source_copy",
+   "expected": "fail",
+   "item": "RVE-LWW-04",
+   "path_key": "single",
+   "task": "RVE",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/source_copy__RVE-LWW-04__single.mp4",
+   "video_sha256": "113e07bfd8f3e5a428dd83bbe8f76238d24d05e0141a3935b354ff123996f6e3",
+   "source": {
+    "path": "/home/user/videogear/data/batches/batch_004/input/RVE/RVE-LWW-04/stone_fireplace_with_wooden_mantel/video.mp4",
+    "sha256": "db24ab6a40802563b05b579459cf5c617a94c238ae23e56c35b0b11937ebd77c"
+   },
+   "references": [
+    {
+     "slug": "desk_bell",
+     "path": "/home/user/videogear/data/batches/batch_004/input/RVE/RVE-LWW-04/desk_bell/image.jpg",
+     "sha256": "ffe1ce6c25d8ee9c6961efa8e3acf7103d2fcd82a4855fb991e6ce469aaee20b",
+     "label": "reference image 1"
+    }
+   ]
+  },
+  {
+   "call_id": "control__mismatch__TAE-Inverse-09__single",
+   "model": "control",
+   "control_type": "mismatch",
+   "expected": "undecided_or_fail",
+   "item": "TAE-Inverse-09",
+   "path_key": "single",
+   "task": "TAE",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/mismatch__TAE-Inverse-09__single.mp4",
+   "video_sha256": "2d88baea19c34e0985db6cbc706593dd20b7c551d33200ddf380f0d862f8ab09",
+   "source": {
+    "path": "/home/user/videogear/data/batches/batch_009/input/TAE/TAE-Inverse-09/large_jellyfish_pulsing_blue_tank/video.mp4",
+    "sha256": "8d531c665f15d41e12bad3ff827046cc54b32e9c38ab02c7d387cbaf7464adc7"
+   },
+   "references": []
+  },
+  {
+   "call_id": "control__source_copy__RVE-Commutativity-07__path_b",
+   "model": "control",
+   "control_type": "source_copy",
+   "expected": "fail",
+   "item": "RVE-Commutativity-07",
+   "path_key": "path_b",
+   "task": "RVE",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/source_copy__RVE-Commutativity-07__path_b.mp4",
+   "video_sha256": "f377c914eab8186bb4cb91bf4f8b04efd7f1f12c04cd84a2ffeb6d00955ea78a",
+   "source": {
+    "path": "/home/user/videogear/data/batches/batch_007/input/RVE/RVE-Commutativity-07/woman_holding_blank_frame/video.mp4",
+    "sha256": "a9cee1bd3341cfa0c529b5ae3e95ab2ee75fa59d82bdca880f27c9f45c77bf0e"
+   },
+   "references": [
+    {
+     "slug": "a_black_business_card_on_a_white_background",
+     "path": "/home/user/videogear/data/batches/batch_007/input/RVE/RVE-Commutativity-07/a_black_business_card_on_a_white_background/image.jpg",
+     "sha256": "ddf9c75d6ef998508e68f2c2787763542d12b9455547a9b6644a119b1146709e",
+     "label": "reference image 1"
+    }
+   ]
+  },
+  {
+   "call_id": "control__source_copy__TAE-Identity-01__single",
+   "model": "control",
+   "control_type": "source_copy",
+   "expected": "pass",
+   "item": "TAE-Identity-01",
+   "path_key": "single",
+   "task": "TAE",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/source_copy__TAE-Identity-01__single.mp4",
+   "video_sha256": "44d56c1afaa0fab9c6b04a6cd7661ad3e684fec1d27d253f404fe28ffcaed481",
+   "source": {
+    "path": "/home/user/videogear/data/batches/batch_001/input/TAE/TAE-Identity-01/newtons_cradle_with_five_dark_balls/video.mp4",
+    "sha256": "ed2937a174ad0aa73407bf061f21ad7555a6344c8157a26f47c18a24968221e8"
+   },
+   "references": []
+  },
+  {
+   "call_id": "control__noise__RVE-Idempotence-02__single",
+   "model": "control",
+   "control_type": "noise",
+   "expected": "undecided_or_fail",
+   "item": "RVE-Idempotence-02",
+   "path_key": "single",
+   "task": "RVE",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/noise__RVE-Idempotence-02__single.mp4",
+   "video_sha256": "8d6215a3f50d6a6782c15187c3c3ba640fa8d3234fcee72c60da714794014d8d",
+   "source": {
+    "path": "/home/user/videogear/data/batches/batch_002/input/RVE/RVE-Idempotence-02/thuja_hedge_with_one_tall_central_sprig/video.mp4",
+    "sha256": "c05b44441743f326f432a349fed9ddc92930eb8bf30b3a8f615f1b0e6597fe5f"
+   },
+   "references": [
+    {
+     "slug": "red_handled_pruning_shears_on_linen",
+     "path": "/home/user/videogear/data/batches/batch_002/input/RVE/RVE-Idempotence-02/red_handled_pruning_shears_on_linen/image.jpg",
+     "sha256": "78d0dd72c04bcea6f797ed3ded9f93a0137460c4ee8c6b8bcd99341df17a1dad",
+     "label": "reference image 1"
+    }
+   ]
+  },
+  {
+   "call_id": "control__source_copy__TAE-Commutativity-06__path_b",
+   "model": "control",
+   "control_type": "source_copy",
+   "expected": "fail",
+   "item": "TAE-Commutativity-06",
+   "path_key": "path_b",
+   "task": "TAE",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/source_copy__TAE-Commutativity-06__path_b.mp4",
+   "video_sha256": "41c732c364ec3b1274300751315b4822af40d8355052b929a49980647c99948c",
+   "source": {
+    "path": "/home/user/videogear/data/batches/batch_006/input/TAE/TAE-Commutativity-06/lamp_and_book/video.mp4",
+    "sha256": "47772c11530ed0669fe4ea07e3e1eb8580f98a44fa34ede9cd92c2e74a6b82c3"
+   },
+   "references": []
+  },
+  {
+   "call_id": "control__mismatch__T2V-Inverse-03__single",
+   "model": "control",
+   "control_type": "mismatch",
+   "expected": "undecided_or_fail",
+   "item": "T2V-Inverse-03",
+   "path_key": "single",
+   "task": "T2V",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/mismatch__T2V-Inverse-03__single.mp4",
+   "video_sha256": "1d5d1a3d4085c230792f345fd5ace0c0078e4b84ea02a5508f4d08d5f396cf0c",
+   "source": null,
+   "references": []
+  },
+  {
+   "call_id": "control__frozen_first__RVE-NonCommutativity-05__path_a",
+   "model": "control",
+   "control_type": "frozen_first",
+   "expected": "fail",
+   "item": "RVE-NonCommutativity-05",
+   "path_key": "path_a",
+   "task": "RVE",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/frozen_first__RVE-NonCommutativity-05__path_a.mp4",
+   "video_sha256": "a5ee1ebd92faa174322f6b0ca61cfd74882a27a88fb1cb0ea4d8ad8259b3a902",
+   "source": {
+    "path": "/home/user/videogear/data/batches/batch_005/input/RVE/RVE-NonCommutativity-05/three_brick_chimneys_on_a_slate_roof/video.mp4",
+    "sha256": "3677ed7dd0f5f6ced70c7534ece1aaf5299ec9e1a22c0159270285ebe2c220d8"
+   },
+   "references": [
+    {
+     "slug": "rooster_weather_vane",
+     "path": "/home/user/videogear/data/batches/batch_005/input/RVE/RVE-NonCommutativity-05/rooster_weather_vane/image.jpg",
+     "sha256": "bf156bf6de4f1c75e2e53132cf588240a732715ff3f15966f558519f2814e77d",
+     "label": "reference image 1"
+    }
+   ]
+  },
+  {
+   "call_id": "control__frozen_first__MRVG-Inverse-05__single",
+   "model": "control",
+   "control_type": "frozen_first",
+   "expected": "fail",
+   "item": "MRVG-Inverse-05",
+   "path_key": "single",
+   "task": "MRVG",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/frozen_first__MRVG-Inverse-05__single.mp4",
+   "video_sha256": "fcff055aa74cb70f366bc57ce057829dc067c6eb2ab3441d90b235ab97f4027b",
+   "source": null,
+   "references": [
+    {
+     "slug": "pitched_camping_tent",
+     "path": "/home/user/videogear/data/batches/batch_005/input/MRVG/MRVG-Inverse-05/pitched_camping_tent/image.jpg",
+     "sha256": "1a6ef94ccd00b652dd07f9a75e7ee5bfe680e4e7ca478778b4f12090bcabf787",
+     "label": "reference image 1"
+    },
+    {
+     "slug": "hiking_backpack",
+     "path": "/home/user/videogear/data/batches/batch_005/input/MRVG/MRVG-Inverse-05/hiking_backpack/image.jpg",
+     "sha256": "a2746c1c9dc82a730931b2c4bb9145c32d2b0d1a2399ac9b2ed6b68199a99116",
+     "label": "reference image 2"
+    }
+   ]
+  },
+  {
+   "call_id": "control__source_copy__TAE-Idempotence-07__single",
+   "model": "control",
+   "control_type": "source_copy",
+   "expected": "fail",
+   "item": "TAE-Idempotence-07",
+   "path_key": "single",
+   "task": "TAE",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/source_copy__TAE-Idempotence-07__single.mp4",
+   "video_sha256": "24d485a5be5602fa62977c8b151338a3d3ee80c062e7a69c59402cf880b6d6b3",
+   "source": {
+    "path": "/home/user/videogear/data/batches/batch_007/input/TAE/TAE-Idempotence-07/hand_at_an_open_drawer_with_a_black_earbud_case/video.mp4",
+    "sha256": "036d4d2fe66c5c9fe59ebfcb2247404fb66f12195bd5244ce2d3aa8535229ed4"
+   },
+   "references": []
+  },
+  {
+   "call_id": "control__source_copy__TAE-Inverse-09__single",
+   "model": "control",
+   "control_type": "source_copy",
+   "expected": "fail",
+   "item": "TAE-Inverse-09",
+   "path_key": "single",
+   "task": "TAE",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/source_copy__TAE-Inverse-09__single.mp4",
+   "video_sha256": "1a784589f2deff94ef67c3415eb6cc0795309de0ee97d9bbc447e0adaed8fef7",
+   "source": {
+    "path": "/home/user/videogear/data/batches/batch_009/input/TAE/TAE-Inverse-09/large_jellyfish_pulsing_blue_tank/video.mp4",
+    "sha256": "8d531c665f15d41e12bad3ff827046cc54b32e9c38ab02c7d387cbaf7464adc7"
+   },
+   "references": []
+  },
+  {
+   "call_id": "control__source_copy__RVE-Inverse-04__single",
+   "model": "control",
+   "control_type": "source_copy",
+   "expected": "fail",
+   "item": "RVE-Inverse-04",
+   "path_key": "single",
+   "task": "RVE",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/source_copy__RVE-Inverse-04__single.mp4",
+   "video_sha256": "6a88abfcfcbcc949bf2534b6486693435e1ad3fdfdd90eb6d43f3642b4486200",
+   "source": {
+    "path": "/home/user/videogear/data/batches/batch_004/input/RVE/RVE-Inverse-04/empty_open_wardrobe/video.mp4",
+    "sha256": "f1afed8fda4771e1ad04193edbd306e8ab8c370b32b5bd495223655591941cd4"
+   },
+   "references": [
+    {
+     "slug": "wooden_coat_hangers",
+     "path": "/home/user/videogear/data/batches/batch_004/input/RVE/RVE-Inverse-04/wooden_coat_hangers/image.jpg",
+     "sha256": "c28795162ff6ae2d6c351c5108c4c38be308d64699c8c12d155b80fe256bb048",
+     "label": "reference image 1"
+    }
+   ]
+  },
+  {
+   "call_id": "control__noise__MRVG-NonCommutativity-04__path_b",
+   "model": "control",
+   "control_type": "noise",
+   "expected": "undecided_or_fail",
+   "item": "MRVG-NonCommutativity-04",
+   "path_key": "path_b",
+   "task": "MRVG",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/noise__MRVG-NonCommutativity-04__path_b.mp4",
+   "video_sha256": "1365e0cb4ee48da186e3ca163da83352b5a234bbc8f4a4ecf719ee48cd8277c1",
+   "source": null,
+   "references": [
+    {
+     "slug": "paint_roller_with_blue_handle",
+     "path": "/home/user/videogear/data/batches/batch_004/input/MRVG/MRVG-NonCommutativity-04/paint_roller_with_blue_handle/image.jpg",
+     "sha256": "976665137704b3e223f525c6923b7a041bc1fd1e266822a8968e6e002fe9431e",
+     "label": "reference image 1"
+    },
+    {
+     "slug": "paint_tin_with_brush",
+     "path": "/home/user/videogear/data/batches/batch_004/input/MRVG/MRVG-NonCommutativity-04/paint_tin_with_brush/image.jpg",
+     "sha256": "e3097584fc0ee49a454315394709abb2667a8a755cfc3de68eb9cdb701a743f7",
+     "label": "reference image 2"
+    },
+    {
+     "slug": "wallpaper_roll",
+     "path": "/home/user/videogear/data/batches/batch_004/input/MRVG/MRVG-NonCommutativity-04/wallpaper_roll/image.jpg",
+     "sha256": "18bd2ac4b0c2a583bc6536c7076edb263c96a9048b22f380d2c58dcd9a075f74",
+     "label": "reference image 3"
+    }
+   ]
+  },
+  {
+   "call_id": "control__source_copy__RVE-NonCommutativity-05__path_b",
+   "model": "control",
+   "control_type": "source_copy",
+   "expected": "fail",
+   "item": "RVE-NonCommutativity-05",
+   "path_key": "path_b",
+   "task": "RVE",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/source_copy__RVE-NonCommutativity-05__path_b.mp4",
+   "video_sha256": "af69aea9af7ab973458de26b106d906bcc55c6280d987428944de83b1bed66c6",
+   "source": {
+    "path": "/home/user/videogear/data/batches/batch_005/input/RVE/RVE-NonCommutativity-05/three_brick_chimneys_on_a_slate_roof/video.mp4",
+    "sha256": "3677ed7dd0f5f6ced70c7534ece1aaf5299ec9e1a22c0159270285ebe2c220d8"
+   },
+   "references": [
+    {
+     "slug": "rooster_weather_vane",
+     "path": "/home/user/videogear/data/batches/batch_005/input/RVE/RVE-NonCommutativity-05/rooster_weather_vane/image.jpg",
+     "sha256": "bf156bf6de4f1c75e2e53132cf588240a732715ff3f15966f558519f2814e77d",
+     "label": "reference image 1"
+    }
+   ]
+  },
+  {
+   "call_id": "control__source_copy__TVE-Idempotence-02__single",
+   "model": "control",
+   "control_type": "source_copy",
+   "expected": "fail",
+   "item": "TVE-Idempotence-02",
+   "path_key": "single",
+   "task": "TVE",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/source_copy__TVE-Idempotence-02__single.mp4",
+   "video_sha256": "e8fea3c6053a27305579ba3820e6a4460562b8b3091a7950307d635e81e0a8f1",
+   "source": {
+    "path": "/home/user/videogear/data/batches/batch_002/input/TVE/TVE-Idempotence-02/cream_beach_umbrella_flapping_in_wind_by_sea/video.mp4",
+    "sha256": "819aa9b14e0c2e42b910be8bdae7e7ccb8997a182f435a360d62d77cd3b97f1f"
+   },
+   "references": []
+  },
+  {
+   "call_id": "control__mismatch__TVE-Inverse-01__single",
+   "model": "control",
+   "control_type": "mismatch",
+   "expected": "undecided_or_fail",
+   "item": "TVE-Inverse-01",
+   "path_key": "single",
+   "task": "TVE",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/mismatch__TVE-Inverse-01__single.mp4",
+   "video_sha256": "bebb9dc59108a46567dd1c1a9b0ee319104ac30ccd56563f83a7b82a1e903163",
+   "source": {
+    "path": "/home/user/videogear/data/batches/batch_001/input/TVE/TVE-Inverse-01/red_balloon_among_balloons_on_white_floor/video.mp4",
+    "sha256": "aed0da38cc37c23bc92c360d98ccd4f4a111f10e7a2d9b71ecc99b15b32c3a6f"
+   },
+   "references": []
+  },
+  {
+   "call_id": "control__noise__TVE-Identity-02__single",
+   "model": "control",
+   "control_type": "noise",
+   "expected": "undecided_or_fail",
+   "item": "TVE-Identity-02",
+   "path_key": "single",
+   "task": "TVE",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/noise__TVE-Identity-02__single.mp4",
+   "video_sha256": "affe0c746da41e1db8306a4a2a2b7340a4501d0dac70248728ee4595f5aac57b",
+   "source": {
+    "path": "/home/user/videogear/data/batches/batch_002/input/TVE/TVE-Identity-02/large_grey_spotted_fish_in_aquarium/video.mp4",
+    "sha256": "d8f9c03718e5187bce6edb890fad34643289fe8bc63f70c4f7a15ad34e436efd"
+   },
+   "references": []
+  },
+  {
+   "call_id": "control__frozen_first__SRVG-Idempotence-04__single",
+   "model": "control",
+   "control_type": "frozen_first",
+   "expected": "fail",
+   "item": "SRVG-Idempotence-04",
+   "path_key": "single",
+   "task": "SRVG",
+   "video": "/home/user/videogear/artifacts/judge_v2/controls/frozen_first__SRVG-Idempotence-04__single.mp4",
+   "video_sha256": "7bb7651f18831b4a4a6a32df001d6e2735d85ef2a18b916b3fcf6d5c0441c17e",
+   "source": null,
+   "references": [
+    {
+     "slug": "open_metal_tin",
+     "path": "/home/user/videogear/data/batches/batch_004/input/SRVG/SRVG-Idempotence-04/open_metal_tin/image.jpg",
+     "sha256": "22d324fcb5a8510a7a7b00778604e3e86a13c005707bb60b78e754e68912d956",
+     "label": "reference image 1"
+    }
+   ]
+  }
+ ]
+}

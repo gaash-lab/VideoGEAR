@@ -1,0 +1,62 @@
+{
+ "meta": {
+  "read_by": "Claude",
+  "date": "2026-11-19",
+  "rule": "D296 questions exactly (pipeline/shared/enhancer_read_luna.py): both_steps = both asked steps still stated as things that happen (no if missing, replaced by a different action, or only the end state); same_order = the steps in the asked order. A changed start scene, added detail, an added action or a contradictory end line does not fail a row.",
+  "why": "like-with-like with the D296 enhancer check of the submitted paper (Sec. E); the D328 reading (enhanced_*_read.json) is stricter and stays the record of what each text changes",
+  "rows_read": "every row the D328 reading did not call ok (Cosmos 34, VACE 12); D328 ok rows pass both questions",
+  "ltx": "enhanced_ltx.json equals the D296 LTX-2.5 outputs byte for byte (84 of 84), so the D296 answers apply: 70 of 84"
+ },
+ "counts": {
+  "cosmos": {
+   "n": 84,
+   "both_steps_in_order": 69,
+   "order_lost": 0,
+   "step_missing_or_changed": 15
+  },
+  "vace": {
+   "n": 84,
+   "both_steps_in_order": 74,
+   "order_lost": 5,
+   "step_missing_or_changed": 5
+  },
+  "ltx": {
+   "n": 84,
+   "both_steps_in_order": 70,
+   "order_lost": 13,
+   "step_missing_or_changed": 1,
+   "source": "D296"
+  }
+ },
+ "fails": {
+  "cosmos": {
+   "T2V-Commutativity-11|path_b": "changed: the second dart never lands in the top segment (precedent D296 row 406: a changed step parameter is a no)",
+   "T2V-Idempotence-20|single": "missing: the tile is put down once only",
+   "T2V-Idempotence-25|single": "missing: one closing motion, no second push",
+   "T2V-Idempotence-28|single": "missing: the nudge completes the first push before the end stop; no second push",
+   "T2V-Inverse-22|single": "changed: only the yellow cup is carried; no swap",
+   "T2V-Inverse-23|single": "missing: the funnel is back on the table with no hand step (end state only)",
+   "T2V-Inverse-30|single": "missing: no return step",
+   "T2V-LWW-08|single": "missing: the blue plaque is never taken down",
+   "T2V-LWW-14|single": "missing: the cyan stripes are lit at 0:00; no lighting-up step",
+   "T2V-LWW-23|single": "missing: the amber pool is there at 0:00; no filling step",
+   "T2V-NonCommutativity-05|path_a": "changed: the sticker is not stuck on the pane (it stays on the sill)",
+   "T2V-NonCommutativity-06|path_b": "changed: the sweep is top-down, not left to right (precedent row 406)",
+   "T2V-NonCommutativity-17|path_b": "changed: a second napkin, not the white napkin from the table",
+   "T2V-NonCommutativity-25|path_a": "changed: the screwdriver goes on the open lid, not inside the box",
+   "T2V-NonCommutativity-29|path_a": "changed: the lime is dropped into the glass through the covered mouth"
+  },
+  "vace": {
+   "T2V-Commutativity-14|path_b": "order: \"Simultaneously\"",
+   "T2V-Commutativity-28|path_a": "order: \"Simultaneously\"",
+   "T2V-Commutativity-28|path_b": "order: \"Simultaneously\"",
+   "T2V-NonCommutativity-14|path_a": "order: \"Simultaneously\"",
+   "T2V-NonCommutativity-14|path_b": "order: \"Concurrently\"",
+   "T2V-Idempotence-06|single": "changed: the second push becomes \"pushes it back again\"",
+   "T2V-Idempotence-20|single": "changed: the second put-down becomes pushing the tile into the sand",
+   "T2V-Idempotence-25|single": "missing: no second push of the closed lid",
+   "T2V-LWW-11|single": "missing: the star is never peeled off",
+   "T2V-NonCommutativity-25|path_b": "changed: the screwdriver step stays a condition, not an action"
+  }
+ }
+}

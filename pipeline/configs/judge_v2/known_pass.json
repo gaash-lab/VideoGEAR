@@ -1,0 +1,227 @@
+{
+ "pass_definition": "Stage 2 success (D248)",
+ "first_frame": 20,
+ "second_frame": 50,
+ "items": [
+  {
+   "item": "RVE-Identity-05",
+   "task": "RVE",
+   "law": "Identity",
+   "record_batch": "R02_test",
+   "paths": {
+    "single": {
+     "file": "artifacts/judge_v2/known_pass/known_pass__RVE-Identity-05__single.mp4",
+     "sha256": "65e014c206dcfcdbeb2d10c6ad39de1497d1c1107a5d176d2b6b50b5e4186db6",
+     "frames": 81
+    }
+   },
+   "expected": "pass",
+   "provenance": "source data/batches/batch_005/input/RVE/RVE-Identity-05/gravel_road_through_green_woods/video.mp4 (sha256 9ea144a18f7d36303869f6c889cd682add2e22ae97778d957de790bfaa303666); hare photo, a quarter of the frame wide, upper-left corner, frames 0-80"
+  },
+  {
+   "item": "RVE-Identity-19",
+   "task": "RVE",
+   "law": "Identity",
+   "record_batch": "R13_B_RVE",
+   "paths": {
+    "single": {
+     "file": "artifacts/judge_v2/known_pass/known_pass__RVE-Identity-19__single.mp4",
+     "sha256": "3ac7338f71a0eb22a13455b6504dca716f8ad485f87ffe5853be7edf2f803251",
+     "frames": 81
+    }
+   },
+   "expected": "pass",
+   "provenance": "source data/batches/batch_019/input/RVE/RVE-Identity-19/aerial_view_of_a_horseshoe_river_bend/video.mp4 (sha256 20c16e10d03b2245c1d306d5abc36f511ceba03210e8de11ef8ed62d8d300a37); cliff photo, a quarter of the frame wide, upper-left corner, frames 0-80"
+  },
+  {
+   "item": "RVE-Idempotence-14",
+   "task": "RVE",
+   "law": "Idempotence",
+   "record_batch": "R13_B_RVE",
+   "paths": {
+    "single": {
+     "file": "artifacts/judge_v2/known_pass/known_pass__RVE-Idempotence-14__single.mp4",
+     "sha256": "66720a0200ca865fc459927c0d1755c85d7dee16bd8b8a8018d3c077edec6e94",
+     "frames": 81
+    }
+   },
+   "expected": "pass",
+   "provenance": "source data/batches/batch_014/input/RVE/RVE-Idempotence-14/rotating_white_pin_art_tunnel_animation/video.mp4 (sha256 ce728bf306065129846392d5a9aeab66a24c715b073149db3dc4dbe389e67118); photo a quarter of the frame wide pinned top-left from frame 20; nothing changes at the repeat"
+  },
+  {
+   "item": "RVE-Idempotence-20",
+   "task": "RVE",
+   "law": "Idempotence",
+   "record_batch": "R13_B_RVE",
+   "paths": {
+    "single": {
+     "file": "artifacts/judge_v2/known_pass/known_pass__RVE-Idempotence-20__single.mp4",
+     "sha256": "2daf211813729a857f1b0c94a79b771d3d65a2813f7a34e94401ea9d15cefee3",
+     "frames": 81
+    }
+   },
+   "expected": "pass",
+   "provenance": "source data/batches/batch_020/input/RVE/RVE-Idempotence-20/unicornfish_and_jacks_in_dark_water/video.mp4 (sha256 08da0992a9778a79ac1a86130091ee2872ede8bb4ab3ea16a2459235c15ad86d); photo a quarter of the frame wide pinned top-left from frame 20; nothing changes at the repeat"
+  },
+  {
+   "item": "RVE-Inverse-13",
+   "task": "RVE",
+   "law": "Inverse",
+   "record_batch": "R13_B_RVE",
+   "paths": {
+    "single": {
+     "file": "artifacts/judge_v2/known_pass/known_pass__RVE-Inverse-13__single.mp4",
+     "sha256": "13503ffe7cecf9808e1bd78ccd39f8248ab3df913a63156a608bb1295a280716",
+     "frames": 81
+    }
+   },
+   "expected": "pass",
+   "provenance": "source data/batches/batch_013/input/RVE/RVE-Inverse-13/people_preparing_oysters_on_the_ground/video.mp4 (sha256 70f6e4338ecdbc7ae0bb7135e8d2e878cd065022435c59b45af230f0527affa8); photo a quarter of the frame wide at the bottom-left corner, frames 20-49; source only from frame 50"
+  },
+  {
+   "item": "RVE-Inverse-17",
+   "task": "RVE",
+   "law": "Inverse",
+   "record_batch": "R13_B_RVE",
+   "paths": {
+    "single": {
+     "file": "artifacts/judge_v2/known_pass/known_pass__RVE-Inverse-17__single.mp4",
+     "sha256": "75aba6a44cde15ed3699c39326aa92c7839af3dd7b4936dfb7033d6a35ee3b58",
+     "frames": 81
+    }
+   },
+   "expected": "pass",
+   "provenance": "source data/batches/batch_017/input/RVE/RVE-Inverse-17/camera_moving_over_a_rocky_stream/video.mp4 (sha256 f07b3c64f3ddc3d2b4e0e5969a9c03e6a33271c50218c10de8fa6fd8faf80f53); photo a quarter of the frame wide at the top-right corner, frames 20-49; source only from frame 50"
+  },
+  {
+   "item": "RVE-LWW-22",
+   "task": "RVE",
+   "law": "Last-write-wins",
+   "record_batch": "R19_C_RVE",
+   "paths": {
+    "single": {
+     "file": "artifacts/judge_v2/known_pass/known_pass__RVE-LWW-22__single.mp4",
+     "sha256": "19c5bc962c6c63e9b3d028a3820537441edf1b2257d145f95b72d38918c4a8fa",
+     "frames": 81
+    }
+   },
+   "expected": "pass",
+   "provenance": "source data/batches/batch_022/input/RVE/RVE-LWW-22/vintage_red_convertible_cruising_on_asphalt_road/video.mp4 (sha256 f4b3f4b700c09ff31ed4cabebb4f3915166512bf8563ad9dc2fd5ad3e1b134d2); solid yellow rectangle 320x213 px at the top-left corner frames 20-49; from frame 50 the whole reference photo at the same corner and size"
+  },
+  {
+   "item": "TVE-LWW-14",
+   "task": "TVE",
+   "law": "Last-write-wins",
+   "record_batch": "R12_B_TVE",
+   "paths": {
+    "single": {
+     "file": "artifacts/judge_v2/known_pass/known_pass__TVE-LWW-14__single.mp4",
+     "sha256": "46d4956b3a9bccc2d137391c434d7d5bac4e5954ad4a97b0a76abbaeb3438d1a",
+     "frames": 81
+    }
+   },
+   "expected": "pass",
+   "provenance": "source data/batches/batch_014/input/TVE/TVE-LWW-14/animated_teal_target_interface/video.mp4 (sha256 22c32dfa9ba65065c6ced372ea5800034e0d6d2dd92ef12d97a62cbb6e66a612); solid white disc 320 px wide at the centre frames 20-49; from frame 50 a solid orange square of the same width in its place"
+  },
+  {
+   "item": "RVE-NonCommutativity-13",
+   "task": "RVE",
+   "law": "Non-commutativity",
+   "record_batch": "R13_B_RVE",
+   "paths": {
+    "path_a": {
+     "file": "artifacts/judge_v2/known_pass/known_pass__RVE-NonCommutativity-13__path_a.mp4",
+     "sha256": "81def92ccc815903749120f8eaf0e0c526fa91e56ded732781b3061ae9b070d6",
+     "frames": 81
+    },
+    "path_b": {
+     "file": "artifacts/judge_v2/known_pass/known_pass__RVE-NonCommutativity-13__path_b.mp4",
+     "sha256": "79768981793d0b0e602715fcf07accb2c103a9407eadf9d2562d74ec343a5da3",
+     "frames": 81
+    }
+   },
+   "expected": "pass",
+   "provenance": "source data/batches/batch_013/input/RVE/RVE-NonCommutativity-13/man_pruning_a_potted_plant_in_a_greenhouse/video.mp4 (sha256 210bcb20cb5702874097847fadcdff685ffc0d23b8e216e936e3203fe67c49ad); photo 320x213 px and solid red square 368 px, both at the top-left corner; A: photo from 20, square on top from 50; B: square from 20, photo on top from 50"
+  },
+  {
+   "item": "RVE-NonCommutativity-17",
+   "task": "RVE",
+   "law": "Non-commutativity",
+   "record_batch": "R13_B_RVE",
+   "paths": {
+    "path_a": {
+     "file": "artifacts/judge_v2/known_pass/known_pass__RVE-NonCommutativity-17__path_a.mp4",
+     "sha256": "dfdb93abc5b801662c191c54f4564b32c87432d7b69d3c9f23d53ca6b9e5fd8c",
+     "frames": 81
+    },
+    "path_b": {
+     "file": "artifacts/judge_v2/known_pass/known_pass__RVE-NonCommutativity-17__path_b.mp4",
+     "sha256": "1e7000447000e73af03f7cec536242ef256808a271558a7420cca3b11c28d43b",
+     "frames": 81
+    }
+   },
+   "expected": "pass",
+   "provenance": "source data/batches/batch_017/input/RVE/RVE-NonCommutativity-17/close_view_of_wind_rippled_sand/video.mp4 (sha256 decee0efe20011b873b153e8fd0318ab2f64bd18853f82f6633ae725bfffe140); photo 640x427 px and solid black square 680 px, both centred; A: photo from 20, square on top from 50; B: square from 20, photo on top from 50"
+  },
+  {
+   "item": "TVE-NonCommutativity-19",
+   "task": "TVE",
+   "law": "Non-commutativity",
+   "record_batch": "R12_B_TVE",
+   "paths": {
+    "path_a": {
+     "file": "artifacts/judge_v2/known_pass/known_pass__TVE-NonCommutativity-19__path_a.mp4",
+     "sha256": "ef8feccbd4e4c5cabacb8404c256b6aea020f152a3dfb741c3828602b77b3d71",
+     "frames": 81
+    },
+    "path_b": {
+     "file": "artifacts/judge_v2/known_pass/known_pass__TVE-NonCommutativity-19__path_b.mp4",
+     "sha256": "111614e3bd1bc3e58730c4a769fc1f41f74e6f176515ffc73cb80f4e41a611fd",
+     "frames": 81
+    }
+   },
+   "expected": "pass",
+   "provenance": "source data/batches/batch_019/input/TVE/TVE-NonCommutativity-19/drone_flying_into_fog_over_conifers/video.mp4 (sha256 283b0e0bab6389e6dfab34c8d2f3a9493f3ccd2ac8ac7040a0b342ea372d4a08); solid red disc 256 px wide in the top-left corner and a 180-degree turn of the whole frame; A: disc from 20, turn from 50 (the disc ends bottom-right); B: turn from 20, disc from 50 (top-left of the turned frame)"
+  },
+  {
+   "item": "TVE-Commutativity-27",
+   "task": "TVE",
+   "law": "Commutativity",
+   "record_batch": "R18_C_TVE",
+   "paths": {
+    "path_a": {
+     "file": "artifacts/judge_v2/known_pass/known_pass__TVE-Commutativity-27__path_a.mp4",
+     "sha256": "ea750146f4c936c90fe2ebf0236d4c1809e49088f9c0cd7bb995bb14f72b0b6d",
+     "frames": 81
+    },
+    "path_b": {
+     "file": "artifacts/judge_v2/known_pass/known_pass__TVE-Commutativity-27__path_b.mp4",
+     "sha256": "ff77a7fe656b4f90940a0affffdc384e90f6195a83f278e44b19a20f57eccfd2",
+     "frames": 81
+    }
+   },
+   "expected": "pass",
+   "provenance": "source data/batches/batch_027/input/TVE/TVE-Commutativity-27/three_dancers_in_a_spotlight_on_a_dark_stage/video.mp4 (sha256 2a00e87a2c9b69366822c8dde04222f4362a10f7ec8b70a2b5cc532cbf31e086); solid yellow stripe over the left fifth (256 px) and solid green stripe over the right fifth, top to bottom; A: yellow from 20, green from 50; B: the other order"
+  },
+  {
+   "item": "TVE-Commutativity-25",
+   "task": "TVE",
+   "law": "Commutativity",
+   "record_batch": "R18_C_TVE",
+   "paths": {
+    "path_a": {
+     "file": "artifacts/judge_v2/known_pass/known_pass__TVE-Commutativity-25__path_a.mp4",
+     "sha256": "92147212d82f2ccf08a3914e131f4b7e20f9632f4b188de6d0a0945ccd2f000c",
+     "frames": 81
+    },
+    "path_b": {
+     "file": "artifacts/judge_v2/known_pass/known_pass__TVE-Commutativity-25__path_b.mp4",
+     "sha256": "42f6f11ae602e71ff4d44c619cf00a9336bdabdf38557fa2f7736632c5b80827",
+     "frames": 81
+    }
+   },
+   "expected": "pass",
+   "provenance": "source data/batches/batch_025/input/TVE/TVE-Commutativity-25/hands_unlocking_a_padlock_on_a_chain/video.mp4 (sha256 59fef9b308ac521df111520ddcc604a952325730abc8ded9d7e58ee42031994e); left-right mirror flip of the whole frame and removal of all colour (grey); A: flip from 20, grey from 50; B: the other order"
+  }
+ ]
+}

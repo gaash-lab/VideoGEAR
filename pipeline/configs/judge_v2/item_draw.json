@@ -1,0 +1,298 @@
+{
+ "seed": "VideoGEAR-D246-item-draw-2026-10-19",
+ "dataset_version": [
+  "v2026-10-17"
+ ],
+ "tier": "A (batches 1-10)",
+ "rule": "Tier A (batches 1-10) has 36 task-law cells of 10 items. Per cell, in this order: 1 development item, then 2 test items from the other 9. The development cells are split into two halves of 18 cells (half 1 chooses a tuning change, half 2 confirms it). The draw reads only item ids and cells, never outputs or results, and is written once; a second run must reproduce it exactly.",
+ "cells": {
+  "MRVG|Commutativity": {
+   "development": "MRVG-Commutativity-05",
+   "test": [
+    "MRVG-Commutativity-06",
+    "MRVG-Commutativity-09"
+   ],
+   "development_half": 2
+  },
+  "MRVG|Idempotence": {
+   "development": "MRVG-Idempotence-08",
+   "test": [
+    "MRVG-Idempotence-03",
+    "MRVG-Idempotence-06"
+   ],
+   "development_half": 1
+  },
+  "MRVG|Identity": {
+   "development": "MRVG-Identity-05",
+   "test": [
+    "MRVG-Identity-07",
+    "MRVG-Identity-10"
+   ],
+   "development_half": 1
+  },
+  "MRVG|Inverse": {
+   "development": "MRVG-Inverse-05",
+   "test": [
+    "MRVG-Inverse-02",
+    "MRVG-Inverse-04"
+   ],
+   "development_half": 2
+  },
+  "MRVG|Last-write-wins": {
+   "development": "MRVG-LWW-06",
+   "test": [
+    "MRVG-LWW-07",
+    "MRVG-LWW-10"
+   ],
+   "development_half": 2
+  },
+  "MRVG|Non-commutativity": {
+   "development": "MRVG-NonCommutativity-04",
+   "test": [
+    "MRVG-NonCommutativity-02",
+    "MRVG-NonCommutativity-05"
+   ],
+   "development_half": 2
+  },
+  "RVE|Commutativity": {
+   "development": "RVE-Commutativity-07",
+   "test": [
+    "RVE-Commutativity-04",
+    "RVE-Commutativity-05"
+   ],
+   "development_half": 1
+  },
+  "RVE|Idempotence": {
+   "development": "RVE-Idempotence-02",
+   "test": [
+    "RVE-Idempotence-04",
+    "RVE-Idempotence-05"
+   ],
+   "development_half": 2
+  },
+  "RVE|Identity": {
+   "development": "RVE-Identity-10",
+   "test": [
+    "RVE-Identity-02",
+    "RVE-Identity-05"
+   ],
+   "development_half": 1
+  },
+  "RVE|Inverse": {
+   "development": "RVE-Inverse-04",
+   "test": [
+    "RVE-Inverse-02",
+    "RVE-Inverse-06"
+   ],
+   "development_half": 2
+  },
+  "RVE|Last-write-wins": {
+   "development": "RVE-LWW-04",
+   "test": [
+    "RVE-LWW-03",
+    "RVE-LWW-08"
+   ],
+   "development_half": 1
+  },
+  "RVE|Non-commutativity": {
+   "development": "RVE-NonCommutativity-05",
+   "test": [
+    "RVE-NonCommutativity-02",
+    "RVE-NonCommutativity-08"
+   ],
+   "development_half": 2
+  },
+  "SRVG|Commutativity": {
+   "development": "SRVG-Commutativity-03",
+   "test": [
+    "SRVG-Commutativity-02",
+    "SRVG-Commutativity-07"
+   ],
+   "development_half": 1
+  },
+  "SRVG|Idempotence": {
+   "development": "SRVG-Idempotence-04",
+   "test": [
+    "SRVG-Idempotence-07",
+    "SRVG-Idempotence-08"
+   ],
+   "development_half": 1
+  },
+  "SRVG|Identity": {
+   "development": "SRVG-Identity-06",
+   "test": [
+    "SRVG-Identity-02",
+    "SRVG-Identity-10"
+   ],
+   "development_half": 2
+  },
+  "SRVG|Inverse": {
+   "development": "SRVG-Inverse-10",
+   "test": [
+    "SRVG-Inverse-04",
+    "SRVG-Inverse-09"
+   ],
+   "development_half": 1
+  },
+  "SRVG|Last-write-wins": {
+   "development": "SRVG-LWW-09",
+   "test": [
+    "SRVG-LWW-01",
+    "SRVG-LWW-02"
+   ],
+   "development_half": 2
+  },
+  "SRVG|Non-commutativity": {
+   "development": "SRVG-NonCommutativity-07",
+   "test": [
+    "SRVG-NonCommutativity-01",
+    "SRVG-NonCommutativity-05"
+   ],
+   "development_half": 1
+  },
+  "T2V|Commutativity": {
+   "development": "T2V-Commutativity-09",
+   "test": [
+    "T2V-Commutativity-04",
+    "T2V-Commutativity-07"
+   ],
+   "development_half": 1
+  },
+  "T2V|Idempotence": {
+   "development": "T2V-Idempotence-04",
+   "test": [
+    "T2V-Idempotence-02",
+    "T2V-Idempotence-10"
+   ],
+   "development_half": 2
+  },
+  "T2V|Identity": {
+   "development": "T2V-Identity-04",
+   "test": [
+    "T2V-Identity-01",
+    "T2V-Identity-10"
+   ],
+   "development_half": 2
+  },
+  "T2V|Inverse": {
+   "development": "T2V-Inverse-03",
+   "test": [
+    "T2V-Inverse-02",
+    "T2V-Inverse-07"
+   ],
+   "development_half": 2
+  },
+  "T2V|Last-write-wins": {
+   "development": "T2V-LWW-01",
+   "test": [
+    "T2V-LWW-02",
+    "T2V-LWW-08"
+   ],
+   "development_half": 1
+  },
+  "T2V|Non-commutativity": {
+   "development": "T2V-NonCommutativity-02",
+   "test": [
+    "T2V-NonCommutativity-04",
+    "T2V-NonCommutativity-06"
+   ],
+   "development_half": 1
+  },
+  "TAE|Commutativity": {
+   "development": "TAE-Commutativity-06",
+   "test": [
+    "TAE-Commutativity-02",
+    "TAE-Commutativity-04"
+   ],
+   "development_half": 2
+  },
+  "TAE|Idempotence": {
+   "development": "TAE-Idempotence-07",
+   "test": [
+    "TAE-Idempotence-05",
+    "TAE-Idempotence-10"
+   ],
+   "development_half": 2
+  },
+  "TAE|Identity": {
+   "development": "TAE-Identity-01",
+   "test": [
+    "TAE-Identity-02",
+    "TAE-Identity-05"
+   ],
+   "development_half": 1
+  },
+  "TAE|Inverse": {
+   "development": "TAE-Inverse-09",
+   "test": [
+    "TAE-Inverse-01",
+    "TAE-Inverse-06"
+   ],
+   "development_half": 1
+  },
+  "TAE|Last-write-wins": {
+   "development": "TAE-LWW-01",
+   "test": [
+    "TAE-LWW-02",
+    "TAE-LWW-04"
+   ],
+   "development_half": 1
+  },
+  "TAE|Non-commutativity": {
+   "development": "TAE-NonCommutativity-03",
+   "test": [
+    "TAE-NonCommutativity-01",
+    "TAE-NonCommutativity-09"
+   ],
+   "development_half": 1
+  },
+  "TVE|Commutativity": {
+   "development": "TVE-Commutativity-10",
+   "test": [
+    "TVE-Commutativity-04",
+    "TVE-Commutativity-09"
+   ],
+   "development_half": 2
+  },
+  "TVE|Idempotence": {
+   "development": "TVE-Idempotence-02",
+   "test": [
+    "TVE-Idempotence-05",
+    "TVE-Idempotence-09"
+   ],
+   "development_half": 1
+  },
+  "TVE|Identity": {
+   "development": "TVE-Identity-02",
+   "test": [
+    "TVE-Identity-01",
+    "TVE-Identity-07"
+   ],
+   "development_half": 2
+  },
+  "TVE|Inverse": {
+   "development": "TVE-Inverse-01",
+   "test": [
+    "TVE-Inverse-04",
+    "TVE-Inverse-09"
+   ],
+   "development_half": 1
+  },
+  "TVE|Last-write-wins": {
+   "development": "TVE-LWW-03",
+   "test": [
+    "TVE-LWW-02",
+    "TVE-LWW-06"
+   ],
+   "development_half": 2
+  },
+  "TVE|Non-commutativity": {
+   "development": "TVE-NonCommutativity-05",
+   "test": [
+    "TVE-NonCommutativity-07",
+    "TVE-NonCommutativity-08"
+   ],
+   "development_half": 2
+  }
+ }
+}

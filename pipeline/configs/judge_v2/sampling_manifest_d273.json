@@ -1,0 +1,5404 @@
+{
+ "decision": "D273",
+ "seed": "VideoGEAR-D273-sampling-2026-10-26",
+ "dataset_version": "v2026-10-17",
+ "rule": "A unit is one held-out item for one model, with all its paths. Frame: the held-out items (1,080 less the 36 development items, 29 a task-law cell) of the 10 paper models (D272.5). In each of the 36 cells, 6 distinct items are drawn at random; each gets one model from the models with outputs for the task, by a seeded balanced rotation inside the task (shuffled model order, then cycled over the task's 36 units). Each T2V cell draws 2 more items for the three T2V-only models (LTX-2.5, Cosmos3-Edge, SANA-Video2B), by their own rotation: 228 units. Raters: in each cell 2 of the 6 units go to both raters (72 overlap), 2 to curator_A and 2 to curator_B, at random; the 2 T2V extras go one to each. Each rater has 150 units, in a seeded random order. The manifest reads only the dataset index, the rule records and the output indexes, never outputs or results, and is written once.",
+ "supports": {
+  "T2V": [
+   "bernini_r_1_3b",
+   "loomvideo",
+   "wan2_1_vace_1_3b",
+   "lance_3b",
+   "ltx_2_5",
+   "cosmos3_edge",
+   "sana_video_2b"
+  ],
+  "SRVG": [
+   "bernini_r_1_3b",
+   "wan2_1_vace_1_3b",
+   "phantom_wan_1_3b"
+  ],
+  "MRVG": [
+   "bernini_r_1_3b",
+   "loomvideo",
+   "wan2_1_vace_1_3b",
+   "phantom_wan_1_3b"
+  ],
+  "TVE": [
+   "bernini_r_1_3b",
+   "loomvideo",
+   "lance_3b",
+   "joyai_video_edit",
+   "sana_streaming"
+  ],
+  "RVE": [
+   "bernini_r_1_3b",
+   "loomvideo",
+   "joyai_video_edit"
+  ],
+  "TAE": [
+   "bernini_r_1_3b",
+   "loomvideo",
+   "lance_3b",
+   "joyai_video_edit",
+   "sana_streaming"
+  ]
+ },
+ "units": [
+  {
+   "unit": "ltx_2_5|T2V-Identity-15",
+   "model": "ltx_2_5",
+   "item": "T2V-Identity-15",
+   "task": "T2V",
+   "law": "Identity",
+   "batch": "R09_B_T2V",
+   "kind": "regular",
+   "draw_order": 0,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_T2V-Identity-15_single_seed0000.mp4",
+     "sha256": "290c06120702612997a5b39e09453964343d24d648f62bead6ea2ff04caf0906"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.057471
+  },
+  {
+   "unit": "bernini_r_1_3b|T2V-Identity-02",
+   "model": "bernini_r_1_3b",
+   "item": "T2V-Identity-02",
+   "task": "T2V",
+   "law": "Identity",
+   "batch": "R03_T2V",
+   "kind": "regular",
+   "draw_order": 1,
+   "paths": {
+    "single": {
+     "file": "tier_a_20261010_T2V-Identity-02_single_seed0000.mp4",
+     "sha256": "b86639273d6c988bd23535d597af12db14461e077fc383481adc99601b84273b"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.028736
+  },
+  {
+   "unit": "lance_3b|T2V-Identity-08",
+   "model": "lance_3b",
+   "item": "T2V-Identity-08",
+   "task": "T2V",
+   "law": "Identity",
+   "batch": "R03_T2V",
+   "kind": "regular",
+   "draw_order": 2,
+   "paths": {
+    "single": {
+     "file": "tier_a_20261010_T2V-Identity-08_single_seed0000.mp4",
+     "sha256": "1d1866a854eeabedf3ef625d2f1656b17f9320fd5b4d1b84a9e7026a1bc9cc6f"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.028736
+  },
+  {
+   "unit": "loomvideo|T2V-Identity-01",
+   "model": "loomvideo",
+   "item": "T2V-Identity-01",
+   "task": "T2V",
+   "law": "Identity",
+   "batch": "R02_test",
+   "kind": "regular",
+   "draw_order": 3,
+   "paths": {
+    "single": {
+     "file": "tier_a_20261010_T2V-Identity-01_single_seed0000.mp4",
+     "sha256": "248b16168bc1065e46ca059fc3951c5099fe615666b0ffa00de9ab27b444182c"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.028736
+  },
+  {
+   "unit": "wan2_1_vace_1_3b|T2V-Identity-21",
+   "model": "wan2_1_vace_1_3b",
+   "item": "T2V-Identity-21",
+   "task": "T2V",
+   "law": "Identity",
+   "batch": "R15_C_T2V",
+   "kind": "regular",
+   "draw_order": 4,
+   "paths": {
+    "single": {
+     "file": "tier_c_20261017_T2V-Identity-21_single_seed0000.mp4",
+     "sha256": "3a436fab2708060c01e5795edffe23cee930e6dfad12cb0edf1a01e1889c51a2"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.028736
+  },
+  {
+   "unit": "cosmos3_edge|T2V-Identity-10",
+   "model": "cosmos3_edge",
+   "item": "T2V-Identity-10",
+   "task": "T2V",
+   "law": "Identity",
+   "batch": "R02_test",
+   "kind": "regular",
+   "draw_order": 5,
+   "paths": {
+    "single": {
+     "file": "tier_a_20261010_T2V-Identity-10_single_seed0000.mp4",
+     "sha256": "c307d3470027c884cd66aa22b6158eedbde524514bc6b85037ca310cdb2d20af"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "sana_video_2b|T2V-Identity-07",
+   "model": "sana_video_2b",
+   "item": "T2V-Identity-07",
+   "task": "T2V",
+   "law": "Identity",
+   "batch": "R03_T2V",
+   "kind": "t2v_extra",
+   "draw_order": 6,
+   "paths": {
+    "single": {
+     "file": "tier_a_20261013_sana_official_usage_motion30_T2V-Identity-07_single_seed0000.mp4",
+     "sha256": "58217d5e725dbbf8d8df35c04fba2149d0d02b37b918001edbede1987273d02f"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "cosmos3_edge|T2V-Identity-16",
+   "model": "cosmos3_edge",
+   "item": "T2V-Identity-16",
+   "task": "T2V",
+   "law": "Identity",
+   "batch": "R09_B_T2V",
+   "kind": "t2v_extra",
+   "draw_order": 7,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_T2V-Identity-16_single_seed0000.mp4",
+     "sha256": "d7ea68904cd28265e7bd3ff302497fe3cb8587049893f410cbba3a0ccac2a5a1"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "sana_video_2b|T2V-Idempotence-26",
+   "model": "sana_video_2b",
+   "item": "T2V-Idempotence-26",
+   "task": "T2V",
+   "law": "Idempotence",
+   "batch": "R15_C_T2V",
+   "kind": "regular",
+   "draw_order": 0,
+   "paths": {
+    "single": {
+     "file": "tier_c_20261017_T2V-Idempotence-26_single_seed0000.mp4",
+     "sha256": "b388cc816f06c61ab46a8ee04b48949432de348cbcb56eb3a3b39f51fed2da8f"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "ltx_2_5|T2V-Idempotence-10",
+   "model": "ltx_2_5",
+   "item": "T2V-Idempotence-10",
+   "task": "T2V",
+   "law": "Idempotence",
+   "batch": "R02_test",
+   "kind": "regular",
+   "draw_order": 1,
+   "paths": {
+    "single": {
+     "file": "tier_a_20261010_T2V-Idempotence-10_single_seed0000.mp4",
+     "sha256": "6d854f41b5b848f8d8e6a7772adf87885c564344539e2d348c8acecdf2197674"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.057471
+  },
+  {
+   "unit": "bernini_r_1_3b|T2V-Idempotence-19",
+   "model": "bernini_r_1_3b",
+   "item": "T2V-Idempotence-19",
+   "task": "T2V",
+   "law": "Idempotence",
+   "batch": "R09_B_T2V",
+   "kind": "regular",
+   "draw_order": 2,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_T2V-Idempotence-19_single_seed0000.mp4",
+     "sha256": "d44d74c77528f15446272598f304309d696b29ab6dcaad6bfa4c17f4c4ca5362"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.028736
+  },
+  {
+   "unit": "lance_3b|T2V-Idempotence-25",
+   "model": "lance_3b",
+   "item": "T2V-Idempotence-25",
+   "task": "T2V",
+   "law": "Idempotence",
+   "batch": "R15_C_T2V",
+   "kind": "regular",
+   "draw_order": 3,
+   "paths": {
+    "single": {
+     "file": "tier_c_20261017_T2V-Idempotence-25_single_seed0000.mp4",
+     "sha256": "65fae38a1b5eaf4db38e5eaf8f9d26cd35785056880b7ad0585e4dec1dc5b5af"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.028736
+  },
+  {
+   "unit": "loomvideo|T2V-Idempotence-27",
+   "model": "loomvideo",
+   "item": "T2V-Idempotence-27",
+   "task": "T2V",
+   "law": "Idempotence",
+   "batch": "R15_C_T2V",
+   "kind": "regular",
+   "draw_order": 4,
+   "paths": {
+    "single": {
+     "file": "tier_c_20261017_T2V-Idempotence-27_single_seed0000.mp4",
+     "sha256": "12ee19aa3538a18031c8ea8b25708103ed4b8178c10f60a2d17d3ba77411ea2c"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.028736
+  },
+  {
+   "unit": "wan2_1_vace_1_3b|T2V-Idempotence-29",
+   "model": "wan2_1_vace_1_3b",
+   "item": "T2V-Idempotence-29",
+   "task": "T2V",
+   "law": "Idempotence",
+   "batch": "R15_C_T2V",
+   "kind": "regular",
+   "draw_order": 5,
+   "paths": {
+    "single": {
+     "file": "tier_c_20261017_T2V-Idempotence-29_single_seed0000.mp4",
+     "sha256": "c11afd5260c46b4f49bfca9ad3d71132eaf72ab69527084364c5b2c838984584"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.028736
+  },
+  {
+   "unit": "ltx_2_5|T2V-Idempotence-05",
+   "model": "ltx_2_5",
+   "item": "T2V-Idempotence-05",
+   "task": "T2V",
+   "law": "Idempotence",
+   "batch": "R03_T2V",
+   "kind": "t2v_extra",
+   "draw_order": 6,
+   "paths": {
+    "single": {
+     "file": "tier_a_20261010_T2V-Idempotence-05_single_seed0000.mp4",
+     "sha256": "b8815558606af4886d2879d9f2a9e1ae899855b4f59f566a589491789c92fb93"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.057471
+  },
+  {
+   "unit": "sana_video_2b|T2V-Idempotence-30",
+   "model": "sana_video_2b",
+   "item": "T2V-Idempotence-30",
+   "task": "T2V",
+   "law": "Idempotence",
+   "batch": "R15_C_T2V",
+   "kind": "t2v_extra",
+   "draw_order": 7,
+   "paths": {
+    "single": {
+     "file": "tier_c_20261017_T2V-Idempotence-30_single_seed0000.mp4",
+     "sha256": "f0fe61d4fd9ffef429785d7f0b1238937153132f5dc63e48f0c20e49d69b4034"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "cosmos3_edge|T2V-Inverse-20",
+   "model": "cosmos3_edge",
+   "item": "T2V-Inverse-20",
+   "task": "T2V",
+   "law": "Inverse",
+   "batch": "R09_B_T2V",
+   "kind": "regular",
+   "draw_order": 0,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_T2V-Inverse-20_single_seed0000.mp4",
+     "sha256": "a5e82c60e93ae938f698e3ff02e4496886182d19fa3095c7854a2138a029c2d2"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "sana_video_2b|T2V-Inverse-08",
+   "model": "sana_video_2b",
+   "item": "T2V-Inverse-08",
+   "task": "T2V",
+   "law": "Inverse",
+   "batch": "R03_T2V",
+   "kind": "regular",
+   "draw_order": 1,
+   "paths": {
+    "single": {
+     "file": "tier_a_20261013_sana_official_usage_motion30_T2V-Inverse-08_single_seed0000.mp4",
+     "sha256": "cb47d9b5cabf042cf2102b17b5cc23064072d0aa79439f3a59ff4a755ae43f5f"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "ltx_2_5|T2V-Inverse-02",
+   "model": "ltx_2_5",
+   "item": "T2V-Inverse-02",
+   "task": "T2V",
+   "law": "Inverse",
+   "batch": "R02_test",
+   "kind": "regular",
+   "draw_order": 2,
+   "paths": {
+    "single": {
+     "file": "tier_a_20261010_T2V-Inverse-02_single_seed0000.mp4",
+     "sha256": "5b322ec69e402e5aa6f586fcec778dd2fd27697cdb38b95dcc8a9e15a4ae31f6"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.057471
+  },
+  {
+   "unit": "bernini_r_1_3b|T2V-Inverse-26",
+   "model": "bernini_r_1_3b",
+   "item": "T2V-Inverse-26",
+   "task": "T2V",
+   "law": "Inverse",
+   "batch": "R15_C_T2V",
+   "kind": "regular",
+   "draw_order": 3,
+   "paths": {
+    "single": {
+     "file": "tier_c_20261017_T2V-Inverse-26_single_seed0000.mp4",
+     "sha256": "2df4824a310323b0342b2aca9a7a437840c7cffad91c5cc86c294ee57db51cbd"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.028736
+  },
+  {
+   "unit": "lance_3b|T2V-Inverse-28",
+   "model": "lance_3b",
+   "item": "T2V-Inverse-28",
+   "task": "T2V",
+   "law": "Inverse",
+   "batch": "R15_C_T2V",
+   "kind": "regular",
+   "draw_order": 4,
+   "paths": {
+    "single": {
+     "file": "tier_c_20261017_T2V-Inverse-28_single_seed0000.mp4",
+     "sha256": "1612cedc4415d0f595829b85e238dee009e7b1e3adaff51cac16c0ae6a364ab2"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.028736
+  },
+  {
+   "unit": "loomvideo|T2V-Inverse-30",
+   "model": "loomvideo",
+   "item": "T2V-Inverse-30",
+   "task": "T2V",
+   "law": "Inverse",
+   "batch": "R15_C_T2V",
+   "kind": "regular",
+   "draw_order": 5,
+   "paths": {
+    "single": {
+     "file": "tier_c_20261017_T2V-Inverse-30_single_seed0000.mp4",
+     "sha256": "9598ed22085aedda6499641d4f80381e85bc37e25b7caac132995eba8dc05857"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.028736
+  },
+  {
+   "unit": "cosmos3_edge|T2V-Inverse-19",
+   "model": "cosmos3_edge",
+   "item": "T2V-Inverse-19",
+   "task": "T2V",
+   "law": "Inverse",
+   "batch": "R09_B_T2V",
+   "kind": "t2v_extra",
+   "draw_order": 6,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_T2V-Inverse-19_single_seed0000.mp4",
+     "sha256": "97e28f7447750248baab451e0d39e63feca2a79911d4173b39f6c3138f80c586"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "ltx_2_5|T2V-Inverse-17",
+   "model": "ltx_2_5",
+   "item": "T2V-Inverse-17",
+   "task": "T2V",
+   "law": "Inverse",
+   "batch": "R09_B_T2V",
+   "kind": "t2v_extra",
+   "draw_order": 7,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_T2V-Inverse-17_single_seed0000.mp4",
+     "sha256": "d68ca8e03f6666df48989a1a84ca20b45667a52f17b084966850068573f26485"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.057471
+  },
+  {
+   "unit": "wan2_1_vace_1_3b|T2V-Commutativity-23",
+   "model": "wan2_1_vace_1_3b",
+   "item": "T2V-Commutativity-23",
+   "task": "T2V",
+   "law": "Commutativity",
+   "batch": "R15_C_T2V",
+   "kind": "regular",
+   "draw_order": 0,
+   "paths": {
+    "path_a": {
+     "file": "tier_c_20261017_T2V-Commutativity-23_A_seed0000.mp4",
+     "sha256": "cfa6cd027271f06ac1b1201a6db5219094f6edf1e631c40794c04e4e774e7d23"
+    },
+    "path_b": {
+     "file": "tier_c_20261017_T2V-Commutativity-23_B_seed0000.mp4",
+     "sha256": "8c9447a372cb84b659a39d7917931d02813eb0e3445984439d3b71b63b42f0b6"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.028736
+  },
+  {
+   "unit": "cosmos3_edge|T2V-Commutativity-10",
+   "model": "cosmos3_edge",
+   "item": "T2V-Commutativity-10",
+   "task": "T2V",
+   "law": "Commutativity",
+   "batch": "R03_T2V",
+   "kind": "regular",
+   "draw_order": 1,
+   "paths": {
+    "path_a": {
+     "file": "tier_a_20261010_T2V-Commutativity-10_A_seed0000.mp4",
+     "sha256": "cc41a8461cd4fb9a58766e0ebba17d33620464582499544fb6c13062b54a5ba4"
+    },
+    "path_b": {
+     "file": "tier_a_20261010_T2V-Commutativity-10_B_seed0000.mp4",
+     "sha256": "8cad3176672a83862ddbec9868c10227dd7356cccfd1cd735415055e34851337"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "sana_video_2b|T2V-Commutativity-11",
+   "model": "sana_video_2b",
+   "item": "T2V-Commutativity-11",
+   "task": "T2V",
+   "law": "Commutativity",
+   "batch": "R09_B_T2V",
+   "kind": "regular",
+   "draw_order": 2,
+   "paths": {
+    "path_a": {
+     "file": "tier_b_20261017_T2V-Commutativity-11_A_seed0000.mp4",
+     "sha256": "62b711406591c11f4c85d6e7b74e3048a105d536abe0eae0344b44ab134fb9d2"
+    },
+    "path_b": {
+     "file": "tier_b_20261017_T2V-Commutativity-11_B_seed0000.mp4",
+     "sha256": "6ee034dbab16e482808b9dbc5346d780d2bd6a23e79ce6d93a16eb9f5d85ad37"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "ltx_2_5|T2V-Commutativity-02",
+   "model": "ltx_2_5",
+   "item": "T2V-Commutativity-02",
+   "task": "T2V",
+   "law": "Commutativity",
+   "batch": "R03_T2V",
+   "kind": "regular",
+   "draw_order": 3,
+   "paths": {
+    "path_a": {
+     "file": "tier_a_20261010_T2V-Commutativity-02_A_seed0000.mp4",
+     "sha256": "4fa659a722e1dc00492eb60cf9bebaf654332a6ce6429512e0d4939872b97afb"
+    },
+    "path_b": {
+     "file": "tier_a_20261010_T2V-Commutativity-02_B_seed0000.mp4",
+     "sha256": "f7f0aa21437675611e9b8ba6da4b90bfb71d402cd5a24dde61152ec825542e9e"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.057471
+  },
+  {
+   "unit": "bernini_r_1_3b|T2V-Commutativity-15",
+   "model": "bernini_r_1_3b",
+   "item": "T2V-Commutativity-15",
+   "task": "T2V",
+   "law": "Commutativity",
+   "batch": "R09_B_T2V",
+   "kind": "regular",
+   "draw_order": 4,
+   "paths": {
+    "path_a": {
+     "file": "tier_b_20261017_T2V-Commutativity-15_A_seed0000.mp4",
+     "sha256": "8e9314bd0c998566d9ee848c42f1640d0bd4429279b179fe3cddba9b86c4be68"
+    },
+    "path_b": {
+     "file": "tier_b_20261017_T2V-Commutativity-15_B_seed0000.mp4",
+     "sha256": "4d668fd77785a317c087ec4128bcc6f7550edf7a110032d1fcf4f0aea5ec0306"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.028736
+  },
+  {
+   "unit": "lance_3b|T2V-Commutativity-25",
+   "model": "lance_3b",
+   "item": "T2V-Commutativity-25",
+   "task": "T2V",
+   "law": "Commutativity",
+   "batch": "R15_C_T2V",
+   "kind": "regular",
+   "draw_order": 5,
+   "paths": {
+    "path_a": {
+     "file": "tier_c_20261017_T2V-Commutativity-25_A_seed0000.mp4",
+     "sha256": "71d5c3d1f43befce3bde8bbaf4a12d1d0d7d22b9f0f8500546baf520156a5d81"
+    },
+    "path_b": {
+     "file": "tier_c_20261017_T2V-Commutativity-25_B_seed0000.mp4",
+     "sha256": "ad522d0cea18fbbf7c6e1fa3727340c2c9149fb6747fd4cff7e2c1b19c4e1e8f"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.028736
+  },
+  {
+   "unit": "sana_video_2b|T2V-Commutativity-05",
+   "model": "sana_video_2b",
+   "item": "T2V-Commutativity-05",
+   "task": "T2V",
+   "law": "Commutativity",
+   "batch": "R03_T2V",
+   "kind": "t2v_extra",
+   "draw_order": 6,
+   "paths": {
+    "path_a": {
+     "file": "tier_a_20261013_sana_official_usage_motion30_T2V-Commutativity-05_A_seed0000.mp4",
+     "sha256": "fe877f2e2f74bc6f1b2034f30abee7c8202ddc98cf87b12534749354d72de505"
+    },
+    "path_b": {
+     "file": "tier_a_20261013_sana_official_usage_motion30_T2V-Commutativity-05_B_seed0000.mp4",
+     "sha256": "f9a0686dea1bf02facce04a692ed435241845044329cdc211aeb451ecd9ab30e"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "cosmos3_edge|T2V-Commutativity-16",
+   "model": "cosmos3_edge",
+   "item": "T2V-Commutativity-16",
+   "task": "T2V",
+   "law": "Commutativity",
+   "batch": "R09_B_T2V",
+   "kind": "t2v_extra",
+   "draw_order": 7,
+   "paths": {
+    "path_a": {
+     "file": "tier_b_20261017_T2V-Commutativity-16_A_seed0000.mp4",
+     "sha256": "0a639f5e76bc2a653de276debf3f8fb329ccddcc505dbb32d5766302f4431a41"
+    },
+    "path_b": {
+     "file": "tier_b_20261017_T2V-Commutativity-16_B_seed0000.mp4",
+     "sha256": "248db65ce452fa716fca454614125b53d7193891ed3a54562273db404412c5e1"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "loomvideo|T2V-NonCommutativity-25",
+   "model": "loomvideo",
+   "item": "T2V-NonCommutativity-25",
+   "task": "T2V",
+   "law": "Non-commutativity",
+   "batch": "R15_C_T2V",
+   "kind": "regular",
+   "draw_order": 0,
+   "paths": {
+    "path_a": {
+     "file": "tier_c_20261017_T2V-NonCommutativity-25_A_seed0000.mp4",
+     "sha256": "980c78749267780478f2c9040751fe4c9b42cc46dbe28634a556318148ab6728"
+    },
+    "path_b": {
+     "file": "tier_c_20261017_T2V-NonCommutativity-25_B_seed0000.mp4",
+     "sha256": "fdc041cfc385d6cbbe06d40cac4a09fe5dbe00c9fab28c54fe4c0f876358d089"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.028736
+  },
+  {
+   "unit": "wan2_1_vace_1_3b|T2V-NonCommutativity-03",
+   "model": "wan2_1_vace_1_3b",
+   "item": "T2V-NonCommutativity-03",
+   "task": "T2V",
+   "law": "Non-commutativity",
+   "batch": "R03_T2V",
+   "kind": "regular",
+   "draw_order": 1,
+   "paths": {
+    "path_a": {
+     "file": "tier_a_20261010_T2V-NonCommutativity-03_A_seed0000.mp4",
+     "sha256": "42371ce73a95f02309fae719f3ef2d9a4922d6924ae94f7105b9890760401d5e"
+    },
+    "path_b": {
+     "file": "tier_a_20261010_T2V-NonCommutativity-03_B_seed0000.mp4",
+     "sha256": "8b42bf1bbfc06beec92b3a3198d6da823861359aff68ad1a6c7a7608dbd61eda"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.028736
+  },
+  {
+   "unit": "cosmos3_edge|T2V-NonCommutativity-11",
+   "model": "cosmos3_edge",
+   "item": "T2V-NonCommutativity-11",
+   "task": "T2V",
+   "law": "Non-commutativity",
+   "batch": "R09_B_T2V",
+   "kind": "regular",
+   "draw_order": 2,
+   "paths": {
+    "path_a": {
+     "file": "tier_b_20261017_T2V-NonCommutativity-11_A_seed0000.mp4",
+     "sha256": "8d2054cd6d039da98a3d1d5184b67b547876fc5c4fdfc8dfb00ee3b064a7270a"
+    },
+    "path_b": {
+     "file": "tier_b_20261017_T2V-NonCommutativity-11_B_seed0000.mp4",
+     "sha256": "8cd1d64e2afdef3517883e86ec9fed95385f8076c7ddacf41b17c5afef3a596e"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "sana_video_2b|T2V-NonCommutativity-12",
+   "model": "sana_video_2b",
+   "item": "T2V-NonCommutativity-12",
+   "task": "T2V",
+   "law": "Non-commutativity",
+   "batch": "R09_B_T2V",
+   "kind": "regular",
+   "draw_order": 3,
+   "paths": {
+    "path_a": {
+     "file": "tier_b_20261017_T2V-NonCommutativity-12_A_seed0000.mp4",
+     "sha256": "9e9d0084a653c9b6347f86dd7b2994faaabaedb48e1eb3c55af18421f0ddceec"
+    },
+    "path_b": {
+     "file": "tier_b_20261017_T2V-NonCommutativity-12_B_seed0000.mp4",
+     "sha256": "cce991ac76228bb23da472285781b1d06b06a65934736f558e44c95af2cf513a"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "ltx_2_5|T2V-NonCommutativity-20",
+   "model": "ltx_2_5",
+   "item": "T2V-NonCommutativity-20",
+   "task": "T2V",
+   "law": "Non-commutativity",
+   "batch": "R09_B_T2V",
+   "kind": "regular",
+   "draw_order": 4,
+   "paths": {
+    "path_a": {
+     "file": "tier_b_20261017_T2V-NonCommutativity-20_A_seed0000.mp4",
+     "sha256": "4e759707ce375abbf4e22f447a662cdc2f4a5229223267e612a7e2e4ceadb1c7"
+    },
+    "path_b": {
+     "file": "tier_b_20261017_T2V-NonCommutativity-20_B_seed0000.mp4",
+     "sha256": "0450b26c347d8aab691b4446277242ce698b7f97f5d132ae5f29698094fc7894"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.057471
+  },
+  {
+   "unit": "bernini_r_1_3b|T2V-NonCommutativity-14",
+   "model": "bernini_r_1_3b",
+   "item": "T2V-NonCommutativity-14",
+   "task": "T2V",
+   "law": "Non-commutativity",
+   "batch": "R09_B_T2V",
+   "kind": "regular",
+   "draw_order": 5,
+   "paths": {
+    "path_a": {
+     "file": "tier_b_20261017_T2V-NonCommutativity-14_A_seed0000.mp4",
+     "sha256": "bb5510938cf4d13208a30f53776a86786635bcb8a7c602a7fed5f611f967a44a"
+    },
+    "path_b": {
+     "file": "tier_b_20261017_T2V-NonCommutativity-14_B_seed0000.mp4",
+     "sha256": "dc325cfc976ba0258071ff410df03b18e1b91158a1db9ceea55a601b9bfb35bb"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.028736
+  },
+  {
+   "unit": "ltx_2_5|T2V-NonCommutativity-24",
+   "model": "ltx_2_5",
+   "item": "T2V-NonCommutativity-24",
+   "task": "T2V",
+   "law": "Non-commutativity",
+   "batch": "R15_C_T2V",
+   "kind": "t2v_extra",
+   "draw_order": 6,
+   "paths": {
+    "path_a": {
+     "file": "tier_c_20261017_T2V-NonCommutativity-24_A_seed0000.mp4",
+     "sha256": "4585ada16c6428dfd5e41b4c8a6d241fe767462196e46e6812b0f514fdad3c30"
+    },
+    "path_b": {
+     "file": "tier_c_20261017_T2V-NonCommutativity-24_B_seed0000.mp4",
+     "sha256": "c4244a1c9a0e44f693844c1ebcff0fd96a7c8d1b9128a6dbbfe67af2b819dea7"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.057471
+  },
+  {
+   "unit": "sana_video_2b|T2V-NonCommutativity-04",
+   "model": "sana_video_2b",
+   "item": "T2V-NonCommutativity-04",
+   "task": "T2V",
+   "law": "Non-commutativity",
+   "batch": "R02_test",
+   "kind": "t2v_extra",
+   "draw_order": 7,
+   "paths": {
+    "path_a": {
+     "file": "tier_a_20261013_sana_official_usage_motion30_T2V-NonCommutativity-04_A_seed0000.mp4",
+     "sha256": "6a631ffbee9d1af532dd523578c336f131661e26d18aece646ffb653983e93dd"
+    },
+    "path_b": {
+     "file": "tier_a_20261013_sana_official_usage_motion30_T2V-NonCommutativity-04_B_seed0000.mp4",
+     "sha256": "042a49a22e86dd0d577d1e161773040f07da3dff0c722f5533db6a2670f07f60"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "lance_3b|T2V-LWW-20",
+   "model": "lance_3b",
+   "item": "T2V-LWW-20",
+   "task": "T2V",
+   "law": "Last-write-wins",
+   "batch": "R09_B_T2V",
+   "kind": "regular",
+   "draw_order": 0,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_T2V-LWW-20_single_seed0000.mp4",
+     "sha256": "8809df6d5b14a378c01c2fc74c36ca1e5e73c167c5e4c9f4f4ae147dc0cc2795"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.028736
+  },
+  {
+   "unit": "loomvideo|T2V-LWW-17",
+   "model": "loomvideo",
+   "item": "T2V-LWW-17",
+   "task": "T2V",
+   "law": "Last-write-wins",
+   "batch": "R09_B_T2V",
+   "kind": "regular",
+   "draw_order": 1,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_T2V-LWW-17_single_seed0000.mp4",
+     "sha256": "865ae7e0b31a7902dfd70a93de0a2e5f3c45ab2576499ed1ed55cc0d7417fc25"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.028736
+  },
+  {
+   "unit": "wan2_1_vace_1_3b|T2V-LWW-21",
+   "model": "wan2_1_vace_1_3b",
+   "item": "T2V-LWW-21",
+   "task": "T2V",
+   "law": "Last-write-wins",
+   "batch": "R15_C_T2V",
+   "kind": "regular",
+   "draw_order": 2,
+   "paths": {
+    "single": {
+     "file": "tier_c_20261017_T2V-LWW-21_single_seed0000.mp4",
+     "sha256": "7dcb4393a96173beb880c5f3feea62f985bd4ccd17c69b79a334cd8db7d75707"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.028736
+  },
+  {
+   "unit": "cosmos3_edge|T2V-LWW-03",
+   "model": "cosmos3_edge",
+   "item": "T2V-LWW-03",
+   "task": "T2V",
+   "law": "Last-write-wins",
+   "batch": "R03_T2V",
+   "kind": "regular",
+   "draw_order": 3,
+   "paths": {
+    "single": {
+     "file": "tier_a_20261010_T2V-LWW-03_single_seed0000.mp4",
+     "sha256": "7a107073bb755123221b921727fc877d98c77e2b5d9dd1f79159d50254e8fd59"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "sana_video_2b|T2V-LWW-04",
+   "model": "sana_video_2b",
+   "item": "T2V-LWW-04",
+   "task": "T2V",
+   "law": "Last-write-wins",
+   "batch": "R03_T2V",
+   "kind": "regular",
+   "draw_order": 4,
+   "paths": {
+    "single": {
+     "file": "tier_a_20261013_sana_official_usage_motion30_T2V-LWW-04_single_seed0000.mp4",
+     "sha256": "17dd17b6cdb08d75425a06d0d60a2efd33348d37dc7056693c21dd8aca842dc2"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "ltx_2_5|T2V-LWW-08",
+   "model": "ltx_2_5",
+   "item": "T2V-LWW-08",
+   "task": "T2V",
+   "law": "Last-write-wins",
+   "batch": "R02_test",
+   "kind": "regular",
+   "draw_order": 5,
+   "paths": {
+    "single": {
+     "file": "tier_a_20261010_T2V-LWW-08_single_seed0000.mp4",
+     "sha256": "fa4eaba86c1b8819ba57483ef083577b9229b5ba058f72f73200d630771e60fb"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.057471
+  },
+  {
+   "unit": "cosmos3_edge|T2V-LWW-27",
+   "model": "cosmos3_edge",
+   "item": "T2V-LWW-27",
+   "task": "T2V",
+   "law": "Last-write-wins",
+   "batch": "R15_C_T2V",
+   "kind": "t2v_extra",
+   "draw_order": 6,
+   "paths": {
+    "single": {
+     "file": "tier_c_20261017_T2V-LWW-27_single_seed0000.mp4",
+     "sha256": "12f3598b14c0ed7bc62194bcf4cede86f6ab77074d936149d748620ab9aa48bd"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "ltx_2_5|T2V-LWW-14",
+   "model": "ltx_2_5",
+   "item": "T2V-LWW-14",
+   "task": "T2V",
+   "law": "Last-write-wins",
+   "batch": "R09_B_T2V",
+   "kind": "t2v_extra",
+   "draw_order": 7,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_T2V-LWW-14_single_seed0000.mp4",
+     "sha256": "24ded1df435ef766499a001b49e481963520e53cc97d03cd04b16a577e5ab4ae"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.057471
+  },
+  {
+   "unit": "phantom_wan_1_3b|SRVG-Identity-01",
+   "model": "phantom_wan_1_3b",
+   "item": "SRVG-Identity-01",
+   "task": "SRVG",
+   "law": "Identity",
+   "batch": "R04_SRVG",
+   "kind": "regular",
+   "draw_order": 0,
+   "paths": {
+    "single": {
+     "file": "tier_a_20261010_SRVG-Identity-01_single_seed0000.mp4",
+     "sha256": "2f56fe6f537e633a44bae7c292d71000ce36cd3ddeca2a24e40a19033401ca5f"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "bernini_r_1_3b|SRVG-Identity-19",
+   "model": "bernini_r_1_3b",
+   "item": "SRVG-Identity-19",
+   "task": "SRVG",
+   "law": "Identity",
+   "batch": "R10_B_SRVG",
+   "kind": "regular",
+   "draw_order": 1,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_SRVG-Identity-19_single_seed0000.mp4",
+     "sha256": "00447d4e2bf3b75ecec8b1408ae76dd7fcbfbe18687dad89ef38028ad174ecb2"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "wan2_1_vace_1_3b|SRVG-Identity-16",
+   "model": "wan2_1_vace_1_3b",
+   "item": "SRVG-Identity-16",
+   "task": "SRVG",
+   "law": "Identity",
+   "batch": "R10_B_SRVG",
+   "kind": "regular",
+   "draw_order": 2,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_SRVG-Identity-16_single_seed0000.mp4",
+     "sha256": "ba131912425d3cee84ffaa33531ae917888aadb5a0aea6ac6c5d6335a28d2054"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "phantom_wan_1_3b|SRVG-Identity-04",
+   "model": "phantom_wan_1_3b",
+   "item": "SRVG-Identity-04",
+   "task": "SRVG",
+   "law": "Identity",
+   "batch": "R04_SRVG",
+   "kind": "regular",
+   "draw_order": 3,
+   "paths": {
+    "single": {
+     "file": "tier_a_20261010_SRVG-Identity-04_single_seed0000.mp4",
+     "sha256": "2c069bbe07f2f1fa03d8980ba4b5edf334dace7e5cb150f57f1dc1b0e6301d67"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "bernini_r_1_3b|SRVG-Identity-24",
+   "model": "bernini_r_1_3b",
+   "item": "SRVG-Identity-24",
+   "task": "SRVG",
+   "law": "Identity",
+   "batch": "R16_C_SRVG",
+   "kind": "regular",
+   "draw_order": 4,
+   "paths": {
+    "single": {
+     "file": "tier_c_20261017_SRVG-Identity-24_single_seed0000.mp4",
+     "sha256": "1a2bfd503ca328e4ddf88bbfb303d44502026893c22af1fc8858ed3b72ca7b5e"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "wan2_1_vace_1_3b|SRVG-Identity-15",
+   "model": "wan2_1_vace_1_3b",
+   "item": "SRVG-Identity-15",
+   "task": "SRVG",
+   "law": "Identity",
+   "batch": "R10_B_SRVG",
+   "kind": "regular",
+   "draw_order": 5,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_SRVG-Identity-15_single_seed0000.mp4",
+     "sha256": "5730d210a414a41918f6b2e68a321cdcfc0b6e0e5012334c9e77125ae6b3ae7c"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "phantom_wan_1_3b|SRVG-Idempotence-09",
+   "model": "phantom_wan_1_3b",
+   "item": "SRVG-Idempotence-09",
+   "task": "SRVG",
+   "law": "Idempotence",
+   "batch": "R04_SRVG",
+   "kind": "regular",
+   "draw_order": 0,
+   "paths": {
+    "single": {
+     "file": "tier_a_20261010_SRVG-Idempotence-09_single_seed0000.mp4",
+     "sha256": "08528297261f113f8e5bdf844ae6659068efd23b60dedd94579981cf08f49fff"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "bernini_r_1_3b|SRVG-Idempotence-06",
+   "model": "bernini_r_1_3b",
+   "item": "SRVG-Idempotence-06",
+   "task": "SRVG",
+   "law": "Idempotence",
+   "batch": "R04_SRVG",
+   "kind": "regular",
+   "draw_order": 1,
+   "paths": {
+    "single": {
+     "file": "tier_a_20261010_SRVG-Idempotence-06_single_seed0000.mp4",
+     "sha256": "1902fe3b8ddc3448cac24fd292ed21f9b122ce803a5e2d1e0319934f59f689fb"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "wan2_1_vace_1_3b|SRVG-Idempotence-15",
+   "model": "wan2_1_vace_1_3b",
+   "item": "SRVG-Idempotence-15",
+   "task": "SRVG",
+   "law": "Idempotence",
+   "batch": "R10_B_SRVG",
+   "kind": "regular",
+   "draw_order": 2,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_SRVG-Idempotence-15_single_seed0000.mp4",
+     "sha256": "b6d83521d580a3481126979dea8f303138c84b3fa0f91b08ea478a841383afb6"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "phantom_wan_1_3b|SRVG-Idempotence-23",
+   "model": "phantom_wan_1_3b",
+   "item": "SRVG-Idempotence-23",
+   "task": "SRVG",
+   "law": "Idempotence",
+   "batch": "R16_C_SRVG",
+   "kind": "regular",
+   "draw_order": 3,
+   "paths": {
+    "single": {
+     "file": "tier_c_20261017_SRVG-Idempotence-23_single_seed0000.mp4",
+     "sha256": "0f6619c17fd3df7584dabe8d33cf8516c60c5baba176a70a0b0b467d6a8102cc"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "bernini_r_1_3b|SRVG-Idempotence-08",
+   "model": "bernini_r_1_3b",
+   "item": "SRVG-Idempotence-08",
+   "task": "SRVG",
+   "law": "Idempotence",
+   "batch": "R02_test",
+   "kind": "regular",
+   "draw_order": 4,
+   "paths": {
+    "single": {
+     "file": "tier_a_20261010_SRVG-Idempotence-08_single_seed0000.mp4",
+     "sha256": "acce1f3714c07d41ce6316d4d7383a0a56a313bdf6913d21efae5f03068359b0"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "wan2_1_vace_1_3b|SRVG-Idempotence-25",
+   "model": "wan2_1_vace_1_3b",
+   "item": "SRVG-Idempotence-25",
+   "task": "SRVG",
+   "law": "Idempotence",
+   "batch": "R16_C_SRVG",
+   "kind": "regular",
+   "draw_order": 5,
+   "paths": {
+    "single": {
+     "file": "tier_c_20261017_SRVG-Idempotence-25_single_seed0000.mp4",
+     "sha256": "2de5871a42d78e41d40df47935185c31573a34373b87e452354619cf066ccb1b"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "phantom_wan_1_3b|SRVG-Inverse-12",
+   "model": "phantom_wan_1_3b",
+   "item": "SRVG-Inverse-12",
+   "task": "SRVG",
+   "law": "Inverse",
+   "batch": "R10_B_SRVG",
+   "kind": "regular",
+   "draw_order": 0,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_SRVG-Inverse-12_single_seed0000.mp4",
+     "sha256": "52fa3c68c9c648c6550bbebff4beb68c052e9a6e1635ced8c4e649815fa68635"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "bernini_r_1_3b|SRVG-Inverse-16",
+   "model": "bernini_r_1_3b",
+   "item": "SRVG-Inverse-16",
+   "task": "SRVG",
+   "law": "Inverse",
+   "batch": "R10_B_SRVG",
+   "kind": "regular",
+   "draw_order": 1,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_SRVG-Inverse-16_single_seed0000.mp4",
+     "sha256": "78ee80cb96886e62c04463cbf8fdd0ee40c584249751194fb29171fd827cd8d7"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "wan2_1_vace_1_3b|SRVG-Inverse-14",
+   "model": "wan2_1_vace_1_3b",
+   "item": "SRVG-Inverse-14",
+   "task": "SRVG",
+   "law": "Inverse",
+   "batch": "R10_B_SRVG",
+   "kind": "regular",
+   "draw_order": 2,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_SRVG-Inverse-14_single_seed0000.mp4",
+     "sha256": "f3d5960503406484ab5451056d162a425741d7bffca36be5eabea16aba99f508"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "phantom_wan_1_3b|SRVG-Inverse-01",
+   "model": "phantom_wan_1_3b",
+   "item": "SRVG-Inverse-01",
+   "task": "SRVG",
+   "law": "Inverse",
+   "batch": "R04_SRVG",
+   "kind": "regular",
+   "draw_order": 3,
+   "paths": {
+    "single": {
+     "file": "tier_a_20261010_SRVG-Inverse-01_single_seed0000.mp4",
+     "sha256": "b4d703453cc2c19cc4042e50246bdfca0ec5ed5c76596e38e048a95192b3cfa2"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "bernini_r_1_3b|SRVG-Inverse-30",
+   "model": "bernini_r_1_3b",
+   "item": "SRVG-Inverse-30",
+   "task": "SRVG",
+   "law": "Inverse",
+   "batch": "R16_C_SRVG",
+   "kind": "regular",
+   "draw_order": 4,
+   "paths": {
+    "single": {
+     "file": "tier_c_20261017_SRVG-Inverse-30_single_seed0000.mp4",
+     "sha256": "767947f087586c4fcef9001ed2f0792a9ab5a0a4529fec6318c2364a4a75450f"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "wan2_1_vace_1_3b|SRVG-Inverse-26",
+   "model": "wan2_1_vace_1_3b",
+   "item": "SRVG-Inverse-26",
+   "task": "SRVG",
+   "law": "Inverse",
+   "batch": "R16_C_SRVG",
+   "kind": "regular",
+   "draw_order": 5,
+   "paths": {
+    "single": {
+     "file": "tier_c_20261017_SRVG-Inverse-26_single_seed0000.mp4",
+     "sha256": "11a9b52b230a33113a96e0d699a4c21c2587a12c44497805b4cd62a61c2a4b47"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "phantom_wan_1_3b|SRVG-Commutativity-14",
+   "model": "phantom_wan_1_3b",
+   "item": "SRVG-Commutativity-14",
+   "task": "SRVG",
+   "law": "Commutativity",
+   "batch": "R10_B_SRVG",
+   "kind": "regular",
+   "draw_order": 0,
+   "paths": {
+    "path_a": {
+     "file": "tier_b_20261017_SRVG-Commutativity-14_A_seed0000.mp4",
+     "sha256": "d643b3a7853f3ab55b2e44e36963edeadcc52317baebdcf38dd1af766d75ef1f"
+    },
+    "path_b": {
+     "file": "tier_b_20261017_SRVG-Commutativity-14_B_seed0000.mp4",
+     "sha256": "13585d1f30c9c2928a1c205a3255b80782505787707588670b39cf4a07d0b734"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "bernini_r_1_3b|SRVG-Commutativity-06",
+   "model": "bernini_r_1_3b",
+   "item": "SRVG-Commutativity-06",
+   "task": "SRVG",
+   "law": "Commutativity",
+   "batch": "R04_SRVG",
+   "kind": "regular",
+   "draw_order": 1,
+   "paths": {
+    "path_a": {
+     "file": "tier_a_20261010_SRVG-Commutativity-06_A_seed0000.mp4",
+     "sha256": "92b14bab723b9eecc5277fa8112c4119076dd63bdc8a12b97f78e812c748e06e"
+    },
+    "path_b": {
+     "file": "tier_a_20261010_SRVG-Commutativity-06_B_seed0000.mp4",
+     "sha256": "97e9786e50256d748e41608b91a603e11410a98fbe91426011e346050b45916a"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "wan2_1_vace_1_3b|SRVG-Commutativity-04",
+   "model": "wan2_1_vace_1_3b",
+   "item": "SRVG-Commutativity-04",
+   "task": "SRVG",
+   "law": "Commutativity",
+   "batch": "R04_SRVG",
+   "kind": "regular",
+   "draw_order": 2,
+   "paths": {
+    "path_a": {
+     "file": "tier_a_20261010_SRVG-Commutativity-04_A_seed0000.mp4",
+     "sha256": "9d46a99fcdadfdc9a931f801a23a3564b3e943722d889b79d56bda5642e32a67"
+    },
+    "path_b": {
+     "file": "tier_a_20261010_SRVG-Commutativity-04_B_seed0000.mp4",
+     "sha256": "68dde91f5e225444467136960d091823d692a322a820c6f7cfb6fc6694589e97"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "phantom_wan_1_3b|SRVG-Commutativity-11",
+   "model": "phantom_wan_1_3b",
+   "item": "SRVG-Commutativity-11",
+   "task": "SRVG",
+   "law": "Commutativity",
+   "batch": "R10_B_SRVG",
+   "kind": "regular",
+   "draw_order": 3,
+   "paths": {
+    "path_a": {
+     "file": "tier_b_20261017_SRVG-Commutativity-11_A_seed0000.mp4",
+     "sha256": "f0ad858ac1c8df686bb03019d47c391d3ac6026b3ee0f1b31caa937e8da5d0ba"
+    },
+    "path_b": {
+     "file": "tier_b_20261017_SRVG-Commutativity-11_B_seed0000.mp4",
+     "sha256": "02661dd7e07ceb15e1af7957f270edca8a9553fedda4961d5c3cfd68c824986a"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "bernini_r_1_3b|SRVG-Commutativity-08",
+   "model": "bernini_r_1_3b",
+   "item": "SRVG-Commutativity-08",
+   "task": "SRVG",
+   "law": "Commutativity",
+   "batch": "R04_SRVG",
+   "kind": "regular",
+   "draw_order": 4,
+   "paths": {
+    "path_a": {
+     "file": "tier_a_20261010_SRVG-Commutativity-08_A_seed0000.mp4",
+     "sha256": "1e34e2aa0cd7f89617da5563b5d78624f702a09be97a83eb8ca82b0ce55a7b9f"
+    },
+    "path_b": {
+     "file": "tier_a_20261010_SRVG-Commutativity-08_B_seed0000.mp4",
+     "sha256": "6d79e8438721cb5ac682a47b1bda7dfab914798812a5c989de444a91c7986148"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "wan2_1_vace_1_3b|SRVG-Commutativity-09",
+   "model": "wan2_1_vace_1_3b",
+   "item": "SRVG-Commutativity-09",
+   "task": "SRVG",
+   "law": "Commutativity",
+   "batch": "R04_SRVG",
+   "kind": "regular",
+   "draw_order": 5,
+   "paths": {
+    "path_a": {
+     "file": "tier_a_20261010_SRVG-Commutativity-09_A_seed0000.mp4",
+     "sha256": "29c2a141dedb9fb9ae654bcfc03af2446cdd2c8a7127ced8269beb2a8bc0accf"
+    },
+    "path_b": {
+     "file": "tier_a_20261010_SRVG-Commutativity-09_B_seed0000.mp4",
+     "sha256": "d7eecf3fe43e709a13977b4ba9007fb853561c28fe7139cddc0f2ff8c8528462"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "phantom_wan_1_3b|SRVG-NonCommutativity-04",
+   "model": "phantom_wan_1_3b",
+   "item": "SRVG-NonCommutativity-04",
+   "task": "SRVG",
+   "law": "Non-commutativity",
+   "batch": "R04_SRVG",
+   "kind": "regular",
+   "draw_order": 0,
+   "paths": {
+    "path_a": {
+     "file": "tier_a_20261010_SRVG-NonCommutativity-04_A_seed0000.mp4",
+     "sha256": "c663a955eb1b07ddc10a390f0dbf2d0aea6a144fbbd7bee392f1e851a5cf0919"
+    },
+    "path_b": {
+     "file": "tier_a_20261010_SRVG-NonCommutativity-04_B_seed0000.mp4",
+     "sha256": "970cbb87dea7344b26484a901ffefc2ec095f969d0875f26673e57d864c54672"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "bernini_r_1_3b|SRVG-NonCommutativity-08",
+   "model": "bernini_r_1_3b",
+   "item": "SRVG-NonCommutativity-08",
+   "task": "SRVG",
+   "law": "Non-commutativity",
+   "batch": "R04_SRVG",
+   "kind": "regular",
+   "draw_order": 1,
+   "paths": {
+    "path_a": {
+     "file": "tier_a_20261010_SRVG-NonCommutativity-08_A_seed0000.mp4",
+     "sha256": "e45f3b250c8e5f13d7e78dcc58c586a9dc6f7fd1ee99ec7197e0558c7d57c3b2"
+    },
+    "path_b": {
+     "file": "tier_a_20261010_SRVG-NonCommutativity-08_B_seed0000.mp4",
+     "sha256": "b46137d1fb1cb7f66b35a236bf091fc9a1a94c01a6136579b58d7e4e226229c0"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "wan2_1_vace_1_3b|SRVG-NonCommutativity-17",
+   "model": "wan2_1_vace_1_3b",
+   "item": "SRVG-NonCommutativity-17",
+   "task": "SRVG",
+   "law": "Non-commutativity",
+   "batch": "R10_B_SRVG",
+   "kind": "regular",
+   "draw_order": 2,
+   "paths": {
+    "path_a": {
+     "file": "tier_b_20261017_SRVG-NonCommutativity-17_A_seed0000.mp4",
+     "sha256": "b028d29cd32cf218b1ea555860dfe0ed8be1efa2609a19dff6492b752d27b488"
+    },
+    "path_b": {
+     "file": "tier_b_20261017_SRVG-NonCommutativity-17_B_seed0000.mp4",
+     "sha256": "390cccb6e2376af241dbb3b3aa38e9be2d4d926e1b788cb29352c46027b91b9c"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "phantom_wan_1_3b|SRVG-NonCommutativity-22",
+   "model": "phantom_wan_1_3b",
+   "item": "SRVG-NonCommutativity-22",
+   "task": "SRVG",
+   "law": "Non-commutativity",
+   "batch": "R16_C_SRVG",
+   "kind": "regular",
+   "draw_order": 3,
+   "paths": {
+    "path_a": {
+     "file": "tier_c_20261017_SRVG-NonCommutativity-22_A_seed0000.mp4",
+     "sha256": "f47ddfa723c7e5090ed57d4344add76edec6fc82c29e425320ce47d236253550"
+    },
+    "path_b": {
+     "file": "tier_c_20261017_SRVG-NonCommutativity-22_B_seed0000.mp4",
+     "sha256": "f47bf5fe5f6053bef5fee260ce9fc68d9c27f9671d60b3474a96409a173bd92b"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "bernini_r_1_3b|SRVG-NonCommutativity-05",
+   "model": "bernini_r_1_3b",
+   "item": "SRVG-NonCommutativity-05",
+   "task": "SRVG",
+   "law": "Non-commutativity",
+   "batch": "R02_test",
+   "kind": "regular",
+   "draw_order": 4,
+   "paths": {
+    "path_a": {
+     "file": "tier_a_20261010_SRVG-NonCommutativity-05_A_seed0000.mp4",
+     "sha256": "e49b21f85358eeff372a51e0b6df555caa6929b7679d56485a1808b49df4e82e"
+    },
+    "path_b": {
+     "file": "tier_a_20261010_SRVG-NonCommutativity-05_B_seed0000.mp4",
+     "sha256": "b71595a852fa2336583a58ef492df97517483ab42495f18db61a6bef3862b49e"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "wan2_1_vace_1_3b|SRVG-NonCommutativity-30",
+   "model": "wan2_1_vace_1_3b",
+   "item": "SRVG-NonCommutativity-30",
+   "task": "SRVG",
+   "law": "Non-commutativity",
+   "batch": "R16_C_SRVG",
+   "kind": "regular",
+   "draw_order": 5,
+   "paths": {
+    "path_a": {
+     "file": "tier_c_20261017_SRVG-NonCommutativity-30_A_seed0000.mp4",
+     "sha256": "afe05c17db5f0882b52467accc0f7fdeffc99dd1c9b30efcc55b5c83c06c4e0f"
+    },
+    "path_b": {
+     "file": "tier_c_20261017_SRVG-NonCommutativity-30_B_seed0000.mp4",
+     "sha256": "67cc043a311812a14777f2263020205cc0fe48ffe9fe89777e4103976c5e5e28"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "phantom_wan_1_3b|SRVG-LWW-08",
+   "model": "phantom_wan_1_3b",
+   "item": "SRVG-LWW-08",
+   "task": "SRVG",
+   "law": "Last-write-wins",
+   "batch": "R04_SRVG",
+   "kind": "regular",
+   "draw_order": 0,
+   "paths": {
+    "single": {
+     "file": "tier_a_20261010_SRVG-LWW-08_single_seed0000.mp4",
+     "sha256": "9be839437dfc3959979c75e60b05fea14bb8d4d5d50e95d5749710631eaea6c7"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "bernini_r_1_3b|SRVG-LWW-23",
+   "model": "bernini_r_1_3b",
+   "item": "SRVG-LWW-23",
+   "task": "SRVG",
+   "law": "Last-write-wins",
+   "batch": "R16_C_SRVG",
+   "kind": "regular",
+   "draw_order": 1,
+   "paths": {
+    "single": {
+     "file": "tier_c_20261017_SRVG-LWW-23_single_seed0000.mp4",
+     "sha256": "3ed001f2a13ee674ebf996f4fe80994d08140f1776cc21155d6fc10c6593dd92"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "wan2_1_vace_1_3b|SRVG-LWW-22",
+   "model": "wan2_1_vace_1_3b",
+   "item": "SRVG-LWW-22",
+   "task": "SRVG",
+   "law": "Last-write-wins",
+   "batch": "R16_C_SRVG",
+   "kind": "regular",
+   "draw_order": 2,
+   "paths": {
+    "single": {
+     "file": "tier_c_20261017_SRVG-LWW-22_single_seed0000.mp4",
+     "sha256": "a832842858bd5441a15870b82e823c17ed86982eda13b1ca1f4a16699c73285d"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "phantom_wan_1_3b|SRVG-LWW-14",
+   "model": "phantom_wan_1_3b",
+   "item": "SRVG-LWW-14",
+   "task": "SRVG",
+   "law": "Last-write-wins",
+   "batch": "R10_B_SRVG",
+   "kind": "regular",
+   "draw_order": 3,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_SRVG-LWW-14_single_seed0000.mp4",
+     "sha256": "009d10735425fbc742a300730d221078bfc9e3b535587aa535c1e6333496ce5b"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "bernini_r_1_3b|SRVG-LWW-12",
+   "model": "bernini_r_1_3b",
+   "item": "SRVG-LWW-12",
+   "task": "SRVG",
+   "law": "Last-write-wins",
+   "batch": "R10_B_SRVG",
+   "kind": "regular",
+   "draw_order": 4,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_SRVG-LWW-12_single_seed0000.mp4",
+     "sha256": "f26faa3648c75163e7faa00172549f43578a5cdc2fd42ebbe5c232cdff8f8569"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "wan2_1_vace_1_3b|SRVG-LWW-24",
+   "model": "wan2_1_vace_1_3b",
+   "item": "SRVG-LWW-24",
+   "task": "SRVG",
+   "law": "Last-write-wins",
+   "batch": "R16_C_SRVG",
+   "kind": "regular",
+   "draw_order": 5,
+   "paths": {
+    "single": {
+     "file": "tier_c_20261017_SRVG-LWW-24_single_seed0000.mp4",
+     "sha256": "69df7ab601b4ab5ea17b7c2d65b92fe34dfec14415446cfdb19bfa1e1fe36140"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "loomvideo|MRVG-Identity-14",
+   "model": "loomvideo",
+   "item": "MRVG-Identity-14",
+   "task": "MRVG",
+   "law": "Identity",
+   "batch": "R11_B_MRVG",
+   "kind": "regular",
+   "draw_order": 0,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_MRVG-Identity-14_single_seed0000.mp4",
+     "sha256": "cbd719bc3d115a9143a04dc24e84cb1fadff1c67b3a43d5b5b57c965cb3b6cfb"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "bernini_r_1_3b|MRVG-Identity-09",
+   "model": "bernini_r_1_3b",
+   "item": "MRVG-Identity-09",
+   "task": "MRVG",
+   "law": "Identity",
+   "batch": "R05_MRVG",
+   "kind": "regular",
+   "draw_order": 1,
+   "paths": {
+    "single": {
+     "file": "tier_a_20261010_MRVG-Identity-09_single_seed0000.mp4",
+     "sha256": "30118c70507e33daaedc05da4aec44bb7c4ceb9488b7af0d583d93f5c8cb899b"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "phantom_wan_1_3b|MRVG-Identity-18",
+   "model": "phantom_wan_1_3b",
+   "item": "MRVG-Identity-18",
+   "task": "MRVG",
+   "law": "Identity",
+   "batch": "R11_B_MRVG",
+   "kind": "regular",
+   "draw_order": 2,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_MRVG-Identity-18_single_seed0000.mp4",
+     "sha256": "571316f597b5bd1f2ceaf1ed3393f753688011d266ed323e067d22647b6966c7"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "wan2_1_vace_1_3b|MRVG-Identity-01",
+   "model": "wan2_1_vace_1_3b",
+   "item": "MRVG-Identity-01",
+   "task": "MRVG",
+   "law": "Identity",
+   "batch": "R05_MRVG",
+   "kind": "regular",
+   "draw_order": 3,
+   "paths": {
+    "single": {
+     "file": "tier_a_20261010_MRVG-Identity-01_single_seed0000.mp4",
+     "sha256": "b70faafb1da6bb68189503f9f5c818c5942e7a25913b4de8a5e0ac62726317fc"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "loomvideo|MRVG-Identity-15",
+   "model": "loomvideo",
+   "item": "MRVG-Identity-15",
+   "task": "MRVG",
+   "law": "Identity",
+   "batch": "R11_B_MRVG",
+   "kind": "regular",
+   "draw_order": 4,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_MRVG-Identity-15_single_seed0000.mp4",
+     "sha256": "bfbc83a57a1f0ad4554786505f9bfcfd1c712e37620aa27e0a9dc06d795d6d0a"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "bernini_r_1_3b|MRVG-Identity-26",
+   "model": "bernini_r_1_3b",
+   "item": "MRVG-Identity-26",
+   "task": "MRVG",
+   "law": "Identity",
+   "batch": "R17_C_MRVG",
+   "kind": "regular",
+   "draw_order": 5,
+   "paths": {
+    "single": {
+     "file": "tier_c_20261017_MRVG-Identity-26_single_seed0000.mp4",
+     "sha256": "2f2be1d54c2b52ac6242a769b12f4f368a94881114a476b391740c3352d1d18d"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "phantom_wan_1_3b|MRVG-Idempotence-11",
+   "model": "phantom_wan_1_3b",
+   "item": "MRVG-Idempotence-11",
+   "task": "MRVG",
+   "law": "Idempotence",
+   "batch": "R11_B_MRVG",
+   "kind": "regular",
+   "draw_order": 0,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_MRVG-Idempotence-11_single_seed0000.mp4",
+     "sha256": "167d6cfffa3c6e9b1d42c72f1f6a53bb119a8cfc395afb583c6bcac1eb816a95"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "wan2_1_vace_1_3b|MRVG-Idempotence-17",
+   "model": "wan2_1_vace_1_3b",
+   "item": "MRVG-Idempotence-17",
+   "task": "MRVG",
+   "law": "Idempotence",
+   "batch": "R11_B_MRVG",
+   "kind": "regular",
+   "draw_order": 1,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_MRVG-Idempotence-17_single_seed0000.mp4",
+     "sha256": "9bd14bfeca4af8f301182912f2b8fe34a30d3c0444fffdf89c0f842a11b6860a"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "loomvideo|MRVG-Idempotence-14",
+   "model": "loomvideo",
+   "item": "MRVG-Idempotence-14",
+   "task": "MRVG",
+   "law": "Idempotence",
+   "batch": "R11_B_MRVG",
+   "kind": "regular",
+   "draw_order": 2,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_MRVG-Idempotence-14_single_seed0000.mp4",
+     "sha256": "ca7c0a8c53cb5613a8c23990684b248207d8e16e89b50f7b15fa24a8ca96414d"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "bernini_r_1_3b|MRVG-Idempotence-05",
+   "model": "bernini_r_1_3b",
+   "item": "MRVG-Idempotence-05",
+   "task": "MRVG",
+   "law": "Idempotence",
+   "batch": "R05_MRVG",
+   "kind": "regular",
+   "draw_order": 3,
+   "paths": {
+    "single": {
+     "file": "tier_a_20261010_MRVG-Idempotence-05_single_seed0000.mp4",
+     "sha256": "7fc0fc59e003216c169ec7bce298c04fbf3ff5421c1f778252ca43e524be958e"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "phantom_wan_1_3b|MRVG-Idempotence-21",
+   "model": "phantom_wan_1_3b",
+   "item": "MRVG-Idempotence-21",
+   "task": "MRVG",
+   "law": "Idempotence",
+   "batch": "R17_C_MRVG",
+   "kind": "regular",
+   "draw_order": 4,
+   "paths": {
+    "single": {
+     "file": "tier_c_20261017_MRVG-Idempotence-21_single_seed0000.mp4",
+     "sha256": "c539058f892b00c3febab8500dcfcfc815548b76df4a96b210afa4755ad8a038"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "wan2_1_vace_1_3b|MRVG-Idempotence-07",
+   "model": "wan2_1_vace_1_3b",
+   "item": "MRVG-Idempotence-07",
+   "task": "MRVG",
+   "law": "Idempotence",
+   "batch": "R05_MRVG",
+   "kind": "regular",
+   "draw_order": 5,
+   "paths": {
+    "single": {
+     "file": "tier_a_20261010_MRVG-Idempotence-07_single_seed0000.mp4",
+     "sha256": "1dc6f40ae8bc1a444eb50f4a1f6c131c6a7071acc58720e5dc507382d147d1a8"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "loomvideo|MRVG-Inverse-07",
+   "model": "loomvideo",
+   "item": "MRVG-Inverse-07",
+   "task": "MRVG",
+   "law": "Inverse",
+   "batch": "R05_MRVG",
+   "kind": "regular",
+   "draw_order": 0,
+   "paths": {
+    "single": {
+     "file": "tier_a_20261010_MRVG-Inverse-07_single_seed0000.mp4",
+     "sha256": "b0fe467738102276facd3b7a19ea44be87eccd4956dff61a455d360e52600449"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "bernini_r_1_3b|MRVG-Inverse-06",
+   "model": "bernini_r_1_3b",
+   "item": "MRVG-Inverse-06",
+   "task": "MRVG",
+   "law": "Inverse",
+   "batch": "R05_MRVG",
+   "kind": "regular",
+   "draw_order": 1,
+   "paths": {
+    "single": {
+     "file": "tier_a_20261010_MRVG-Inverse-06_single_seed0000.mp4",
+     "sha256": "a462a64366758999e1b5d5cebc767f912389ffe541b80a6f55566812c03098b2"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "phantom_wan_1_3b|MRVG-Inverse-01",
+   "model": "phantom_wan_1_3b",
+   "item": "MRVG-Inverse-01",
+   "task": "MRVG",
+   "law": "Inverse",
+   "batch": "R05_MRVG",
+   "kind": "regular",
+   "draw_order": 2,
+   "paths": {
+    "single": {
+     "file": "tier_a_20261010_MRVG-Inverse-01_single_seed0000.mp4",
+     "sha256": "2343a9c53498ab6911d9d337fbd13a711b1d0769abc3ba6a97eb3efb3d6dd14e"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "wan2_1_vace_1_3b|MRVG-Inverse-17",
+   "model": "wan2_1_vace_1_3b",
+   "item": "MRVG-Inverse-17",
+   "task": "MRVG",
+   "law": "Inverse",
+   "batch": "R11_B_MRVG",
+   "kind": "regular",
+   "draw_order": 3,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_MRVG-Inverse-17_single_seed0000.mp4",
+     "sha256": "e1e8beb586cd4a25dc1446d0c913f17ac13637fb2895cadb45774dd8ee910c02"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "loomvideo|MRVG-Inverse-02",
+   "model": "loomvideo",
+   "item": "MRVG-Inverse-02",
+   "task": "MRVG",
+   "law": "Inverse",
+   "batch": "R02_test",
+   "kind": "regular",
+   "draw_order": 4,
+   "paths": {
+    "single": {
+     "file": "tier_a_20261010_MRVG-Inverse-02_single_seed0000.mp4",
+     "sha256": "97fb0e88de3d8700b5389dde128fa7c483958c3b26b8b4d579b0223cc7af2f8f"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "bernini_r_1_3b|MRVG-Inverse-18",
+   "model": "bernini_r_1_3b",
+   "item": "MRVG-Inverse-18",
+   "task": "MRVG",
+   "law": "Inverse",
+   "batch": "R11_B_MRVG",
+   "kind": "regular",
+   "draw_order": 5,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_MRVG-Inverse-18_single_seed0000.mp4",
+     "sha256": "301602ff6e4384702d99bfc8dd6645ded343553461fe2e735f77b89d6cb85917"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "phantom_wan_1_3b|MRVG-Commutativity-04",
+   "model": "phantom_wan_1_3b",
+   "item": "MRVG-Commutativity-04",
+   "task": "MRVG",
+   "law": "Commutativity",
+   "batch": "R05_MRVG",
+   "kind": "regular",
+   "draw_order": 0,
+   "paths": {
+    "path_a": {
+     "file": "tier_a_20261010_MRVG-Commutativity-04_A_seed0000.mp4",
+     "sha256": "c9e10b473fe95b0a962fc45142f3a9d428b083c01e0aa72fbc76ec736de614ed"
+    },
+    "path_b": {
+     "file": "tier_a_20261010_MRVG-Commutativity-04_B_seed0000.mp4",
+     "sha256": "43df77056cef9bcec45081a83e896be74b3d89e9e042dcc36e1d080969f36080"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "wan2_1_vace_1_3b|MRVG-Commutativity-01",
+   "model": "wan2_1_vace_1_3b",
+   "item": "MRVG-Commutativity-01",
+   "task": "MRVG",
+   "law": "Commutativity",
+   "batch": "R05_MRVG",
+   "kind": "regular",
+   "draw_order": 1,
+   "paths": {
+    "path_a": {
+     "file": "tier_a_20261010_MRVG-Commutativity-01_A_seed0000.mp4",
+     "sha256": "1c00f33283ba018bd92f2677052576de77f69992ae4681013c1ca52c0d990daf"
+    },
+    "path_b": {
+     "file": "tier_a_20261010_MRVG-Commutativity-01_B_seed0000.mp4",
+     "sha256": "be102e2449746f81b93559cddcf36d8ff0dd6c8a18d88dbf5c620ef56cf52fb3"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "loomvideo|MRVG-Commutativity-07",
+   "model": "loomvideo",
+   "item": "MRVG-Commutativity-07",
+   "task": "MRVG",
+   "law": "Commutativity",
+   "batch": "R05_MRVG",
+   "kind": "regular",
+   "draw_order": 2,
+   "paths": {
+    "path_a": {
+     "file": "tier_a_20261010_MRVG-Commutativity-07_A_seed0000.mp4",
+     "sha256": "3272715dc81ab88f4d77c2611fd04e33f5a027011a4a3d062a65cc55b6fc69db"
+    },
+    "path_b": {
+     "file": "tier_a_20261010_MRVG-Commutativity-07_B_seed0000.mp4",
+     "sha256": "f43670126ef4733d01d10eed5392096781306f0f68e2e9940226a7595f4ffc97"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "bernini_r_1_3b|MRVG-Commutativity-09",
+   "model": "bernini_r_1_3b",
+   "item": "MRVG-Commutativity-09",
+   "task": "MRVG",
+   "law": "Commutativity",
+   "batch": "R02_test",
+   "kind": "regular",
+   "draw_order": 3,
+   "paths": {
+    "path_a": {
+     "file": "tier_a_20261010_MRVG-Commutativity-09_A_seed0000.mp4",
+     "sha256": "55007efb69f194b720b88e0e360acd25a2b78880250d7b1b45b143f9beb953f3"
+    },
+    "path_b": {
+     "file": "tier_a_20261010_MRVG-Commutativity-09_B_seed0000.mp4",
+     "sha256": "25a782852d9e39a3d766cfd8cbebb2ebdc9901fa7d27ef6b97e57aeea730e641"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "phantom_wan_1_3b|MRVG-Commutativity-29",
+   "model": "phantom_wan_1_3b",
+   "item": "MRVG-Commutativity-29",
+   "task": "MRVG",
+   "law": "Commutativity",
+   "batch": "R17_C_MRVG",
+   "kind": "regular",
+   "draw_order": 4,
+   "paths": {
+    "path_a": {
+     "file": "tier_c_20261017_MRVG-Commutativity-29_A_seed0000.mp4",
+     "sha256": "a69d968e43bcd32c8a82d9d2aee610bbafaab379930d3524bd33f6c020291310"
+    },
+    "path_b": {
+     "file": "tier_c_20261017_MRVG-Commutativity-29_B_seed0000.mp4",
+     "sha256": "3af3e00845203496b0e189d3aae7103320e52e1cdbbe5ca18c169239dd658a94"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "wan2_1_vace_1_3b|MRVG-Commutativity-11",
+   "model": "wan2_1_vace_1_3b",
+   "item": "MRVG-Commutativity-11",
+   "task": "MRVG",
+   "law": "Commutativity",
+   "batch": "R11_B_MRVG",
+   "kind": "regular",
+   "draw_order": 5,
+   "paths": {
+    "path_a": {
+     "file": "tier_b_20261017_MRVG-Commutativity-11_A_seed0000.mp4",
+     "sha256": "378dd468597a6cb4a2ddfa2e2e950378b2e8e9c58b09cdde4eba87903a334520"
+    },
+    "path_b": {
+     "file": "tier_b_20261017_MRVG-Commutativity-11_B_seed0000.mp4",
+     "sha256": "7658567bf47b60820ca50618a9910cbb51a6bfd21791d8f805e4bb2666fb3d8e"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "loomvideo|MRVG-NonCommutativity-17",
+   "model": "loomvideo",
+   "item": "MRVG-NonCommutativity-17",
+   "task": "MRVG",
+   "law": "Non-commutativity",
+   "batch": "R11_B_MRVG",
+   "kind": "regular",
+   "draw_order": 0,
+   "paths": {
+    "path_a": {
+     "file": "tier_b_20261017_MRVG-NonCommutativity-17_A_seed0000.mp4",
+     "sha256": "53ba12b6d2495a4b43a2aa2185ea84da089714764831ae41c28d3c8844f9735c"
+    },
+    "path_b": {
+     "file": "tier_b_20261017_MRVG-NonCommutativity-17_B_seed0000.mp4",
+     "sha256": "5741f695ea9e305b086b5d10104579edf12e4c384ded7a58e148d2acb20ce737"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "bernini_r_1_3b|MRVG-NonCommutativity-26",
+   "model": "bernini_r_1_3b",
+   "item": "MRVG-NonCommutativity-26",
+   "task": "MRVG",
+   "law": "Non-commutativity",
+   "batch": "R17_C_MRVG",
+   "kind": "regular",
+   "draw_order": 1,
+   "paths": {
+    "path_a": {
+     "file": "tier_c_20261017_MRVG-NonCommutativity-26_A_seed0000.mp4",
+     "sha256": "56d2a0e2aa14cba15fb13e60b88ba76587be4833f8306065cae71247d70a39e9"
+    },
+    "path_b": {
+     "file": "tier_c_20261017_MRVG-NonCommutativity-26_B_seed0000.mp4",
+     "sha256": "62a7666dff70da3038edd116569e3edb6786f12d826f8ed9c341d710a0e4b711"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "phantom_wan_1_3b|MRVG-NonCommutativity-25",
+   "model": "phantom_wan_1_3b",
+   "item": "MRVG-NonCommutativity-25",
+   "task": "MRVG",
+   "law": "Non-commutativity",
+   "batch": "R17_C_MRVG",
+   "kind": "regular",
+   "draw_order": 2,
+   "paths": {
+    "path_a": {
+     "file": "tier_c_20261017_MRVG-NonCommutativity-25_A_seed0000.mp4",
+     "sha256": "ed964e93e2448f2adb1ff1cf18061a8215f025df9e7b65f8c5fb583d2c72e60a"
+    },
+    "path_b": {
+     "file": "tier_c_20261017_MRVG-NonCommutativity-25_B_seed0000.mp4",
+     "sha256": "4d628f1c6e340237638d074e4d2a2688806ea03b89310f2a67430b9ecc587db9"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "wan2_1_vace_1_3b|MRVG-NonCommutativity-05",
+   "model": "wan2_1_vace_1_3b",
+   "item": "MRVG-NonCommutativity-05",
+   "task": "MRVG",
+   "law": "Non-commutativity",
+   "batch": "R02_test",
+   "kind": "regular",
+   "draw_order": 3,
+   "paths": {
+    "path_a": {
+     "file": "d239_corrections_20261016_MRVG-NonCommutativity-05_A_seed0000.mp4",
+     "sha256": "96784d91745cb7accce8d61902210e8b635ebecf2f24fe5361b5c31da1d40c2b",
+     "d239_correction": true
+    },
+    "path_b": {
+     "file": "d239_corrections_20261016_MRVG-NonCommutativity-05_B_seed0000.mp4",
+     "sha256": "a1f0086a000ea0573a8f17a15edb3d36f196e56f7c9bb60e278082c4c71e981b",
+     "d239_correction": true
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "loomvideo|MRVG-NonCommutativity-23",
+   "model": "loomvideo",
+   "item": "MRVG-NonCommutativity-23",
+   "task": "MRVG",
+   "law": "Non-commutativity",
+   "batch": "R17_C_MRVG",
+   "kind": "regular",
+   "draw_order": 4,
+   "paths": {
+    "path_a": {
+     "file": "tier_c_20261017_MRVG-NonCommutativity-23_A_seed0000.mp4",
+     "sha256": "9f2d652b1aef25f259c47844555d165059681bc25cd171523b1ed06ac89cbbda"
+    },
+    "path_b": {
+     "file": "tier_c_20261017_MRVG-NonCommutativity-23_B_seed0000.mp4",
+     "sha256": "5127e19030e088fd700853b7652b90d37e4817d2a5f341a38c0994225337c5d6"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "bernini_r_1_3b|MRVG-NonCommutativity-06",
+   "model": "bernini_r_1_3b",
+   "item": "MRVG-NonCommutativity-06",
+   "task": "MRVG",
+   "law": "Non-commutativity",
+   "batch": "R05_MRVG",
+   "kind": "regular",
+   "draw_order": 5,
+   "paths": {
+    "path_a": {
+     "file": "tier_a_20261010_MRVG-NonCommutativity-06_A_seed0000.mp4",
+     "sha256": "fa914883526e358f94845b69f443c257380933b7f8daae19c7e714ba18b215f7"
+    },
+    "path_b": {
+     "file": "tier_a_20261010_MRVG-NonCommutativity-06_B_seed0000.mp4",
+     "sha256": "8f7e027754a5c9cfa3c87b9dd0bf21e0ddb37ccda8d7ddc3f3633a6922fb1669"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "phantom_wan_1_3b|MRVG-LWW-12",
+   "model": "phantom_wan_1_3b",
+   "item": "MRVG-LWW-12",
+   "task": "MRVG",
+   "law": "Last-write-wins",
+   "batch": "R11_B_MRVG",
+   "kind": "regular",
+   "draw_order": 0,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_MRVG-LWW-12_single_seed0000.mp4",
+     "sha256": "589bcdabc1290efb9d0548c09763c5348d9f3249b215f98700a9686993d15156"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "wan2_1_vace_1_3b|MRVG-LWW-08",
+   "model": "wan2_1_vace_1_3b",
+   "item": "MRVG-LWW-08",
+   "task": "MRVG",
+   "law": "Last-write-wins",
+   "batch": "R05_MRVG",
+   "kind": "regular",
+   "draw_order": 1,
+   "paths": {
+    "single": {
+     "file": "tier_a_20261010_MRVG-LWW-08_single_seed0000.mp4",
+     "sha256": "175673688268336a95d27d3fd504000f665b343c642429fda1d27fb9cf65d6d0"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "loomvideo|MRVG-LWW-27",
+   "model": "loomvideo",
+   "item": "MRVG-LWW-27",
+   "task": "MRVG",
+   "law": "Last-write-wins",
+   "batch": "R17_C_MRVG",
+   "kind": "regular",
+   "draw_order": 2,
+   "paths": {
+    "single": {
+     "file": "tier_c_20261017_MRVG-LWW-27_single_seed0000.mp4",
+     "sha256": "c2ce589f1ab24c58841120fe21bb5b73e4d19a1398396e9bd9ca9ab3554dc640"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "bernini_r_1_3b|MRVG-LWW-04",
+   "model": "bernini_r_1_3b",
+   "item": "MRVG-LWW-04",
+   "task": "MRVG",
+   "law": "Last-write-wins",
+   "batch": "R05_MRVG",
+   "kind": "regular",
+   "draw_order": 3,
+   "paths": {
+    "single": {
+     "file": "tier_a_20261010_MRVG-LWW-04_single_seed0000.mp4",
+     "sha256": "83c5af35b9ac2be62e658afcb6b69b64e773218b54d2ae6a02bc8a1fab8a12b1"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "phantom_wan_1_3b|MRVG-LWW-26",
+   "model": "phantom_wan_1_3b",
+   "item": "MRVG-LWW-26",
+   "task": "MRVG",
+   "law": "Last-write-wins",
+   "batch": "R17_C_MRVG",
+   "kind": "regular",
+   "draw_order": 4,
+   "paths": {
+    "single": {
+     "file": "tier_c_20261017_MRVG-LWW-26_single_seed0000.mp4",
+     "sha256": "3a5d7f999e7593f3ee48d670b5ff425eb70001f2301267a8c0da5a033f654fb4"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "wan2_1_vace_1_3b|MRVG-LWW-28",
+   "model": "wan2_1_vace_1_3b",
+   "item": "MRVG-LWW-28",
+   "task": "MRVG",
+   "law": "Last-write-wins",
+   "batch": "R17_C_MRVG",
+   "kind": "regular",
+   "draw_order": 5,
+   "paths": {
+    "single": {
+     "file": "tier_c_20261017_MRVG-LWW-28_single_seed0000.mp4",
+     "sha256": "2679ff0f06a8f6cf0bcea88a791f1f6e50f373aec412b7d04058954d262c1194"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.051724
+  },
+  {
+   "unit": "lance_3b|TVE-Identity-21",
+   "model": "lance_3b",
+   "item": "TVE-Identity-21",
+   "task": "TVE",
+   "law": "Identity",
+   "batch": "R18_C_TVE",
+   "kind": "regular",
+   "draw_order": 0,
+   "paths": {
+    "single": {
+     "file": "tier_c_20261017_TVE-Identity-21_single_seed0000.mp4",
+     "sha256": "a69345c08d344098725df49c33e4cd52294f2783ade2cb4513587a56510f4377"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.045977
+  },
+  {
+   "unit": "loomvideo|TVE-Identity-11",
+   "model": "loomvideo",
+   "item": "TVE-Identity-11",
+   "task": "TVE",
+   "law": "Identity",
+   "batch": "R12_B_TVE",
+   "kind": "regular",
+   "draw_order": 1,
+   "paths": {
+    "single": {
+     "file": "regen_d286_20261028_TVE-Identity-11_single_seed0000.mp4",
+     "sha256": "5b310c7af09adc9877fa8e171556ace9422302c295964455d71203e005dc07ed"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "sana_streaming|TVE-Identity-15",
+   "model": "sana_streaming",
+   "item": "TVE-Identity-15",
+   "task": "TVE",
+   "law": "Identity",
+   "batch": "R12_B_TVE",
+   "kind": "regular",
+   "draw_order": 2,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_TVE-Identity-15_single_seed0000.mp4",
+     "sha256": "8e86a6ad600574d29218c0ba6dde46840cb0f0282faeccdb6995f256da2e70b3"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "joyai_video_edit|TVE-Identity-07",
+   "model": "joyai_video_edit",
+   "item": "TVE-Identity-07",
+   "task": "TVE",
+   "law": "Identity",
+   "batch": "R02_test",
+   "kind": "regular",
+   "draw_order": 3,
+   "paths": {
+    "single": {
+     "file": "tier_a_20261010_TVE-Identity-07_single_seed0000.mp4",
+     "sha256": "8acda628e451c67bdfcd493f1889335b67b58468d4734ec4d24f3f0f75b52c9f"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "bernini_r_1_3b|TVE-Identity-27",
+   "model": "bernini_r_1_3b",
+   "item": "TVE-Identity-27",
+   "task": "TVE",
+   "law": "Identity",
+   "batch": "R18_C_TVE",
+   "kind": "regular",
+   "draw_order": 4,
+   "paths": {
+    "single": {
+     "file": "tier_c_20261017_TVE-Identity-27_single_seed0000.mp4",
+     "sha256": "04c08d1c3c607075433e51e0a583cf9f559d994a60b839602be07334008e1212"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "lance_3b|TVE-Identity-22",
+   "model": "lance_3b",
+   "item": "TVE-Identity-22",
+   "task": "TVE",
+   "law": "Identity",
+   "batch": "R18_C_TVE",
+   "kind": "regular",
+   "draw_order": 5,
+   "paths": {
+    "single": {
+     "file": "tier_c_20261017_TVE-Identity-22_single_seed0000.mp4",
+     "sha256": "8ef8d6b3696a2aa9e0d92e52970bd57614a9e78f096c3a93148f277fa60c83ac"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.045977
+  },
+  {
+   "unit": "loomvideo|TVE-Idempotence-12",
+   "model": "loomvideo",
+   "item": "TVE-Idempotence-12",
+   "task": "TVE",
+   "law": "Idempotence",
+   "batch": "R12_B_TVE",
+   "kind": "regular",
+   "draw_order": 0,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_TVE-Idempotence-12_single_seed0000.mp4",
+     "sha256": "537eb654afb4a880bc4d9e4693144cae389dc6b535378155205d1019f2b94240"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "sana_streaming|TVE-Idempotence-06",
+   "model": "sana_streaming",
+   "item": "TVE-Idempotence-06",
+   "task": "TVE",
+   "law": "Idempotence",
+   "batch": "R06_TVE",
+   "kind": "regular",
+   "draw_order": 1,
+   "paths": {
+    "single": {
+     "file": "tier_a_20261010_TVE-Idempotence-06_single_seed0000.mp4",
+     "sha256": "1b329799bd6a4a6de22943451beacb2069f1b8a96bb79ceaa4e42eba879815da"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "joyai_video_edit|TVE-Idempotence-15",
+   "model": "joyai_video_edit",
+   "item": "TVE-Idempotence-15",
+   "task": "TVE",
+   "law": "Idempotence",
+   "batch": "R12_B_TVE",
+   "kind": "regular",
+   "draw_order": 2,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_TVE-Idempotence-15_single_seed0000.mp4",
+     "sha256": "c23ea022e2553a28d6b88aa18c2da7d71c749baa14141bca5fd367f52f1396df"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "bernini_r_1_3b|TVE-Idempotence-30",
+   "model": "bernini_r_1_3b",
+   "item": "TVE-Idempotence-30",
+   "task": "TVE",
+   "law": "Idempotence",
+   "batch": "R18_C_TVE",
+   "kind": "regular",
+   "draw_order": 3,
+   "paths": {
+    "single": {
+     "file": "tier_c_20261017_TVE-Idempotence-30_single_seed0000.mp4",
+     "sha256": "d0decf790ee05a1b76dc502d25cabbdb564785ce31da22b556a736e938fb1393"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "lance_3b|TVE-Idempotence-27",
+   "model": "lance_3b",
+   "item": "TVE-Idempotence-27",
+   "task": "TVE",
+   "law": "Idempotence",
+   "batch": "R18_C_TVE",
+   "kind": "regular",
+   "draw_order": 4,
+   "paths": {
+    "single": {
+     "file": "tier_c_20261017_TVE-Idempotence-27_single_seed0000.mp4",
+     "sha256": "694db199be1f814cff797e33548e5656d115f634b51df0d62623179ce3cf8740"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.045977
+  },
+  {
+   "unit": "loomvideo|TVE-Idempotence-24",
+   "model": "loomvideo",
+   "item": "TVE-Idempotence-24",
+   "task": "TVE",
+   "law": "Idempotence",
+   "batch": "R18_C_TVE",
+   "kind": "regular",
+   "draw_order": 5,
+   "paths": {
+    "single": {
+     "file": "tier_c_20261017_TVE-Idempotence-24_single_seed0000.mp4",
+     "sha256": "b22bb79b9565da5692cd02c9da58a0496502cf53a16accd38af6946a3411ad15"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "sana_streaming|TVE-Inverse-11",
+   "model": "sana_streaming",
+   "item": "TVE-Inverse-11",
+   "task": "TVE",
+   "law": "Inverse",
+   "batch": "R12_B_TVE",
+   "kind": "regular",
+   "draw_order": 0,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_TVE-Inverse-11_single_seed0000.mp4",
+     "sha256": "44192e978df929675b15e0a3ba4a899e2b66909c4b17ff8875d6091e7627e4b5"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "joyai_video_edit|TVE-Inverse-02",
+   "model": "joyai_video_edit",
+   "item": "TVE-Inverse-02",
+   "task": "TVE",
+   "law": "Inverse",
+   "batch": "R06_TVE",
+   "kind": "regular",
+   "draw_order": 1,
+   "paths": {
+    "single": {
+     "file": "tier_a_20261010_TVE-Inverse-02_single_seed0000.mp4",
+     "sha256": "f4702de6dbd39d18f258cd2d077fa0959b33c278b3c16c90716dc3757c0be3a0"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "bernini_r_1_3b|TVE-Inverse-28",
+   "model": "bernini_r_1_3b",
+   "item": "TVE-Inverse-28",
+   "task": "TVE",
+   "law": "Inverse",
+   "batch": "R18_C_TVE",
+   "kind": "regular",
+   "draw_order": 2,
+   "paths": {
+    "single": {
+     "file": "tier_c_20261017_TVE-Inverse-28_single_seed0000.mp4",
+     "sha256": "b0b47e2ae59048ed439f710076ddaa155be4dba351cf76cc54e5549db919be48"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "lance_3b|TVE-Inverse-12",
+   "model": "lance_3b",
+   "item": "TVE-Inverse-12",
+   "task": "TVE",
+   "law": "Inverse",
+   "batch": "R12_B_TVE",
+   "kind": "regular",
+   "draw_order": 3,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_TVE-Inverse-12_single_seed0000.mp4",
+     "sha256": "0d850d4be8c00866963be3709c5de29d062e3ea93d9587c46c4a73088d9c7d1d"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.045977
+  },
+  {
+   "unit": "loomvideo|TVE-Inverse-25",
+   "model": "loomvideo",
+   "item": "TVE-Inverse-25",
+   "task": "TVE",
+   "law": "Inverse",
+   "batch": "R18_C_TVE",
+   "kind": "regular",
+   "draw_order": 4,
+   "paths": {
+    "single": {
+     "file": "tier_c_20261017_TVE-Inverse-25_single_seed0000.mp4",
+     "sha256": "ef1a759adf47b02c8a8cae6c5981ab5726c30418c4440c073ffd851f64d9e71f"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "sana_streaming|TVE-Inverse-14",
+   "model": "sana_streaming",
+   "item": "TVE-Inverse-14",
+   "task": "TVE",
+   "law": "Inverse",
+   "batch": "R12_B_TVE",
+   "kind": "regular",
+   "draw_order": 5,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_TVE-Inverse-14_single_seed0000.mp4",
+     "sha256": "5b085a95a3400407b80b6c15c8df0faa34510a69a4c9c713fd0eaffe5f36ec28"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "joyai_video_edit|TVE-Commutativity-19",
+   "model": "joyai_video_edit",
+   "item": "TVE-Commutativity-19",
+   "task": "TVE",
+   "law": "Commutativity",
+   "batch": "R12_B_TVE",
+   "kind": "regular",
+   "draw_order": 0,
+   "paths": {
+    "path_a": {
+     "file": "tier_b_20261017_TVE-Commutativity-19_A_seed0000.mp4",
+     "sha256": "f06749c1bb658ffb9f713932c9efe7cc42420c3d90db68131e835bb5b6e2bf57"
+    },
+    "path_b": {
+     "file": "tier_b_20261017_TVE-Commutativity-19_B_seed0000.mp4",
+     "sha256": "f1d93fc63632d50abaea2d5656c170d0e86796b66dcc4f0d426bb6f827ab1db9"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "bernini_r_1_3b|TVE-Commutativity-01",
+   "model": "bernini_r_1_3b",
+   "item": "TVE-Commutativity-01",
+   "task": "TVE",
+   "law": "Commutativity",
+   "batch": "R06_TVE",
+   "kind": "regular",
+   "draw_order": 1,
+   "paths": {
+    "path_a": {
+     "file": "regen_d286_20261028_TVE-Commutativity-01_A_seed0000.mp4",
+     "sha256": "674e1d96bc436b0ca7504b17e7f3b0cbfbcf9bd97d44f19b7759e3d5e9a7c10c"
+    },
+    "path_b": {
+     "file": "regen_d286_20261028_TVE-Commutativity-01_B_seed0000.mp4",
+     "sha256": "162b2337e967523eb61905e6be9cce2196c19bd6eedfe0c599e816c8fd456b95"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "lance_3b|TVE-Commutativity-21",
+   "model": "lance_3b",
+   "item": "TVE-Commutativity-21",
+   "task": "TVE",
+   "law": "Commutativity",
+   "batch": "R18_C_TVE",
+   "kind": "regular",
+   "draw_order": 2,
+   "paths": {
+    "path_a": {
+     "file": "tier_c_20261017_TVE-Commutativity-21_A_seed0000.mp4",
+     "sha256": "4259b8f2d63effa41024ce0468297ecfc15a807ef556bb70d0deecba4c6e175a"
+    },
+    "path_b": {
+     "file": "tier_c_20261017_TVE-Commutativity-21_B_seed0000.mp4",
+     "sha256": "d50e83cc5eb5fdfb48fd1ced6365e9b42bc79cd67f35780fcad99dafec832ef2"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.045977
+  },
+  {
+   "unit": "loomvideo|TVE-Commutativity-20",
+   "model": "loomvideo",
+   "item": "TVE-Commutativity-20",
+   "task": "TVE",
+   "law": "Commutativity",
+   "batch": "R12_B_TVE",
+   "kind": "regular",
+   "draw_order": 3,
+   "paths": {
+    "path_a": {
+     "file": "tier_b_20261017_TVE-Commutativity-20_A_seed0000.mp4",
+     "sha256": "7532aacddd2ff8a77992a0610b214eb193118efc5eca56318230f2e3520204b5"
+    },
+    "path_b": {
+     "file": "tier_b_20261017_TVE-Commutativity-20_B_seed0000.mp4",
+     "sha256": "a006ade4fbd07eca67f7c3feac6b2cc135436bc871cb2ca9c9b6107c72a55c39"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "sana_streaming|TVE-Commutativity-11",
+   "model": "sana_streaming",
+   "item": "TVE-Commutativity-11",
+   "task": "TVE",
+   "law": "Commutativity",
+   "batch": "R12_B_TVE",
+   "kind": "regular",
+   "draw_order": 4,
+   "paths": {
+    "path_a": {
+     "file": "tier_b_20261017_TVE-Commutativity-11_A_seed0000.mp4",
+     "sha256": "5cd950c3972cc8461491d84557d1473745f50e1a943b2a64b04b51d87a67e8d7"
+    },
+    "path_b": {
+     "file": "tier_b_20261017_TVE-Commutativity-11_B_seed0000.mp4",
+     "sha256": "345ada5bad7b8757b3f771cdb8bbed87f68c2ced383b940ebae9e82840e1a99d"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "joyai_video_edit|TVE-Commutativity-27",
+   "model": "joyai_video_edit",
+   "item": "TVE-Commutativity-27",
+   "task": "TVE",
+   "law": "Commutativity",
+   "batch": "R18_C_TVE",
+   "kind": "regular",
+   "draw_order": 5,
+   "paths": {
+    "path_a": {
+     "file": "regen_d286_20261028_TVE-Commutativity-27_A_seed0000.mp4",
+     "sha256": "b46f742c59e23b7cec783b2ab0fd46ba806f74787b7c7cf13c4a874dd30f2f31"
+    },
+    "path_b": {
+     "file": "regen_d286_20261028_TVE-Commutativity-27_B_seed0000.mp4",
+     "sha256": "e19f99ed7a5953d762beba1ee3483f7bd4def0ed1e3cf2c482b16396ad07d61d"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "bernini_r_1_3b|TVE-NonCommutativity-04",
+   "model": "bernini_r_1_3b",
+   "item": "TVE-NonCommutativity-04",
+   "task": "TVE",
+   "law": "Non-commutativity",
+   "batch": "R06_TVE",
+   "kind": "regular",
+   "draw_order": 0,
+   "paths": {
+    "path_a": {
+     "file": "tier_a_20261010_TVE-NonCommutativity-04_A_seed0000.mp4",
+     "sha256": "f3a19ed4fbe5fe7b23b5e97952b7e97c30c8ca0da13ccae341241be7ba588763"
+    },
+    "path_b": {
+     "file": "tier_a_20261010_TVE-NonCommutativity-04_B_seed0000.mp4",
+     "sha256": "d2144fe1e5dcda0878785f7628109d370a13ffa8f9c3e7f78c83c3e2df7708fd"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "lance_3b|TVE-NonCommutativity-08",
+   "model": "lance_3b",
+   "item": "TVE-NonCommutativity-08",
+   "task": "TVE",
+   "law": "Non-commutativity",
+   "batch": "R02_test",
+   "kind": "regular",
+   "draw_order": 1,
+   "paths": {
+    "path_a": {
+     "file": "tier_a_20261010_TVE-NonCommutativity-08_A_seed0000.mp4",
+     "sha256": "62eb7cc5405f6176375e92c1f51b21850857165aafec007f185e2f2c5f5a2950"
+    },
+    "path_b": {
+     "file": "tier_a_20261010_TVE-NonCommutativity-08_B_seed0000.mp4",
+     "sha256": "23be85dc244f5d4cd5e92d0e732f90f56203cc64dee7917e07c0112b7b830df7"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.045977
+  },
+  {
+   "unit": "loomvideo|TVE-NonCommutativity-03",
+   "model": "loomvideo",
+   "item": "TVE-NonCommutativity-03",
+   "task": "TVE",
+   "law": "Non-commutativity",
+   "batch": "R06_TVE",
+   "kind": "regular",
+   "draw_order": 2,
+   "paths": {
+    "path_a": {
+     "file": "tier_a_20261010_TVE-NonCommutativity-03_A_seed0000.mp4",
+     "sha256": "683588a71f085713925b4b11c92c9f239f2903d5bf997ea31bbaef41062737c7"
+    },
+    "path_b": {
+     "file": "tier_a_20261010_TVE-NonCommutativity-03_B_seed0000.mp4",
+     "sha256": "073fa0fc80542e29954db2cc79f767e1b2486eeeeebfb4bd74aacad9e7957fab"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "sana_streaming|TVE-NonCommutativity-02",
+   "model": "sana_streaming",
+   "item": "TVE-NonCommutativity-02",
+   "task": "TVE",
+   "law": "Non-commutativity",
+   "batch": "R06_TVE",
+   "kind": "regular",
+   "draw_order": 3,
+   "paths": {
+    "path_a": {
+     "file": "tier_a_20261010_TVE-NonCommutativity-02_A_seed0000.mp4",
+     "sha256": "90cacce0244152599d4ca05d3ec00ac3f7255afbce69436be8a259ed7154e950"
+    },
+    "path_b": {
+     "file": "tier_a_20261010_TVE-NonCommutativity-02_B_seed0000.mp4",
+     "sha256": "bb99154cf3c961d96e4ef7a4a066d93f4141a8f94ad902d4a2206a6a7af8750d"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "joyai_video_edit|TVE-NonCommutativity-09",
+   "model": "joyai_video_edit",
+   "item": "TVE-NonCommutativity-09",
+   "task": "TVE",
+   "law": "Non-commutativity",
+   "batch": "R06_TVE",
+   "kind": "regular",
+   "draw_order": 4,
+   "paths": {
+    "path_a": {
+     "file": "tier_a_20261010_TVE-NonCommutativity-09_A_seed0000.mp4",
+     "sha256": "da9316008f872a245e28125726462ba9d3d36e4df0842928b345d29ea6902d8b"
+    },
+    "path_b": {
+     "file": "tier_a_20261010_TVE-NonCommutativity-09_B_seed0000.mp4",
+     "sha256": "b785412d0961670e10ce433f89955cd5c9af0daa8a11125b1ea69e8fef194b7f"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "bernini_r_1_3b|TVE-NonCommutativity-16",
+   "model": "bernini_r_1_3b",
+   "item": "TVE-NonCommutativity-16",
+   "task": "TVE",
+   "law": "Non-commutativity",
+   "batch": "R12_B_TVE",
+   "kind": "regular",
+   "draw_order": 5,
+   "paths": {
+    "path_a": {
+     "file": "tier_b_20261017_TVE-NonCommutativity-16_A_seed0000.mp4",
+     "sha256": "2fe572dff5e27ba7637ffd31047fbe25e5ae420dde6ff0971dfb8466f5219563"
+    },
+    "path_b": {
+     "file": "tier_b_20261017_TVE-NonCommutativity-16_B_seed0000.mp4",
+     "sha256": "7841199c26a6e00b9fb51a8edb0f849a8456428974dc95e717a73f1eda9324f9"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "lance_3b|TVE-LWW-04",
+   "model": "lance_3b",
+   "item": "TVE-LWW-04",
+   "task": "TVE",
+   "law": "Last-write-wins",
+   "batch": "R06_TVE",
+   "kind": "regular",
+   "draw_order": 0,
+   "paths": {
+    "single": {
+     "file": "tier_a_20261010_TVE-LWW-04_single_seed0000.mp4",
+     "sha256": "1a872137e03f5d22196a12d1ae7e65cea617090931d501212d8b729b64c322f6"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.045977
+  },
+  {
+   "unit": "loomvideo|TVE-LWW-06",
+   "model": "loomvideo",
+   "item": "TVE-LWW-06",
+   "task": "TVE",
+   "law": "Last-write-wins",
+   "batch": "R02_test",
+   "kind": "regular",
+   "draw_order": 1,
+   "paths": {
+    "single": {
+     "file": "tier_a_20261010_TVE-LWW-06_single_seed0000.mp4",
+     "sha256": "76722c37e00399581221dfdbd2124ca917f74f9c191d8a959ab77df3f78d1469"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "sana_streaming|TVE-LWW-18",
+   "model": "sana_streaming",
+   "item": "TVE-LWW-18",
+   "task": "TVE",
+   "law": "Last-write-wins",
+   "batch": "R12_B_TVE",
+   "kind": "regular",
+   "draw_order": 2,
+   "paths": {
+    "single": {
+     "file": "regen_d286_20261028_TVE-LWW-18_single_seed0000.mp4",
+     "sha256": "3bf55a57fe608e602ea321836237d8b504bd202376225fdf69acfc56dcd5e0ac"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "joyai_video_edit|TVE-LWW-27",
+   "model": "joyai_video_edit",
+   "item": "TVE-LWW-27",
+   "task": "TVE",
+   "law": "Last-write-wins",
+   "batch": "R18_C_TVE",
+   "kind": "regular",
+   "draw_order": 3,
+   "paths": {
+    "single": {
+     "file": "tier_c_20261017_TVE-LWW-27_single_seed0000.mp4",
+     "sha256": "28efc3014f43a4bfca8a1ea10e7932a2c2dcd877331517b60c7c83a709b3898c"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "bernini_r_1_3b|TVE-LWW-30",
+   "model": "bernini_r_1_3b",
+   "item": "TVE-LWW-30",
+   "task": "TVE",
+   "law": "Last-write-wins",
+   "batch": "R18_C_TVE",
+   "kind": "regular",
+   "draw_order": 4,
+   "paths": {
+    "single": {
+     "file": "regen_d286_20261028_TVE-LWW-30_single_seed0000.mp4",
+     "sha256": "73e76f1789ce821b191dee141349bcd3145941402251052f17e1913b67adee7a"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "lance_3b|TVE-LWW-26",
+   "model": "lance_3b",
+   "item": "TVE-LWW-26",
+   "task": "TVE",
+   "law": "Last-write-wins",
+   "batch": "R18_C_TVE",
+   "kind": "regular",
+   "draw_order": 5,
+   "paths": {
+    "single": {
+     "file": "tier_c_20261017_TVE-LWW-26_single_seed0000.mp4",
+     "sha256": "d87508e46b92a0cf7909088f46c3ef9145661d423b203aca9baa5be1ce279865"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.045977
+  },
+  {
+   "unit": "joyai_video_edit|RVE-Identity-07",
+   "model": "joyai_video_edit",
+   "item": "RVE-Identity-07",
+   "task": "RVE",
+   "law": "Identity",
+   "batch": "R07_RVE",
+   "kind": "regular",
+   "draw_order": 0,
+   "paths": {
+    "single": {
+     "file": "tier_a_20261010_RVE-Identity-07_single_seed0000.mp4",
+     "sha256": "357fcb15826301b6feafb9ce5b4dea64839ba892545c11743d60e37c1111e307"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "loomvideo|RVE-Identity-11",
+   "model": "loomvideo",
+   "item": "RVE-Identity-11",
+   "task": "RVE",
+   "law": "Identity",
+   "batch": "R13_B_RVE",
+   "kind": "regular",
+   "draw_order": 1,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_RVE-Identity-11_single_seed0000.mp4",
+     "sha256": "aa4b5987aaaff9733586ac15ff60730b1b852d51f3dddb4395ef7c79a1e4b115"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "bernini_r_1_3b|RVE-Identity-29",
+   "model": "bernini_r_1_3b",
+   "item": "RVE-Identity-29",
+   "task": "RVE",
+   "law": "Identity",
+   "batch": "R19_C_RVE",
+   "kind": "regular",
+   "draw_order": 2,
+   "paths": {
+    "single": {
+     "file": "tier_c_20261017_RVE-Identity-29_single_seed0000.mp4",
+     "sha256": "e1e447dea414464fa14790eef38fe8d05d62a0b1a64ae027d5743f69de0ba37f"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "joyai_video_edit|RVE-Identity-26",
+   "model": "joyai_video_edit",
+   "item": "RVE-Identity-26",
+   "task": "RVE",
+   "law": "Identity",
+   "batch": "R19_C_RVE",
+   "kind": "regular",
+   "draw_order": 3,
+   "paths": {
+    "single": {
+     "file": "tier_c_20261017_RVE-Identity-26_single_seed0000.mp4",
+     "sha256": "8b1e6d8f83cfd15d7549169dfe57b4504b1eb1122ba3f770e8f1e1131a031f43"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "loomvideo|RVE-Identity-03",
+   "model": "loomvideo",
+   "item": "RVE-Identity-03",
+   "task": "RVE",
+   "law": "Identity",
+   "batch": "R07_RVE",
+   "kind": "regular",
+   "draw_order": 4,
+   "paths": {
+    "single": {
+     "file": "tier_a_20261010_RVE-Identity-03_single_seed0000.mp4",
+     "sha256": "a902dc27a484818ca3a1dd1ed96a4c433768714c3d3edbbafa0992d19a341a92"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "bernini_r_1_3b|RVE-Identity-19",
+   "model": "bernini_r_1_3b",
+   "item": "RVE-Identity-19",
+   "task": "RVE",
+   "law": "Identity",
+   "batch": "R13_B_RVE",
+   "kind": "regular",
+   "draw_order": 5,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_RVE-Identity-19_single_seed0000.mp4",
+     "sha256": "dc2fbbbc019c547dc059a8b86a6d88d3b3b88007a233b0ea74996284c98fe5c3"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "joyai_video_edit|RVE-Idempotence-06",
+   "model": "joyai_video_edit",
+   "item": "RVE-Idempotence-06",
+   "task": "RVE",
+   "law": "Idempotence",
+   "batch": "R07_RVE",
+   "kind": "regular",
+   "draw_order": 0,
+   "paths": {
+    "single": {
+     "file": "tier_a_20261010_RVE-Idempotence-06_single_seed0000.mp4",
+     "sha256": "0291fb4e70c62e6e88f1a36c5b092959f73579b4af7c0162ef3033b79611019d"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "loomvideo|RVE-Idempotence-15",
+   "model": "loomvideo",
+   "item": "RVE-Idempotence-15",
+   "task": "RVE",
+   "law": "Idempotence",
+   "batch": "R13_B_RVE",
+   "kind": "regular",
+   "draw_order": 1,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_RVE-Idempotence-15_single_seed0000.mp4",
+     "sha256": "58dd8d969c34dab2de03973059f357ef2617250087555540a75a559c2c0f99ca"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "bernini_r_1_3b|RVE-Idempotence-23",
+   "model": "bernini_r_1_3b",
+   "item": "RVE-Idempotence-23",
+   "task": "RVE",
+   "law": "Idempotence",
+   "batch": "R19_C_RVE",
+   "kind": "regular",
+   "draw_order": 2,
+   "paths": {
+    "single": {
+     "file": "tier_c_20261017_RVE-Idempotence-23_single_seed0000.mp4",
+     "sha256": "25ac28856600131e6ead00f96bcfb11a178351e9c4b9eda76fd9b4aea665137e"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "joyai_video_edit|RVE-Idempotence-16",
+   "model": "joyai_video_edit",
+   "item": "RVE-Idempotence-16",
+   "task": "RVE",
+   "law": "Idempotence",
+   "batch": "R13_B_RVE",
+   "kind": "regular",
+   "draw_order": 3,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_RVE-Idempotence-16_single_seed0000.mp4",
+     "sha256": "fe8e13516cec8f2d963295ee0a11f51f1a289fc6828713b271cdbf33a43f953d"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "loomvideo|RVE-Idempotence-30",
+   "model": "loomvideo",
+   "item": "RVE-Idempotence-30",
+   "task": "RVE",
+   "law": "Idempotence",
+   "batch": "R19_C_RVE",
+   "kind": "regular",
+   "draw_order": 4,
+   "paths": {
+    "single": {
+     "file": "tier_c_20261017_RVE-Idempotence-30_single_seed0000.mp4",
+     "sha256": "6b39a0a20a7dfda50a6590b79b48c960e5f46d480d1fd647dc83a5f828d1da4c"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "bernini_r_1_3b|RVE-Idempotence-12",
+   "model": "bernini_r_1_3b",
+   "item": "RVE-Idempotence-12",
+   "task": "RVE",
+   "law": "Idempotence",
+   "batch": "R13_B_RVE",
+   "kind": "regular",
+   "draw_order": 5,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_RVE-Idempotence-12_single_seed0000.mp4",
+     "sha256": "a680209836855a9785d2ce7894fc4ff66eed7d334a6e84a19d86508aa281ddd7"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "joyai_video_edit|RVE-Inverse-17",
+   "model": "joyai_video_edit",
+   "item": "RVE-Inverse-17",
+   "task": "RVE",
+   "law": "Inverse",
+   "batch": "R13_B_RVE",
+   "kind": "regular",
+   "draw_order": 0,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_RVE-Inverse-17_single_seed0000.mp4",
+     "sha256": "1f95857b742489b5dd4563661d275b2be6afc81d361b4673f8efd7a8dad9e29c"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "loomvideo|RVE-Inverse-09",
+   "model": "loomvideo",
+   "item": "RVE-Inverse-09",
+   "task": "RVE",
+   "law": "Inverse",
+   "batch": "R07_RVE",
+   "kind": "regular",
+   "draw_order": 1,
+   "paths": {
+    "single": {
+     "file": "d239_corrections_20261016_RVE-Inverse-09_single_seed0000.mp4",
+     "sha256": "e86c0bef1a0b95506c78c0d5746751a1cd3e392e99b223bd896f71f8ed80476e",
+     "d239_correction": true
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "bernini_r_1_3b|RVE-Inverse-29",
+   "model": "bernini_r_1_3b",
+   "item": "RVE-Inverse-29",
+   "task": "RVE",
+   "law": "Inverse",
+   "batch": "R19_C_RVE",
+   "kind": "regular",
+   "draw_order": 2,
+   "paths": {
+    "single": {
+     "file": "tier_c_20261017_RVE-Inverse-29_single_seed0000.mp4",
+     "sha256": "d9591dcfbe0c6daf226e1f4f41d7bad64cc15dfeaa6e9ed0d9cad5365f8bff86"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "joyai_video_edit|RVE-Inverse-19",
+   "model": "joyai_video_edit",
+   "item": "RVE-Inverse-19",
+   "task": "RVE",
+   "law": "Inverse",
+   "batch": "R13_B_RVE",
+   "kind": "regular",
+   "draw_order": 3,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_RVE-Inverse-19_single_seed0000.mp4",
+     "sha256": "b347c152023c6c7286cd5a2ef68361c1b303c7c2af897efd09bd1de2ef435d2f"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "loomvideo|RVE-Inverse-02",
+   "model": "loomvideo",
+   "item": "RVE-Inverse-02",
+   "task": "RVE",
+   "law": "Inverse",
+   "batch": "R02_test",
+   "kind": "regular",
+   "draw_order": 4,
+   "paths": {
+    "single": {
+     "file": "tier_a_20261010_RVE-Inverse-02_single_seed0000.mp4",
+     "sha256": "f16de4fd2da94cbc3cadae4ec78373571c9124df63f9e61f730bd99a1deff420"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "bernini_r_1_3b|RVE-Inverse-22",
+   "model": "bernini_r_1_3b",
+   "item": "RVE-Inverse-22",
+   "task": "RVE",
+   "law": "Inverse",
+   "batch": "R19_C_RVE",
+   "kind": "regular",
+   "draw_order": 5,
+   "paths": {
+    "single": {
+     "file": "tier_c_20261017_RVE-Inverse-22_single_seed0000.mp4",
+     "sha256": "b2b253e8bd6c0b43a98f5631dfad5d1c250666220fdf3959741dc1250c686e99"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "joyai_video_edit|RVE-Commutativity-19",
+   "model": "joyai_video_edit",
+   "item": "RVE-Commutativity-19",
+   "task": "RVE",
+   "law": "Commutativity",
+   "batch": "R13_B_RVE",
+   "kind": "regular",
+   "draw_order": 0,
+   "paths": {
+    "path_a": {
+     "file": "tier_b_20261017_RVE-Commutativity-19_A_seed0000.mp4",
+     "sha256": "04075ef051431b7661f3952e8fc109503e3ad5ef6cef132b8b232f61602f367f"
+    },
+    "path_b": {
+     "file": "tier_b_20261017_RVE-Commutativity-19_B_seed0000.mp4",
+     "sha256": "94d750cf63e1f49b8d1593f3b16606a6adbc19db4a5740fb0fa520d697432ba9"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "loomvideo|RVE-Commutativity-06",
+   "model": "loomvideo",
+   "item": "RVE-Commutativity-06",
+   "task": "RVE",
+   "law": "Commutativity",
+   "batch": "R07_RVE",
+   "kind": "regular",
+   "draw_order": 1,
+   "paths": {
+    "path_a": {
+     "file": "tier_a_20261010_RVE-Commutativity-06_A_seed0000.mp4",
+     "sha256": "154d1c5d1a81c34d9d8b95e4d663d9dc37ae65cffc97fd00f1dd5d3dc810064e"
+    },
+    "path_b": {
+     "file": "tier_a_20261010_RVE-Commutativity-06_B_seed0000.mp4",
+     "sha256": "38689177eb028f32e619f3fc371a63e3e9637a0e760d016a737dcf3969c8d55b"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "bernini_r_1_3b|RVE-Commutativity-03",
+   "model": "bernini_r_1_3b",
+   "item": "RVE-Commutativity-03",
+   "task": "RVE",
+   "law": "Commutativity",
+   "batch": "R07_RVE",
+   "kind": "regular",
+   "draw_order": 2,
+   "paths": {
+    "path_a": {
+     "file": "tier_a_20261010_RVE-Commutativity-03_A_seed0000.mp4",
+     "sha256": "a98fef7183c0091166bec6bace41db5db7299bb17203f64a25e6890be8fffee4"
+    },
+    "path_b": {
+     "file": "tier_a_20261010_RVE-Commutativity-03_B_seed0000.mp4",
+     "sha256": "b699a7dd2223597407144ab47c1f9a107f93af223f390f5fcdd97738d7f2122c"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "joyai_video_edit|RVE-Commutativity-18",
+   "model": "joyai_video_edit",
+   "item": "RVE-Commutativity-18",
+   "task": "RVE",
+   "law": "Commutativity",
+   "batch": "R13_B_RVE",
+   "kind": "regular",
+   "draw_order": 3,
+   "paths": {
+    "path_a": {
+     "file": "tier_b_20261017_RVE-Commutativity-18_A_seed0000.mp4",
+     "sha256": "5d7628c06155f8402b7bbc06bb930a77c23d868090d12a8e83f0ec4a71b036df"
+    },
+    "path_b": {
+     "file": "tier_b_20261017_RVE-Commutativity-18_B_seed0000.mp4",
+     "sha256": "64b36c28ddd93219d7494c5d90f387e2ed47b37441d9c7883e9860201fcf8666"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "loomvideo|RVE-Commutativity-02",
+   "model": "loomvideo",
+   "item": "RVE-Commutativity-02",
+   "task": "RVE",
+   "law": "Commutativity",
+   "batch": "R07_RVE",
+   "kind": "regular",
+   "draw_order": 4,
+   "paths": {
+    "path_a": {
+     "file": "tier_a_20261010_RVE-Commutativity-02_A_seed0000.mp4",
+     "sha256": "992b6a329c0d5787c0ae01361900f1b88dbceaa686f8792be1aa122cb0b7c5e6"
+    },
+    "path_b": {
+     "file": "tier_a_20261010_RVE-Commutativity-02_B_seed0000.mp4",
+     "sha256": "e1393450441ffa3215c752aa7f6d3634ba1918c45e3d52eaa45dc0036ecb03ad"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "bernini_r_1_3b|RVE-Commutativity-13",
+   "model": "bernini_r_1_3b",
+   "item": "RVE-Commutativity-13",
+   "task": "RVE",
+   "law": "Commutativity",
+   "batch": "R13_B_RVE",
+   "kind": "regular",
+   "draw_order": 5,
+   "paths": {
+    "path_a": {
+     "file": "tier_b_20261017_RVE-Commutativity-13_A_seed0000.mp4",
+     "sha256": "7319c98d9f21a412af8f7cd8a5a242e5fe97c0b4310bd9e867d9ee4964c201d7"
+    },
+    "path_b": {
+     "file": "tier_b_20261017_RVE-Commutativity-13_B_seed0000.mp4",
+     "sha256": "424bf3e849c5dc8729682d32e272f44dceb03d693bf0df4c74ece4229dd97643"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "joyai_video_edit|RVE-NonCommutativity-13",
+   "model": "joyai_video_edit",
+   "item": "RVE-NonCommutativity-13",
+   "task": "RVE",
+   "law": "Non-commutativity",
+   "batch": "R13_B_RVE",
+   "kind": "regular",
+   "draw_order": 0,
+   "paths": {
+    "path_a": {
+     "file": "tier_b_20261017_RVE-NonCommutativity-13_A_seed0000.mp4",
+     "sha256": "0e45fec0368efd75749331bcc64ca9c9196e29217f99ae4ddfaf4efd39d7c86a"
+    },
+    "path_b": {
+     "file": "tier_b_20261017_RVE-NonCommutativity-13_B_seed0000.mp4",
+     "sha256": "ba1edf8c6b1defb5a2c5bc643dd1c52bc9cfe493612d9fcca564387d4fb32e10"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "loomvideo|RVE-NonCommutativity-15",
+   "model": "loomvideo",
+   "item": "RVE-NonCommutativity-15",
+   "task": "RVE",
+   "law": "Non-commutativity",
+   "batch": "R13_B_RVE",
+   "kind": "regular",
+   "draw_order": 1,
+   "paths": {
+    "path_a": {
+     "file": "tier_b_20261017_RVE-NonCommutativity-15_A_seed0000.mp4",
+     "sha256": "9274e96b0ee6f29d603225f30a93839669c73f33d566168f5322736beba52520"
+    },
+    "path_b": {
+     "file": "tier_b_20261017_RVE-NonCommutativity-15_B_seed0000.mp4",
+     "sha256": "0aa0f6f67edebce88ef98dc4479aa0f8f2e487a6f49cbaf9b641022e96fac104"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "bernini_r_1_3b|RVE-NonCommutativity-30",
+   "model": "bernini_r_1_3b",
+   "item": "RVE-NonCommutativity-30",
+   "task": "RVE",
+   "law": "Non-commutativity",
+   "batch": "R19_C_RVE",
+   "kind": "regular",
+   "draw_order": 2,
+   "paths": {
+    "path_a": {
+     "file": "tier_c_20261017_RVE-NonCommutativity-30_A_seed0000.mp4",
+     "sha256": "523b0f10e245ca09721045e719753762d8f274abfdfd1e64b9e3708b0904e019"
+    },
+    "path_b": {
+     "file": "tier_c_20261017_RVE-NonCommutativity-30_B_seed0000.mp4",
+     "sha256": "e0a22cc2dfd5856f4579726c77b7ec573bef07d62678112a013c405fe97a3315"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "joyai_video_edit|RVE-NonCommutativity-14",
+   "model": "joyai_video_edit",
+   "item": "RVE-NonCommutativity-14",
+   "task": "RVE",
+   "law": "Non-commutativity",
+   "batch": "R13_B_RVE",
+   "kind": "regular",
+   "draw_order": 3,
+   "paths": {
+    "path_a": {
+     "file": "tier_b_20261017_RVE-NonCommutativity-14_A_seed0000.mp4",
+     "sha256": "c5ecec45506e8c23370b66fcff84110de90760f8c7ab73871e5c3fcef19b4da1"
+    },
+    "path_b": {
+     "file": "tier_b_20261017_RVE-NonCommutativity-14_B_seed0000.mp4",
+     "sha256": "49959d3abf6f589ae531c1e356f818693c9b6ffa3d9620a0285bfb2626ba3bc5"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "loomvideo|RVE-NonCommutativity-20",
+   "model": "loomvideo",
+   "item": "RVE-NonCommutativity-20",
+   "task": "RVE",
+   "law": "Non-commutativity",
+   "batch": "R13_B_RVE",
+   "kind": "regular",
+   "draw_order": 4,
+   "paths": {
+    "path_a": {
+     "file": "tier_b_20261017_RVE-NonCommutativity-20_A_seed0000.mp4",
+     "sha256": "8a348d513aa0c40ab050fe2456751a7994d78940aaf779d85fc10b21291a7756"
+    },
+    "path_b": {
+     "file": "tier_b_20261017_RVE-NonCommutativity-20_B_seed0000.mp4",
+     "sha256": "3e5b571f55bab1dd4c582c014ef9f4f19fe084ce7f4b93bece4bef1e5d091a27"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "bernini_r_1_3b|RVE-NonCommutativity-25",
+   "model": "bernini_r_1_3b",
+   "item": "RVE-NonCommutativity-25",
+   "task": "RVE",
+   "law": "Non-commutativity",
+   "batch": "R19_C_RVE",
+   "kind": "regular",
+   "draw_order": 5,
+   "paths": {
+    "path_a": {
+     "file": "tier_c_20261017_RVE-NonCommutativity-25_A_seed0000.mp4",
+     "sha256": "4a2dee90cd9c8cc92d7d248e6ba31281494d327bdfbe17178b4dede9e0b99213"
+    },
+    "path_b": {
+     "file": "tier_c_20261017_RVE-NonCommutativity-25_B_seed0000.mp4",
+     "sha256": "9272c77ec3e6178845ddcf6045351b6bdfd144db947c8da61063d2000661551f"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "joyai_video_edit|RVE-LWW-03",
+   "model": "joyai_video_edit",
+   "item": "RVE-LWW-03",
+   "task": "RVE",
+   "law": "Last-write-wins",
+   "batch": "R02_test",
+   "kind": "regular",
+   "draw_order": 0,
+   "paths": {
+    "single": {
+     "file": "tier_a_20261010_RVE-LWW-03_single_seed0000.mp4",
+     "sha256": "8ac57c8f1ee50a5f34ee584ebe004848dc80a0944466f89d77bdd5ada9caf8b3"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "loomvideo|RVE-LWW-18",
+   "model": "loomvideo",
+   "item": "RVE-LWW-18",
+   "task": "RVE",
+   "law": "Last-write-wins",
+   "batch": "R13_B_RVE",
+   "kind": "regular",
+   "draw_order": 1,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_RVE-LWW-18_single_seed0000.mp4",
+     "sha256": "a3e6dea74fd8c10b4643ca8a684ea2ce646a5e4f07584717334c1ba2ec4382c0"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "bernini_r_1_3b|RVE-LWW-06",
+   "model": "bernini_r_1_3b",
+   "item": "RVE-LWW-06",
+   "task": "RVE",
+   "law": "Last-write-wins",
+   "batch": "R07_RVE",
+   "kind": "regular",
+   "draw_order": 2,
+   "paths": {
+    "single": {
+     "file": "tier_a_20261010_RVE-LWW-06_single_seed0000.mp4",
+     "sha256": "57079c75462e7b1e68df1f728d6de47f297ecfdd000bf9656ddc4014c93cdb30"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "joyai_video_edit|RVE-LWW-21",
+   "model": "joyai_video_edit",
+   "item": "RVE-LWW-21",
+   "task": "RVE",
+   "law": "Last-write-wins",
+   "batch": "R19_C_RVE",
+   "kind": "regular",
+   "draw_order": 3,
+   "paths": {
+    "single": {
+     "file": "tier_c_20261017_RVE-LWW-21_single_seed0000.mp4",
+     "sha256": "a0cb190a8dbd65986d5975c22802797a4bc4d2c8bd5f8c85abfd118462fc9cba"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "loomvideo|RVE-LWW-09",
+   "model": "loomvideo",
+   "item": "RVE-LWW-09",
+   "task": "RVE",
+   "law": "Last-write-wins",
+   "batch": "R07_RVE",
+   "kind": "regular",
+   "draw_order": 4,
+   "paths": {
+    "single": {
+     "file": "tier_a_20261010_RVE-LWW-09_single_seed0000.mp4",
+     "sha256": "3e4c45f79e26eef2df1d28a8c6275da90e0fcf16dfeb8a0112792782302d6760"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "bernini_r_1_3b|RVE-LWW-26",
+   "model": "bernini_r_1_3b",
+   "item": "RVE-LWW-26",
+   "task": "RVE",
+   "law": "Last-write-wins",
+   "batch": "R19_C_RVE",
+   "kind": "regular",
+   "draw_order": 5,
+   "paths": {
+    "single": {
+     "file": "tier_c_20261017_RVE-LWW-26_single_seed0000.mp4",
+     "sha256": "bd3bf43de6ae3e73173bbaa50584b2352df943ee3bb53ea4e751b7fd214ed217"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.068966
+  },
+  {
+   "unit": "joyai_video_edit|TAE-Identity-30",
+   "model": "joyai_video_edit",
+   "item": "TAE-Identity-30",
+   "task": "TAE",
+   "law": "Identity",
+   "batch": "R20_C_TAE",
+   "kind": "regular",
+   "draw_order": 0,
+   "paths": {
+    "single": {
+     "file": "regen_d286_20261028_TAE-Identity-30_single_seed0000.mp4",
+     "sha256": "0b819a1463176c24e4fca16d75078a3b81e5f45d349377ca8a8cf419b0a91b8c"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.045977
+  },
+  {
+   "unit": "loomvideo|TAE-Identity-23",
+   "model": "loomvideo",
+   "item": "TAE-Identity-23",
+   "task": "TAE",
+   "law": "Identity",
+   "batch": "R20_C_TAE",
+   "kind": "regular",
+   "draw_order": 1,
+   "paths": {
+    "single": {
+     "file": "regen_d286_20261028_TAE-Identity-23_single_seed0000.mp4",
+     "sha256": "a10054815727521c1c6cf7977bfd8a4c3205f0eab01ad3e2c3c420bcc4ab3dc2"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "sana_streaming|TAE-Identity-20",
+   "model": "sana_streaming",
+   "item": "TAE-Identity-20",
+   "task": "TAE",
+   "law": "Identity",
+   "batch": "R14_B_TAE",
+   "kind": "regular",
+   "draw_order": 2,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_TAE-Identity-20_single_seed0000.mp4",
+     "sha256": "096cb8b90b7ca7891d49632ecc193be496ebacaf89e662cb4afb726bb8138927"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "lance_3b|TAE-Identity-10",
+   "model": "lance_3b",
+   "item": "TAE-Identity-10",
+   "task": "TAE",
+   "law": "Identity",
+   "batch": "R08_TAE",
+   "kind": "regular",
+   "draw_order": 3,
+   "paths": {
+    "single": {
+     "file": "tier_a_20261010_TAE-Identity-10_single_seed0000.mp4",
+     "sha256": "d1f52e47f71ea8752c353d3c28bbd4bd5a83d072de5fe611e2ac7b60aa1949b9"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "bernini_r_1_3b|TAE-Identity-18",
+   "model": "bernini_r_1_3b",
+   "item": "TAE-Identity-18",
+   "task": "TAE",
+   "law": "Identity",
+   "batch": "R14_B_TAE",
+   "kind": "regular",
+   "draw_order": 4,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_TAE-Identity-18_single_seed0000.mp4",
+     "sha256": "52ff81ab7731125280ad0baf96f7d25179eab31a035891696fa2fbc18f21361a"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "joyai_video_edit|TAE-Identity-29",
+   "model": "joyai_video_edit",
+   "item": "TAE-Identity-29",
+   "task": "TAE",
+   "law": "Identity",
+   "batch": "R20_C_TAE",
+   "kind": "regular",
+   "draw_order": 5,
+   "paths": {
+    "single": {
+     "file": "tier_c_20261017_TAE-Identity-29_single_seed0000.mp4",
+     "sha256": "9b72774562a4c820cb677f90c28ca81da1f3ea412c63e5c02e74be241a20dd60"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.045977
+  },
+  {
+   "unit": "loomvideo|TAE-Idempotence-21",
+   "model": "loomvideo",
+   "item": "TAE-Idempotence-21",
+   "task": "TAE",
+   "law": "Idempotence",
+   "batch": "R20_C_TAE",
+   "kind": "regular",
+   "draw_order": 0,
+   "paths": {
+    "single": {
+     "file": "tier_c_20261017_TAE-Idempotence-21_single_seed0000.mp4",
+     "sha256": "d6a10f50dc58e2dfb629b6af20dcc8e81d600e9c47d940d4a35944d9f2cafa48"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "sana_streaming|TAE-Idempotence-24",
+   "model": "sana_streaming",
+   "item": "TAE-Idempotence-24",
+   "task": "TAE",
+   "law": "Idempotence",
+   "batch": "R20_C_TAE",
+   "kind": "regular",
+   "draw_order": 1,
+   "paths": {
+    "single": {
+     "file": "tier_c_20261017_TAE-Idempotence-24_single_seed0000.mp4",
+     "sha256": "54339c529aff1697f06a7c7332dff912746849770f9e5d8801854c5e7692fc17"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "lance_3b|TAE-Idempotence-06",
+   "model": "lance_3b",
+   "item": "TAE-Idempotence-06",
+   "task": "TAE",
+   "law": "Idempotence",
+   "batch": "R08_TAE",
+   "kind": "regular",
+   "draw_order": 2,
+   "paths": {
+    "single": {
+     "file": "tier_a_20261010_TAE-Idempotence-06_single_seed0000.mp4",
+     "sha256": "9681ac351faa27ecf7d8e8f554e19904b67eb3447e24c98864d5eacee16276a2"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "bernini_r_1_3b|TAE-Idempotence-18",
+   "model": "bernini_r_1_3b",
+   "item": "TAE-Idempotence-18",
+   "task": "TAE",
+   "law": "Idempotence",
+   "batch": "R14_B_TAE",
+   "kind": "regular",
+   "draw_order": 3,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_TAE-Idempotence-18_single_seed0000.mp4",
+     "sha256": "1c8fa30152e81e70ebb05d2df51da4340d639fddb8daae6676f15d676a701282"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "joyai_video_edit|TAE-Idempotence-12",
+   "model": "joyai_video_edit",
+   "item": "TAE-Idempotence-12",
+   "task": "TAE",
+   "law": "Idempotence",
+   "batch": "R14_B_TAE",
+   "kind": "regular",
+   "draw_order": 4,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_TAE-Idempotence-12_single_seed0000.mp4",
+     "sha256": "8ec30a35947a6e83c45153729851be512809eb6abb1207e0604fefd4a52dbb1c"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.045977
+  },
+  {
+   "unit": "loomvideo|TAE-Idempotence-11",
+   "model": "loomvideo",
+   "item": "TAE-Idempotence-11",
+   "task": "TAE",
+   "law": "Idempotence",
+   "batch": "R14_B_TAE",
+   "kind": "regular",
+   "draw_order": 5,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_TAE-Idempotence-11_single_seed0000.mp4",
+     "sha256": "fbfb9fb09389177ee83200c7ae3b8fdfdafe78ddf161467dbfe00e015cc171bc"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "sana_streaming|TAE-Inverse-06",
+   "model": "sana_streaming",
+   "item": "TAE-Inverse-06",
+   "task": "TAE",
+   "law": "Inverse",
+   "batch": "R02_test",
+   "kind": "regular",
+   "draw_order": 0,
+   "paths": {
+    "single": {
+     "file": "tier_a_20261010_TAE-Inverse-06_single_seed0000.mp4",
+     "sha256": "16940b6510594bdcc1b63c7c239f8496e894219e5645b37608bb11a29ac9f5ed"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "lance_3b|TAE-Inverse-17",
+   "model": "lance_3b",
+   "item": "TAE-Inverse-17",
+   "task": "TAE",
+   "law": "Inverse",
+   "batch": "R14_B_TAE",
+   "kind": "regular",
+   "draw_order": 1,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_TAE-Inverse-17_single_seed0000.mp4",
+     "sha256": "d6157a1bc42e9d296501ea76a7d3265f33fc3e67ac71ea47d9b99e17a26dfaf4"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "bernini_r_1_3b|TAE-Inverse-26",
+   "model": "bernini_r_1_3b",
+   "item": "TAE-Inverse-26",
+   "task": "TAE",
+   "law": "Inverse",
+   "batch": "R20_C_TAE",
+   "kind": "regular",
+   "draw_order": 2,
+   "paths": {
+    "single": {
+     "file": "tier_c_20261017_TAE-Inverse-26_single_seed0000.mp4",
+     "sha256": "f8fb052cda07d7a5f0df01f0faa5c075b1004138e7d96eee9900c3226f3a3a88"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "joyai_video_edit|TAE-Inverse-04",
+   "model": "joyai_video_edit",
+   "item": "TAE-Inverse-04",
+   "task": "TAE",
+   "law": "Inverse",
+   "batch": "R08_TAE",
+   "kind": "regular",
+   "draw_order": 3,
+   "paths": {
+    "single": {
+     "file": "tier_a_20261010_TAE-Inverse-04_single_seed0000.mp4",
+     "sha256": "1ac461b57c6c03a03ff9c5f89e06e4bd26e66fa5a6d07b46c3fd2ff802758eea"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.045977
+  },
+  {
+   "unit": "loomvideo|TAE-Inverse-12",
+   "model": "loomvideo",
+   "item": "TAE-Inverse-12",
+   "task": "TAE",
+   "law": "Inverse",
+   "batch": "R14_B_TAE",
+   "kind": "regular",
+   "draw_order": 4,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_TAE-Inverse-12_single_seed0000.mp4",
+     "sha256": "d40bf9548922f2b724c190a8d321ecc86148bec4bec0468e21e67f89a13fd996"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "sana_streaming|TAE-Inverse-19",
+   "model": "sana_streaming",
+   "item": "TAE-Inverse-19",
+   "task": "TAE",
+   "law": "Inverse",
+   "batch": "R14_B_TAE",
+   "kind": "regular",
+   "draw_order": 5,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_TAE-Inverse-19_single_seed0000.mp4",
+     "sha256": "83ba90577f8e47c98572cf7894546f1253ac7f69500bef5924c9556d1bc28e88"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "lance_3b|TAE-Commutativity-18",
+   "model": "lance_3b",
+   "item": "TAE-Commutativity-18",
+   "task": "TAE",
+   "law": "Commutativity",
+   "batch": "R14_B_TAE",
+   "kind": "regular",
+   "draw_order": 0,
+   "paths": {
+    "path_a": {
+     "file": "tier_b_20261017_TAE-Commutativity-18_A_seed0000.mp4",
+     "sha256": "dbbdd65e69bca556fae6929fa7672e52a01c71be6b5f061372b98676c32beb3b"
+    },
+    "path_b": {
+     "file": "tier_b_20261017_TAE-Commutativity-18_B_seed0000.mp4",
+     "sha256": "5a07c36e15bae157b307cbcd176ab54f110c29d78a539c429ebcdd291edaf7bd"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "bernini_r_1_3b|TAE-Commutativity-19",
+   "model": "bernini_r_1_3b",
+   "item": "TAE-Commutativity-19",
+   "task": "TAE",
+   "law": "Commutativity",
+   "batch": "R14_B_TAE",
+   "kind": "regular",
+   "draw_order": 1,
+   "paths": {
+    "path_a": {
+     "file": "tier_b_20261017_TAE-Commutativity-19_A_seed0000.mp4",
+     "sha256": "e611ce53cddf9132d60aa134c6cd51fd660406e3f2c65d0288806e62a1076214"
+    },
+    "path_b": {
+     "file": "tier_b_20261017_TAE-Commutativity-19_B_seed0000.mp4",
+     "sha256": "d03a944265e5f84e5e69ea7037344a171cd12aa64fe268d0716466e0431e6177"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "joyai_video_edit|TAE-Commutativity-26",
+   "model": "joyai_video_edit",
+   "item": "TAE-Commutativity-26",
+   "task": "TAE",
+   "law": "Commutativity",
+   "batch": "R20_C_TAE",
+   "kind": "regular",
+   "draw_order": 2,
+   "paths": {
+    "path_a": {
+     "file": "tier_c_20261017_TAE-Commutativity-26_A_seed0000.mp4",
+     "sha256": "ae7cc54f0ec838b9837700c3db3198a95b13755e3c82db76f630ae30d4cf466e"
+    },
+    "path_b": {
+     "file": "tier_c_20261017_TAE-Commutativity-26_B_seed0000.mp4",
+     "sha256": "3c8a06d8444169779cec8f924d25286f769f7b1f4a9171a243cfc66f9c066d7b"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.045977
+  },
+  {
+   "unit": "loomvideo|TAE-Commutativity-10",
+   "model": "loomvideo",
+   "item": "TAE-Commutativity-10",
+   "task": "TAE",
+   "law": "Commutativity",
+   "batch": "R08_TAE",
+   "kind": "regular",
+   "draw_order": 3,
+   "paths": {
+    "path_a": {
+     "file": "tier_a_20261010_TAE-Commutativity-10_A_seed0000.mp4",
+     "sha256": "bbe17d04c39ff1274b12faa31aa59c088bed706a1cfa307d792648c8522c7c3c"
+    },
+    "path_b": {
+     "file": "tier_a_20261010_TAE-Commutativity-10_B_seed0000.mp4",
+     "sha256": "f1476c6e54f8e385d4960d79800bba335657f333a290cf841e98a5cec250aec3"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "sana_streaming|TAE-Commutativity-28",
+   "model": "sana_streaming",
+   "item": "TAE-Commutativity-28",
+   "task": "TAE",
+   "law": "Commutativity",
+   "batch": "R20_C_TAE",
+   "kind": "regular",
+   "draw_order": 4,
+   "paths": {
+    "path_a": {
+     "file": "tier_c_20261017_TAE-Commutativity-28_A_seed0000.mp4",
+     "sha256": "2fe7e6e7d0d551155d46ce359f6f26a86011e8abefdfa770cbe6018a9b8b522f"
+    },
+    "path_b": {
+     "file": "tier_c_20261017_TAE-Commutativity-28_B_seed0000.mp4",
+     "sha256": "f21e9a41de6e029bc70f694e10143a788376d47e56c9644d570d71c0789dcc5c"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "lance_3b|TAE-Commutativity-07",
+   "model": "lance_3b",
+   "item": "TAE-Commutativity-07",
+   "task": "TAE",
+   "law": "Commutativity",
+   "batch": "R08_TAE",
+   "kind": "regular",
+   "draw_order": 5,
+   "paths": {
+    "path_a": {
+     "file": "tier_a_20261010_TAE-Commutativity-07_A_seed0000.mp4",
+     "sha256": "b82f372d5074c04ba81016ffb167c5f61879e4e8bbec45685de3076200526ca5"
+    },
+    "path_b": {
+     "file": "tier_a_20261010_TAE-Commutativity-07_B_seed0000.mp4",
+     "sha256": "642002ee682ba495c4d7f59b04a6872762f0e3b678a8017c12337e5f13865058"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "bernini_r_1_3b|TAE-NonCommutativity-23",
+   "model": "bernini_r_1_3b",
+   "item": "TAE-NonCommutativity-23",
+   "task": "TAE",
+   "law": "Non-commutativity",
+   "batch": "R20_C_TAE",
+   "kind": "regular",
+   "draw_order": 0,
+   "paths": {
+    "path_a": {
+     "file": "tier_c_20261017_TAE-NonCommutativity-23_A_seed0000.mp4",
+     "sha256": "5601c69b15a114b50723b7644bec10cb2f01a6453560d8bcf298b67a532aa1e9"
+    },
+    "path_b": {
+     "file": "tier_c_20261017_TAE-NonCommutativity-23_B_seed0000.mp4",
+     "sha256": "9f266ff9a46c92e34a912a46eeca098dfffa2be6dc0d2c56538487032f9ca6b9"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "joyai_video_edit|TAE-NonCommutativity-30",
+   "model": "joyai_video_edit",
+   "item": "TAE-NonCommutativity-30",
+   "task": "TAE",
+   "law": "Non-commutativity",
+   "batch": "R20_C_TAE",
+   "kind": "regular",
+   "draw_order": 1,
+   "paths": {
+    "path_a": {
+     "file": "tier_c_20261017_TAE-NonCommutativity-30_A_seed0000.mp4",
+     "sha256": "b6e9970689c74f3c9c4f72fefdbd11b0eb2e54bbde5635163a80c23d3d946074"
+    },
+    "path_b": {
+     "file": "tier_c_20261017_TAE-NonCommutativity-30_B_seed0000.mp4",
+     "sha256": "00216fd4848952b9c7d770b9bbdc84bfce6eb94bd6382b9835a26ea414d62b65"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.045977
+  },
+  {
+   "unit": "loomvideo|TAE-NonCommutativity-29",
+   "model": "loomvideo",
+   "item": "TAE-NonCommutativity-29",
+   "task": "TAE",
+   "law": "Non-commutativity",
+   "batch": "R20_C_TAE",
+   "kind": "regular",
+   "draw_order": 2,
+   "paths": {
+    "path_a": {
+     "file": "tier_c_20261017_TAE-NonCommutativity-29_A_seed0000.mp4",
+     "sha256": "0e2b063dfdd6880d431e9da1cc019810e3d1c8797022759a06dd43659eebd9a2"
+    },
+    "path_b": {
+     "file": "tier_c_20261017_TAE-NonCommutativity-29_B_seed0000.mp4",
+     "sha256": "72c8547ba2fc2895e34624e4d603696b50af898719cf6c7bfccbeda25b3313e2"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "sana_streaming|TAE-NonCommutativity-12",
+   "model": "sana_streaming",
+   "item": "TAE-NonCommutativity-12",
+   "task": "TAE",
+   "law": "Non-commutativity",
+   "batch": "R14_B_TAE",
+   "kind": "regular",
+   "draw_order": 3,
+   "paths": {
+    "path_a": {
+     "file": "tier_b_20261017_TAE-NonCommutativity-12_A_seed0000.mp4",
+     "sha256": "3e3f2d6c6a531187b2fc558759e7bfc9fee12de2f036ce00ff9787f403da9c1d"
+    },
+    "path_b": {
+     "file": "tier_b_20261017_TAE-NonCommutativity-12_B_seed0000.mp4",
+     "sha256": "b27403bb35cdefa98c4a38a2d26c2ebbd19e85b079935f7ddb1c273dda5a7bfa"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "lance_3b|TAE-NonCommutativity-16",
+   "model": "lance_3b",
+   "item": "TAE-NonCommutativity-16",
+   "task": "TAE",
+   "law": "Non-commutativity",
+   "batch": "R14_B_TAE",
+   "kind": "regular",
+   "draw_order": 4,
+   "paths": {
+    "path_a": {
+     "file": "tier_b_20261017_TAE-NonCommutativity-16_A_seed0000.mp4",
+     "sha256": "01f242738425af64f49f3399d2c68826b119b5696a5119b5a4cdbbefcafab625"
+    },
+    "path_b": {
+     "file": "tier_b_20261017_TAE-NonCommutativity-16_B_seed0000.mp4",
+     "sha256": "8e029536889fd4c0f368b8ad1a602e6c4eb676cb64c5932eb9c38326c21a621b"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "bernini_r_1_3b|TAE-NonCommutativity-24",
+   "model": "bernini_r_1_3b",
+   "item": "TAE-NonCommutativity-24",
+   "task": "TAE",
+   "law": "Non-commutativity",
+   "batch": "R20_C_TAE",
+   "kind": "regular",
+   "draw_order": 5,
+   "paths": {
+    "path_a": {
+     "file": "tier_c_20261017_TAE-NonCommutativity-24_A_seed0000.mp4",
+     "sha256": "7785d2cb10cda66d5267651eb923f8fda787affde4ed4184ef7bc8cfd94a6c3e"
+    },
+    "path_b": {
+     "file": "tier_c_20261017_TAE-NonCommutativity-24_B_seed0000.mp4",
+     "sha256": "d96c478a5a1717b2f15b9d313d0016a5dd13ff521ee019f392602315f73206ba"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "joyai_video_edit|TAE-LWW-27",
+   "model": "joyai_video_edit",
+   "item": "TAE-LWW-27",
+   "task": "TAE",
+   "law": "Last-write-wins",
+   "batch": "R20_C_TAE",
+   "kind": "regular",
+   "draw_order": 0,
+   "paths": {
+    "single": {
+     "file": "tier_c_20261017_TAE-LWW-27_single_seed0000.mp4",
+     "sha256": "360d944f51e86532579e0cf7c1f9a3cd788f9b87c932fdbcdfe4ddea34ec8ccc"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.045977
+  },
+  {
+   "unit": "loomvideo|TAE-LWW-25",
+   "model": "loomvideo",
+   "item": "TAE-LWW-25",
+   "task": "TAE",
+   "law": "Last-write-wins",
+   "batch": "R20_C_TAE",
+   "kind": "regular",
+   "draw_order": 1,
+   "paths": {
+    "single": {
+     "file": "tier_c_20261017_TAE-LWW-25_single_seed0000.mp4",
+     "sha256": "2c1159f4c1f068c04944296649c51ec2b1d5e460ad9b7c5c70780abbd5615be0"
+    }
+   },
+   "raters": [
+    "curator_A"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "sana_streaming|TAE-LWW-28",
+   "model": "sana_streaming",
+   "item": "TAE-LWW-28",
+   "task": "TAE",
+   "law": "Last-write-wins",
+   "batch": "R20_C_TAE",
+   "kind": "regular",
+   "draw_order": 2,
+   "paths": {
+    "single": {
+     "file": "tier_c_20261017_TAE-LWW-28_single_seed0000.mp4",
+     "sha256": "88b8bfb611193efc193de482547d57fe63e1d5f5e7cb2f3abef80000cf35084e"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "lance_3b|TAE-LWW-18",
+   "model": "lance_3b",
+   "item": "TAE-LWW-18",
+   "task": "TAE",
+   "law": "Last-write-wins",
+   "batch": "R14_B_TAE",
+   "kind": "regular",
+   "draw_order": 3,
+   "paths": {
+    "single": {
+     "file": "tier_b_20261017_TAE-LWW-18_single_seed0000.mp4",
+     "sha256": "1a4065dee941e0ab71e19e53d687de70004789d4aafb2c2186648c78831a22bc"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "bernini_r_1_3b|TAE-LWW-06",
+   "model": "bernini_r_1_3b",
+   "item": "TAE-LWW-06",
+   "task": "TAE",
+   "law": "Last-write-wins",
+   "batch": "R08_TAE",
+   "kind": "regular",
+   "draw_order": 4,
+   "paths": {
+    "single": {
+     "file": "tier_a_20261010_TAE-LWW-06_single_seed0000.mp4",
+     "sha256": "ea31dbfd700b1aedf9a99bb95e524f7c9a6bc77ed08ffd353f4b5ebc5655d1b1"
+    }
+   },
+   "raters": [
+    "curator_B"
+   ],
+   "inclusion_probability": 0.04023
+  },
+  {
+   "unit": "joyai_video_edit|TAE-LWW-08",
+   "model": "joyai_video_edit",
+   "item": "TAE-LWW-08",
+   "task": "TAE",
+   "law": "Last-write-wins",
+   "batch": "R08_TAE",
+   "kind": "regular",
+   "draw_order": 5,
+   "paths": {
+    "single": {
+     "file": "tier_a_20261010_TAE-LWW-08_single_seed0000.mp4",
+     "sha256": "dbd4bab291125ac663010240d21e537a5801f6f763ba14a2a1c2843e04a87b96"
+    }
+   },
+   "raters": [
+    "curator_A",
+    "curator_B"
+   ],
+   "inclusion_probability": 0.045977
+  }
+ ],
+ "rating_order": {
+  "curator_A": [
+   "loomvideo|MRVG-Identity-15",
+   "loomvideo|RVE-LWW-18",
+   "wan2_1_vace_1_3b|T2V-LWW-21",
+   "sana_video_2b|T2V-Idempotence-26",
+   "wan2_1_vace_1_3b|T2V-NonCommutativity-03",
+   "joyai_video_edit|TVE-Identity-07",
+   "loomvideo|MRVG-NonCommutativity-23",
+   "loomvideo|RVE-Inverse-02",
+   "ltx_2_5|T2V-LWW-14",
+   "wan2_1_vace_1_3b|SRVG-Inverse-14",
+   "bernini_r_1_3b|SRVG-Inverse-30",
+   "joyai_video_edit|TAE-Identity-29",
+   "phantom_wan_1_3b|SRVG-Idempotence-09",
+   "lance_3b|TVE-Idempotence-27",
+   "bernini_r_1_3b|RVE-LWW-26",
+   "phantom_wan_1_3b|SRVG-LWW-14",
+   "bernini_r_1_3b|TVE-NonCommutativity-04",
+   "bernini_r_1_3b|TAE-Commutativity-19",
+   "lance_3b|TVE-Identity-22",
+   "joyai_video_edit|RVE-LWW-21",
+   "lance_3b|TAE-NonCommutativity-16",
+   "loomvideo|RVE-Commutativity-02",
+   "wan2_1_vace_1_3b|MRVG-LWW-28",
+   "bernini_r_1_3b|SRVG-Identity-24",
+   "lance_3b|TVE-NonCommutativity-08",
+   "lance_3b|TAE-Inverse-17",
+   "joyai_video_edit|TVE-Commutativity-27",
+   "loomvideo|TAE-Idempotence-11",
+   "wan2_1_vace_1_3b|MRVG-Inverse-17",
+   "bernini_r_1_3b|TAE-NonCommutativity-24",
+   "joyai_video_edit|TAE-Commutativity-26",
+   "sana_streaming|TAE-Idempotence-24",
+   "cosmos3_edge|T2V-NonCommutativity-11",
+   "joyai_video_edit|TAE-LWW-08",
+   "bernini_r_1_3b|T2V-NonCommutativity-14",
+   "bernini_r_1_3b|RVE-Identity-19",
+   "loomvideo|MRVG-LWW-27",
+   "loomvideo|TVE-Idempotence-24",
+   "loomvideo|TVE-Commutativity-20",
+   "joyai_video_edit|TVE-LWW-27",
+   "loomvideo|RVE-Idempotence-30",
+   "joyai_video_edit|RVE-NonCommutativity-14",
+   "loomvideo|MRVG-Commutativity-07",
+   "sana_streaming|TAE-Commutativity-28",
+   "wan2_1_vace_1_3b|SRVG-Identity-16",
+   "loomvideo|RVE-Identity-11",
+   "lance_3b|TAE-Idempotence-06",
+   "phantom_wan_1_3b|MRVG-Identity-18",
+   "wan2_1_vace_1_3b|SRVG-Commutativity-09",
+   "sana_video_2b|T2V-Inverse-08",
+   "bernini_r_1_3b|T2V-Commutativity-15",
+   "phantom_wan_1_3b|MRVG-Idempotence-11",
+   "bernini_r_1_3b|RVE-NonCommutativity-30",
+   "bernini_r_1_3b|TAE-Inverse-26",
+   "bernini_r_1_3b|SRVG-Commutativity-08",
+   "loomvideo|TAE-Commutativity-10",
+   "joyai_video_edit|TAE-LWW-27",
+   "phantom_wan_1_3b|SRVG-Commutativity-14",
+   "wan2_1_vace_1_3b|SRVG-LWW-22",
+   "sana_streaming|TAE-Inverse-06",
+   "bernini_r_1_3b|SRVG-Identity-19",
+   "ltx_2_5|T2V-Inverse-17",
+   "sana_streaming|TAE-NonCommutativity-12",
+   "loomvideo|T2V-LWW-17",
+   "sana_streaming|TAE-Identity-20",
+   "phantom_wan_1_3b|SRVG-Inverse-01",
+   "bernini_r_1_3b|SRVG-LWW-12",
+   "bernini_r_1_3b|RVE-Inverse-29",
+   "wan2_1_vace_1_3b|SRVG-Idempotence-15",
+   "ltx_2_5|T2V-Idempotence-10",
+   "bernini_r_1_3b|RVE-LWW-06",
+   "sana_streaming|TAE-LWW-28",
+   "cosmos3_edge|T2V-Commutativity-16",
+   "lance_3b|TVE-LWW-04",
+   "ltx_2_5|T2V-Commutativity-02",
+   "bernini_r_1_3b|RVE-Idempotence-12",
+   "sana_streaming|TVE-Inverse-11",
+   "joyai_video_edit|RVE-Inverse-19",
+   "wan2_1_vace_1_3b|SRVG-LWW-24",
+   "loomvideo|T2V-Idempotence-27",
+   "lance_3b|TVE-Inverse-12",
+   "cosmos3_edge|T2V-Identity-16",
+   "loomvideo|MRVG-Idempotence-14",
+   "loomvideo|MRVG-Identity-14",
+   "bernini_r_1_3b|TVE-Idempotence-30",
+   "loomvideo|RVE-Commutativity-06",
+   "bernini_r_1_3b|SRVG-Inverse-16",
+   "loomvideo|TVE-Inverse-25",
+   "loomvideo|RVE-Idempotence-15",
+   "phantom_wan_1_3b|SRVG-NonCommutativity-04",
+   "joyai_video_edit|TVE-Inverse-02",
+   "loomvideo|RVE-Inverse-09",
+   "phantom_wan_1_3b|SRVG-Idempotence-23",
+   "sana_video_2b|T2V-Idempotence-30",
+   "joyai_video_edit|RVE-Idempotence-06",
+   "cosmos3_edge|T2V-Inverse-20",
+   "loomvideo|TAE-Inverse-12",
+   "phantom_wan_1_3b|SRVG-Identity-04",
+   "lance_3b|T2V-Idempotence-25",
+   "loomvideo|TAE-LWW-25",
+   "wan2_1_vace_1_3b|T2V-Identity-21",
+   "loomvideo|TVE-NonCommutativity-03",
+   "wan2_1_vace_1_3b|MRVG-LWW-08",
+   "lance_3b|T2V-LWW-20",
+   "joyai_video_edit|TAE-Identity-30",
+   "lance_3b|TVE-LWW-26",
+   "bernini_r_1_3b|TVE-NonCommutativity-16",
+   "loomvideo|RVE-NonCommutativity-20",
+   "bernini_r_1_3b|MRVG-NonCommutativity-06",
+   "loomvideo|RVE-NonCommutativity-15",
+   "bernini_r_1_3b|TAE-Identity-18",
+   "joyai_video_edit|TVE-Commutativity-19",
+   "wan2_1_vace_1_3b|MRVG-Identity-01",
+   "wan2_1_vace_1_3b|SRVG-NonCommutativity-17",
+   "bernini_r_1_3b|MRVG-Idempotence-05",
+   "bernini_r_1_3b|TVE-LWW-30",
+   "ltx_2_5|T2V-NonCommutativity-24",
+   "phantom_wan_1_3b|MRVG-Idempotence-21",
+   "sana_video_2b|T2V-NonCommutativity-12",
+   "bernini_r_1_3b|T2V-Inverse-26",
+   "cosmos3_edge|T2V-LWW-03",
+   "loomvideo|TAE-Idempotence-21",
+   "ltx_2_5|T2V-Identity-15",
+   "bernini_r_1_3b|TAE-NonCommutativity-23",
+   "joyai_video_edit|RVE-Identity-07",
+   "bernini_r_1_3b|SRVG-NonCommutativity-08",
+   "loomvideo|MRVG-NonCommutativity-17",
+   "loomvideo|MRVG-Inverse-02",
+   "sana_streaming|TVE-Identity-15",
+   "lance_3b|T2V-Commutativity-25",
+   "joyai_video_edit|RVE-Commutativity-19",
+   "loomvideo|MRVG-Inverse-07",
+   "bernini_r_1_3b|MRVG-Inverse-18",
+   "phantom_wan_1_3b|MRVG-Commutativity-04",
+   "bernini_r_1_3b|MRVG-LWW-04",
+   "bernini_r_1_3b|TVE-Commutativity-01",
+   "phantom_wan_1_3b|MRVG-Commutativity-29",
+   "bernini_r_1_3b|SRVG-NonCommutativity-05",
+   "cosmos3_edge|T2V-Commutativity-10",
+   "loomvideo|T2V-Inverse-30",
+   "wan2_1_vace_1_3b|SRVG-Idempotence-25",
+   "cosmos3_edge|T2V-Identity-10",
+   "joyai_video_edit|TVE-Idempotence-15",
+   "bernini_r_1_3b|SRVG-Commutativity-06",
+   "phantom_wan_1_3b|MRVG-NonCommutativity-25",
+   "loomvideo|TVE-Identity-11",
+   "joyai_video_edit|RVE-Identity-26",
+   "wan2_1_vace_1_3b|MRVG-Commutativity-11",
+   "bernini_r_1_3b|RVE-Commutativity-03",
+   "loomvideo|T2V-Identity-01"
+  ],
+  "curator_B": [
+   "lance_3b|TVE-Identity-21",
+   "phantom_wan_1_3b|SRVG-Identity-01",
+   "joyai_video_edit|TVE-Idempotence-15",
+   "bernini_r_1_3b|TAE-Idempotence-18",
+   "wan2_1_vace_1_3b|MRVG-Identity-01",
+   "bernini_r_1_3b|TAE-Commutativity-19",
+   "loomvideo|TVE-LWW-06",
+   "wan2_1_vace_1_3b|T2V-Identity-21",
+   "lance_3b|TAE-Commutativity-18",
+   "bernini_r_1_3b|MRVG-Commutativity-09",
+   "phantom_wan_1_3b|SRVG-Idempotence-09",
+   "bernini_r_1_3b|T2V-Commutativity-15",
+   "phantom_wan_1_3b|MRVG-NonCommutativity-25",
+   "phantom_wan_1_3b|SRVG-Commutativity-11",
+   "phantom_wan_1_3b|MRVG-Inverse-01",
+   "loomvideo|MRVG-LWW-27",
+   "phantom_wan_1_3b|SRVG-Identity-04",
+   "joyai_video_edit|RVE-Idempotence-06",
+   "loomvideo|RVE-Idempotence-30",
+   "wan2_1_vace_1_3b|SRVG-LWW-24",
+   "bernini_r_1_3b|MRVG-Idempotence-05",
+   "sana_streaming|TAE-Idempotence-24",
+   "joyai_video_edit|TVE-Inverse-02",
+   "wan2_1_vace_1_3b|MRVG-LWW-08",
+   "bernini_r_1_3b|RVE-NonCommutativity-25",
+   "loomvideo|TAE-Idempotence-11",
+   "wan2_1_vace_1_3b|SRVG-Inverse-26",
+   "joyai_video_edit|RVE-LWW-03",
+   "loomvideo|RVE-Identity-11",
+   "sana_streaming|TAE-Inverse-06",
+   "loomvideo|RVE-LWW-09",
+   "bernini_r_1_3b|TVE-Inverse-28",
+   "bernini_r_1_3b|TVE-Identity-27",
+   "loomvideo|RVE-NonCommutativity-20",
+   "sana_video_2b|T2V-Commutativity-05",
+   "joyai_video_edit|RVE-Commutativity-18",
+   "joyai_video_edit|RVE-Idempotence-16",
+   "ltx_2_5|T2V-NonCommutativity-20",
+   "loomvideo|TVE-Idempotence-12",
+   "loomvideo|TAE-NonCommutativity-29",
+   "joyai_video_edit|TVE-NonCommutativity-09",
+   "wan2_1_vace_1_3b|MRVG-NonCommutativity-05",
+   "sana_streaming|TVE-NonCommutativity-02",
+   "loomvideo|T2V-NonCommutativity-25",
+   "loomvideo|TAE-Commutativity-10",
+   "bernini_r_1_3b|SRVG-LWW-23",
+   "wan2_1_vace_1_3b|MRVG-Idempotence-17",
+   "sana_streaming|TVE-Idempotence-06",
+   "loomvideo|MRVG-Commutativity-07",
+   "bernini_r_1_3b|SRVG-Identity-24",
+   "joyai_video_edit|RVE-Commutativity-19",
+   "sana_video_2b|T2V-LWW-04",
+   "phantom_wan_1_3b|SRVG-Idempotence-23",
+   "lance_3b|TAE-Commutativity-07",
+   "cosmos3_edge|T2V-Commutativity-10",
+   "ltx_2_5|T2V-Inverse-02",
+   "lance_3b|T2V-Inverse-28",
+   "lance_3b|TAE-Identity-10",
+   "joyai_video_edit|TAE-LWW-08",
+   "cosmos3_edge|T2V-Inverse-20",
+   "bernini_r_1_3b|RVE-Inverse-22",
+   "joyai_video_edit|TAE-Idempotence-12",
+   "lance_3b|TAE-LWW-18",
+   "bernini_r_1_3b|RVE-LWW-06",
+   "loomvideo|MRVG-Inverse-02",
+   "wan2_1_vace_1_3b|SRVG-NonCommutativity-30",
+   "loomvideo|RVE-Commutativity-06",
+   "joyai_video_edit|TVE-Identity-07",
+   "lance_3b|T2V-LWW-20",
+   "bernini_r_1_3b|MRVG-NonCommutativity-26",
+   "lance_3b|TVE-NonCommutativity-08",
+   "bernini_r_1_3b|SRVG-Idempotence-08",
+   "bernini_r_1_3b|TAE-NonCommutativity-24",
+   "bernini_r_1_3b|RVE-Identity-29",
+   "wan2_1_vace_1_3b|MRVG-Idempotence-07",
+   "wan2_1_vace_1_3b|SRVG-Identity-15",
+   "sana_streaming|TVE-LWW-18",
+   "phantom_wan_1_3b|SRVG-Commutativity-14",
+   "loomvideo|TAE-Identity-23",
+   "sana_streaming|TAE-Inverse-19",
+   "ltx_2_5|T2V-Idempotence-05",
+   "wan2_1_vace_1_3b|SRVG-Commutativity-09",
+   "sana_streaming|TAE-LWW-28",
+   "bernini_r_1_3b|TAE-Inverse-26",
+   "bernini_r_1_3b|RVE-Commutativity-13",
+   "bernini_r_1_3b|MRVG-Identity-09",
+   "loomvideo|MRVG-NonCommutativity-23",
+   "wan2_1_vace_1_3b|MRVG-Commutativity-11",
+   "cosmos3_edge|T2V-Inverse-19",
+   "bernini_r_1_3b|T2V-Identity-02",
+   "sana_video_2b|T2V-Identity-07",
+   "bernini_r_1_3b|RVE-Inverse-29",
+   "bernini_r_1_3b|SRVG-Idempotence-06",
+   "joyai_video_edit|TAE-Inverse-04",
+   "joyai_video_edit|RVE-Inverse-19",
+   "lance_3b|TVE-Idempotence-27",
+   "joyai_video_edit|TAE-Identity-29",
+   "loomvideo|RVE-Identity-03",
+   "sana_streaming|TVE-Commutativity-11",
+   "wan2_1_vace_1_3b|T2V-Commutativity-23",
+   "phantom_wan_1_3b|SRVG-LWW-08",
+   "bernini_r_1_3b|T2V-NonCommutativity-14",
+   "bernini_r_1_3b|MRVG-Identity-26",
+   "joyai_video_edit|RVE-NonCommutativity-13",
+   "cosmos3_edge|T2V-LWW-03",
+   "loomvideo|TVE-Identity-11",
+   "wan2_1_vace_1_3b|MRVG-Commutativity-01",
+   "sana_streaming|TAE-Identity-20",
+   "bernini_r_1_3b|RVE-Idempotence-23",
+   "sana_streaming|TVE-Inverse-14",
+   "cosmos3_edge|T2V-LWW-27",
+   "loomvideo|MRVG-Inverse-07",
+   "joyai_video_edit|RVE-Identity-26",
+   "bernini_r_1_3b|TAE-NonCommutativity-23",
+   "loomvideo|MRVG-Identity-15",
+   "bernini_r_1_3b|SRVG-NonCommutativity-08",
+   "ltx_2_5|T2V-LWW-08",
+   "wan2_1_vace_1_3b|SRVG-Commutativity-04",
+   "joyai_video_edit|RVE-Inverse-17",
+   "bernini_r_1_3b|T2V-Inverse-26",
+   "joyai_video_edit|TAE-NonCommutativity-30",
+   "wan2_1_vace_1_3b|T2V-Idempotence-29",
+   "cosmos3_edge|T2V-NonCommutativity-11",
+   "sana_video_2b|T2V-NonCommutativity-04",
+   "phantom_wan_1_3b|MRVG-LWW-12",
+   "bernini_r_1_3b|SRVG-Inverse-16",
+   "cosmos3_edge|T2V-Identity-10",
+   "loomvideo|TVE-Commutativity-20",
+   "phantom_wan_1_3b|MRVG-LWW-26",
+   "sana_video_2b|T2V-Commutativity-11",
+   "lance_3b|TVE-Commutativity-21",
+   "phantom_wan_1_3b|SRVG-Inverse-12",
+   "lance_3b|T2V-Identity-08",
+   "joyai_video_edit|TVE-Commutativity-27",
+   "sana_video_2b|T2V-Idempotence-26",
+   "phantom_wan_1_3b|SRVG-LWW-14",
+   "bernini_r_1_3b|TVE-LWW-30",
+   "joyai_video_edit|TVE-LWW-27",
+   "bernini_r_1_3b|RVE-LWW-26",
+   "joyai_video_edit|RVE-NonCommutativity-14",
+   "bernini_r_1_3b|SRVG-NonCommutativity-05",
+   "phantom_wan_1_3b|SRVG-NonCommutativity-22",
+   "ltx_2_5|T2V-Idempotence-10",
+   "bernini_r_1_3b|TAE-LWW-06",
+   "bernini_r_1_3b|SRVG-Inverse-30",
+   "bernini_r_1_3b|T2V-Idempotence-19",
+   "lance_3b|TVE-Inverse-12",
+   "bernini_r_1_3b|MRVG-Inverse-06",
+   "bernini_r_1_3b|TVE-NonCommutativity-04",
+   "loomvideo|MRVG-Idempotence-14"
+  ]
+ },
+ "d286_changes": [
+  {
+   "unit": "loomvideo|TVE-Identity-11",
+   "path": "single",
+   "old": {
+    "file": "tier_b_20261017_TVE-Identity-11_single_seed0000.mp4",
+    "sha256": "c423ef2a1e112cc343cee1f1d3f301384f57c812a0aea2e19e240f60077aa040"
+   },
+   "new": {
+    "file": "regen_d286_20261028_TVE-Identity-11_single_seed0000.mp4",
+    "sha256": "5b310c7af09adc9877fa8e171556ace9422302c295964455d71203e005dc07ed"
+   }
+  },
+  {
+   "unit": "bernini_r_1_3b|TVE-Commutativity-01",
+   "path": "path_a",
+   "old": {
+    "file": "tier_a_20261010_TVE-Commutativity-01_A_seed0000.mp4",
+    "sha256": "5c726556a4e959d6ac2de487734a44c0a9c8c791a4348e88538e6b33e073fae2"
+   },
+   "new": {
+    "file": "regen_d286_20261028_TVE-Commutativity-01_A_seed0000.mp4",
+    "sha256": "674e1d96bc436b0ca7504b17e7f3b0cbfbcf9bd97d44f19b7759e3d5e9a7c10c"
+   }
+  },
+  {
+   "unit": "bernini_r_1_3b|TVE-Commutativity-01",
+   "path": "path_b",
+   "old": {
+    "file": "tier_a_20261010_TVE-Commutativity-01_B_seed0000.mp4",
+    "sha256": "ab14c6cec149d2e9243d207e9ff32c4faec25487f448424aa1b751e70571760f"
+   },
+   "new": {
+    "file": "regen_d286_20261028_TVE-Commutativity-01_B_seed0000.mp4",
+    "sha256": "162b2337e967523eb61905e6be9cce2196c19bd6eedfe0c599e816c8fd456b95"
+   }
+  },
+  {
+   "unit": "joyai_video_edit|TVE-Commutativity-27",
+   "path": "path_a",
+   "old": {
+    "file": "tier_c_20261017_TVE-Commutativity-27_A_seed0000.mp4",
+    "sha256": "8ea8e880b4e2d9141e49b62442de25234bb2313d9d4d66cc5f88d0f463d8abbd"
+   },
+   "new": {
+    "file": "regen_d286_20261028_TVE-Commutativity-27_A_seed0000.mp4",
+    "sha256": "b46f742c59e23b7cec783b2ab0fd46ba806f74787b7c7cf13c4a874dd30f2f31"
+   }
+  },
+  {
+   "unit": "joyai_video_edit|TVE-Commutativity-27",
+   "path": "path_b",
+   "old": {
+    "file": "tier_c_20261017_TVE-Commutativity-27_B_seed0000.mp4",
+    "sha256": "0b914dda031710630259c405e1f0bdcf0f8a19729a0b6e41c5b3b08189e67ea3"
+   },
+   "new": {
+    "file": "regen_d286_20261028_TVE-Commutativity-27_B_seed0000.mp4",
+    "sha256": "e19f99ed7a5953d762beba1ee3483f7bd4def0ed1e3cf2c482b16396ad07d61d"
+   }
+  },
+  {
+   "unit": "sana_streaming|TVE-LWW-18",
+   "path": "single",
+   "old": {
+    "file": "tier_b_20261017_TVE-LWW-18_single_seed0000.mp4",
+    "sha256": "43a4fd1c7b80b12c2551af73a92638b5695518d09cb6b6d22d2846191d5631d4"
+   },
+   "new": {
+    "file": "regen_d286_20261028_TVE-LWW-18_single_seed0000.mp4",
+    "sha256": "3bf55a57fe608e602ea321836237d8b504bd202376225fdf69acfc56dcd5e0ac"
+   }
+  },
+  {
+   "unit": "bernini_r_1_3b|TVE-LWW-30",
+   "path": "single",
+   "old": {
+    "file": "tier_c_20261017_TVE-LWW-30_single_seed0000.mp4",
+    "sha256": "d16d0be80179b7177839289d3a475c005369994424b3292f1b5896eb8980aad7"
+   },
+   "new": {
+    "file": "regen_d286_20261028_TVE-LWW-30_single_seed0000.mp4",
+    "sha256": "73e76f1789ce821b191dee141349bcd3145941402251052f17e1913b67adee7a"
+   }
+  },
+  {
+   "unit": "joyai_video_edit|TAE-Identity-30",
+   "path": "single",
+   "old": {
+    "file": "tier_c_20261017_TAE-Identity-30_single_seed0000.mp4",
+    "sha256": "9e667084ef073cd55538e33a316dfb18eee8ef7c425506a8432c4e0e46d362c9"
+   },
+   "new": {
+    "file": "regen_d286_20261028_TAE-Identity-30_single_seed0000.mp4",
+    "sha256": "0b819a1463176c24e4fca16d75078a3b81e5f45d349377ca8a8cf419b0a91b8c"
+   }
+  },
+  {
+   "unit": "loomvideo|TAE-Identity-23",
+   "path": "single",
+   "old": {
+    "file": "tier_c_20261017_TAE-Identity-23_single_seed0000.mp4",
+    "sha256": "a7c8a4a76a0b62ae1aa26597ef4560fdde8fd55d9c3c401956ea312b697ec928"
+   },
+   "new": {
+    "file": "regen_d286_20261028_TAE-Identity-23_single_seed0000.mp4",
+    "sha256": "a10054815727521c1c6cf7977bfd8a4c3205f0eab01ad3e2c3c420bcc4ab3dc2"
+   }
+  }
+ ]
+}

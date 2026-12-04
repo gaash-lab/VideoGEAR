@@ -1,0 +1,5117 @@
+{
+ "schema_version": 2,
+ "batch": "R20_C_TAE",
+ "source": "packets/R20_C_TAE.md (input-only); Tier C; dataset v2026-10-17",
+ "records": [
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Commutativity-21",
+   "task": "TAE",
+   "law": "Commutativity",
+   "prompt_sha256": "644277582ffc56dbc0aa4268a1b2d7db5a6107d9f66dc302ebebe5cd970fb86c",
+   "slots": [
+    {
+     "id": "bells",
+     "question": "Where are the two dumbbells?",
+     "values": [
+      "hanging down in her hands",
+      "lifted up to the top of her chest, with her elbows bent",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "feet",
+     "question": "How do her feet stand?",
+     "values": [
+      "side by side",
+      "in a split stance, one foot a long step back",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "bells": "hanging down in her hands",
+    "feet": "side by side"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "bells",
+       "text": "She bends both elbows, lifts the two dumbbells up to the top of her chest and holds them there.",
+       "sets": {
+        "bells": "lifted up to the top of her chest, with her elbows bent"
+       },
+       "details": []
+      },
+      {
+       "id": "feet",
+       "text": "She moves one foot a long step backward and stays in that split stance.",
+       "sets": {
+        "feet": "in a split stance, one foot a long step back"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "bells": "lifted up to the top of her chest, with her elbows bent",
+      "feet": "in a split stance, one foot a long step back"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "feet",
+       "text": "She moves one foot a long step backward and stays in that split stance.",
+       "sets": {
+        "feet": "in a split stance, one foot a long step back"
+       },
+       "details": []
+      },
+      {
+       "id": "bells",
+       "text": "She bends both elbows, lifts the two dumbbells up to the top of her chest and holds them there.",
+       "sets": {
+        "bells": "lifted up to the top of her chest, with her elbows bent"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "bells": "lifted up to the top of her chest, with her elbows bent",
+      "feet": "in a split stance, one foot a long step back"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Seen from the side beside a rack of dumbbells in a gym, a woman bends forward with a dumbbell in each hand.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    },
+    {
+     "id": "upright",
+     "kind": "scene",
+     "weight": "detail",
+     "when": "end",
+     "text": "She stands upright, not bent forward."
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "bells",
+     "feet"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again | D284 fix 2026-10-28T11:45Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Commutativity-22",
+   "task": "TAE",
+   "law": "Commutativity",
+   "prompt_sha256": "a74bd6e74d1dd01b4bd6f4da1dd6ad3def29df84fe35396822191393d07d31ba",
+   "slots": [
+    {
+     "id": "hand",
+     "question": "Where is the right hand of the woman in the green top?",
+     "values": [
+      "below the table edge",
+      "raised, open, beside her head",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "arms",
+     "question": "Where are the forearms of the woman in the pink blazer?",
+     "values": [
+      "below the table edge",
+      "on the table in front of her, with her hands clasped",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "hand": "below the table edge",
+    "arms": "below the table edge"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "hand",
+       "text": "The woman in the green top raises her right hand, open, beside her head on the left side of the frame and keeps it raised to the end.",
+       "sets": {
+        "hand": "raised, open, beside her head"
+       },
+       "details": []
+      },
+      {
+       "id": "arms",
+       "text": "The woman in the pink blazer lays both forearms on the table in front of her with her hands clasped and keeps them there to the end.",
+       "sets": {
+        "arms": "on the table in front of her, with her hands clasped"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "hand": "raised, open, beside her head",
+      "arms": "on the table in front of her, with her hands clasped"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "arms",
+       "text": "The woman in the pink blazer lays both forearms on the table in front of her with her hands clasped and keeps them there to the end.",
+       "sets": {
+        "arms": "on the table in front of her, with her hands clasped"
+       },
+       "details": []
+      },
+      {
+       "id": "hand",
+       "text": "The woman in the green top raises her right hand, open, beside her head on the left side of the frame and keeps it raised to the end.",
+       "sets": {
+        "hand": "raised, open, beside her head"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "hand": "raised, open, beside her head",
+      "arms": "on the table in front of her, with her hands clasped"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Two women sit side by side behind a pale table in front of a teal wall, a woman with long red hair in a green top on the left and a woman with long black hair in a pink blazer on the right; both look at the camera and smile, and their hands are below the table edge.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "Both women stay seated.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "hand",
+     "arms"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Commutativity-23",
+   "task": "TAE",
+   "law": "Commutativity",
+   "prompt_sha256": "a2eef33f4b95dfa69fec57cbd9d05e141373109ed2e98c5dfce3bf1e354353f6",
+   "slots": [
+    {
+     "id": "left",
+     "question": "What is in the place at the left end of the rack?",
+     "values": [
+      "a stoppered tube of red liquid",
+      "nothing; the place is empty",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "right",
+     "question": "What is in the place at the right end of the rack?",
+     "values": [
+      "a stoppered tube of red liquid",
+      "nothing; the place is empty",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "left": "a stoppered tube of red liquid",
+    "right": "a stoppered tube of red liquid"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "left",
+       "text": "The gloved hand lifts the tube at the left end out of the rack and carries it up out of the frame.",
+       "sets": {
+        "left": "nothing; the place is empty"
+       },
+       "details": []
+      },
+      {
+       "id": "right",
+       "text": "The gloved hand lifts the tube at the right end out of the rack and carries it up out of the frame.",
+       "sets": {
+        "right": "nothing; the place is empty"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "left": "nothing; the place is empty",
+      "right": "nothing; the place is empty"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "right",
+       "text": "The gloved hand lifts the tube at the right end out of the rack and carries it up out of the frame.",
+       "sets": {
+        "right": "nothing; the place is empty"
+       },
+       "details": []
+      },
+      {
+       "id": "left",
+       "text": "The gloved hand lifts the tube at the left end out of the rack and carries it up out of the frame.",
+       "sets": {
+        "left": "nothing; the place is empty"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "left": "nothing; the place is empty",
+      "right": "nothing; the place is empty"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A wooden rack with six stoppered test tubes of red liquid stands on a laboratory bench, and a gloved hand reaches down from above.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The fourth tube from the left stays in the rack.",
+     "weight": "detail"
+    },
+    {
+     "id": "rest",
+     "kind": "scene",
+     "text": "Four tubes stand in the middle places of the rack.",
+     "weight": "detail",
+     "when": "end"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "left",
+     "right"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Commutativity-24",
+   "task": "TAE",
+   "law": "Commutativity",
+   "prompt_sha256": "1e93ad2c23b21690d8a32df1641c70ebc2d76c0a31ded9025b89d3e14e280a26",
+   "slots": [
+    {
+     "id": "left",
+     "question": "What does the hand at the left of the frame do?",
+     "values": [
+      "handles the rings",
+      "lies flat on the table, palm down, to the left of the rings",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "right",
+     "question": "What does the hand at the right of the frame do?",
+     "values": [
+      "handles the rings",
+      "rests on the table at the right as a tight fist, knuckles up",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "left": "handles the rings",
+    "right": "handles the rings"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "left",
+       "text": "The hand at the left of the frame lets go of what it holds and lays itself flat on the table, palm down, to the left of the rings, and stays still.",
+       "sets": {
+        "left": "lies flat on the table, palm down, to the left of the rings"
+       },
+       "details": []
+      },
+      {
+       "id": "right",
+       "text": "The hand at the right of the frame closes into a tight fist and rests the fist on the table at the right, knuckles up, and stays still.",
+       "sets": {
+        "right": "rests on the table at the right as a tight fist, knuckles up"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "left": "lies flat on the table, palm down, to the left of the rings",
+      "right": "rests on the table at the right as a tight fist, knuckles up"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "right",
+       "text": "The hand at the right of the frame closes into a tight fist and rests the fist on the table at the right, knuckles up, and stays still.",
+       "sets": {
+        "right": "rests on the table at the right as a tight fist, knuckles up"
+       },
+       "details": []
+      },
+      {
+       "id": "left",
+       "text": "The hand at the left of the frame lets go of what it holds and lays itself flat on the table, palm down, to the left of the rings, and stays still.",
+       "sets": {
+        "left": "lies flat on the table, palm down, to the left of the rings"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "left": "lies flat on the table, palm down, to the left of the rings",
+      "right": "rests on the table at the right as a tight fist, knuckles up"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Two hands in white sleeves handle three small metal rings above a black table, one hand at the left of the frame and one at the right, with the person's face out of the frame.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The table, the rings, the sleeves and the fixed camera stay as in the source.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "left",
+     "right"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Commutativity-25",
+   "task": "TAE",
+   "law": "Commutativity",
+   "prompt_sha256": "a15d06a6c8bde6184586698e20cc51083c5d3f3453f47d5069cdcf61fbc67303",
+   "slots": [
+    {
+     "id": "left",
+     "question": "How does the girl on the left stand?",
+     "values": [
+      "on both feet",
+      "kneeling on one knee",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "right",
+     "question": "Where are the arms of the girl on the right?",
+     "values": [
+      "not above her head",
+      "both straight up over her head",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "left": "on both feet",
+    "right": "not above her head"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "left",
+       "text": "The girl on the left kneels down on one knee and stays there.",
+       "sets": {
+        "left": "kneeling on one knee"
+       },
+       "details": []
+      },
+      {
+       "id": "right",
+       "text": "The girl on the right lifts both arms straight up over her head and keeps them up.",
+       "sets": {
+        "right": "both straight up over her head"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "left": "kneeling on one knee",
+      "right": "both straight up over her head"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "right",
+       "text": "The girl on the right lifts both arms straight up over her head and keeps them up.",
+       "sets": {
+        "right": "both straight up over her head"
+       },
+       "details": []
+      },
+      {
+       "id": "left",
+       "text": "The girl on the left kneels down on one knee and stays there.",
+       "sets": {
+        "left": "kneeling on one knee"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "left": "kneeling on one knee",
+      "right": "both straight up over her head"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Two girls in karate suits practise the same kata side by side in an empty studio, both facing the camera and seen from head to foot.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    },
+    {
+     "id": "nokata",
+     "kind": "scene",
+     "weight": "detail",
+     "when": "end",
+     "text": "Neither girl is doing the kata."
+    },
+    {
+     "id": "prep",
+     "kind": "prep",
+     "weight": "core",
+     "text": "Both girls stop the kata and stand upright with their arms at their sides."
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "left",
+     "right"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again | D284 fix 2026-10-28T11:45Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again | D284 fix 2026-10-28T14:39Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Commutativity-26",
+   "task": "TAE",
+   "law": "Commutativity",
+   "prompt_sha256": "1f7367f4d3b6be37390aee01c67fb657f70baf30038f8cad290d9d7b7f9deac3",
+   "slots": [
+    {
+     "id": "left",
+     "question": "Where is the hand that comes in from the left side of the frame?",
+     "values": [
+      "holding the other hand",
+      "lying flat on the open magazine, palm down",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "right",
+     "question": "Where is the hand that comes in from the right side of the frame?",
+     "values": [
+      "holding the other hand",
+      "wrapped around the front mug",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "left": "holding the other hand",
+    "right": "holding the other hand"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "left",
+       "text": "The hand from the left side of the frame moves to the open magazine and lies flat on it, palm down, and stays still.",
+       "sets": {
+        "left": "lying flat on the open magazine, palm down"
+       },
+       "details": []
+      },
+      {
+       "id": "right",
+       "text": "The hand from the right side of the frame moves to the front mug and wraps around it, and stays still.",
+       "sets": {
+        "right": "wrapped around the front mug"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "left": "lying flat on the open magazine, palm down",
+      "right": "wrapped around the front mug"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "right",
+       "text": "The hand from the right side of the frame moves to the front mug and wraps around it, and stays still.",
+       "sets": {
+        "right": "wrapped around the front mug"
+       },
+       "details": []
+      },
+      {
+       "id": "left",
+       "text": "The hand from the left side of the frame moves to the open magazine and lies flat on it, palm down, and stays still.",
+       "sets": {
+        "left": "lying flat on the open magazine, palm down"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "left": "lying flat on the open magazine, palm down",
+      "right": "wrapped around the front mug"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "In a close view of a table, two people hold hands: a dark arm with bracelets comes in from the left and a lighter hand in a maroon sleeve from the right; a dark mug stands at the back left, another dark mug at the front right, and an open magazine lies at the front left.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The mugs, the magazine, the table and the camera stay the same.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "left",
+     "right"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Commutativity-27",
+   "task": "TAE",
+   "law": "Commutativity",
+   "prompt_sha256": "3e5a43e6665fb54099db7d1fc3bf5300213d327189aa9bc246eefb2391514311",
+   "slots": [
+    {
+     "id": "left",
+     "question": "Which way does the woman at the left face?",
+     "values": [
+      "toward the other woman",
+      "with her back to the other woman",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "right",
+     "question": "Where are the hands of the woman at the right?",
+     "values": [
+      "not on her head",
+      "both on top of her own head",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "left": "toward the other woman",
+    "right": "not on her head"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "left",
+       "text": "The woman at the left turns around and stands with her back to the other woman.",
+       "sets": {
+        "left": "with her back to the other woman"
+       },
+       "details": []
+      },
+      {
+       "id": "right",
+       "text": "The woman at the right puts both hands on top of her own head and keeps them there.",
+       "sets": {
+        "right": "both on top of her own head"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "left": "with her back to the other woman",
+      "right": "both on top of her own head"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "right",
+       "text": "The woman at the right puts both hands on top of her own head and keeps them there.",
+       "sets": {
+        "right": "both on top of her own head"
+       },
+       "details": []
+      },
+      {
+       "id": "left",
+       "text": "The woman at the left turns around and stands with her back to the other woman.",
+       "sets": {
+        "left": "with her back to the other woman"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "left": "with her back to the other woman",
+      "right": "both on top of her own head"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Two women in party hats dance face to face in a garden, the woman at the left in a pale lace top and the woman at the right in a pink shirt.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    },
+    {
+     "id": "nodance",
+     "kind": "scene",
+     "weight": "detail",
+     "when": "end",
+     "text": "Neither woman is dancing."
+    },
+    {
+     "id": "prep",
+     "kind": "prep",
+     "weight": "core",
+     "text": "The two women stop dancing and stand still, facing each other."
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "left",
+     "right"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again | D284 fix 2026-10-28T11:45Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again | D284 fix 2026-10-28T14:39Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Commutativity-28",
+   "task": "TAE",
+   "law": "Commutativity",
+   "prompt_sha256": "fd2d772ca8457b38c9734997036007a9d1607a7dd85d1fde62b1a059b6970cc3",
+   "slots": [
+    {
+     "id": "leaf",
+     "question": "What lies in the middle of the plate?",
+     "values": [
+      "nothing",
+      "a dry maple leaf",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "pocket",
+     "question": "Where is the paper pocket with the fork and the knife?",
+     "values": [
+      "at the right of the plate",
+      "at the left side of the plate",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "leaf": "nothing",
+    "pocket": "at the right of the plate"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "leaf",
+       "text": "The right hand picks up the lowest maple leaf and lays it in the middle of the plate.",
+       "sets": {
+        "leaf": "a dry maple leaf"
+       },
+       "details": []
+      },
+      {
+       "id": "pocket",
+       "text": "The left hand slides the paper pocket with the fork and the knife to the left side of the plate.",
+       "sets": {
+        "pocket": "at the left side of the plate"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "leaf": "a dry maple leaf",
+      "pocket": "at the left side of the plate"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "pocket",
+       "text": "The left hand slides the paper pocket with the fork and the knife to the left side of the plate.",
+       "sets": {
+        "pocket": "at the left side of the plate"
+       },
+       "details": []
+      },
+      {
+       "id": "leaf",
+       "text": "The right hand picks up the lowest maple leaf and lays it in the middle of the plate.",
+       "sets": {
+        "leaf": "a dry maple leaf"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "leaf": "a dry maple leaf",
+      "pocket": "at the left side of the plate"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Seen straight from above, two hands in cream sleeves bring a cream plate to the middle of a pine table; a brown paper pocket with a black fork and a black knife stands at the right of the plate, three dry maple leaves lie in a column at the right edge, an empty wine glass lies on its side at the top left, and the camera does not move.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "leaves",
+     "kind": "scene",
+     "text": "Two maple leaves lie at the right edge.",
+     "weight": "detail",
+     "when": "end"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "leaf",
+     "pocket"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Commutativity-29",
+   "task": "TAE",
+   "law": "Commutativity",
+   "prompt_sha256": "3b67214c963b78d0d8815fca10ead93c44a1e95d1d080a003b389bfbe5b994ef",
+   "slots": [
+    {
+     "id": "cup",
+     "question": "Where is the white cup?",
+     "values": [
+      "on its saucer",
+      "on the table to the right of the saucer",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "lid",
+     "question": "Where is the lid of the teapot?",
+     "values": [
+      "on the teapot",
+      "on the table in front of the glass jar",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "cup": "on its saucer",
+    "lid": "on the teapot"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "cup",
+       "text": "The person in the striped dress lifts the cup off its saucer and places it on the table to the right of the saucer.",
+       "sets": {
+        "cup": "on the table to the right of the saucer"
+       },
+       "details": []
+      },
+      {
+       "id": "lid",
+       "text": "The person in the striped dress lifts the lid off the teapot and places it on the table in front of the glass jar.",
+       "sets": {
+        "lid": "on the table in front of the glass jar"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "cup": "on the table to the right of the saucer",
+      "lid": "on the table in front of the glass jar"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "lid",
+       "text": "The person in the striped dress lifts the lid off the teapot and places it on the table in front of the glass jar.",
+       "sets": {
+        "lid": "on the table in front of the glass jar"
+       },
+       "details": []
+      },
+      {
+       "id": "cup",
+       "text": "The person in the striped dress lifts the cup off its saucer and places it on the table to the right of the saucer.",
+       "sets": {
+        "cup": "on the table to the right of the saucer"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "cup": "on the table to the right of the saucer",
+      "lid": "on the table in front of the glass jar"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A glass jar, a large white teapot and a white cup on its saucer stand on a wooden table; a person in a striped dress stands behind the table with one hand flat on the table, while another person's hand is on the teapot lid.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The teapot stays standing on the table.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "cup",
+     "lid"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Commutativity-30",
+   "task": "TAE",
+   "law": "Commutativity",
+   "prompt_sha256": "a8e1040be35e9f4647ca4c943d2e58ce2d6f383236e72abdaa9329da7708a731",
+   "slots": [
+    {
+     "id": "hand",
+     "question": "Where is the man's hand with the bead bracelet?",
+     "values": [
+      "on the palm leaves",
+      "flat on top of his head",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "head",
+     "question": "Where does the man look?",
+     "values": [
+      "facing left, away from the camera",
+      "at the camera",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "hand": "on the palm leaves",
+    "head": "facing left, away from the camera"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "hand",
+       "text": "He takes his hand with the bead bracelet off the leaves and lays it flat on top of his head, where it stays.",
+       "sets": {
+        "hand": "flat on top of his head"
+       },
+       "details": []
+      },
+      {
+       "id": "head",
+       "text": "He turns his head to face the camera and keeps looking at it.",
+       "sets": {
+        "head": "at the camera"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "hand": "flat on top of his head",
+      "head": "at the camera"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "head",
+       "text": "He turns his head to face the camera and keeps looking at it.",
+       "sets": {
+        "head": "at the camera"
+       },
+       "details": []
+      },
+      {
+       "id": "hand",
+       "text": "He takes his hand with the bead bracelet off the leaves and lays it flat on top of his head, where it stays.",
+       "sets": {
+        "hand": "flat on top of his head"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "hand": "flat on top of his head",
+      "head": "at the camera"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Seen from the side and facing left, a man in a pale grey T-shirt wipes the leaves of a potted palm with a green cloth, using both hands; a white spray bottle stands on the ledge below, and the camera drifts a little.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The hand with the green cloth stays on the palm leaf.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "hand",
+     "head"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Idempotence-21",
+   "task": "TAE",
+   "law": "Idempotence",
+   "prompt_sha256": "0fabeca06904651813b2a213e92d044bfaee16716e9de3e0ba79bee891904e38",
+   "slots": [
+    {
+     "id": "pose",
+     "question": "What does the man on the deck do?",
+     "values": [
+      "stands or jumps on the deck",
+      "kneels on both knees with his hands on his thighs",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "pose": "stands or jumps on the deck"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "He stops jumping and kneels down on both knees on the deck boards with both hands resting on his thighs.",
+       "sets": {
+        "pose": "kneels on both knees with his hands on his thighs"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "He kneels down on both knees with his hands on his thighs once more; he kneels like that already, so he stays still.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "pose": "kneels on both knees with his hands on his thighs"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A man stands on a wooden deck with a resistance band around his waist that is tied to the railing behind him.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Idempotence-22",
+   "task": "TAE",
+   "law": "Idempotence",
+   "prompt_sha256": "bc9faae1525d982d755b632efb409a79649a950e667f43a7aa5b34943c08d422",
+   "slots": [
+    {
+     "id": "arms",
+     "question": "Where are the ballerina's arms?",
+     "values": [
+      "one raised above her head and one held out to the side",
+      "both hanging straight down at her sides",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "arms": "one raised above her head and one held out to the side"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "The ballerina lowers both arms until they hang straight down at her sides, and keeps them there while she turns.",
+       "sets": {
+        "arms": "both hanging straight down at her sides"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "She lowers both arms to her sides once more; they are already down, so they stay where they are.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "arms": "both hanging straight down at her sides"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A ballerina in a white tutu stands on the tips of her toes and turns slowly on the spot, with one arm raised above her head and the other held out to the side.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "She keeps turning slowly on her toes.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Idempotence-23",
+   "task": "TAE",
+   "law": "Idempotence",
+   "prompt_sha256": "8f3620aea6f7b7ab99e83278c62f2b0acda6e298f71a8a97233c494349a51960",
+   "slots": [
+    {
+     "id": "clip",
+     "question": "Where is the black clipboard?",
+     "values": [
+      "held in her gloved hand in front of her waist",
+      "lying flat on the bench beside the microscope",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "clip": "held in her gloved hand in front of her waist"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "She places the clipboard flat on the bench beside the microscope and lowers both arms to her sides.",
+       "sets": {
+        "clip": "lying flat on the bench beside the microscope"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "She goes to place the clipboard on the bench once more; it lies there already, so she keeps her arms at her sides.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "clip": "lying flat on the bench beside the microscope"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A woman in a lab coat and safety glasses stands beside a microscope at a laboratory bench, holds a black clipboard in a gloved hand in front of her waist and looks at the camera.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "arms",
+     "kind": "scene",
+     "text": "Her arms hang at her sides.",
+     "weight": "detail",
+     "when": "end"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Idempotence-24",
+   "task": "TAE",
+   "law": "Idempotence",
+   "prompt_sha256": "bdaa33642bfd25dac261a22bb01165062ba07a1f455941451b8652cc68205a00",
+   "slots": [
+    {
+     "id": "hand",
+     "question": "Where is the hand?",
+     "values": [
+      "pressing the doorbell with its pointing finger",
+      "lying open and flat against the wall just below the doorbell, fingers to the right",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "hand": "pressing the doorbell with its pointing finger"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "The hand lifts its finger off the doorbell, opens, and lays its palm flat against the grey wall just below the doorbell, with the fingers pointing to the right, and holds still there.",
+       "sets": {
+        "hand": "lying open and flat against the wall just below the doorbell, fingers to the right"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "The hand makes that move once more; it already lies flat against the wall below the doorbell, so it stays where it is.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "hand": "lying open and flat against the wall just below the doorbell, fingers to the right"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A hand comes in from the left edge and presses a round black doorbell on a grey wall with its pointing finger, beside a wooden door with a white handle at the right.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The wall, the doorbell, the door and the fixed camera stay as in the source.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Idempotence-25",
+   "task": "TAE",
+   "law": "Idempotence",
+   "prompt_sha256": "d7814d28622b66d4e720f05d9b95c697d92f1d450b3b9c9feceb5fb6049f6088",
+   "slots": [
+    {
+     "id": "lid",
+     "question": "What is the lid of the toolbox like?",
+     "values": [
+      "standing upright, open",
+      "shut",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "lid": "standing upright, open"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "He takes his hand out of the toolbox and shuts its lid.",
+       "sets": {
+        "lid": "shut"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "He reaches to shut the lid once more; it is down already, so he rests his hand on it.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "lid": "shut"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A bearded man kneels beside a crib and reaches with one hand into an open toolbox on the floor, whose lid stands upright.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "rest",
+     "kind": "scene",
+     "text": "His hand rests on the lid.",
+     "weight": "detail",
+     "when": "end"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Idempotence-26",
+   "task": "TAE",
+   "law": "Idempotence",
+   "prompt_sha256": "1ae65cda8e7a9ec28b0af6c2b3101913cbfc159e1f748581528bd57086f2c860",
+   "slots": [
+    {
+     "id": "book",
+     "question": "Where is the woman's book?",
+     "values": [
+      "open in her hands",
+      "closed, lying flat on her lap",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "book": "open in her hands"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "The woman closes the open book in her hands, lays it closed and flat on her lap, and rests her hands on it.",
+       "sets": {
+        "book": "closed, lying flat on her lap"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "She closes the book on her lap once more; it is already closed and flat on her lap, so it stays as it is.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "book": "closed, lying flat on her lap"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A woman with glasses and a man with curly hair sit on a green sofa in front of a bookshelf; she holds an open paperback book and turns its pages, and he holds another book, with his back half to the camera.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The sofa, the bookshelf, the man and his book, and the camera stay as in the source.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Idempotence-27",
+   "task": "TAE",
+   "law": "Idempotence",
+   "prompt_sha256": "98bf02a65e0fa4303f330e2fcfd1da6e9c01502cdbead7e9046bc3f5d8733f35",
+   "slots": [
+    {
+     "id": "dancer",
+     "question": "What does the dancer in the white shirt do?",
+     "values": [
+      "dances",
+      "sits cross-legged on the stage floor with both hands on the knees",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "dancer": "dances"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "The dancer stops dancing and sits down cross-legged on the stage floor with both hands on the knees.",
+       "sets": {
+        "dancer": "sits cross-legged on the stage floor with both hands on the knees"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "The dancer sits down cross-legged once more; the dancer sits like that already and does not move.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "dancer": "sits cross-legged on the stage floor with both hands on the knees"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A dancer in a white shirt and wide trousers dances on a stage in front of a graffiti wall, behind a man who stands still with folded arms.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The man stands still with folded arms.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Idempotence-28",
+   "task": "TAE",
+   "law": "Idempotence",
+   "prompt_sha256": "f26407572d26473f41e074eca64da9d0528bf109f787674cbcbd70a1170b48b9",
+   "slots": [
+    {
+     "id": "grip",
+     "question": "How does the hand hold the brake hood?",
+     "values": [
+      "loosely, with the fingers lying on the lever",
+      "in a tight fist around the hood and the lever",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "grip": "loosely, with the fingers lying on the lever"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "The hand closes into a tight fist around the brake hood and the lever and holds it.",
+       "sets": {
+        "grip": "in a tight fist around the hood and the lever"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "The hand closes into a tight fist around the hood and the lever once more; it is already a tight fist, so it stays as it is.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "grip": "in a tight fist around the hood and the lever"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "In a close view, a man's hand in a dark sleeve rests loosely on the black brake hood of a road bike, with the fingers on the brake lever, in front of a bright sky and a dark drop handlebar; the camera moves slightly.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The bike, the background and the camera stay as in the source.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Idempotence-29",
+   "task": "TAE",
+   "law": "Idempotence",
+   "prompt_sha256": "eba5038eee8c55cba027016ba5ea721f15c5e730f6b3e2a36814538f4b88ce7d",
+   "slots": [
+    {
+     "id": "can",
+     "question": "Where is the steel watering can?",
+     "values": [
+      "held over the plant, with its spout aimed at it",
+      "standing on the white stand to the right of the pot",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "can": "held over the plant, with its spout aimed at it"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "The hand stops pouring, lowers the watering can and stands it on the white stand to the right of the pot.",
+       "sets": {
+        "can": "standing on the white stand to the right of the pot"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "The hand goes to stand the can on the stand once more; the can stands there already, so nothing moves.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "can": "standing on the white stand to the right of the pot"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A hand in a white sleeve holds a steel watering can over a potted plant that stands on a white stand in front of a pale wall, with the spout aimed at the plant.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Idempotence-30",
+   "task": "TAE",
+   "law": "Idempotence",
+   "prompt_sha256": "9e85d008eb3973e45840bf747fe5ae0ce78db0c9fd78979b38ad225d102487ad",
+   "slots": [
+    {
+     "id": "stack",
+     "question": "Where is the stack of navy shirts?",
+     "values": [
+      "on the table under her hands",
+      "held against her chest",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "stack": "on the table under her hands"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "She lifts the whole stack of navy shirts off the table with both hands and holds it against her chest.",
+       "sets": {
+        "stack": "held against her chest"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "She pulls the stack against her chest once more; she holds it there already, so her pose does not change.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "stack": "held against her chest"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Seen from the side, a woman in an olive shirt stands at a white table with both hands on a stack of folded navy shirts, with a red gift bag of flowers behind the stack.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "table",
+     "kind": "scene",
+     "text": "The table in front of the gift bag is empty.",
+     "weight": "detail",
+     "when": "end"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Identity-21",
+   "task": "TAE",
+   "law": "Identity",
+   "prompt_sha256": "5e1e7996d835cb5103db272dfada057d8b4b7472068acf2ebb81251e9edf3b17",
+   "slots": [
+    {
+     "id": "pose",
+     "question": "What does the woman do?",
+     "values": [
+      "sits still in the same pose, eyes closed and hands on her knees",
+      "moves her arms or opens her eyes",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "pose": "sits still in the same pose, eyes closed and hands on her knees"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "pose": "sits still in the same pose, eyes closed and hands on her knees"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Apart from her hair stirring slightly in the breeze and the glittering sea, nothing moves, appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A woman with brown hair in a pale blue top and shorts sits cross-legged in meditation on a green patterned cloth among large grey rocks by a calm, glittering sea, with a ship on the horizon under a pale sky; her eyes are closed and her hands rest on her knees.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "She sits completely still in the same pose to the end, and the camera stays steady.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Identity-22",
+   "task": "TAE",
+   "law": "Identity",
+   "prompt_sha256": "5da177cc4f5f7e7c6803108f39210ccdd46d76c418c36c41f58c571e5229fc71",
+   "slots": [
+    {
+     "id": "run",
+     "question": "What does the runner do?",
+     "values": [
+      "jogs toward the camera with a steady stride and swinging arms",
+      "stops or walks",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "run": "jogs toward the camera with a steady stride and swinging arms"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "run": "jogs toward the camera with a steady stride and swinging arms"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Apart from the runner's jogging and the camera moving back in front of him, nothing moves, appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A male runner jogs toward the camera along a park walkway between hedges and trees while the camera moves back in front of him.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "His steady stride, his swinging arms and his course along the walkway stay as filmed.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Identity-23",
+   "task": "TAE",
+   "law": "Identity",
+   "prompt_sha256": "42685385d75733c3b54ed6def93050fb7cc5318d134d8eaf83d1a3a1e0e83d03",
+   "slots": [
+    {
+     "id": "flames",
+     "question": "What do the flames do?",
+     "values": [
+      "burn without a pause, flicker and sway from side to side",
+      "die down or stop",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "flames": "burn without a pause, flicker and sway from side to side"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "flames": "burn without a pause, flicker and sway from side to side"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Apart from the burning, flickering and swaying flames and the slow camera drift, nothing moves, appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A slowly drifting camera films tall yellow and orange flames that rise from a bed of dark hollow cylinders in front of a cracked red-brown clay wall, with a pale heap of ash at the left.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The flames burn without a pause and their tips rise above the top edge of the frame, and the cylinders, the ash heap and the wall stay as they are.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged | fix 2026-10-28T17:08Z (ops_d286_review.json, claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Identity-24",
+   "task": "TAE",
+   "law": "Identity",
+   "prompt_sha256": "88ac1ee763b22f522c5318fb25b8c248070305a527f9ab4986f664620d49f86e",
+   "slots": [
+    {
+     "id": "run",
+     "question": "What does the runner do?",
+     "values": [
+      "jogs away along the middle of the walkway with even steps",
+      "stops or turns around",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "run": "jogs away along the middle of the walkway with even steps"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "run": "jogs away along the middle of the walkway with even steps"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Apart from the runner's jogging and the camera following him, nothing moves, appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Seen from behind, a runner in a pale jacket and dark shorts jogs away along a park walkway between hedges while the camera follows him.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "His even steps, his arms moving at his sides and his straight line down the middle of the walkway stay as filmed.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Identity-25",
+   "task": "TAE",
+   "law": "Identity",
+   "prompt_sha256": "3f09cb36e95af08749d464bf92a4b3dcceb437380be212ece7abc14cccd55b98",
+   "slots": [
+    {
+     "id": "hold",
+     "question": "What do the hands do with the caliper and the curved piece?",
+     "values": [
+      "hold the caliper with its jaws against the top edge of the piece",
+      "put the caliper or the piece down",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "hold": "hold the caliper with its jaws against the top edge of the piece"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "hold": "hold the caliper with its jaws against the top edge of the piece"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Apart from the source movement of the hands and the camera movement, which takes the iron grille at the left out of the frame and brings a dark iron grille into view at the right, nothing moves, appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A person in a pale stained apron holds, in the hand at the left, a steel vernier caliper with its jaws against the top edge of a grey curved metal piece, and holds that piece in the hand at the right.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The holding action keeps its source movement and speed.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Identity-26",
+   "task": "TAE",
+   "law": "Identity",
+   "prompt_sha256": "9fc8b205da81f44157fbff944a6b44b1a994434699cafd2f24110057b1e06caf",
+   "slots": [
+    {
+     "id": "plan",
+     "question": "What do the two men do?",
+     "values": [
+      "hold the large paper plan open between them and look at it",
+      "fold the plan or put it down",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "plan": "hold the large paper plan open between them and look at it"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "plan": "hold the large paper plan open between them and look at it"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Apart from the men talking and their small movements as filmed, nothing moves, appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Two men in hard hats and white shirts stand side by side, hold a large paper plan open in front of them together, look down at it and talk.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "They keep holding the plan open between them and keep looking at it.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Identity-27",
+   "task": "TAE",
+   "law": "Identity",
+   "prompt_sha256": "5228c49addb405bd747746eba427d85e0e35a2407312536a69b7b579fa262206",
+   "slots": [
+    {
+     "id": "dance",
+     "question": "What do the four dancers do?",
+     "values": [
+      "turn from a wide bent-knee stance to the front into deep lunges and sweep their arms up",
+      "stand still",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "dance": "turn from a wide bent-knee stance to the front into deep lunges and sweep their arms up"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "dance": "turn from a wide bent-knee stance to the front into deep lunges and sweep their arms up"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Apart from the dance routine, its floor reflections and the slight camera move, nothing moves, appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Four dancers in black dance clothes stand in a line on a dark stage in front of a pink-red lit wall, with their backs half to the camera in a wide bent-knee stance and one arm stretched out to the side; their reflections show on the floor.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The four dancers, their line and every movement of the routine stay exactly as in the source.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Identity-28",
+   "task": "TAE",
+   "law": "Identity",
+   "prompt_sha256": "48a2faf32144aa17ed1aada70b9923844dacb9bcd19814b0d104cf3d3a165622",
+   "slots": [
+    {
+     "id": "knead",
+     "question": "What do the gloved hands do?",
+     "values": [
+      "press the dough down, fold it and turn it",
+      "stay still",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "knead": "press the dough down, fold it and turn it"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "knead": "press the dough down, fold it and turn it"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Apart from the kneading hands and the dough, nothing moves, appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Two hands in black gloves knead a ball of dough on a wooden table beside a rolling pin.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The hands keep kneading the dough in the same way, and the rolling pin stays where it lies.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Identity-29",
+   "task": "TAE",
+   "law": "Identity",
+   "prompt_sha256": "8204f3a8fcbbf3a6bcf0194599077cde4272107c9f991acf2c0ef18810c9823c",
+   "slots": [
+    {
+     "id": "water",
+     "question": "What does the water do?",
+     "values": [
+      "swirls round and round into a deep vortex",
+      "lies still",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "water": "swirls round and round into a deep vortex"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "water": "swirls round and round into a deep vortex"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Apart from the swirling water, its light, the drifting specks and the slight camera move, nothing moves, appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "In a close view, water swirls round and round into a deep vortex, with blue light and brown reflections on the surface and small specks drifting in the water.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The water keeps swirling into the vortex as in the source.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Identity-30",
+   "task": "TAE",
+   "law": "Identity",
+   "prompt_sha256": "dfcc2c034d6ba3f24203f25ddb0f04b587007898d8cd578b334aecd50c0d1ecb",
+   "slots": [
+    {
+     "id": "sweep",
+     "question": "What does the person do?",
+     "values": [
+      "sweeps the paper scraps together into a pile with the broom",
+      "stands still",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "sweep": "sweeps the paper scraps together into a pile with the broom"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "sweep": "sweeps the paper scraps together into a pile with the broom"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Apart from the sweeping person, the broom, the scraps and the slow camera move, nothing moves, appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A low camera beside white drawers moves slowly closer and films a barefoot person in olive trousers sweeping purple and tan paper scraps into a pile on a wooden floor with a black broom on a red handle.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The person keeps sweeping with the same strokes in the same order.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged | fix 2026-10-28T17:08Z (ops_d286_review.json, claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Inverse-21",
+   "task": "TAE",
+   "law": "Inverse",
+   "prompt_sha256": "2f4a013ce33c6cceda6aa739d660d08f248e48684afbbd6eb0c755a4c58af5d4",
+   "slots": [
+    {
+     "id": "hands",
+     "question": "Where are the woman's hands?",
+     "values": [
+      "holding her ankles",
+      "stretched straight forward beside her knees, level with the ground",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "hands": "holding her ankles"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "go",
+       "text": "She lets go of her ankles and stretches both arms straight forward beside her knees, level with the ground.",
+       "sets": {
+        "hands": "stretched straight forward beside her knees, level with the ground"
+       },
+       "details": []
+      },
+      {
+       "id": "back",
+       "text": "She takes hold of her ankles with both hands and holds the pose to the end.",
+       "sets": {
+        "hands": "holding her ankles"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "hands": "holding her ankles"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "In a garden, a woman in a dark top and black leggings sits on a green mat on grass, balancing on her seat with both straight legs raised high and her hands holding her ankles, with the bright sky at the left.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "Her legs stay raised high.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Inverse-22",
+   "task": "TAE",
+   "law": "Inverse",
+   "prompt_sha256": "bb06a85d46e2a0917aef2d1444eef34d530e7c6724a124032febe454cc9895af",
+   "slots": [
+    {
+     "id": "pose",
+     "question": "What pose does the judoka hold?",
+     "values": [
+      "a deep side lunge, the knee on the right side of the frame bent and his hands clasped in front of his chest",
+      "standing upright with both legs straight and his arms hanging at his sides",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "pose": "a deep side lunge, the knee on the right side of the frame bent and his hands clasped in front of his chest"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "go",
+       "text": "He rises to stand upright with both legs straight and lets both arms hang down at his sides.",
+       "sets": {
+        "pose": "standing upright with both legs straight and his arms hanging at his sides"
+       },
+       "details": []
+      },
+      {
+       "id": "back",
+       "text": "He lowers himself into the side lunge with the knee on the right side of the frame bent and clasps his hands in front of his chest.",
+       "sets": {
+        "pose": "a deep side lunge, the knee on the right side of the frame bent and his hands clasped in front of his chest"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "pose": "a deep side lunge, the knee on the right side of the frame bent and his hands clasped in front of his chest"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "On a dojo mat, a judoka holds a deep side lunge with his hands clasped in front of his chest; the knee on the right side of the frame is bent and the other leg is stretched out to the left.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Inverse-23",
+   "task": "TAE",
+   "law": "Inverse",
+   "prompt_sha256": "d5c0cc5759a0fcf415c91313f879f78d6ed2decabec2e6596464ce1707b5dafd",
+   "slots": [
+    {
+     "id": "pen",
+     "question": "Where is the man's hand with the pen?",
+     "values": [
+      "on the clipboard, writing",
+      "raised beside his head, with the pen pointing up",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "pen": "on the clipboard, writing"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "go",
+       "text": "He stops writing and raises the hand that holds the pen until it is beside his head, with the pen pointing up, and holds it there.",
+       "sets": {
+        "pen": "raised beside his head, with the pen pointing up"
+       },
+       "details": []
+      },
+      {
+       "id": "back",
+       "text": "He lowers that hand to the clipboard and writes on it.",
+       "sets": {
+        "pen": "on the clipboard, writing"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "pen": "on the clipboard, writing"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "In a laboratory, a man in a white lab coat, safety glasses and blue gloves writes with a pen on a clipboard that he holds in his other hand, and the camera comes slowly closer.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Inverse-24",
+   "task": "TAE",
+   "law": "Inverse",
+   "prompt_sha256": "1e51b4f4774c7e08b48bba60f134757fdee21674d741a579634ba87438adb4be",
+   "slots": [
+    {
+     "id": "pose",
+     "question": "What pose does the woman hold?",
+     "values": [
+      "a low lunge with both hands on the mat",
+      "upper body upright with both arms stretched straight up",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "pose": "a low lunge with both hands on the mat"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "go",
+       "text": "She lifts both hands off the mat and raises her upper body upright with both arms stretched straight up.",
+       "sets": {
+        "pose": "upper body upright with both arms stretched straight up"
+       },
+       "details": []
+      },
+      {
+       "id": "back",
+       "text": "She lowers her arms and sets both hands on the mat beside her front foot, in the low lunge.",
+       "sets": {
+        "pose": "a low lunge with both hands on the mat"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "pose": "a low lunge with both hands on the mat"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Seen from the side, a woman on an exercise mat is in a low lunge: one knee is bent forward under her chest, the other leg is stretched out behind her and both hands rest on the mat.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Inverse-25",
+   "task": "TAE",
+   "law": "Inverse",
+   "prompt_sha256": "b428ba02e9bd9a9508a1ab9bf1fb0f6bc5713cf3d7cf7ed7208335bf1682317f",
+   "slots": [
+    {
+     "id": "iron",
+     "question": "Where are the soldering iron and the braid?",
+     "values": [
+      "on the board, with the braid beneath the tip at its contact point",
+      "held still a fifth of the frame height above that contact point",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "iron": "on the board, with the braid beneath the tip at its contact point"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "go",
+       "text": "The hand lifts the iron and the braid together straight up and holds them still, with the iron tip and the lower end of the braid one fifth of the frame height above their contact point, the green grip and the tip in view.",
+       "sets": {
+        "iron": "held still a fifth of the frame height above that contact point"
+       },
+       "details": []
+      },
+      {
+       "id": "back",
+       "text": "The hand lowers the iron and the braid together to their exact starting positions, with the braid beneath the tip at its contact point.",
+       "sets": {
+        "iron": "on the board, with the braid beneath the tip at its contact point"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "iron": "on the board, with the braid beneath the tip at its contact point"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "An upper hand holds a green-handled soldering iron with copper desoldering braid beneath its tip on a circuit board, a hand at the right holds black tweezers beside the tip, and the board sits in a blue holder with red clamps.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The other hand and the tweezers keep their source action, and the board, the holder and the clamps stay in place.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Inverse-26",
+   "task": "TAE",
+   "law": "Inverse",
+   "prompt_sha256": "e949a7496f0a7a55fac52ae531825058d308dd298351e34e7e9369a93af036be",
+   "slots": [
+    {
+     "id": "clip",
+     "question": "Who holds the clipboard?",
+     "values": [
+      "the woman, against her chest",
+      "the man, in front of his chest with both hands",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "clip": "the woman, against her chest"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "go",
+       "text": "The woman holds the clipboard out to the man, and he takes it and lifts it in front of his own chest with both hands.",
+       "sets": {
+        "clip": "the man, in front of his chest with both hands"
+       },
+       "details": []
+      },
+      {
+       "id": "back",
+       "text": "He hands the clipboard to her and lowers his arms, and she holds it against her chest.",
+       "sets": {
+        "clip": "the woman, against her chest"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "clip": "the woman, against her chest"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "On a building site, a woman in a white hard hat and a safety vest at the left holds a clipboard against her chest, and a man in a yellow hard hat at the right stands facing her; they talk.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Inverse-27",
+   "task": "TAE",
+   "law": "Inverse",
+   "prompt_sha256": "9ab3c8465cb062a42ce57d5ed4f33253b8b7a5ebf2ff1e161bb81bfe8d8f8aba",
+   "slots": [
+    {
+     "id": "hands",
+     "question": "Where are the joined hands of the man in the blue vest and the woman in the white headscarf?",
+     "values": [
+      "at chest height",
+      "high above their heads",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "hands": "at chest height"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "go",
+       "text": "The man in the blue vest and the woman in the white headscarf lift their joined hands high above their heads and keep them up.",
+       "sets": {
+        "hands": "high above their heads"
+       },
+       "details": []
+      },
+      {
+       "id": "back",
+       "text": "They bring their joined hands down to chest height.",
+       "sets": {
+        "hands": "at chest height"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "hands": "at chest height"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "On an open-air wooden stage with trees and a seated crowd behind, folk dancers in traditional costume dance; in front, seen from behind, a man in a blue striped vest and a black cap and a woman in a white headscarf and a long dark red skirt stand face to face and hold hands at chest height.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The other dancers, the stage, the crowd and the camera stay as in the source.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Inverse-28",
+   "task": "TAE",
+   "law": "Inverse",
+   "prompt_sha256": "207de25771353c3a1c8c429fd34c34a5da785d284cc5ab882fd2afd073b61cd8",
+   "slots": [
+    {
+     "id": "cup",
+     "question": "Where is the pink cup?",
+     "values": [
+      "on its pink saucer",
+      "on the empty part of the yellow plate",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "cup": "on its pink saucer"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "go",
+       "text": "The hand lifts the pink cup off its saucer and sets it down on the empty part of the yellow plate.",
+       "sets": {
+        "cup": "on the empty part of the yellow plate"
+       },
+       "details": []
+      },
+      {
+       "id": "back",
+       "text": "The hand lifts the pink cup off the yellow plate and sets it on its pink saucer.",
+       "sets": {
+        "cup": "on its pink saucer"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "cup": "on its pink saucer"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Seen straight from above, a yellow plate on a grey table carries a small jug and a green cup on a green saucer, and to the right of the plate a hand holds a pink cup by its handle on a pink saucer.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Inverse-29",
+   "task": "TAE",
+   "law": "Inverse",
+   "prompt_sha256": "5e4bc4b2fbffb1ff2fd0aa6754d277903651fdeb137c563c0ef4c00200cbc670",
+   "slots": [
+    {
+     "id": "bottle",
+     "question": "How is the bottle held?",
+     "values": [
+      "tilted down, pouring oil onto the flour",
+      "level, with no oil pouring",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "bottle": "tilted down, pouring oil onto the flour"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "go",
+       "text": "The hand tilts the bottle until it is level and the stream of oil stops.",
+       "sets": {
+        "bottle": "level, with no oil pouring"
+       },
+       "details": []
+      },
+      {
+       "id": "back",
+       "text": "The hand tilts the bottle down until the oil pours onto the flour.",
+       "sets": {
+        "bottle": "tilted down, pouring oil onto the flour"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "bottle": "tilted down, pouring oil onto the flour"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "In a dim kitchen, a hand at the upper left holds a clear bottle with a yellow cap tilted down and pours a thin stream of oil onto a small mound of flour in a white enamel bowl with a dark blue rim, with a glass vase of green leaves behind; the camera moves slowly down.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The bowl, the flour, the vase and the camera stay as in the source.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Inverse-30",
+   "task": "TAE",
+   "law": "Inverse",
+   "prompt_sha256": "17622044cb6018af24cf18f2446724ce469fa989af47648699311cffbe12fd6f",
+   "slots": [
+    {
+     "id": "girl",
+     "question": "What is the girl doing?",
+     "values": [
+      "leaning over the table with her hand on the yellow sponge",
+      "standing with her back to the camera, facing the white sofa",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "girl": "leaning over the table with her hand on the yellow sponge"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "go",
+       "text": "She lets go of the sponge, leaves it on the table, straightens up and turns around until her back is to the camera and she faces the white sofa.",
+       "sets": {
+        "girl": "standing with her back to the camera, facing the white sofa"
+       },
+       "details": []
+      },
+      {
+       "id": "back",
+       "text": "She turns to the table, leans over it and puts her hand on the yellow sponge.",
+       "sets": {
+        "girl": "leaning over the table with her hand on the yellow sponge"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "girl": "leaning over the table with her hand on the yellow sponge"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A girl in a grey sweatshirt leans over a white table and wipes it with a yellow sponge in one hand, her other hand on the corner of the table, with a bowl of bananas and an orange at the left and a white sofa behind her.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-LWW-21",
+   "task": "TAE",
+   "law": "Last-write-wins",
+   "prompt_sha256": "2e6f04a08040920dc2e07f73d7071df75c356d437f3bd0456ac4f6f7c223f348",
+   "slots": [
+    {
+     "id": "hands",
+     "question": "Where are the man's hands?",
+     "values": [
+      "held together in front of his chest or mouth",
+      "behind his head, with the elbows out to the sides",
+      "arms folded across his chest",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "hands": "held together in front of his chest or mouth"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "As he begins to lower, he places both hands behind his head with his elbows pointing out to the sides.",
+       "sets": {
+        "hands": "behind his head, with the elbows out to the sides"
+       },
+       "details": []
+      },
+      {
+       "id": "two",
+       "text": "While he is down in the squat, he moves his hands away from his head and folds both arms across his chest, and keeps them folded to the end.",
+       "sets": {
+        "hands": "arms folded across his chest"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "hands": "arms folded across his chest"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A man in a sleeveless top faces the camera in front of a brick wall and lowers into one deep squat with his hands at his mouth.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The squat itself stays as filmed.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged | fix 2026-10-28T17:08Z (ops_d286_review.json, claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-LWW-22",
+   "task": "TAE",
+   "law": "Last-write-wins",
+   "prompt_sha256": "c46f4b7fcfc218d3a5d9cad1ba8ee076630b8c90cf3bc697b6a9ad8f25c31df5",
+   "slots": [
+    {
+     "id": "umbrella",
+     "question": "Where is the rainbow umbrella?",
+     "values": [
+      "open and spinning behind her head",
+      "open in front of her, its canopy facing the camera and hiding her body below the neck",
+      "closed, held upright in front of her with both hands",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "umbrella": "open and spinning behind her head"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "She stops the spin and brings the open umbrella down in front of her, so that its round canopy faces the camera and hides her body below the neck.",
+       "sets": {
+        "umbrella": "open in front of her, its canopy facing the camera and hiding her body below the neck"
+       },
+       "details": []
+      },
+      {
+       "id": "two",
+       "text": "She closes the umbrella and holds it closed and upright in front of her with both hands, so that her white T-shirt is in full view.",
+       "sets": {
+        "umbrella": "closed, held upright in front of her with both hands"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "umbrella": "closed, held upright in front of her with both hands"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A woman in a white T-shirt stands in front of a grey wall and spins an open rainbow umbrella that rests behind her head.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-LWW-23",
+   "task": "TAE",
+   "law": "Last-write-wins",
+   "prompt_sha256": "8212b68472fb82c19a5ce196ee633f4bf395d7c9fd5177c8dd170cc29922c937",
+   "slots": [
+    {
+     "id": "flask",
+     "question": "Where is the small conical flask?",
+     "values": [
+      "held up in front of his face",
+      "held still in front of the knot of his tie",
+      "held still directly above the eyepiece of the microscope",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "flask": "held up in front of his face"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "He lowers the flask and holds it still in front of the knot of his tie.",
+       "sets": {
+        "flask": "held still in front of the knot of his tie"
+       },
+       "details": []
+      },
+      {
+       "id": "two",
+       "text": "He moves the flask across to the left and holds it still directly above the eyepiece of the microscope, where it stays to the end.",
+       "sets": {
+        "flask": "held still directly above the eyepiece of the microscope"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "flask": "held still directly above the eyepiece of the microscope"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A man in a lab coat and safety glasses beside a microscope holds a small conical flask of liquid up in front of his face and swirls it.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-LWW-24",
+   "task": "TAE",
+   "law": "Last-write-wins",
+   "prompt_sha256": "b385f4aad3901569a55bdfd8a872b4179d05cbb4635bf0f9a4d80079b8aaefb5",
+   "slots": [
+    {
+     "id": "spoons",
+     "question": "Where are the two spoons?",
+     "values": [
+      "in the salad, tossing it",
+      "held still and upright above the left half of the bowl",
+      "held still and upright above the right half of the bowl",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "spoons": "in the salad, tossing it"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "The hands stop tossing, lift both spoons out of the salad and hold them still, upright, above the left half of the bowl.",
+       "sets": {
+        "spoons": "held still and upright above the left half of the bowl"
+       },
+       "details": []
+      },
+      {
+       "id": "two",
+       "text": "The hands move both spoons across and hold them still, upright, above the right half of the bowl.",
+       "sets": {
+        "spoons": "held still and upright above the right half of the bowl"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "spoons": "held still and upright above the right half of the bowl"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Two hands that come in from the top of the frame toss fruit salad with two spoons in a large cream white bowl on a table.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The bowl, the fruit salad and the fixed camera stay as in the source.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-LWW-25",
+   "task": "TAE",
+   "law": "Last-write-wins",
+   "prompt_sha256": "b05082e4ead5d8adfd0d6d8dd101d5da1cd7df8cf8ed57f783e51d688d319681",
+   "slots": [
+    {
+     "id": "dog",
+     "question": "What is the dog's pose?",
+     "values": [
+      "sitting",
+      "standing on its four paws",
+      "lying flat with its head on its front paws",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "dog": "sitting"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "The dog gets up from sitting and stands on its four paws.",
+       "sets": {
+        "dog": "standing on its four paws"
+       },
+       "details": []
+      },
+      {
+       "id": "two",
+       "text": "The dog lies down flat on the dock boards with its head resting on its front paws, and stays lying there to the end.",
+       "sets": {
+        "dog": "lying flat with its head on its front paws"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "dog": "lying flat with its head on its front paws"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A dog sits on a wooden dock at the water's edge, with a city skyline across the water, and looks around.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-LWW-26",
+   "task": "TAE",
+   "law": "Last-write-wins",
+   "prompt_sha256": "273c0bfa8c507ad864c09c5ecaab991ff46a46ac9576eee3dcbf11dad44a34af",
+   "slots": [
+    {
+     "id": "arms",
+     "question": "What do the two people do with their arms?",
+     "values": [
+      "hold the plastic sheet",
+      "raise both arms straight up",
+      "put their hands on their hips",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "arms": "hold the plastic sheet"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "Both people let go of the plastic sheet, raise both arms straight up and hold them there.",
+       "sets": {
+        "arms": "raise both arms straight up"
+       },
+       "details": []
+      },
+      {
+       "id": "two",
+       "text": "They lower their arms and put their hands on their hips, and hold that pose.",
+       "sets": {
+        "arms": "put their hands on their hips"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "arms": "put their hands on their hips"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "In a workshop, a woman in a white apron and a man in a dark apron and a checked shirt stand at the two ends of a wooden table and spread a large clear plastic sheet over it.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The table, the shelves, the room and the camera stay as in the source.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-LWW-27",
+   "task": "TAE",
+   "law": "Last-write-wins",
+   "prompt_sha256": "4f3ad9c550862f8044284455aa6c5fef7a875a6712aa0c7791d31d86abaa7646",
+   "slots": [
+    {
+     "id": "feet",
+     "question": "How do the dancer's feet stand?",
+     "values": [
+      "stepping in place",
+      "close together, side by side",
+      "wide apart, one toward each side of the frame",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "feet": "stepping in place"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "She stops stepping and stands with both feet close together, side by side.",
+       "sets": {
+        "feet": "close together, side by side"
+       },
+       "details": []
+      },
+      {
+       "id": "two",
+       "text": "She moves her feet wide apart, one toward each side of the frame, and stands like that to the end.",
+       "sets": {
+        "feet": "wide apart, one toward each side of the frame"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "feet": "wide apart, one toward each side of the frame"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "The feet of a dancer in black heeled shoes step in place on brick paving under a swinging skirt.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-LWW-28",
+   "task": "TAE",
+   "law": "Last-write-wins",
+   "prompt_sha256": "7ed51646112ab0f7461f89f2f801ed3259de0eb4e52dcbd06fcbed109a36733b",
+   "slots": [
+    {
+     "id": "glass",
+     "question": "Where is the wine glass?",
+     "values": [
+      "at the left, under the person's fingers",
+      "at the far right of the table, below the curtain",
+      "at the front of the table in the lower middle of the frame",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "glass": "at the left, under the person's fingers"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "The hand slides the glass across the table to the far right, below the curtain, and lets go.",
+       "sets": {
+        "glass": "at the far right of the table, below the curtain"
+       },
+       "details": []
+      },
+      {
+       "id": "two",
+       "text": "The hand slides the glass from there toward the camera to the front of the table, in the lower middle of the frame, with the whole glass in view, and lets go.",
+       "sets": {
+        "glass": "at the front of the table in the lower middle of the frame"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "glass": "at the front of the table in the lower middle of the frame"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A fixed shot shows a clear wine glass half full of water on a white table in front of a pale green curtain; at the left, a person in a dark green shirt, seen from the chest down, rests the fingers of one hand at the foot of the glass, and the right part of the table is free.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The person's shirt, the table, the curtain and the camera stay as in the source.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-LWW-29",
+   "task": "TAE",
+   "law": "Last-write-wins",
+   "prompt_sha256": "08fcba565e1913e0263aa74884fa1703305970c6c555ac7a28b903f4d9dfafc7",
+   "slots": [
+    {
+     "id": "carafe",
+     "question": "Where is the carafe of water?",
+     "values": [
+      "between the cork stopper and the ribbed glass",
+      "at the left end of the counter, to the left of the cork stopper",
+      "between the ribbed glass and the glass nearer the camera",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "carafe": "between the cork stopper and the ribbed glass"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "She lifts the carafe and places it at the left end of the counter, to the left of the cork stopper.",
+       "sets": {
+        "carafe": "at the left end of the counter, to the left of the cork stopper"
+       },
+       "details": []
+      },
+      {
+       "id": "two",
+       "text": "She lifts the carafe, places it between the two glasses and takes her hand away, and it stays there to the end.",
+       "sets": {
+        "carafe": "between the ribbed glass and the glass nearer the camera"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "carafe": "between the ribbed glass and the glass nearer the camera"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A woman in a pink shirt stands behind a kitchen counter with vegetables and fruit; a carafe of water stands on the counter between a cork stopper and a ribbed glass, with another glass nearer the camera at the right.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-LWW-30",
+   "task": "TAE",
+   "law": "Last-write-wins",
+   "prompt_sha256": "a14ac4dd17c3ae043a29dde93ce372295d7b4e963d28a6e099cad10679ec363a",
+   "slots": [
+    {
+     "id": "bottle",
+     "question": "Where is the blue spray bottle?",
+     "values": [
+      "held above the left half of the table",
+      "standing on the table at the left edge of the frame",
+      "standing on top of the folded white towel",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "bottle": "held above the left half of the table"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "He stands the blue spray bottle on the table at the left edge of the frame and lets go of it.",
+       "sets": {
+        "bottle": "standing on the table at the left edge of the frame"
+       },
+       "details": []
+      },
+      {
+       "id": "two",
+       "text": "He takes his other hand off the towel, picks the bottle up and stands it on top of the folded white towel, where it stays with both hands off it.",
+       "sets": {
+        "bottle": "standing on top of the folded white towel"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "bottle": "standing on top of the folded white towel"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A fixed camera films a man in a plaid shirt and a pale apron behind a wooden table from the chest down: one hand holds a blue spray bottle above the left half of the table and the other hand rests on a folded white towel on the right half.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-NonCommutativity-21",
+   "task": "TAE",
+   "law": "Non-commutativity",
+   "prompt_sha256": "f11d2b6a9959a92428595988cc2f67e24e4830d92d023781a5974c80f7383c38",
+   "slots": [
+    {
+     "id": "place",
+     "question": "Where does the woman stand?",
+     "values": [
+      "in the centre of the frame, at her starting distance",
+      "left of the centre",
+      "in the centre, closer to the camera",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "face",
+     "question": "Which way does the woman face?",
+     "values": [
+      "the camera",
+      "the left side of the frame",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "place": "in the centre of the frame, at her starting distance",
+    "face": "the camera"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "turn",
+       "text": "She rotates her body until she faces the left side of the frame.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "pace",
+       "text": "She takes one long pace straight ahead.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "place": "left of the centre",
+      "face": "the left side of the frame"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "pace",
+       "text": "She takes one long pace straight ahead.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "turn",
+       "text": "She rotates her body until she faces the left side of the frame.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "place": "in the centre, closer to the camera",
+      "face": "the left side of the frame"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A woman in a black zip-front crop top and black leggings does jumping jacks in front of a plain white wall, framed from her thighs up by a fixed camera.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    },
+    {
+     "id": "nojump",
+     "kind": "scene",
+     "weight": "detail",
+     "when": "end",
+     "text": "She is not doing jumping jacks, and her arms hang at her sides."
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "place"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again | D284 fix 2026-10-28T11:45Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-NonCommutativity-22",
+   "task": "TAE",
+   "law": "Non-commutativity",
+   "prompt_sha256": "e8bf1b2af79c9fed5c8a596571bd70a1aaeaffc5e35e7418f78e828b2806335b",
+   "slots": [
+    {
+     "id": "front",
+     "question": "What is seen at chin height in front of the middle of his chest?",
+     "values": [
+      "neither hand",
+      "only the open left palm, hiding the fist",
+      "the right fist in front of the open left palm",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "front": "neither hand"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "fist",
+       "text": "He raises his right hand as a closed fist to chin height in front of the middle of his chest, nearer to the camera than his other hand if that hand is up.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "palm",
+       "text": "He lifts his open left hand, palm toward the camera, to chin height in front of the middle of his chest, nearer to the camera than his other hand if that hand is up.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "front": "only the open left palm, hiding the fist"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "palm",
+       "text": "He lifts his open left hand, palm toward the camera, to chin height in front of the middle of his chest, nearer to the camera than his other hand if that hand is up.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "fist",
+       "text": "He raises his right hand as a closed fist to chin height in front of the middle of his chest, nearer to the camera than his other hand if that hand is up.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "front": "the right fist in front of the open left palm"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Seen from the waist up, a martial artist with a headband moves through the hand positions of a kata in front of a brick wall with posters.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    },
+    {
+     "id": "nokata",
+     "kind": "scene",
+     "weight": "detail",
+     "when": "end",
+     "text": "He faces the camera and no longer moves through the kata."
+    },
+    {
+     "id": "prep",
+     "kind": "prep",
+     "weight": "core",
+     "text": "He stops the kata, faces the camera and lets both hands hang down."
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "front"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again | D284 fix 2026-10-28T11:45Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again | D284 fix 2026-10-28T14:39Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-NonCommutativity-23",
+   "task": "TAE",
+   "law": "Non-commutativity",
+   "prompt_sha256": "f4ceafc70f15d752ec58dd357e8ad5cba3b1421a73a19bf652a26aea794c22a0",
+   "slots": [
+    {
+     "id": "cyl",
+     "question": "Where is the glass cylinder?",
+     "values": [
+      "held upright at the right side of the frame, with her face turned toward it",
+      "in front of her nose, covering the middle of her face",
+      "at the right beside her head, with her whole face in view",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "face",
+     "question": "Where does the woman look?",
+     "values": [
+      "toward the cylinder",
+      "at the camera",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "cyl": "held upright at the right side of the frame, with her face turned toward it",
+    "face": "toward the cylinder"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "turn",
+       "text": "She turns her head until she faces the camera and looks straight into it, and the hand with the cylinder stays where it is.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "move",
+       "text": "She moves the cylinder close to her face and holds it upright directly in front of her nose, on the side to which her face points at that moment.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "cyl": "in front of her nose, covering the middle of her face",
+      "face": "at the camera"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "move",
+       "text": "She moves the cylinder close to her face and holds it upright directly in front of her nose, on the side to which her face points at that moment.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "turn",
+       "text": "She turns her head until she faces the camera and looks straight into it, and the hand with the cylinder stays where it is.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "cyl": "at the right beside her head, with her whole face in view",
+      "face": "at the camera"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A woman in clear safety goggles and a white lab coat in front of a plain blue background holds a tall glass cylinder of blue liquid upright in her gloved hand at the right side of the frame, with her face turned toward it.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "cyl"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-NonCommutativity-24",
+   "task": "TAE",
+   "law": "Non-commutativity",
+   "prompt_sha256": "1d0d1a079ffe35ba83789a2062cdb23d245ce20b7fda2ad48719d6dab8f681fd",
+   "slots": [
+    {
+     "id": "place",
+     "question": "Where does the girl stand?",
+     "values": [
+      "in the left half of the frame, at her starting distance",
+      "nearer to the camera in the left half",
+      "farther to the right, at the same distance",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "face",
+     "question": "Which way does the girl face?",
+     "values": [
+      "the right side of the frame",
+      "the camera",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "place": "in the left half of the frame, at her starting distance",
+    "face": "the right side of the frame"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "turn",
+       "text": "She turns on the spot until she faces the camera.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "walk",
+       "text": "She walks three steps straight ahead in the direction she is facing at that moment and stops.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "place": "nearer to the camera in the left half",
+      "face": "the camera"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "walk",
+       "text": "She walks three steps straight ahead in the direction she is facing at that moment and stops.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "turn",
+       "text": "She turns on the spot until she faces the camera.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "place": "farther to the right, at the same distance",
+      "face": "the camera"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Seen in full from the side, a girl in a karate suit practises a kata in an empty studio; she stands in the left half of the frame, facing the right side of the frame.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    },
+    {
+     "id": "nokata",
+     "kind": "scene",
+     "weight": "detail",
+     "when": "end",
+     "text": "She is not doing the kata; she stands upright with her arms at her sides."
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "place"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again | D284 fix 2026-10-28T11:45Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-NonCommutativity-25",
+   "task": "TAE",
+   "law": "Non-commutativity",
+   "prompt_sha256": "e80399a4561174b0449e41e07ad8ea6fd3730ff28dc13b852d03cc6272350ae3",
+   "slots": [
+    {
+     "id": "hand",
+     "question": "What is the hand over the leaf like?",
+     "values": [
+      "resting on the leaf",
+      "open just above the leaf, fingers spread, palm down",
+      "a fist held still over the leaf",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "hand": "resting on the leaf"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "fist",
+       "text": "The hand on the leaf lifts just above the paper and closes into a fist, held still over the leaf.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "open",
+       "text": "The hand on the leaf opens fully, spreads its fingers and holds itself just above the leaf, palm down.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "hand": "open just above the leaf, fingers spread, palm down"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "open",
+       "text": "The hand on the leaf opens fully, spreads its fingers and holds itself just above the leaf, palm down.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "fist",
+       "text": "The hand on the leaf lifts just above the paper and closes into a fist, held still over the leaf.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "hand": "a fist held still over the leaf"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "At a table with a red cloth, a young person with the face out of frame holds a white glue bottle with a blue tip above a large green leaf on white paper, with the other hand resting on the leaf.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The bottle hand lifts the bottle, turns it upright and stands it on the table, as in the source.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "hand"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-NonCommutativity-26",
+   "task": "TAE",
+   "law": "Non-commutativity",
+   "prompt_sha256": "388fc716c99a472f96b2f3e84372c480f5b20688bf0fac69f8e5c133aa42437c",
+   "slots": [
+    {
+     "id": "stack",
+     "question": "How do the yellow garment and the thick paper roll lie on the middle of the table?",
+     "values": [
+      "apart, not stacked",
+      "the thick paper roll lies on top of the yellow garment",
+      "the yellow garment lies on top of the paper roll",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "stack": "apart, not stacked"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "garment",
+       "text": "The woman places the folded garment on the middle of the table, on top of whatever lies on that spot.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "roll",
+       "text": "The man places the thick roll of paper across the middle of the table, on top of whatever lies on that spot.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "stack": "the thick paper roll lies on top of the yellow garment"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "roll",
+       "text": "The man places the thick roll of paper across the middle of the table, on top of whatever lies on that spot.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "garment",
+       "text": "The woman places the folded garment on the middle of the table, on top of whatever lies on that spot.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "stack": "the yellow garment lies on top of the paper roll"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "At a work table in a studio, a woman at the left wraps a folded yellow garment in a sheet of paper and a man at the right rolls paper onto a tube, with a thick roll of paper lying at his end of the table.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    },
+    {
+     "id": "prep",
+     "kind": "prep",
+     "weight": "core",
+     "text": "The woman picks up the folded yellow garment and the man picks up the thick roll of paper, so that the middle of the table is empty."
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "stack"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again | D284 fix 2026-10-28T14:39Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-NonCommutativity-27",
+   "task": "TAE",
+   "law": "Non-commutativity",
+   "prompt_sha256": "506d66cd8d4c24b0f6e7bf56e4467023ab2208ce8a45454e76fc8cac84f93861",
+   "slots": [
+    {
+     "id": "woman",
+     "question": "Where are the arms of the woman with the pink headband?",
+     "values": [
+      "not raised above her head",
+      "her right arm held straight up above her head",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "man",
+     "question": "Where are the arms of the man in the middle?",
+     "values": [
+      "not raised above his head",
+      "his right arm held straight up above his head",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "woman": "not raised above her head",
+    "man": "not raised above his head"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "man",
+       "text": "The man in the middle raises his right arm straight up above his head and holds it there.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "copy",
+       "text": "The woman with the pink headband takes the same arm pose that the man in the middle has at that moment and holds it.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "woman": "her right arm held straight up above her head",
+      "man": "his right arm held straight up above his head"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "copy",
+       "text": "The woman with the pink headband takes the same arm pose that the man in the middle has at that moment and holds it.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "man",
+       "text": "The man in the middle raises his right arm straight up above his head and holds it there.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "woman": "not raised above her head",
+      "man": "his right arm held straight up above his head"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Three friends dance close together in front of a graffiti wall: a woman with long blue braids in an orange top at the left, a man in a denim vest over a cream top with a patterned headband in the middle, and a woman with long light brown dreadlocks, a pink headband and a cream long-sleeve top at the right; the camera moves a little.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    },
+    {
+     "id": "nodance",
+     "kind": "scene",
+     "weight": "detail",
+     "when": "end",
+     "text": "None of the three is dancing."
+    },
+    {
+     "id": "prep",
+     "kind": "prep",
+     "weight": "core",
+     "text": "The three stop dancing and stand still with their arms down at their sides."
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "woman"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again | D284 fix 2026-10-28T11:45Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again | D284 fix 2026-10-28T14:39Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-NonCommutativity-28",
+   "task": "TAE",
+   "law": "Non-commutativity",
+   "prompt_sha256": "44bcfecf585e7b26e0d16218d9bbf999a17ba7a0ac4ee1162a009a07521c4588",
+   "slots": [
+    {
+     "id": "top",
+     "question": "Which block is on top of the tower?",
+     "values": [
+      "a purple block",
+      "the fetched dark blue block",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "floor",
+     "question": "What lies on the floor in front of the tower?",
+     "values": [
+      "nothing",
+      "a purple block",
+      "the fetched dark blue block",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "top": "a purple block",
+    "floor": "nothing"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "take",
+       "text": "The child takes off the block that is on top of the tower at that moment and lays it on the floor in front of the tower.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "put",
+       "text": "The child puts the fetched blue block from its hand on top of the tower.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "top": "the fetched dark blue block",
+      "floor": "a purple block"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "put",
+       "text": "The child puts the fetched blue block from its hand on top of the tower.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "take",
+       "text": "The child takes off the block that is on top of the tower at that moment and lays it on the floor in front of the tower.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "top": "a purple block",
+      "floor": "the fetched dark blue block"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A small child sits on the floor beside a tower of four wooden blocks, from the bottom a dark blue, a brown and two purple ones, with a yellow block behind its foot.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "top",
+     "floor"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-NonCommutativity-29",
+   "task": "TAE",
+   "law": "Non-commutativity",
+   "prompt_sha256": "5cb81f9e9c569a685428f506f0c64563acbe2119e72212c8a6ce1d6fe43a6ffd",
+   "slots": [
+    {
+     "id": "place",
+     "question": "Where does the woman stand?",
+     "values": [
+      "at her start place, at the same distance from the camera",
+      "to the right of her start place",
+      "at her start place, one pace farther from the camera",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "face",
+     "question": "Which way does her body point?",
+     "values": [
+      "the camera",
+      "the left edge of the frame",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "place": "at her start place, at the same distance from the camera",
+    "face": "the camera"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "turn",
+       "text": "She turns her whole body on the spot until it points toward the left edge of the frame.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "pace",
+       "text": "She moves one long pace backward.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "place": "to the right of her start place",
+      "face": "the left edge of the frame"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "pace",
+       "text": "She moves one long pace backward.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "turn",
+       "text": "She turns her whole body on the spot until it points toward the left edge of the frame.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "place": "at her start place, one pace farther from the camera",
+      "face": "the left edge of the frame"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A fixed camera films a woman in a light blue bucket hat, a brown and white patterned shirt, red-orange shorts and green boots who stands in a green garden, faces the camera and pours water from a grey watering can onto the plants at the left of the frame, with trees and white flowering bushes behind her.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    },
+    {
+     "id": "nopour",
+     "kind": "scene",
+     "weight": "detail",
+     "when": "end",
+     "text": "She is not pouring water, and she holds the watering can at her waist."
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "place"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again | D284 fix 2026-10-28T11:45Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-NonCommutativity-30",
+   "task": "TAE",
+   "law": "Non-commutativity",
+   "prompt_sha256": "2f6b934a397bc6dc17d2e612de6d73c8e349123ffee5cca562bbd6567dad4443",
+   "slots": [
+    {
+     "id": "top",
+     "question": "Which pair of jeans is on top of the stack?",
+     "values": [
+      "the pale pair",
+      "the navy pair",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "front",
+     "question": "What lies on the bedspread in front of the stack?",
+     "values": [
+      "nothing",
+      "the navy pair",
+      "a pale pair",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "top": "the pale pair",
+    "front": "nothing"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "lay",
+       "text": "The hands lay the folded navy pair on top of the stack.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "lift",
+       "text": "The hands lift the top pair off the stack, whichever pair is on top at that moment, and lay it on the bedspread in front of the stack, nearer the camera.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "top": "the pale pair",
+      "front": "the navy pair"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "lift",
+       "text": "The hands lift the top pair off the stack, whichever pair is on top at that moment, and lay it on the bedspread in front of the stack, nearer the camera.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "lay",
+       "text": "The hands lay the folded navy pair on top of the stack.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "top": "the navy pair",
+      "front": "a pale pair"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A stack of six folded jeans lies on a striped bedspread, the top pair pale, and hands in beige sleeves hold a folded navy pair on the bedspread just to the right of the stack.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "gone",
+     "kind": "scene",
+     "text": "The hands leave the frame.",
+     "weight": "detail",
+     "when": "end"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "top",
+     "front"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R20_C_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R20_C_TAE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R20_C_TAE); prompts unchanged"
+   }
+  }
+ ]
+}

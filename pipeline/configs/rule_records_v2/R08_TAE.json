@@ -1,0 +1,3782 @@
+{
+ "schema_version": 2,
+ "batch": "R08_TAE",
+ "source": "packets/R08_TAE.md (input-only); Tier A rest; dataset v2026-10-17",
+ "records": [
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Commutativity-01",
+   "task": "TAE",
+   "law": "Commutativity",
+   "prompt_sha256": "3de51e11849ee3bbbb79b6c47d4ed33a94c69c300beb0f80b6f799b587ca6376",
+   "slots": [
+    {
+     "id": "head",
+     "question": "What is the golden retriever's head doing?",
+     "values": [
+      "held up off the grass",
+      "lying flat on the grass between its front paws",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "corgi",
+     "question": "What is the corgi doing?",
+     "values": [
+      "standing and sniffing the ground",
+      "sitting on its hind legs with its head up",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "head": "held up off the grass",
+    "corgi": "standing and sniffing the ground"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "head",
+       "text": "The golden retriever lays its head down flat on the grass between its front paws.",
+       "sets": {
+        "head": "lying flat on the grass between its front paws"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The retriever keeps its head down."
+        }
+       ]
+      },
+      {
+       "id": "sit",
+       "text": "The corgi stops sniffing and sits down on its hind legs with its head up.",
+       "sets": {
+        "corgi": "sitting on its hind legs with its head up"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The corgi stays sitting."
+        }
+       ]
+      }
+     ],
+     "final": {
+      "head": "lying flat on the grass between its front paws",
+      "corgi": "sitting on its hind legs with its head up"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "sit",
+       "text": "The corgi stops sniffing and sits down on its hind legs with its head up.",
+       "sets": {
+        "corgi": "sitting on its hind legs with its head up"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The corgi stays sitting."
+        }
+       ]
+      },
+      {
+       "id": "head",
+       "text": "The golden retriever lays its head down flat on the grass between its front paws.",
+       "sets": {
+        "head": "lying flat on the grass between its front paws"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The retriever keeps its head down."
+        }
+       ]
+      }
+     ],
+     "final": {
+      "head": "lying flat on the grass between its front paws",
+      "corgi": "sitting on its hind legs with its head up"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A pale golden retriever with a dark collar lies on grass at the left, and a corgi in a pink harness stands at the right, in front of a stone bench.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The grass and the bench stay as in the source.",
+     "weight": "detail"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The camera drifts only slowly.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "head",
+     "corgi"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R08_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R08_TAE.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again | fix 2026-10-28T17:08Z (ops_d286_review.json, claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Commutativity-03",
+   "task": "TAE",
+   "law": "Commutativity",
+   "prompt_sha256": "94a55695457ec83af27a6ad8a66b7f52d20049a46a2dc2e131837894d7a6165e",
+   "slots": [
+    {
+     "id": "steam",
+     "question": "What steam is there at the kettle?",
+     "values": [
+      "rising from the spout",
+      "no steam above the kettle",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "kettle",
+     "question": "Where does the kettle stand on the cooktop?",
+     "values": [
+      "in the middle of the frame",
+      "in the right part of the frame",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "steam": "rising from the spout",
+    "kettle": "in the middle of the frame"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "steam",
+       "text": "The steam stops rising from the spout, and no steam is left above the kettle.",
+       "sets": {
+        "steam": "no steam above the kettle"
+       },
+       "details": []
+      },
+      {
+       "id": "slide",
+       "text": "A hand enters, slides the kettle to the right until it stands in the right part of the frame, and leaves the frame.",
+       "sets": {
+        "kettle": "in the right part of the frame"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The kettle stays fully in view."
+        }
+       ]
+      }
+     ],
+     "final": {
+      "steam": "no steam above the kettle",
+      "kettle": "in the right part of the frame"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "slide",
+       "text": "A hand enters, slides the kettle to the right until it stands in the right part of the frame, and leaves the frame.",
+       "sets": {
+        "kettle": "in the right part of the frame"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The kettle stays fully in view."
+        }
+       ]
+      },
+      {
+       "id": "steam",
+       "text": "The steam stops rising from the spout, and no steam is left above the kettle.",
+       "sets": {
+        "steam": "no steam above the kettle"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "steam": "no steam above the kettle",
+      "kettle": "in the right part of the frame"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A stainless steel kettle with a black arched handle stands in the middle of a black cooktop in front of a grey wall, with steam rising from its spout.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "nohand",
+     "kind": "scene",
+     "text": "No hand is in view.",
+     "weight": "detail",
+     "when": "end"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "steam",
+     "kettle"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R08_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R08_TAE.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Commutativity-05",
+   "task": "TAE",
+   "law": "Commutativity",
+   "prompt_sha256": "14ab1ef81e1a6880423cdbfe1cb602bdb1f5a6f0a958d1f481a7631c9ee36a1e",
+   "slots": [
+    {
+     "id": "plate",
+     "question": "Where is the large pale grey plate?",
+     "values": [
+      "standing on edge at the back left inside the kiln",
+      "lying flat across the kiln rim on the left",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "bowl",
+     "question": "Where is the front terracotta bowl?",
+     "values": [
+      "inside the kiln at the front right",
+      "standing upright on the kiln rim on the right",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "plate": "standing on edge at the back left inside the kiln",
+    "bowl": "inside the kiln at the front right"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "plate",
+       "text": "A hand lifts the large pale grey plate and lays it flat across the kiln rim on the left.",
+       "sets": {
+        "plate": "lying flat across the kiln rim on the left"
+       },
+       "details": []
+      },
+      {
+       "id": "bowl",
+       "text": "A hand lifts the front terracotta bowl and sets it upright on the kiln rim on the right.",
+       "sets": {
+        "bowl": "standing upright on the kiln rim on the right"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "plate": "lying flat across the kiln rim on the left",
+      "bowl": "standing upright on the kiln rim on the right"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "bowl",
+       "text": "A hand lifts the front terracotta bowl and sets it upright on the kiln rim on the right.",
+       "sets": {
+        "bowl": "standing upright on the kiln rim on the right"
+       },
+       "details": []
+      },
+      {
+       "id": "plate",
+       "text": "A hand lifts the large pale grey plate and lays it flat across the kiln rim on the left.",
+       "sets": {
+        "plate": "lying flat across the kiln rim on the left"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "plate": "lying flat across the kiln rim on the left",
+      "bowl": "standing upright on the kiln rim on the right"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "An open top-loading kiln is seen from above the rim, with a large pale grey plate standing on edge at the back left and terracotta bowls at the front right.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "plate",
+     "bowl"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R08_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R08_TAE.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Commutativity-07",
+   "task": "TAE",
+   "law": "Commutativity",
+   "prompt_sha256": "61c4efc66d98c3e59320f7dfa4d4ac296e808c9a73b683d6f8258910379d3424",
+   "slots": [
+    {
+     "id": "green",
+     "question": "Where is the new green note that the hands bring in?",
+     "values": [
+      "held by the hands above the clipboard",
+      "lying on the table just right of the clipboard",
+      "stuck on the clipboard",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "orange",
+     "question": "Where is the lower-left orange note?",
+     "values": [
+      "on the clipboard",
+      "lying on the table just left of the clipboard",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "green": "held by the hands above the clipboard",
+    "orange": "on the clipboard"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "green",
+       "text": "The hands lay the new green note on the bare table just right of the clipboard.",
+       "sets": {
+        "green": "lying on the table just right of the clipboard"
+       },
+       "details": []
+      },
+      {
+       "id": "orange",
+       "text": "A hand peels the lower-left orange note off the clipboard and lays it on the table just left of the clipboard.",
+       "sets": {
+        "orange": "lying on the table just left of the clipboard"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "green": "lying on the table just right of the clipboard",
+      "orange": "lying on the table just left of the clipboard"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "orange",
+       "text": "A hand peels the lower-left orange note off the clipboard and lays it on the table just left of the clipboard.",
+       "sets": {
+        "orange": "lying on the table just left of the clipboard"
+       },
+       "details": []
+      },
+      {
+       "id": "green",
+       "text": "The hands lay the new green note on the bare table just right of the clipboard.",
+       "sets": {
+        "green": "lying on the table just right of the clipboard"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "green": "lying on the table just right of the clipboard",
+      "orange": "lying on the table just left of the clipboard"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "On a light wooden table, two hands bring a second green note to the top right of a clipboard that holds one green note at the top left and two orange notes below.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "pen",
+     "kind": "source",
+     "text": "A black pen lies below the clipboard.",
+     "weight": "detail"
+    },
+    {
+     "id": "clip",
+     "kind": "scene",
+     "text": "The clipboard holds one green note and one orange note.",
+     "weight": "detail",
+     "when": "end"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "green",
+     "orange"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R08_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R08_TAE.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Commutativity-08",
+   "task": "TAE",
+   "law": "Commutativity",
+   "prompt_sha256": "2ba8dd3e3f1d865680e5fc55b6db4edca6a36f5ddd29117d7cfc02443a5d7a92",
+   "slots": [
+    {
+     "id": "tube",
+     "question": "Where is the small blue-capped paint tube?",
+     "values": [
+      "held in the person's hand",
+      "lying flat in the middle of the palette",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "brush",
+     "question": "Where is the red-handled brush?",
+     "values": [
+      "on the table to the left of the palette",
+      "on the lower-right part of the palette, beside the white paint",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "tube": "held in the person's hand",
+    "brush": "on the table to the left of the palette"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "tube",
+       "text": "The person lays the blue-capped tube flat in the empty middle of the wooden palette.",
+       "sets": {
+        "tube": "lying flat in the middle of the palette"
+       },
+       "details": []
+      },
+      {
+       "id": "brush",
+       "text": "The person picks up the red-handled brush and lays it on the empty lower-right part of the palette, beside the white paint.",
+       "sets": {
+        "brush": "on the lower-right part of the palette, beside the white paint"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "tube": "lying flat in the middle of the palette",
+      "brush": "on the lower-right part of the palette, beside the white paint"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "brush",
+       "text": "The person picks up the red-handled brush and lays it on the empty lower-right part of the palette, beside the white paint.",
+       "sets": {
+        "brush": "on the lower-right part of the palette, beside the white paint"
+       },
+       "details": []
+      },
+      {
+       "id": "tube",
+       "text": "The person lays the blue-capped tube flat in the empty middle of the wooden palette.",
+       "sets": {
+        "tube": "lying flat in the middle of the palette"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "tube": "lying flat in the middle of the palette",
+      "brush": "on the lower-right part of the palette, beside the white paint"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "At a painting table with a large pale wooden palette, a person in a dark apron stands at the right and holds a small blue-capped paint tube.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "brushes",
+     "kind": "source",
+     "text": "Two brushes lie on the table to the left of the palette, one with a red handle.",
+     "weight": "detail",
+     "when": "start"
+    },
+    {
+     "id": "blobs",
+     "kind": "source",
+     "text": "A row of paint blobs lines the left edge of the palette.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "tube",
+     "brush"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R08_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R08_TAE.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Commutativity-09",
+   "task": "TAE",
+   "law": "Commutativity",
+   "prompt_sha256": "6a6240009e0d76b1ae7be4cf68c425bc1a12ed346914bdb262e10252a8a872fd",
+   "slots": [
+    {
+     "id": "left",
+     "question": "What is the dog in the pink harness on the left doing?",
+     "values": [
+      "sitting",
+      "lying flat on the grass",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "right",
+     "question": "What is the dog in the red harness on the right doing?",
+     "values": [
+      "sitting",
+      "standing on all four legs",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "left": "sitting",
+    "right": "sitting"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "left",
+       "text": "The left dog in the pink harness lies down flat on the grass.",
+       "sets": {
+        "left": "lying flat on the grass"
+       },
+       "details": []
+      },
+      {
+       "id": "right",
+       "text": "The right dog in the red harness stands up on all four legs.",
+       "sets": {
+        "right": "standing on all four legs"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "left": "lying flat on the grass",
+      "right": "standing on all four legs"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "right",
+       "text": "The right dog in the red harness stands up on all four legs.",
+       "sets": {
+        "right": "standing on all four legs"
+       },
+       "details": []
+      },
+      {
+       "id": "left",
+       "text": "The left dog in the pink harness lies down flat on the grass.",
+       "sets": {
+        "left": "lying flat on the grass"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "left": "lying flat on the grass",
+      "right": "standing on all four legs"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Two white curly dogs sit side by side on a lawn at sunset, the larger one in a pink harness on the left and the smaller one in a red harness on the right.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "left",
+     "right"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R08_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R08_TAE.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Commutativity-10",
+   "task": "TAE",
+   "law": "Commutativity",
+   "prompt_sha256": "fbf867ff4c9e6e704f904fda67bd1d2cfcd86ffc7ba9f5bfdea517f9596fc496",
+   "slots": [
+    {
+     "id": "left",
+     "question": "What floats on the water below the far-left part of the glacier face?",
+     "values": [
+      "only small floating ice",
+      "a raft of broken white ice",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "right",
+     "question": "What floats on the water below the far-right part of the glacier face?",
+     "values": [
+      "only small floating ice",
+      "a raft of broken white ice",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "left": "only small floating ice",
+    "right": "only small floating ice"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "left",
+       "text": "A huge block of ice breaks off the far-left part of the glacier face and falls into the water.",
+       "sets": {
+        "left": "a raft of broken white ice"
+       },
+       "details": []
+      },
+      {
+       "id": "right",
+       "text": "A huge block of ice breaks off the far-right part of the glacier face and falls into the water.",
+       "sets": {
+        "right": "a raft of broken white ice"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "left": "a raft of broken white ice",
+      "right": "a raft of broken white ice"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "right",
+       "text": "A huge block of ice breaks off the far-right part of the glacier face and falls into the water.",
+       "sets": {
+        "right": "a raft of broken white ice"
+       },
+       "details": []
+      },
+      {
+       "id": "left",
+       "text": "A huge block of ice breaks off the far-left part of the glacier face and falls into the water.",
+       "sets": {
+        "left": "a raft of broken white ice"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "left": "a raft of broken white ice",
+      "right": "a raft of broken white ice"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A white-and-blue glacier face rises above calm grey water with small floating ice.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "foam",
+     "kind": "keep",
+     "text": "A pale patch of foam drifts on the water below the centre-left of the face, as in the source.",
+     "weight": "detail"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The camera is almost still.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "left",
+     "right"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R08_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R08_TAE.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Idempotence-01",
+   "task": "TAE",
+   "law": "Idempotence",
+   "prompt_sha256": "a5f7a693f3cc71f2341d73191d8a7bcc6a7dcbf34c52418b1473a9e9ac26839b",
+   "slots": [
+    {
+     "id": "arms",
+     "question": "Where are the robot's arms?",
+     "values": [
+      "out to the sides, moving up and down",
+      "hanging straight down against its sides",
+      "partly lowered",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "arms": "out to the sides, moving up and down"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "lower",
+       "text": "The robot lowers both arms straight down against its sides and holds them still there.",
+       "sets": {
+        "arms": "hanging straight down against its sides"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "The robot makes the same arm-lowering move once more, and its arms stay hanging down.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "arms": "hanging straight down against its sides"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A small white humanoid toy robot stands on a dark floor in front of a blue and purple background and moves its arms up and down out to the sides.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The robot's place and its legs stay as in the source.",
+     "weight": "detail"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The camera does not move.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R08_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R08_TAE.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Idempotence-02",
+   "task": "TAE",
+   "law": "Idempotence",
+   "prompt_sha256": "9d68717b8c4b86fb5b921a40a4686b074dadd660a5ccc9498cae5caa969abd69",
+   "slots": [
+    {
+     "id": "feet",
+     "question": "Where are the skateboarder's feet?",
+     "values": [
+      "on the skateboard, riding",
+      "both on the concrete floor beside the board",
+      "one on the board and one on the floor",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "feet": "on the skateboard, riding"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "off",
+       "text": "The skateboarder steps off the board with both feet onto the concrete floor and stands still beside the board.",
+       "sets": {
+        "feet": "both on the concrete floor beside the board"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "The skateboarder makes the same step-off move once more, and the pose does not change.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "feet": "both on the concrete floor beside the board"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "The legs of a skateboarder in dark trousers and dark shoes ride a skateboard slowly across the concrete floor of a large hall with graffiti on its pillars.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The camera follows low.",
+     "weight": "detail"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The hall stays as in the source.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R08_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R08_TAE.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Idempotence-03",
+   "task": "TAE",
+   "law": "Idempotence",
+   "prompt_sha256": "37ad9a7abcee64af451d529d4d219d33e56c1e1c8be71ce21ee66a24e4041a85",
+   "slots": [
+    {
+     "id": "head",
+     "question": "What is the sprinkler head doing?",
+     "values": [
+      "standing up and spraying two fans of water",
+      "sunk into the grass and hidden, with no water",
+      "standing up with no water",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "head": "standing up and spraying two fans of water"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "off",
+       "text": "The water stops and the sprinkler head sinks down into the grass until it is hidden.",
+       "sets": {
+        "head": "sunk into the grass and hidden, with no water"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "The same shut-off is given once more, and the sprinkler head stays down with no water.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "head": "sunk into the grass and hidden, with no water"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "In a close view, a black pop-up sprinkler head in green grass sprays two fans of water to the left and right.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R08_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R08_TAE.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Idempotence-04",
+   "task": "TAE",
+   "law": "Idempotence",
+   "prompt_sha256": "6589c58ac81ed194aa9a72961b7afc469fe915a7e8e715a5066e07bb09dbaa29",
+   "slots": [
+    {
+     "id": "laundry",
+     "question": "What is the laundry in the drum doing?",
+     "values": [
+      "tumbling as the drum turns fast",
+      "lying still in a heap at the bottom of the drum",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "laundry": "tumbling as the drum turns fast"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "stop",
+       "text": "The drum stops, and all the laundry drops and lies still in a heap at the bottom of the drum.",
+       "sets": {
+        "laundry": "lying still in a heap at the bottom of the drum"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The red cloth is in the heap."
+        },
+        {
+         "id": "d2",
+         "text": "The laundry stays still until the end."
+        }
+       ]
+      },
+      {
+       "id": "repeat",
+       "text": "The same stop is given to the drum once more, and the heap does not move.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "laundry": "lying still in a heap at the bottom of the drum"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A washing machine drum turns fast behind a round glass door, with white, pink and red laundry tumbling in soapy water.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R08_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R08_TAE.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Idempotence-06",
+   "task": "TAE",
+   "law": "Idempotence",
+   "prompt_sha256": "d4a2b1fbc33c541b5af0b936268f10db9d4f78cde461bd5ba3770f7739732af7",
+   "slots": [
+    {
+     "id": "panels",
+     "question": "What are the blue panels on the conveyor doing?",
+     "values": [
+      "moving along on the rollers",
+      "lying still on the rollers",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "panels": "moving along on the rollers"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "stop",
+       "text": "The conveyor stops with a large blue panel lying in the centre of the frame.",
+       "sets": {
+        "panels": "lying still on the rollers"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "All the panels lie still on the rollers to the end."
+        }
+       ]
+      },
+      {
+       "id": "repeat",
+       "text": "The same conveyor is stopped once more, and nothing moves.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "panels": "lying still on the rollers"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A roller conveyor carries thin blue panels past white machine guards.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R08_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R08_TAE.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Idempotence-08",
+   "task": "TAE",
+   "law": "Idempotence",
+   "prompt_sha256": "a94fb5e33fed37e66a07ce4e04cd35ac1cec1b50993b5e5017ba42701bae6917",
+   "slots": [
+    {
+     "id": "punch",
+     "question": "Where is the metal punch?",
+     "values": [
+      "on the plate, moved along the pattern while a hammer taps it",
+      "held still in the air above the right edge of the plate",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "punch": "on the plate, moved along the pattern while a hammer taps it"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "lift",
+       "text": "The hand lifts the punch off the plate and holds it still in the air above the right edge of the plate.",
+       "sets": {
+        "punch": "held still in the air above the right edge of the plate"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The hammer makes no more taps."
+        }
+       ]
+      },
+      {
+       "id": "repeat",
+       "text": "The hand lifts the punch to the same place above the plate's right edge once more, and the punch stays there.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "punch": "held still in the air above the right edge of the plate"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A hand holds a metal punch on a gold-toned plate with a raised flower pattern and moves it along the pattern while a hammer taps it.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "touch",
+     "kind": "scene",
+     "text": "The punch does not touch the plate.",
+     "weight": "detail",
+     "when": "end"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R08_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R08_TAE.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Idempotence-09",
+   "task": "TAE",
+   "law": "Idempotence",
+   "prompt_sha256": "eda0492f64927df4a84628f2c3c21e8be896226ba560134835d6e7f813566983",
+   "slots": [
+    {
+     "id": "deer",
+     "question": "How does the roe deer stand?",
+     "values": [
+      "grazing or looking toward the camera",
+      "standing side-on, with its head and body facing the right edge of the frame",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "deer": "grazing or looking toward the camera"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "turn",
+       "text": "The deer turns its whole body to the right until it stands side-on, facing the right edge of the frame.",
+       "sets": {
+        "deer": "standing side-on, with its head and body facing the right edge of the frame"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "The deer turns to the right once more, and it stays facing right.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "deer": "standing side-on, with its head and body facing the right edge of the frame"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A red-brown roe deer stands on a bright green meadow in front of bushes.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "graze",
+     "kind": "source",
+     "text": "The deer grazes with its head down.",
+     "weight": "detail",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R08_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R08_TAE.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Identity-03",
+   "task": "TAE",
+   "law": "Identity",
+   "prompt_sha256": "d2ccef7e4e1a3bc514b709dc81850544b67de0c3b1a09579f0a3b00b7e833ccc",
+   "slots": [
+    {
+     "id": "sails",
+     "question": "What are the sails of the windmill with the red body doing?",
+     "values": [
+      "standing still",
+      "turning",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "sails": "standing still"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "sails": "standing still"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Apart from the camera move, the second windmill coming into view and the two people walking, nothing moves, appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "cam",
+     "kind": "keep",
+     "text": "The drone camera rises and flies slowly backward at a steady speed.",
+     "weight": "core"
+    },
+    {
+     "id": "mill2",
+     "kind": "keep",
+     "text": "A second windmill with a thatched body comes into view at the left edge when it does in the source.",
+     "weight": "core"
+    },
+    {
+     "id": "people",
+     "kind": "keep",
+     "text": "Two people walk slowly along the walkway between the canals.",
+     "weight": "detail"
+    },
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A drone view over canals and green fields faces a windmill with a red body.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R08_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R08_TAE.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Identity-04",
+   "task": "TAE",
+   "law": "Identity",
+   "prompt_sha256": "9cea45c3168296f410862655b907380e7655f31f198fbc6f8400b83a50d4b173",
+   "slots": [
+    {
+     "id": "bridge",
+     "question": "Where is the long pale stone bridge?",
+     "values": [
+      "spanning the riverbed ahead of the camera",
+      "not in view",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "bridge": "spanning the riverbed ahead of the camera"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "bridge": "spanning the riverbed ahead of the camera"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Apart from the drone's gentle forward flight, nothing moves, appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "fly",
+     "kind": "keep",
+     "text": "The drone keeps flying gently forward for the whole video.",
+     "weight": "core"
+    },
+    {
+     "id": "grow",
+     "kind": "keep",
+     "text": "The bridge grows a little larger from the first frame to the last.",
+     "weight": "detail"
+    },
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "An aerial view shows a long pale stone bridge with large arches and a patterned parapet over a mostly dry riverbed, with the river, a hillside town and mountains behind.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R08_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R08_TAE.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Identity-06",
+   "task": "TAE",
+   "law": "Identity",
+   "prompt_sha256": "2a860483229e5ebcc3034c3639ed83b562873cf50e949adbcfdac277683da204",
+   "slots": [
+    {
+     "id": "pier",
+     "question": "Where is the long dark pier?",
+     "values": [
+      "running into the sea",
+      "not in view",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "pier": "running into the sea"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "pier": "running into the sea"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Apart from the waves and the foam, nothing moves, appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "waves",
+     "kind": "keep",
+     "text": "The waves keep rolling in onto the beach.",
+     "weight": "core"
+    },
+    {
+     "id": "foam",
+     "kind": "keep",
+     "text": "The waves keep foaming around the dark rock in the lower right.",
+     "weight": "core"
+    },
+    {
+     "id": "cam",
+     "kind": "keep",
+     "text": "The camera does not move.",
+     "weight": "detail"
+    },
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A long dark pier on posts runs into a choppy blue-green sea under a clear sky, with white waves washing onto a sandy beach.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R08_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R08_TAE.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Identity-07",
+   "task": "TAE",
+   "law": "Identity",
+   "prompt_sha256": "0bfa650eeea024b764c45d1e9275bb9c78a88f949112bd3bf223811067c007b7",
+   "slots": [
+    {
+     "id": "web",
+     "question": "What is the printed newspaper web doing?",
+     "values": [
+      "running fast through the rollers",
+      "stopped",
+      "running backward",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "web": "running fast through the rollers"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "web": "running fast through the rollers"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Apart from the web and the rollers it runs through, nothing moves, appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "speed",
+     "kind": "keep",
+     "text": "The web keeps the same high speed from the first frame to the last.",
+     "weight": "core"
+    },
+    {
+     "id": "dir",
+     "kind": "keep",
+     "text": "The web keeps running in the same direction.",
+     "weight": "core"
+    },
+    {
+     "id": "machine",
+     "kind": "keep",
+     "text": "The rollers, the machine frame and the lighting stay as in the source.",
+     "weight": "detail"
+    },
+    {
+     "id": "cam",
+     "kind": "keep",
+     "text": "The camera stays as in the source.",
+     "weight": "detail"
+    },
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Inside a printing press, a printed newspaper web runs fast through rollers, seen close to the machine.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R08_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R08_TAE.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Identity-08",
+   "task": "TAE",
+   "law": "Identity",
+   "prompt_sha256": "3d87eb42921e4c5d6372ea4747f22f04d981d9b61aabc27773fed38fb739d5d7",
+   "slots": [
+    {
+     "id": "tool",
+     "question": "What is the dark rotary tool doing?",
+     "values": [
+      "carving along the edge of the mask",
+      "away from the mask",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "tool": "carving along the edge of the mask"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "tool": "carving along the edge of the mask"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Apart from the carving hands, the tool and the mask they hold, nothing moves, appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "carve",
+     "kind": "keep",
+     "text": "One hand keeps holding the mask while the other hand guides the rotary tool along its edge.",
+     "weight": "core"
+    },
+    {
+     "id": "pace",
+     "kind": "keep",
+     "text": "The carving keeps the pace of the source.",
+     "weight": "detail"
+    },
+    {
+     "id": "cam",
+     "kind": "keep",
+     "text": "The camera stays as in the source.",
+     "weight": "detail"
+    },
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A person in a striped shirt carves a small pale wooden mask on their lap with a dark rotary tool.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "mask2",
+     "kind": "source",
+     "text": "A second carved mask lies on the tree-stump table at the left.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R08_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R08_TAE.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Identity-09",
+   "task": "TAE",
+   "law": "Identity",
+   "prompt_sha256": "54b43a55362e57100fff3461264a47bf2cafdcb5157d514850231fb9958c80ce",
+   "slots": [
+    {
+     "id": "big",
+     "question": "What is the large elephant at the left doing?",
+     "values": [
+      "standing with its trunk down",
+      "walking",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "big": "standing with its trunk down"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "big": "standing with its trunk down"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Apart from the walking herd, the large elephant at the left that stands and moves its head and trunk, and the slow camera pan, nothing moves, appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "walk",
+     "kind": "keep",
+     "text": "The herd walks slowly across the savanna.",
+     "weight": "core"
+    },
+    {
+     "id": "cam",
+     "kind": "keep",
+     "text": "The camera pans slowly.",
+     "weight": "detail"
+    },
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A small herd of elephants walks across dry savanna past a large acacia tree, under a dark stormy sky.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R08_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R08_TAE.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again | fix 2026-10-28T17:08Z (ops_d286_review.json, claude-opus-5-5): see audit/applied_d284.jsonl; owner review again | fix 2026-10-28T17:56Z (ops_d286_recheck.json, claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Identity-10",
+   "task": "TAE",
+   "law": "Identity",
+   "prompt_sha256": "78bbfd2a084ff24aa9e10790bd1fa763e1363cad0ac3a1e6bf79c5cbe12a94f6",
+   "slots": [
+    {
+     "id": "houses",
+     "question": "What stands at the foot of the tall dark cliff?",
+     "values": [
+      "white houses with orange roofs",
+      "nothing",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "houses": "white houses with orange roofs"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "houses": "white houses with orange roofs"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Apart from the waves, nothing moves, appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "waves",
+     "kind": "keep",
+     "text": "White-capped waves keep rolling in from the left, breaking on the pebbles and washing back.",
+     "weight": "core"
+    },
+    {
+     "id": "pace",
+     "kind": "keep",
+     "text": "The waves keep the pace of the source.",
+     "weight": "detail"
+    },
+    {
+     "id": "cam",
+     "kind": "keep",
+     "text": "The camera stays fixed.",
+     "weight": "detail"
+    },
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A fixed view shows a grey pebble beach below a tall dark cliff.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R08_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R08_TAE.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Inverse-02",
+   "task": "TAE",
+   "law": "Inverse",
+   "prompt_sha256": "fd2332a4cce1ef58a46a1a44710f3bfb28cb95b00077c292fa6b686a5fc5ccb0",
+   "slots": [
+    {
+     "id": "fan",
+     "question": "Which way does the fan's front grille face?",
+     "values": [
+      "turned partly away to the left",
+      "straight toward the camera",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "fan": "turned partly away to the left"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "right",
+       "text": "The fan head turns slowly to the right until its front grille faces the camera straight on.",
+       "sets": {
+        "fan": "straight toward the camera"
+       },
+       "details": []
+      },
+      {
+       "id": "left",
+       "text": "The fan head turns to the left until it points where it pointed at the start.",
+       "sets": {
+        "fan": "turned partly away to the left"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "fan": "turned partly away to the left"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A black wall fan with a round wire grille is seen from below against a blue sky with thin clouds.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "leaves",
+     "kind": "source",
+     "text": "Dry palm leaves hang at the top right.",
+     "weight": "detail"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The camera does not move.",
+     "weight": "detail"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The sky and the palm leaves stay as in the source.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R08_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R08_TAE.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Inverse-03",
+   "task": "TAE",
+   "law": "Inverse",
+   "prompt_sha256": "8b4d79638e9147a6973b5ea76905607bc6618ea407b51fc76bd6f0ece86e633a",
+   "slots": [
+    {
+     "id": "door",
+     "question": "How far down is the garage door?",
+     "values": [
+      "fully open",
+      "its lower edge halfway down the opening",
+      "fully closed",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "door": "fully open"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "down",
+       "text": "The garage door comes down until its lower edge is halfway down the opening.",
+       "sets": {
+        "door": "its lower edge halfway down the opening"
+       },
+       "details": []
+      },
+      {
+       "id": "up",
+       "text": "The door rises until it is fully open.",
+       "sets": {
+        "door": "fully open"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The door stays open to the end."
+        }
+       ]
+      }
+     ],
+     "final": {
+      "door": "fully open"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A garage door is fully open, with parked cars and a lit corridor behind it.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R08_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R08_TAE.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Inverse-04",
+   "task": "TAE",
+   "law": "Inverse",
+   "prompt_sha256": "f6f5c2e51f5b508469f1cbd284de556baf0e8505e0894cc1eab3462d5d3b3656",
+   "slots": [
+    {
+     "id": "lid",
+     "question": "Where is the rear deck lid of the car?",
+     "values": [
+      "flat and closed on the boot",
+      "standing high above the boot",
+      "partly lifted",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "lid": "flat and closed on the boot"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "up",
+       "text": "The rear deck lid swings up until it stands high above the boot.",
+       "sets": {
+        "lid": "standing high above the boot"
+       },
+       "details": []
+      },
+      {
+       "id": "down",
+       "text": "The deck lid swings down until it lies flat and closed on the boot.",
+       "sets": {
+        "lid": "flat and closed on the boot"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "lid": "flat and closed on the boot"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A black open convertible with red seats is parked on a lane, seen from behind, as its rear deck lid starts to lift.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "roof",
+     "kind": "keep",
+     "text": "The roof stays folded away.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R08_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R08_TAE.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Inverse-05",
+   "task": "TAE",
+   "law": "Inverse",
+   "prompt_sha256": "886256df86bd5e603b2d5a61e09feccb6a14cf4f99463708a1ffab09531ea2d8",
+   "slots": [
+    {
+     "id": "umbrella",
+     "question": "What shape is the black umbrella?",
+     "values": [
+      "open",
+      "folded closed",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "umbrella": "open"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "fold",
+       "text": "The black umbrella folds closed where it lies.",
+       "sets": {
+        "umbrella": "folded closed"
+       },
+       "details": []
+      },
+      {
+       "id": "open",
+       "text": "The umbrella opens to its starting shape and position.",
+       "sets": {
+        "umbrella": "open"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The umbrella rocks gently to the end."
+        }
+       ]
+      }
+     ],
+     "final": {
+      "umbrella": "open"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A black umbrella lies open on its side on wet pavement, rocking gently in the wind.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R08_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R08_TAE.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Inverse-07",
+   "task": "TAE",
+   "law": "Inverse",
+   "prompt_sha256": "9ea4d8118eacb1b61b3791243b358c2dd6fb7dc82d01a0e9919935e5872c253b",
+   "slots": [
+    {
+     "id": "cat",
+     "question": "What is the ginger cat's pose?",
+     "values": [
+      "lying with its front paws forward",
+      "standing on all four legs",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "cat": "lying with its front paws forward"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "up",
+       "text": "The cat stands up on all four legs on the spot where it lies.",
+       "sets": {
+        "cat": "standing on all four legs"
+       },
+       "details": []
+      },
+      {
+       "id": "down",
+       "text": "The cat lies down on the same spot with its front paws forward.",
+       "sets": {
+        "cat": "lying with its front paws forward"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The cat stays lying to the end."
+        }
+       ]
+      }
+     ],
+     "final": {
+      "cat": "lying with its front paws forward"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A ginger cat lies on a wooden floor in front of potted plants, front paws forward, and looks around.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R08_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R08_TAE.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Inverse-08",
+   "task": "TAE",
+   "law": "Inverse",
+   "prompt_sha256": "b5d15c25e0f9c47a7162ab70125faa4d595a9f05eff31c4dacba945eea4c279c",
+   "slots": [
+    {
+     "id": "book",
+     "question": "What is the state of the paperback book?",
+     "values": [
+      "open",
+      "closed, with no pages showing",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "book": "open"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "close",
+       "text": "The man closes the book completely.",
+       "sets": {
+        "book": "closed, with no pages showing"
+       },
+       "details": []
+      },
+      {
+       "id": "open",
+       "text": "The man opens the book to the same two pages and holds it.",
+       "sets": {
+        "book": "open"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "book": "open"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Seen from behind a man, his two hands hold an open paperback book on his lap.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R08_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R08_TAE.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-Inverse-10",
+   "task": "TAE",
+   "law": "Inverse",
+   "prompt_sha256": "be6981222e171856b681838991b301b1c584f13b7dbe133b76939c29a0815f69",
+   "slots": [
+    {
+     "id": "laptop",
+     "question": "What is the state of the grey laptop?",
+     "values": [
+      "open, with the hands on the keyboard",
+      "closed, with the keyboard hidden under the lid",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "laptop": "open, with the hands on the keyboard"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "close",
+       "text": "The hands fold the screen down and close the laptop completely.",
+       "sets": {
+        "laptop": "closed, with the keyboard hidden under the lid"
+       },
+       "details": []
+      },
+      {
+       "id": "open",
+       "text": "The hands open the laptop and rest on the keyboard.",
+       "sets": {
+        "laptop": "open, with the hands on the keyboard"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "laptop": "open, with the hands on the keyboard"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Seen from above, two hands type on an open grey laptop on a light wooden desk.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R08_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R08_TAE.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-LWW-03",
+   "task": "TAE",
+   "law": "Last-write-wins",
+   "prompt_sha256": "b2c42fd5d6ae824dd1afd8a6724819483c7ef3b882fd39b7987ca89fb961a51a",
+   "slots": [
+    {
+     "id": "balloon",
+     "question": "Where in the frame does the large balloon hang?",
+     "values": [
+      "just left of centre, not in the left third",
+      "in the left third of the frame",
+      "in the right third of the frame",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "balloon": "just left of centre, not in the left third"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "left",
+       "text": "The large balloon drifts sideways to the left until it hangs in the left third of the frame.",
+       "sets": {
+        "balloon": "in the left third of the frame"
+       },
+       "details": []
+      },
+      {
+       "id": "right",
+       "text": "The large balloon drifts to the right until it hangs in the right third of the frame.",
+       "sets": {
+        "balloon": "in the right third of the frame"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The balloon stays in the right third."
+        }
+       ]
+      }
+     ],
+     "final": {
+      "balloon": "in the right third of the frame"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A large hot air balloon with a checkered pattern of red, orange, yellow, green and blue panels floats in a pale sky.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "small",
+     "kind": "source",
+     "text": "A small distant balloon is at the lower right.",
+     "weight": "detail",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R08_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R08_TAE.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-LWW-05",
+   "task": "TAE",
+   "law": "Last-write-wins",
+   "prompt_sha256": "360b64130b3020b53ee109bd309e772b5da5f44bfb0d33b4306a90150d0dd71c",
+   "slots": [
+    {
+     "id": "case",
+     "question": "Where is the mint green suitcase?",
+     "values": [
+      "wheeled across the floor by the traveller",
+      "parked upright in the middle of the frame",
+      "standing in the left part of the frame",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "case": "wheeled across the floor by the traveller"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "park",
+       "text": "The traveller stops, parks the suitcase upright in the middle of the frame and lets go.",
+       "sets": {
+        "case": "parked upright in the middle of the frame"
+       },
+       "details": []
+      },
+      {
+       "id": "left",
+       "text": "The traveller grips the handle, wheels the suitcase to the left part of the frame and lets go there.",
+       "sets": {
+        "case": "standing in the left part of the frame"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The traveller walks out of the frame to the right."
+        }
+       ]
+      }
+     ],
+     "final": {
+      "case": "standing in the left part of the frame"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "The legs of a traveller in dark trousers and white shoes wheel a mint green hard-shell suitcase across a sunlit tiled floor from left to right.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R08_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R08_TAE.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-LWW-06",
+   "task": "TAE",
+   "law": "Last-write-wins",
+   "prompt_sha256": "7d9e7e091376d6151486a2295e14667eb76d4ff4b00ce55aa549df4184b09427",
+   "slots": [
+    {
+     "id": "head",
+     "question": "What is the bay horse's head doing?",
+     "values": [
+      "up and turned toward the camera",
+      "down in the flowers, grazing",
+      "raised high and turned to look to the left",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "head": "up and turned toward the camera"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "graze",
+       "text": "The horse lowers its head into the flowers and grazes.",
+       "sets": {
+        "head": "down in the flowers, grazing"
+       },
+       "details": []
+      },
+      {
+       "id": "look",
+       "text": "The horse raises its head high and turns it to look to the left.",
+       "sets": {
+        "head": "raised high and turned to look to the left"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The horse holds its head there until the end."
+        }
+       ]
+      }
+     ],
+     "final": {
+      "head": "raised high and turned to look to the left"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A bay horse stands still with its head up in a meadow of yellow flowers, its body facing right.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R08_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R08_TAE.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-LWW-07",
+   "task": "TAE",
+   "law": "Last-write-wins",
+   "prompt_sha256": "8747058b195d8cf991eec12e937a6f304a43a6b78bfdcb280b0451c12f45b30f",
+   "slots": [
+    {
+     "id": "toucan",
+     "question": "Where is the paper toucan?",
+     "values": [
+      "held by the hand",
+      "on the beige left part, below the tiles",
+      "on the yellow right part, below the tiles",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "toucan": "held by the hand"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "beige",
+       "text": "The hand lays the paper toucan on the beige left part of the background, below the tiles.",
+       "sets": {
+        "toucan": "on the beige left part, below the tiles"
+       },
+       "details": []
+      },
+      {
+       "id": "yellow",
+       "text": "The hand picks the toucan up and lays it on the yellow right part, below the tiles.",
+       "sets": {
+        "toucan": "on the yellow right part, below the tiles"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "toucan": "on the yellow right part, below the tiles"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Seen from above, letter tiles lie in two rows on a background whose left part is beige and right part is yellow, and a hand slides a black paper toucan with an orange beak in from the lower right.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "tiles",
+     "kind": "keep",
+     "text": "The letter tiles stay as in the source.",
+     "weight": "core"
+    },
+    {
+     "id": "leaf",
+     "kind": "keep",
+     "text": "The paper palm leaf and the hand that slides it in at the top right move as in the source.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R08_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R08_TAE.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-LWW-08",
+   "task": "TAE",
+   "law": "Last-write-wins",
+   "prompt_sha256": "440834395c6528976d23691cd31169aea452155433df85e8d231d31e161e0c2e",
+   "slots": [
+    {
+     "id": "tilt",
+     "question": "How do the lanterns and flags hang?",
+     "values": [
+      "swaying gently",
+      "pushed far over to the left",
+      "pushed far over to the right",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "tilt": "swaying gently"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "left",
+       "text": "A strong gust pushes all the lanterns and flags far over to the left.",
+       "sets": {
+        "tilt": "pushed far over to the left"
+       },
+       "details": []
+      },
+      {
+       "id": "right",
+       "text": "A gust pushes all the lanterns and flags far over to the right.",
+       "sets": {
+        "tilt": "pushed far over to the right"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "They stay tilted to the right until the end."
+        }
+       ]
+      }
+     ],
+     "final": {
+      "tilt": "pushed far over to the right"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A string of red and white paper lanterns and a line of triangular bunting flags hang against a pale sky.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R08_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R08_TAE.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-LWW-09",
+   "task": "TAE",
+   "law": "Last-write-wins",
+   "prompt_sha256": "c349b67dd97ddff5fd0b0b4108ecf1a14f6d13f44514eeb1f3defc3b09139552",
+   "slots": [
+    {
+     "id": "kitten",
+     "question": "Where is the grey tabby kitten, and in what pose?",
+     "values": [
+      "lying where it lies at the start",
+      "lying along the wall in the right part of the floor",
+      "sitting upright in the middle of the floor",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "kitten": "lying where it lies at the start"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "right",
+       "text": "The kitten gets up, walks to the right part of the floor and lies down there along the wall.",
+       "sets": {
+        "kitten": "lying along the wall in the right part of the floor"
+       },
+       "details": []
+      },
+      {
+       "id": "middle",
+       "text": "The kitten gets up, walks to the middle of the floor and sits upright there.",
+       "sets": {
+        "kitten": "sitting upright in the middle of the floor"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The kitten faces the camera."
+        }
+       ]
+      }
+     ],
+     "final": {
+      "kitten": "sitting upright in the middle of the floor"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A grey tabby kitten lies on a tiled floor in front of a grey wall.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R08_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R08_TAE.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-LWW-10",
+   "task": "TAE",
+   "law": "Last-write-wins",
+   "prompt_sha256": "6de486d6ad4be7c2bf561bd62680258c3d4d328c7888272e767ebd0842cf5aae",
+   "slots": [
+    {
+     "id": "head",
+     "question": "Where is the mallard duck's head?",
+     "values": [
+      "held up",
+      "under the water",
+      "tucked onto its back",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "head": "held up"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "dip",
+       "text": "The duck dips its head under the water and keeps it under while it glides.",
+       "sets": {
+        "head": "under the water"
+       },
+       "details": []
+      },
+      {
+       "id": "tuck",
+       "text": "The duck lifts its head out of the water and tucks it onto its back.",
+       "sets": {
+        "head": "tucked onto its back"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The duck lifts its head only once it is past the tree trunk."
+        },
+        {
+         "id": "d2",
+         "text": "The duck keeps its head tucked until the end."
+        }
+       ]
+      }
+     ],
+     "final": {
+      "head": "tucked onto its back"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A mallard duck swims slowly to the left across a green pond, past a tree trunk standing in the water.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The camera follows the duck.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R08_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R08_TAE.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-NonCommutativity-02",
+   "task": "TAE",
+   "law": "Non-commutativity",
+   "prompt_sha256": "0340737fac359ac2124353c029a4b899f97afa6a1c3e5b7b079016365866c050",
+   "slots": [
+    {
+     "id": "face",
+     "question": "Which way does the duck's body face?",
+     "values": [
+      "toward the camera",
+      "toward the left side of the frame",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "place",
+     "question": "Where is the duck in the frame?",
+     "values": [
+      "in the middle, at its first distance",
+      "in the middle, nearer the camera",
+      "in the left part, at its first distance",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "face": "toward the camera",
+    "place": "in the middle, at its first distance"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "walk",
+       "text": "The duck walks two steps forward in the direction its body faces and stops.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "turn",
+       "text": "The duck turns its whole body to face the left side of the frame and stops.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "face": "toward the left side of the frame",
+      "place": "in the middle, nearer the camera"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "turn",
+       "text": "The duck turns its whole body to face the left side of the frame and stops.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "walk",
+       "text": "The duck walks two steps forward in the direction its body faces and stops.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "face": "toward the left side of the frame",
+      "place": "in the left part, at its first distance"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A white duck with a black head, black wings and a yellow bill stands on a sunny lawn in the middle of the frame and faces the camera.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "bg",
+     "kind": "source",
+     "text": "White chairs and trees stand out of focus behind the duck.",
+     "weight": "detail",
+     "when": "start"
+    },
+    {
+     "id": "lawn",
+     "kind": "keep",
+     "text": "The lawn stays as in the source.",
+     "weight": "detail"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The camera moves only a little.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "place"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R08_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R08_TAE.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again | fix 2026-10-28T17:08Z (ops_d286_review.json, claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-NonCommutativity-04",
+   "task": "TAE",
+   "law": "Non-commutativity",
+   "prompt_sha256": "5f08a1f17d0e24f8203567abbcacadab33ecbc60c5460d14f3e04e14d53156d9",
+   "slots": [
+    {
+     "id": "under",
+     "question": "What is under the mouth of the mixer drum?",
+     "values": [
+      "the wheelbarrow",
+      "clear ground",
+      "a heap of wet concrete on the ground",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "under": "the wheelbarrow"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "pour",
+       "text": "The mixer drum tips down and pours a large load of wet concrete onto whatever is below its mouth.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "roll",
+       "text": "The worker grips the wheelbarrow handles and rolls it out of the frame to the left.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "under": "clear ground"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "roll",
+       "text": "The worker grips the wheelbarrow handles and rolls it out of the frame to the left.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "pour",
+       "text": "The mixer drum tips down and pours a large load of wet concrete onto whatever is below its mouth.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "under": "a heap of wet concrete on the ground"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A worker in grey trousers stands beside a cement mixer whose drum pours wet concrete into a wheelbarrow and tips back up.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "under"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R08_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R08_TAE.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-NonCommutativity-05",
+   "task": "TAE",
+   "law": "Non-commutativity",
+   "prompt_sha256": "4d34c9cd4d4e69a095223c74a051eed26d04824fdc66a8eaae37d375f27f4595",
+   "slots": [
+    {
+     "id": "dark",
+     "question": "What lies on the dark area at the top of the frame?",
+     "values": [
+      "nothing",
+      "a white heap of flour",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "sieve",
+     "question": "Where is the sieve?",
+     "values": [
+      "over the bowl",
+      "over the dark background at the top of the frame",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "dark": "nothing",
+    "sieve": "over the bowl"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "up",
+       "text": "The sieve is moved up and away from the bowl until it is over the dark background at the top of the frame.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "tip",
+       "text": "The sieve is tipped upside down so all the flour left in it drops out.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "dark": "a white heap of flour",
+      "sieve": "over the dark background at the top of the frame"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "tip",
+       "text": "The sieve is tipped upside down so all the flour left in it drops out.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "up",
+       "text": "The sieve is moved up and away from the bowl until it is over the dark background at the top of the frame.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "dark": "nothing",
+      "sieve": "over the dark background at the top of the frame"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Seen from close above, a hand shakes a metal sieve of flour over a large white bowl, with a dark background at the top of the frame, and flour falls into the bowl.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "empty",
+     "kind": "scene",
+     "text": "The sieve is empty.",
+     "weight": "detail",
+     "when": "end"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    },
+    {
+     "id": "still",
+     "kind": "scene",
+     "weight": "detail",
+     "when": "end",
+     "text": "The hand no longer shakes the sieve."
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "dark"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R08_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R08_TAE.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again | D284 fix 2026-10-28T11:45Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-NonCommutativity-06",
+   "task": "TAE",
+   "law": "Non-commutativity",
+   "prompt_sha256": "432d16392c91e6aa42cfa84acfce2cc0bf41ba182e826f5911fcdc08fbc1b64e",
+   "slots": [
+    {
+     "id": "jacket",
+     "question": "Where is the black jacket?",
+     "values": [
+      "worn by the man",
+      "on the sand far behind the man",
+      "on the sand at his feet by the water's edge",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "man",
+     "question": "Where is the man?",
+     "values": [
+      "walking on the beach toward the sea",
+      "standing at the edge of the water",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "jacket": "worn by the man",
+    "man": "walking on the beach toward the sea"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "off",
+       "text": "The man takes off the black jacket and drops it on the sand at his feet.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "walk",
+       "text": "The man walks straight on until he stands at the edge of the water.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "jacket": "on the sand far behind the man",
+      "man": "standing at the edge of the water"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "walk",
+       "text": "The man walks straight on until he stands at the edge of the water.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "off",
+       "text": "The man takes off the black jacket and drops it on the sand at his feet.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "jacket": "on the sand at his feet by the water's edge",
+      "man": "standing at the edge of the water"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A man in a black jacket and light blue jeans walks away from the camera across a grey sandy beach toward the sea.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "jacket"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R08_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R08_TAE.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-NonCommutativity-07",
+   "task": "TAE",
+   "law": "Non-commutativity",
+   "prompt_sha256": "5e0bc85e74af99df9806275cd0c4325fec3dc66307d8552f93e076691888cc15",
+   "slots": [
+    {
+     "id": "sheet",
+     "question": "What shape is the white sheet?",
+     "values": [
+      "unfolded, wider than it is tall",
+      "folded, a tall narrow strip",
+      "folded, a short wide rectangle",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "sheet": "unfolded, wider than it is tall"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "fold",
+       "text": "Another hand comes in, folds the lower half of the sheet up onto its front, and leaves.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "turn",
+       "text": "The holding hand turns the sheet a quarter turn clockwise in the same plane.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "sheet": "folded, a tall narrow strip"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "turn",
+       "text": "The holding hand turns the sheet a quarter turn clockwise in the same plane.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "fold",
+       "text": "Another hand comes in, folds the lower half of the sheet up onto its front, and leaves.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "sheet": "folded, a short wide rectangle"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "One hand in a black sleeve holds a stiff blank white sheet, wider than it is tall, by its top-right corner against a light blue background.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and another hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "sheet"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R08_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R08_TAE.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-NonCommutativity-08",
+   "task": "TAE",
+   "law": "Non-commutativity",
+   "prompt_sha256": "e44946f7e8d201caada9a66eff281d9b73f1c59e260f8d78d248365e537f88b2",
+   "slots": [
+    {
+     "id": "glass",
+     "question": "Where is the glass of milk?",
+     "values": [
+      "held in the hand at the upper right",
+      "on the white plate on top of the polka-dot bowl",
+      "on the turquoise plate on the left",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "plate",
+     "question": "Where is the small white plate?",
+     "values": [
+      "on the turquoise plate on the left",
+      "on top of the polka-dot bowl",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "glass": "held in the hand at the upper right",
+    "plate": "on the turquoise plate on the left"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "glass",
+       "text": "The hand moves the glass of milk to the middle of the plates on the left, onto whatever lies on top there.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "plate",
+       "text": "The hand lifts the small white plate, with anything on it, and lays it on top of the polka-dot bowl.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "glass": "on the white plate on top of the polka-dot bowl",
+      "plate": "on top of the polka-dot bowl"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "plate",
+       "text": "The hand lifts the small white plate, with anything on it, and lays it on top of the polka-dot bowl.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "glass",
+       "text": "The hand moves the glass of milk to the middle of the plates on the left, onto whatever lies on top there.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "glass": "on the turquoise plate on the left",
+      "plate": "on top of the polka-dot bowl"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Seen from above, a hand holds a glass of milk at the upper right, a small white plate lies on a turquoise plate on the left, and a white polka-dot bowl with chopsticks across it stands on a dark plate at the lower right.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "glass"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R08_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R08_TAE.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TAE-NonCommutativity-10",
+   "task": "TAE",
+   "law": "Non-commutativity",
+   "prompt_sha256": "245521fe4d41cf207aa263d35af2c4a9d2148b66ccc83f43c10db221d9b0fbf8",
+   "slots": [
+    {
+     "id": "pebbles",
+     "question": "Where are the dropped clay pebbles?",
+     "values": [
+      "none dropped yet",
+      "inside the terracotta pot",
+      "on the bare saucer",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "pot",
+     "question": "Where is the terracotta pot?",
+     "values": [
+      "on its saucer",
+      "on the mat at the lower left",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "pebbles": "none dropped yet",
+    "pot": "on its saucer"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "drop",
+       "text": "A hand drops a handful of clay pebbles onto the saucer, into whatever stands on it.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "move",
+       "text": "The hands lift the terracotta pot off the saucer and set it on the mat at the lower left.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "pebbles": "inside the terracotta pot",
+      "pot": "on the mat at the lower left"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "move",
+       "text": "The hands lift the terracotta pot off the saucer and set it on the mat at the lower left.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "drop",
+       "text": "A hand drops a handful of clay pebbles onto the saucer, into whatever stands on it.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "pebbles": "on the bare saucer",
+      "pot": "on the mat at the lower left"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Seen from above, a person sits on a jute mat and holds a paper bag of brown clay pebbles, with an empty terracotta pot on its saucer in front of the bag.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "plant",
+     "kind": "source",
+     "text": "A snake plant in a pot stands to the right.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "pebbles"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-21, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-21, inventory/R08_TAE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-21, links/R08_TAE.json (luna proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier A rest; prompts unchanged"
+   }
+  }
+ ]
+}

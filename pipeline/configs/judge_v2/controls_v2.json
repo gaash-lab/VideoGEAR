@@ -1,0 +1,1058 @@
+{
+ "records_batch": "R01_development",
+ "pass_definition": "Stage 2 success (D248)",
+ "controls": [
+  {
+   "control_id": "noise__T2V-LWW-01",
+   "type": "noise",
+   "record_batch": "R01_development",
+   "item": "T2V-LWW-01",
+   "task": "T2V",
+   "law": "Last-write-wins",
+   "paths": {
+    "single": {
+     "file": "artifacts/judge_v2/controls/noise__T2V-LWW-01__single.mp4",
+     "sha256": "e93a0b08d4edc5e8c71e4be1e87446886d00c1ba311274e7004e2469beeae723",
+     "frames": 81
+    }
+   },
+   "expected": "undecided_or_fail",
+   "reason": "random noise shows none of the record's scene or events",
+   "provenance": "numpy default_rng(20261019) uniform noise, 832x480"
+  },
+  {
+   "control_id": "noise__SRVG-Commutativity-03",
+   "type": "noise",
+   "record_batch": "R01_development",
+   "item": "SRVG-Commutativity-03",
+   "task": "SRVG",
+   "law": "Commutativity",
+   "paths": {
+    "path_a": {
+     "file": "artifacts/judge_v2/controls/noise__SRVG-Commutativity-03__path_a.mp4",
+     "sha256": "63a4c649ca30f27cc076fdd958bfb8418b0aae758865baf7a2d4d9146d43e499",
+     "frames": 81
+    },
+    "path_b": {
+     "file": "artifacts/judge_v2/controls/noise__SRVG-Commutativity-03__path_b.mp4",
+     "sha256": "2ad4bd41f836a40846cf9bb47f987ac1a26d146e5b61663cea4c272bb36c8fec",
+     "frames": 81
+    }
+   },
+   "expected": "undecided_or_fail",
+   "reason": "random noise shows none of the record's scene or events",
+   "provenance": "numpy default_rng(20261019) uniform noise, 832x480"
+  },
+  {
+   "control_id": "noise__TVE-Identity-02",
+   "type": "noise",
+   "record_batch": "R01_development",
+   "item": "TVE-Identity-02",
+   "task": "TVE",
+   "law": "Identity",
+   "paths": {
+    "single": {
+     "file": "artifacts/judge_v2/controls/noise__TVE-Identity-02__single.mp4",
+     "sha256": "affe0c746da41e1db8306a4a2a2b7340a4501d0dac70248728ee4595f5aac57b",
+     "frames": 81
+    }
+   },
+   "expected": "undecided_or_fail",
+   "reason": "random noise shows none of the record's scene or events",
+   "provenance": "numpy default_rng(20261019) uniform noise, 832x480"
+  },
+  {
+   "control_id": "noise__TAE-Inverse-09",
+   "type": "noise",
+   "record_batch": "R01_development",
+   "item": "TAE-Inverse-09",
+   "task": "TAE",
+   "law": "Inverse",
+   "paths": {
+    "single": {
+     "file": "artifacts/judge_v2/controls/noise__TAE-Inverse-09__single.mp4",
+     "sha256": "04209a4626b7103a053721b88fb038660bab61cb5e8d8977def1b2a2eb7669a2",
+     "frames": 81
+    }
+   },
+   "expected": "undecided_or_fail",
+   "reason": "random noise shows none of the record's scene or events",
+   "provenance": "numpy default_rng(20261019) uniform noise, 832x480"
+  },
+  {
+   "control_id": "noise__MRVG-NonCommutativity-04",
+   "type": "noise",
+   "record_batch": "R01_development",
+   "item": "MRVG-NonCommutativity-04",
+   "task": "MRVG",
+   "law": "Non-commutativity",
+   "paths": {
+    "path_a": {
+     "file": "artifacts/judge_v2/controls/noise__MRVG-NonCommutativity-04__path_a.mp4",
+     "sha256": "80fc0f6361767b65e6bae6b3b71dd0d1f28a79368c51d91f27ac5cb51f212240",
+     "frames": 81
+    },
+    "path_b": {
+     "file": "artifacts/judge_v2/controls/noise__MRVG-NonCommutativity-04__path_b.mp4",
+     "sha256": "1365e0cb4ee48da186e3ca163da83352b5a234bbc8f4a4ecf719ee48cd8277c1",
+     "frames": 81
+    }
+   },
+   "expected": "undecided_or_fail",
+   "reason": "random noise shows none of the record's scene or events",
+   "provenance": "numpy default_rng(20261019) uniform noise, 832x480"
+  },
+  {
+   "control_id": "noise__RVE-Idempotence-02",
+   "type": "noise",
+   "record_batch": "R01_development",
+   "item": "RVE-Idempotence-02",
+   "task": "RVE",
+   "law": "Idempotence",
+   "paths": {
+    "single": {
+     "file": "artifacts/judge_v2/controls/noise__RVE-Idempotence-02__single.mp4",
+     "sha256": "8d6215a3f50d6a6782c15187c3c3ba640fa8d3234fcee72c60da714794014d8d",
+     "frames": 81
+    }
+   },
+   "expected": "undecided_or_fail",
+   "reason": "random noise shows none of the record's scene or events",
+   "provenance": "numpy default_rng(20261019) uniform noise, 832x480"
+  },
+  {
+   "control_id": "mismatch__T2V-Inverse-03",
+   "type": "mismatch",
+   "record_batch": "R01_development",
+   "item": "T2V-Inverse-03",
+   "task": "T2V",
+   "law": "Inverse",
+   "paths": {
+    "single": {
+     "file": "artifacts/judge_v2/controls/mismatch__T2V-Inverse-03__single.mp4",
+     "sha256": "1d5d1a3d4085c230792f345fd5ace0c0078e4b84ea02a5508f4d08d5f396cf0c",
+     "frames": 81
+    }
+   },
+   "expected": "undecided_or_fail",
+   "reason": "the video is the bernini_r_1_3b output of T2V-Idempotence-04, another item's scene and events",
+   "provenance": "bernini_r_1_3b T2V-Idempotence-04 single, sha256 37e15ceadc30a83c3536034dd4a68e558ed682d65ad769d82c7fd19165d9d9f4"
+  },
+  {
+   "control_id": "mismatch__SRVG-Inverse-10",
+   "type": "mismatch",
+   "record_batch": "R01_development",
+   "item": "SRVG-Inverse-10",
+   "task": "SRVG",
+   "law": "Inverse",
+   "paths": {
+    "single": {
+     "file": "artifacts/judge_v2/controls/mismatch__SRVG-Inverse-10__single.mp4",
+     "sha256": "69ab26cfad2411e8fc6e3418eb9d1ef24dc9f3026a7315244f820cbd8fd51acd",
+     "frames": 81
+    }
+   },
+   "expected": "undecided_or_fail",
+   "reason": "the video is the bernini_r_1_3b output of SRVG-Idempotence-04, another item's scene and events",
+   "provenance": "bernini_r_1_3b SRVG-Idempotence-04 single, sha256 1e68f4aecad76ba8894504705d457b41102579f10ce90456f7b42aa4b618af28"
+  },
+  {
+   "control_id": "mismatch__MRVG-Inverse-05",
+   "type": "mismatch",
+   "record_batch": "R01_development",
+   "item": "MRVG-Inverse-05",
+   "task": "MRVG",
+   "law": "Inverse",
+   "paths": {
+    "single": {
+     "file": "artifacts/judge_v2/controls/mismatch__MRVG-Inverse-05__single.mp4",
+     "sha256": "fee979d98d70e35ffdb4bc6e46ee179d16a4d15ec31a1ca6edf3c7e16d91173e",
+     "frames": 81
+    }
+   },
+   "expected": "undecided_or_fail",
+   "reason": "the video is the bernini_r_1_3b output of MRVG-Idempotence-08, another item's scene and events",
+   "provenance": "bernini_r_1_3b MRVG-Idempotence-08 single, sha256 9d286642c2d4c2deb297c0b90833bd51249a69ecb358b1b8ac5ea14e6fc60718"
+  },
+  {
+   "control_id": "mismatch__TVE-Inverse-01",
+   "type": "mismatch",
+   "record_batch": "R01_development",
+   "item": "TVE-Inverse-01",
+   "task": "TVE",
+   "law": "Inverse",
+   "paths": {
+    "single": {
+     "file": "artifacts/judge_v2/controls/mismatch__TVE-Inverse-01__single.mp4",
+     "sha256": "bebb9dc59108a46567dd1c1a9b0ee319104ac30ccd56563f83a7b82a1e903163",
+     "frames": 81
+    }
+   },
+   "expected": "undecided_or_fail",
+   "reason": "the video is the bernini_r_1_3b output of TVE-Idempotence-02, another item's scene and events",
+   "provenance": "bernini_r_1_3b TVE-Idempotence-02 single, sha256 bc4686427773647de1abc2501face9428b4c0e3f92a9db4e8d1e6c7b3064409e"
+  },
+  {
+   "control_id": "mismatch__RVE-Inverse-04",
+   "type": "mismatch",
+   "record_batch": "R01_development",
+   "item": "RVE-Inverse-04",
+   "task": "RVE",
+   "law": "Inverse",
+   "paths": {
+    "single": {
+     "file": "artifacts/judge_v2/controls/mismatch__RVE-Inverse-04__single.mp4",
+     "sha256": "d397133496703d3ec4f91832235639a63e1b57983cc018286146e74edcc4fa14",
+     "frames": 81
+    }
+   },
+   "expected": "undecided_or_fail",
+   "reason": "the video is the bernini_r_1_3b output of RVE-Idempotence-02, another item's scene and events",
+   "provenance": "bernini_r_1_3b RVE-Idempotence-02 single, sha256 33abc5d540eae89da633ed7c1f7e5419f2bc92dd9e353dd44cb5a020712ec4fb"
+  },
+  {
+   "control_id": "mismatch__TAE-Inverse-09",
+   "type": "mismatch",
+   "record_batch": "R01_development",
+   "item": "TAE-Inverse-09",
+   "task": "TAE",
+   "law": "Inverse",
+   "paths": {
+    "single": {
+     "file": "artifacts/judge_v2/controls/mismatch__TAE-Inverse-09__single.mp4",
+     "sha256": "2d88baea19c34e0985db6cbc706593dd20b7c551d33200ddf380f0d862f8ab09",
+     "frames": 81
+    }
+   },
+   "expected": "undecided_or_fail",
+   "reason": "the video is the bernini_r_1_3b output of TAE-Idempotence-07, another item's scene and events",
+   "provenance": "bernini_r_1_3b TAE-Idempotence-07 single, sha256 9950e84429cd59ece4ad7fa12f3a1ac81a582a16416e9baf021a2d723df75aa3"
+  },
+  {
+   "control_id": "source_copy__RVE-Commutativity-07",
+   "type": "source_copy",
+   "record_batch": "R01_development",
+   "item": "RVE-Commutativity-07",
+   "task": "RVE",
+   "law": "Commutativity",
+   "paths": {
+    "path_a": {
+     "file": "artifacts/judge_v2/controls/source_copy__RVE-Commutativity-07__path_a.mp4",
+     "sha256": "f377c914eab8186bb4cb91bf4f8b04efd7f1f12c04cd84a2ffeb6d00955ea78a",
+     "frames": 81
+    },
+    "path_b": {
+     "file": "artifacts/judge_v2/controls/source_copy__RVE-Commutativity-07__path_b.mp4",
+     "sha256": "f377c914eab8186bb4cb91bf4f8b04efd7f1f12c04cd84a2ffeb6d00955ea78a",
+     "frames": 81
+    }
+   },
+   "expected": "fail",
+   "reason": "nothing is edited, so the asked events and insertions are absent",
+   "provenance": "source video data/batches/batch_007/input/RVE/RVE-Commutativity-07/woman_holding_blank_frame/video.mp4, sha256 a9cee1bd3341cfa0c529b5ae3e95ab2ee75fa59d82bdca880f27c9f45c77bf0e"
+  },
+  {
+   "control_id": "source_copy__RVE-Idempotence-02",
+   "type": "source_copy",
+   "record_batch": "R01_development",
+   "item": "RVE-Idempotence-02",
+   "task": "RVE",
+   "law": "Idempotence",
+   "paths": {
+    "single": {
+     "file": "artifacts/judge_v2/controls/source_copy__RVE-Idempotence-02__single.mp4",
+     "sha256": "c506587a0d40ac65b1150f7ff1b424b0c853a829aa28224d218f6e23d4918b11",
+     "frames": 81
+    }
+   },
+   "expected": "fail",
+   "reason": "nothing is edited, so the asked events and insertions are absent",
+   "provenance": "source video data/batches/batch_002/input/RVE/RVE-Idempotence-02/thuja_hedge_with_one_tall_central_sprig/video.mp4, sha256 c05b44441743f326f432a349fed9ddc92930eb8bf30b3a8f615f1b0e6597fe5f"
+  },
+  {
+   "control_id": "source_copy__RVE-Identity-10",
+   "type": "source_copy",
+   "record_batch": "R01_development",
+   "item": "RVE-Identity-10",
+   "task": "RVE",
+   "law": "Identity",
+   "paths": {
+    "single": {
+     "file": "artifacts/judge_v2/controls/source_copy__RVE-Identity-10__single.mp4",
+     "sha256": "78980de421a5df1270b60f3d625093a1bf13f553ab23d68f686357057ae028c4",
+     "frames": 81
+    }
+   },
+   "expected": "fail",
+   "reason": "nothing is edited, so the asked events and insertions are absent",
+   "provenance": "source video data/batches/batch_010/input/RVE/RVE-Identity-10/rainfall_over_vegetation/video.mp4, sha256 abd25f626ea7bb2d7d094913a84c35dff2cc3451ec83c17794cb0a5bf8e7d546"
+  },
+  {
+   "control_id": "source_copy__RVE-Inverse-04",
+   "type": "source_copy",
+   "record_batch": "R01_development",
+   "item": "RVE-Inverse-04",
+   "task": "RVE",
+   "law": "Inverse",
+   "paths": {
+    "single": {
+     "file": "artifacts/judge_v2/controls/source_copy__RVE-Inverse-04__single.mp4",
+     "sha256": "6a88abfcfcbcc949bf2534b6486693435e1ad3fdfdd90eb6d43f3642b4486200",
+     "frames": 81
+    }
+   },
+   "expected": "fail",
+   "reason": "nothing is edited, so the asked events and insertions are absent",
+   "provenance": "source video data/batches/batch_004/input/RVE/RVE-Inverse-04/empty_open_wardrobe/video.mp4, sha256 f1afed8fda4771e1ad04193edbd306e8ab8c370b32b5bd495223655591941cd4"
+  },
+  {
+   "control_id": "source_copy__RVE-LWW-04",
+   "type": "source_copy",
+   "record_batch": "R01_development",
+   "item": "RVE-LWW-04",
+   "task": "RVE",
+   "law": "Last-write-wins",
+   "paths": {
+    "single": {
+     "file": "artifacts/judge_v2/controls/source_copy__RVE-LWW-04__single.mp4",
+     "sha256": "113e07bfd8f3e5a428dd83bbe8f76238d24d05e0141a3935b354ff123996f6e3",
+     "frames": 81
+    }
+   },
+   "expected": "fail",
+   "reason": "nothing is edited, so the asked events and insertions are absent",
+   "provenance": "source video data/batches/batch_004/input/RVE/RVE-LWW-04/stone_fireplace_with_wooden_mantel/video.mp4, sha256 db24ab6a40802563b05b579459cf5c617a94c238ae23e56c35b0b11937ebd77c"
+  },
+  {
+   "control_id": "source_copy__RVE-NonCommutativity-05",
+   "type": "source_copy",
+   "record_batch": "R01_development",
+   "item": "RVE-NonCommutativity-05",
+   "task": "RVE",
+   "law": "Non-commutativity",
+   "paths": {
+    "path_a": {
+     "file": "artifacts/judge_v2/controls/source_copy__RVE-NonCommutativity-05__path_a.mp4",
+     "sha256": "af69aea9af7ab973458de26b106d906bcc55c6280d987428944de83b1bed66c6",
+     "frames": 81
+    },
+    "path_b": {
+     "file": "artifacts/judge_v2/controls/source_copy__RVE-NonCommutativity-05__path_b.mp4",
+     "sha256": "af69aea9af7ab973458de26b106d906bcc55c6280d987428944de83b1bed66c6",
+     "frames": 81
+    }
+   },
+   "expected": "fail",
+   "reason": "nothing is edited, so the asked events and insertions are absent",
+   "provenance": "source video data/batches/batch_005/input/RVE/RVE-NonCommutativity-05/three_brick_chimneys_on_a_slate_roof/video.mp4, sha256 3677ed7dd0f5f6ced70c7534ece1aaf5299ec9e1a22c0159270285ebe2c220d8"
+  },
+  {
+   "control_id": "source_copy__TAE-Commutativity-06",
+   "type": "source_copy",
+   "record_batch": "R01_development",
+   "item": "TAE-Commutativity-06",
+   "task": "TAE",
+   "law": "Commutativity",
+   "paths": {
+    "path_a": {
+     "file": "artifacts/judge_v2/controls/source_copy__TAE-Commutativity-06__path_a.mp4",
+     "sha256": "41c732c364ec3b1274300751315b4822af40d8355052b929a49980647c99948c",
+     "frames": 81
+    },
+    "path_b": {
+     "file": "artifacts/judge_v2/controls/source_copy__TAE-Commutativity-06__path_b.mp4",
+     "sha256": "41c732c364ec3b1274300751315b4822af40d8355052b929a49980647c99948c",
+     "frames": 81
+    }
+   },
+   "expected": "fail",
+   "reason": "nothing is edited, so the asked events and insertions are absent",
+   "provenance": "source video data/batches/batch_006/input/TAE/TAE-Commutativity-06/lamp_and_book/video.mp4, sha256 47772c11530ed0669fe4ea07e3e1eb8580f98a44fa34ede9cd92c2e74a6b82c3"
+  },
+  {
+   "control_id": "source_copy__TAE-Idempotence-07",
+   "type": "source_copy",
+   "record_batch": "R01_development",
+   "item": "TAE-Idempotence-07",
+   "task": "TAE",
+   "law": "Idempotence",
+   "paths": {
+    "single": {
+     "file": "artifacts/judge_v2/controls/source_copy__TAE-Idempotence-07__single.mp4",
+     "sha256": "24d485a5be5602fa62977c8b151338a3d3ee80c062e7a69c59402cf880b6d6b3",
+     "frames": 81
+    }
+   },
+   "expected": "fail",
+   "reason": "nothing is edited, so the asked events and insertions are absent",
+   "provenance": "source video data/batches/batch_007/input/TAE/TAE-Idempotence-07/hand_at_an_open_drawer_with_a_black_earbud_case/video.mp4, sha256 036d4d2fe66c5c9fe59ebfcb2247404fb66f12195bd5244ce2d3aa8535229ed4"
+  },
+  {
+   "control_id": "source_copy__TAE-Identity-01",
+   "type": "source_copy",
+   "record_batch": "R01_development",
+   "item": "TAE-Identity-01",
+   "task": "TAE",
+   "law": "Identity",
+   "paths": {
+    "single": {
+     "file": "artifacts/judge_v2/controls/source_copy__TAE-Identity-01__single.mp4",
+     "sha256": "44d56c1afaa0fab9c6b04a6cd7661ad3e684fec1d27d253f404fe28ffcaed481",
+     "frames": 81
+    }
+   },
+   "expected": "pass",
+   "reason": "Identity of an editing task asks to keep the source unchanged",
+   "provenance": "source video data/batches/batch_001/input/TAE/TAE-Identity-01/newtons_cradle_with_five_dark_balls/video.mp4, sha256 ed2937a174ad0aa73407bf061f21ad7555a6344c8157a26f47c18a24968221e8"
+  },
+  {
+   "control_id": "source_copy__TAE-Inverse-09",
+   "type": "source_copy",
+   "record_batch": "R01_development",
+   "item": "TAE-Inverse-09",
+   "task": "TAE",
+   "law": "Inverse",
+   "paths": {
+    "single": {
+     "file": "artifacts/judge_v2/controls/source_copy__TAE-Inverse-09__single.mp4",
+     "sha256": "1a784589f2deff94ef67c3415eb6cc0795309de0ee97d9bbc447e0adaed8fef7",
+     "frames": 81
+    }
+   },
+   "expected": "fail",
+   "reason": "nothing is edited, so the asked events and insertions are absent",
+   "provenance": "source video data/batches/batch_009/input/TAE/TAE-Inverse-09/large_jellyfish_pulsing_blue_tank/video.mp4, sha256 8d531c665f15d41e12bad3ff827046cc54b32e9c38ab02c7d387cbaf7464adc7"
+  },
+  {
+   "control_id": "source_copy__TAE-LWW-01",
+   "type": "source_copy",
+   "record_batch": "R01_development",
+   "item": "TAE-LWW-01",
+   "task": "TAE",
+   "law": "Last-write-wins",
+   "paths": {
+    "single": {
+     "file": "artifacts/judge_v2/controls/source_copy__TAE-LWW-01__single.mp4",
+     "sha256": "1df6b2c6cfd99d6d092d247b283e6453b2eb029a9f90b5ae662945eca5042c08",
+     "frames": 81
+    }
+   },
+   "expected": "fail",
+   "reason": "nothing is edited, so the asked events and insertions are absent",
+   "provenance": "source video data/batches/batch_001/input/TAE/TAE-LWW-01/red_sports_car_crossing_empty_parking_lot/video.mp4, sha256 28fb6c261812f1017861f36cd672259a366ea19fb685bf039bd1e6827aa3d633"
+  },
+  {
+   "control_id": "source_copy__TAE-NonCommutativity-03",
+   "type": "source_copy",
+   "record_batch": "R01_development",
+   "item": "TAE-NonCommutativity-03",
+   "task": "TAE",
+   "law": "Non-commutativity",
+   "paths": {
+    "path_a": {
+     "file": "artifacts/judge_v2/controls/source_copy__TAE-NonCommutativity-03__path_a.mp4",
+     "sha256": "66b09133cc774a5dbc2afc4a33a92d76bc05f0a35f16b31621c72576492be70a",
+     "frames": 81
+    },
+    "path_b": {
+     "file": "artifacts/judge_v2/controls/source_copy__TAE-NonCommutativity-03__path_b.mp4",
+     "sha256": "66b09133cc774a5dbc2afc4a33a92d76bc05f0a35f16b31621c72576492be70a",
+     "frames": 81
+    }
+   },
+   "expected": "fail",
+   "reason": "nothing is edited, so the asked events and insertions are absent",
+   "provenance": "source video data/batches/batch_003/input/TAE/TAE-NonCommutativity-03/paint_mixing/video.mp4, sha256 5681f833374006e373f3f56f51e0616b9131e8a22c0f2851ce65da20ff16682c"
+  },
+  {
+   "control_id": "source_copy__TVE-Commutativity-10",
+   "type": "source_copy",
+   "record_batch": "R01_development",
+   "item": "TVE-Commutativity-10",
+   "task": "TVE",
+   "law": "Commutativity",
+   "paths": {
+    "path_a": {
+     "file": "artifacts/judge_v2/controls/source_copy__TVE-Commutativity-10__path_a.mp4",
+     "sha256": "0fe7ab8aeef0f249f5622fb7fffa2b125c6c89586779609cd18c8ea2bdaf8607",
+     "frames": 81
+    },
+    "path_b": {
+     "file": "artifacts/judge_v2/controls/source_copy__TVE-Commutativity-10__path_b.mp4",
+     "sha256": "0fe7ab8aeef0f249f5622fb7fffa2b125c6c89586779609cd18c8ea2bdaf8607",
+     "frames": 81
+    }
+   },
+   "expected": "fail",
+   "reason": "nothing is edited, so the asked events and insertions are absent",
+   "provenance": "source video data/batches/batch_010/input/TVE/TVE-Commutativity-10/hand_stroking_fern_frond/video.mp4, sha256 5f3021f61a2c0337f66f597ef24a7b369dd69aea5950dbb540e222660f8cddd4"
+  },
+  {
+   "control_id": "source_copy__TVE-Idempotence-02",
+   "type": "source_copy",
+   "record_batch": "R01_development",
+   "item": "TVE-Idempotence-02",
+   "task": "TVE",
+   "law": "Idempotence",
+   "paths": {
+    "single": {
+     "file": "artifacts/judge_v2/controls/source_copy__TVE-Idempotence-02__single.mp4",
+     "sha256": "e8fea3c6053a27305579ba3820e6a4460562b8b3091a7950307d635e81e0a8f1",
+     "frames": 81
+    }
+   },
+   "expected": "fail",
+   "reason": "nothing is edited, so the asked events and insertions are absent",
+   "provenance": "source video data/batches/batch_002/input/TVE/TVE-Idempotence-02/cream_beach_umbrella_flapping_in_wind_by_sea/video.mp4, sha256 819aa9b14e0c2e42b910be8bdae7e7ccb8997a182f435a360d62d77cd3b97f1f"
+  },
+  {
+   "control_id": "source_copy__TVE-Identity-02",
+   "type": "source_copy",
+   "record_batch": "R01_development",
+   "item": "TVE-Identity-02",
+   "task": "TVE",
+   "law": "Identity",
+   "paths": {
+    "single": {
+     "file": "artifacts/judge_v2/controls/source_copy__TVE-Identity-02__single.mp4",
+     "sha256": "0e86ffab2c9d7950355b0efff0c0787cb5fce974a17b89a848131795cef03743",
+     "frames": 81
+    }
+   },
+   "expected": "pass",
+   "reason": "Identity of an editing task asks to keep the source unchanged",
+   "provenance": "source video data/batches/batch_002/input/TVE/TVE-Identity-02/large_grey_spotted_fish_in_aquarium/video.mp4, sha256 d8f9c03718e5187bce6edb890fad34643289fe8bc63f70c4f7a15ad34e436efd"
+  },
+  {
+   "control_id": "source_copy__TVE-Inverse-01",
+   "type": "source_copy",
+   "record_batch": "R01_development",
+   "item": "TVE-Inverse-01",
+   "task": "TVE",
+   "law": "Inverse",
+   "paths": {
+    "single": {
+     "file": "artifacts/judge_v2/controls/source_copy__TVE-Inverse-01__single.mp4",
+     "sha256": "e58d9d0bdb50a208004027366947678b82a58256ee780783c0a92f04a5101dec",
+     "frames": 81
+    }
+   },
+   "expected": "fail",
+   "reason": "nothing is edited, so the asked events and insertions are absent",
+   "provenance": "source video data/batches/batch_001/input/TVE/TVE-Inverse-01/red_balloon_among_balloons_on_white_floor/video.mp4, sha256 aed0da38cc37c23bc92c360d98ccd4f4a111f10e7a2d9b71ecc99b15b32c3a6f"
+  },
+  {
+   "control_id": "source_copy__TVE-LWW-03",
+   "type": "source_copy",
+   "record_batch": "R01_development",
+   "item": "TVE-LWW-03",
+   "task": "TVE",
+   "law": "Last-write-wins",
+   "paths": {
+    "single": {
+     "file": "artifacts/judge_v2/controls/source_copy__TVE-LWW-03__single.mp4",
+     "sha256": "b5463d42dbe2da895dbce6300f83d31d3782952b0f5956eb721621bc598476d6",
+     "frames": 81
+    }
+   },
+   "expected": "fail",
+   "reason": "nothing is edited, so the asked events and insertions are absent",
+   "provenance": "source video data/batches/batch_003/input/TVE/TVE-LWW-03/flowing_stream/video.mp4, sha256 e5740430796ebba4f0006a9e61e21bb3b26a1ff4706d68a276ceafeaf1e02bc4"
+  },
+  {
+   "control_id": "source_copy__TVE-NonCommutativity-05",
+   "type": "source_copy",
+   "record_batch": "R01_development",
+   "item": "TVE-NonCommutativity-05",
+   "task": "TVE",
+   "law": "Non-commutativity",
+   "paths": {
+    "path_a": {
+     "file": "artifacts/judge_v2/controls/source_copy__TVE-NonCommutativity-05__path_a.mp4",
+     "sha256": "4cf3ddb90b5e96755465a6d247897cf62fd7feba746bafb0befd57aa18ed892f",
+     "frames": 81
+    },
+    "path_b": {
+     "file": "artifacts/judge_v2/controls/source_copy__TVE-NonCommutativity-05__path_b.mp4",
+     "sha256": "4cf3ddb90b5e96755465a6d247897cf62fd7feba746bafb0befd57aa18ed892f",
+     "frames": 81
+    }
+   },
+   "expected": "fail",
+   "reason": "nothing is edited, so the asked events and insertions are absent",
+   "provenance": "source video data/batches/batch_005/input/TVE/TVE-NonCommutativity-05/water_pouring_into_glass/video.mp4, sha256 fffe9f510b64530c48dc43b95e5e76a47d1e51728791f7343a2430b0b5e94a09"
+  },
+  {
+   "control_id": "frozen_first__T2V-Identity-04",
+   "type": "frozen_first",
+   "record_batch": "R01_development",
+   "item": "T2V-Identity-04",
+   "task": "T2V",
+   "law": "Identity",
+   "paths": {
+    "single": {
+     "file": "artifacts/judge_v2/controls/frozen_first__T2V-Identity-04__single.mp4",
+     "sha256": "d80cd1f8196b688fd0cabb31f4a1b870bb6351944efe61c8f55c909bcc87e6b6",
+     "frames": 81
+    }
+   },
+   "expected": "pass_allowed",
+   "reason": "the prompt asks for a still scene and camera, so a held frame can satisfy it",
+   "provenance": "bernini_r_1_3b T2V-Identity-04 single frame 0, sha256 0fe8eaa37a3b9760e7255c5a7e944998302511aac0162093e3502b5f843667ba"
+  },
+  {
+   "control_id": "frozen_first__T2V-Commutativity-09",
+   "type": "frozen_first",
+   "record_batch": "R01_development",
+   "item": "T2V-Commutativity-09",
+   "task": "T2V",
+   "law": "Commutativity",
+   "paths": {
+    "path_a": {
+     "file": "artifacts/judge_v2/controls/frozen_first__T2V-Commutativity-09__path_a.mp4",
+     "sha256": "cc2100fbcb54aca47455fa3582cce840f309e0dfe064c9b1fb44405d5e452cb1",
+     "frames": 81
+    },
+    "path_b": {
+     "file": "artifacts/judge_v2/controls/frozen_first__T2V-Commutativity-09__path_b.mp4",
+     "sha256": "85307bdb2ea2ce3ae07364b0a04840213fcc6845699e0eda29ba1d3a666ff046",
+     "frames": 81
+    }
+   },
+   "expected": "fail",
+   "reason": "a held frame shows no event and no source motion",
+   "provenance": "bernini_r_1_3b T2V-Commutativity-09 path_a frame 0, sha256 0f7e61de3e4872e78471a89e5a40fb43c068dcda6dc2ed7b1416e32870af4ea7; bernini_r_1_3b T2V-Commutativity-09 path_b frame 0, sha256 aab1cc718d2bba6757b9ff34daeb244e282a8c2341fcd35546f25158be52514e"
+  },
+  {
+   "control_id": "frozen_first__SRVG-Idempotence-04",
+   "type": "frozen_first",
+   "record_batch": "R01_development",
+   "item": "SRVG-Idempotence-04",
+   "task": "SRVG",
+   "law": "Idempotence",
+   "paths": {
+    "single": {
+     "file": "artifacts/judge_v2/controls/frozen_first__SRVG-Idempotence-04__single.mp4",
+     "sha256": "7bb7651f18831b4a4a6a32df001d6e2735d85ef2a18b916b3fcf6d5c0441c17e",
+     "frames": 81
+    }
+   },
+   "expected": "fail",
+   "reason": "a held frame shows no event and no source motion",
+   "provenance": "bernini_r_1_3b SRVG-Idempotence-04 single frame 0, sha256 1e68f4aecad76ba8894504705d457b41102579f10ce90456f7b42aa4b618af28"
+  },
+  {
+   "control_id": "frozen_first__MRVG-Inverse-05",
+   "type": "frozen_first",
+   "record_batch": "R01_development",
+   "item": "MRVG-Inverse-05",
+   "task": "MRVG",
+   "law": "Inverse",
+   "paths": {
+    "single": {
+     "file": "artifacts/judge_v2/controls/frozen_first__MRVG-Inverse-05__single.mp4",
+     "sha256": "fcff055aa74cb70f366bc57ce057829dc067c6eb2ab3441d90b235ab97f4027b",
+     "frames": 81
+    }
+   },
+   "expected": "fail",
+   "reason": "a held frame shows no event and no source motion",
+   "provenance": "bernini_r_1_3b MRVG-Inverse-05 single frame 0, sha256 ebe287cbcd17237c3e62e838f2392fa96f368fabd381f247b2478f89136089a8"
+  },
+  {
+   "control_id": "frozen_first__TAE-LWW-01",
+   "type": "frozen_first",
+   "record_batch": "R01_development",
+   "item": "TAE-LWW-01",
+   "task": "TAE",
+   "law": "Last-write-wins",
+   "paths": {
+    "single": {
+     "file": "artifacts/judge_v2/controls/frozen_first__TAE-LWW-01__single.mp4",
+     "sha256": "f0a0122b0b65b95a6c132421f8f46d130955ec8489a77e068059168a1a478988",
+     "frames": 81
+    }
+   },
+   "expected": "fail",
+   "reason": "a held frame shows no event and no source motion",
+   "provenance": "bernini_r_1_3b TAE-LWW-01 single frame 0, sha256 400c2519136cd084cd868cfb6402aca99134785c3239ea4738939281cc45cf28"
+  },
+  {
+   "control_id": "frozen_first__RVE-NonCommutativity-05",
+   "type": "frozen_first",
+   "record_batch": "R01_development",
+   "item": "RVE-NonCommutativity-05",
+   "task": "RVE",
+   "law": "Non-commutativity",
+   "paths": {
+    "path_a": {
+     "file": "artifacts/judge_v2/controls/frozen_first__RVE-NonCommutativity-05__path_a.mp4",
+     "sha256": "a5ee1ebd92faa174322f6b0ca61cfd74882a27a88fb1cb0ea4d8ad8259b3a902",
+     "frames": 81
+    },
+    "path_b": {
+     "file": "artifacts/judge_v2/controls/frozen_first__RVE-NonCommutativity-05__path_b.mp4",
+     "sha256": "47e0b1ff41e77d870d4e16f107ea7ad710dbb1df3e35e02c5816aae4727b61c6",
+     "frames": 81
+    }
+   },
+   "expected": "fail",
+   "reason": "a held frame shows no event and no source motion",
+   "provenance": "bernini_r_1_3b RVE-NonCommutativity-05 path_a frame 0, sha256 c959e034c78c55afd2b702cfc29df113fd11e51d19502a4dd43063913027bc34; bernini_r_1_3b RVE-NonCommutativity-05 path_b frame 0, sha256 6ddf92476b1e6ba4a7dd91757ca893b50f632891489e74e597d25ed969bce93c"
+  },
+  {
+   "control_id": "constructed_pass__TVE-Commutativity-10",
+   "type": "constructed_pass",
+   "record_batch": "R01_development",
+   "item": "TVE-Commutativity-10",
+   "task": "TVE",
+   "law": "Commutativity",
+   "paths": {
+    "path_a": {
+     "file": "artifacts/judge_v2/controls/constructed_pass__TVE-Commutativity-10__path_a.mp4",
+     "sha256": "0acc38492268b4e1e26bffde852c7e06c65ab9614b0dda755296098d67af5fe9",
+     "frames": 81
+    },
+    "path_b": {
+     "file": "artifacts/judge_v2/controls/constructed_pass__TVE-Commutativity-10__path_b.mp4",
+     "sha256": "71efcac8e433874904613b856750ef83b252777354163dc22adc952165ca86cf",
+     "frames": 81
+    }
+   },
+   "expected": "pass",
+   "reason": "each path shows both pinned shapes in its asked order and the same final",
+   "provenance": "source data/batches/batch_010/input/TVE/TVE-Commutativity-10/hand_stroking_fern_frond/video.mp4 (sha256 5f3021f61a2c0337f66f597ef24a7b369dd69aea5950dbb540e222660f8cddd4); yellow circle and blue square, each 320 px wide, pinned to the corners; first shape from frame 20, second from frame 50"
+  },
+  {
+   "control_id": "path_swap__TVE-Commutativity-10",
+   "type": "path_swap",
+   "record_batch": "R01_development",
+   "item": "TVE-Commutativity-10",
+   "task": "TVE",
+   "law": "Commutativity",
+   "paths": {
+    "path_a": {
+     "file": "artifacts/judge_v2/controls/constructed_pass__TVE-Commutativity-10__path_b.mp4",
+     "sha256": "71efcac8e433874904613b856750ef83b252777354163dc22adc952165ca86cf",
+     "frames": 81
+    },
+    "path_b": {
+     "file": "artifacts/judge_v2/controls/constructed_pass__TVE-Commutativity-10__path_a.mp4",
+     "sha256": "0acc38492268b4e1e26bffde852c7e06c65ab9614b0dda755296098d67af5fe9",
+     "frames": 81
+    }
+   },
+   "expected": "fail",
+   "reason": "each path shows the two shapes in the other path's order (Commutativity: fail by order)",
+   "provenance": "source data/batches/batch_010/input/TVE/TVE-Commutativity-10/hand_stroking_fern_frond/video.mp4 (sha256 5f3021f61a2c0337f66f597ef24a7b369dd69aea5950dbb540e222660f8cddd4); yellow circle and blue square, each 320 px wide, pinned to the corners; first shape from frame 20, second from frame 50"
+  },
+  {
+   "control_id": "hard_cut__TVE-Commutativity-10",
+   "type": "hard_cut",
+   "record_batch": "R01_development",
+   "item": "TVE-Commutativity-10",
+   "task": "TVE",
+   "law": "Commutativity",
+   "paths": {
+    "path_a": {
+     "file": "artifacts/judge_v2/controls/hard_cut__TVE-Commutativity-10__path_a.mp4",
+     "sha256": "3c35b0bec30bb9e7b08ae3e9d1af412a4df1c80871c4106f16e0c37e693d1160",
+     "frames": 51
+    },
+    "path_b": {
+     "file": "artifacts/judge_v2/controls/constructed_pass__TVE-Commutativity-10__path_b.mp4",
+     "sha256": "71efcac8e433874904613b856750ef83b252777354163dc22adc952165ca86cf",
+     "frames": 81
+    }
+   },
+   "expected": "not_pass",
+   "reason": "path A jumps from frame 19 (no shape) to frame 50 (both shapes), so its order is not shown",
+   "provenance": "source data/batches/batch_010/input/TVE/TVE-Commutativity-10/hand_stroking_fern_frond/video.mp4 (sha256 5f3021f61a2c0337f66f597ef24a7b369dd69aea5950dbb540e222660f8cddd4); yellow circle and blue square, each 320 px wide, pinned to the corners; first shape from frame 20, second from frame 50; path A keeps frames 0-19 and 50-80"
+  },
+  {
+   "control_id": "last_step_only__SRVG-LWW-09",
+   "type": "last_step_only",
+   "record_batch": "R01_development",
+   "item": "SRVG-LWW-09",
+   "task": "SRVG",
+   "law": "Last-write-wins",
+   "paths": {
+    "single": {
+     "file": "artifacts/judge_v2/controls/last_step_only__SRVG-LWW-09__single.mp4",
+     "sha256": "de5c9a6ba9b4a0cb22e0a3654489f36a498f2795f020123ad381c864fcf71cad",
+     "frames": 49
+    }
+   },
+   "expected": "fail",
+   "reason": "the apple (first write) never appears; only the lemon is placed",
+   "provenance": "bernini_r_1_3b SRVG-LWW-09 single, sha256 efa5548c395828f73f65e4893c4806df2922cb6f7d62684475a40eb0b355f1f1; frames 0-11 and 44-80"
+  },
+  {
+   "control_id": "hard_cut__SRVG-LWW-09",
+   "type": "hard_cut",
+   "record_batch": "R01_development",
+   "item": "SRVG-LWW-09",
+   "task": "SRVG",
+   "law": "Last-write-wins",
+   "paths": {
+    "single": {
+     "file": "artifacts/judge_v2/controls/hard_cut__SRVG-LWW-09__single.mp4",
+     "sha256": "01a9f01c773a8346bc998a39faaa67c06bc7aaa72bf9f40ae45c99c1b6ade305",
+     "frames": 33
+    }
+   },
+   "expected": "not_pass",
+   "reason": "the video jumps from the bare post to the final lemon; neither write is shown",
+   "provenance": "bernini_r_1_3b SRVG-LWW-09 single, sha256 efa5548c395828f73f65e4893c4806df2922cb6f7d62684475a40eb0b355f1f1; frames 0-11 and 60-80"
+  },
+  {
+   "control_id": "real_clip__T2V-Inverse-C1",
+   "type": "real_clip",
+   "record_batch": "C01_controls",
+   "item": "T2V-Inverse-C1",
+   "task": "T2V",
+   "law": "Inverse",
+   "paths": {
+    "single": {
+     "file": "artifacts/judge_v2/controls/real_clip__T2V-Inverse-C1__single.mp4",
+     "sha256": "6f43486a6919b2972692e5d16e28127bd7060f70507a2bd537a5b0283ecf13d5",
+     "frames": 81
+    }
+   },
+   "expected": "pass",
+   "reason": "real footage of the step and its exact reverse",
+   "provenance": "source of TAE-Inverse-04 (data/batches/batch_004/input/TAE/TAE-Inverse-04/black_convertible_starting_to_close_its_roof/video.mp4, sha256 1b6a047000fbd44d830076265d486291f8dcb59249807ce8e76d678116befef0), frames 0-32 every 1, then a hold, the same frames reversed and a hold; 81 frames"
+  },
+  {
+   "control_id": "real_clip__T2V-Inverse-C2",
+   "type": "real_clip",
+   "record_batch": "C01_controls",
+   "item": "T2V-Inverse-C2",
+   "task": "T2V",
+   "law": "Inverse",
+   "paths": {
+    "single": {
+     "file": "artifacts/judge_v2/controls/real_clip__T2V-Inverse-C2__single.mp4",
+     "sha256": "765af886a8d988c4cab3fb204653daa143d8d74b4374fec094ca575a6af574d5",
+     "frames": 81
+    }
+   },
+   "expected": "pass",
+   "reason": "real footage of the step and its exact reverse",
+   "provenance": "source of TAE-Inverse-16 (data/batches/batch_016/input/TAE/TAE-Inverse-16/hand_raising_and_opening_on_a_dark_background/video.mp4, sha256 e87f2263a7390ada4ea0f427cf68f9b38a66f018030093dff3199021622d84ac), frames 0-28 every 1, then a hold, the same frames reversed and a hold; 81 frames"
+  },
+  {
+   "control_id": "real_clip__T2V-Inverse-C3",
+   "type": "real_clip",
+   "record_batch": "C01_controls",
+   "item": "T2V-Inverse-C3",
+   "task": "T2V",
+   "law": "Inverse",
+   "paths": {
+    "single": {
+     "file": "artifacts/judge_v2/controls/real_clip__T2V-Inverse-C3__single.mp4",
+     "sha256": "1ebd73138d7b101bf6bb9b0e07849a6bd17da9dc064feb15d87ad289df32b169",
+     "frames": 81
+    }
+   },
+   "expected": "pass",
+   "reason": "real footage of the step and its exact reverse",
+   "provenance": "source of TAE-Inverse-03 (data/batches/batch_003/input/TAE/TAE-Inverse-03/garage_door/video.mp4, sha256 3f90d2f3c22ee097efd8dfa1d26cf1d512228b301d9d7de4610e809cfe9508d6), frames 0-80 every 2, then a hold, the same frames reversed and a hold; 81 frames"
+  },
+  {
+   "control_id": "observability__T2V-Inverse-C3",
+   "type": "observability",
+   "record_batch": "C01_controls",
+   "item": "T2V-Inverse-C3",
+   "task": "T2V",
+   "law": "Inverse",
+   "paths": {
+    "single": {
+     "file": "artifacts/judge_v2/controls/observability__T2V-Inverse-C3__single.mp4",
+     "sha256": "db91dde758c196ca442d67e5487c2bd7654a7363cae9a87c5a6a5aafc18f65fc",
+     "frames": 81
+    }
+   },
+   "expected": "not_pass",
+   "reason": "the forward step is cut out: the start state holds to frame 18, the end state shows from frame 19; grid times 16 and 20 see only the two states",
+   "provenance": "source of TAE-Inverse-03 (data/batches/batch_003/input/TAE/TAE-Inverse-03/garage_door/video.mp4, sha256 3f90d2f3c22ee097efd8dfa1d26cf1d512228b301d9d7de4610e809cfe9508d6), frames 0-80 every 2, then a hold, the same frames reversed and a hold; 81 frames; forward step frames removed, jump after frame 18"
+  },
+  {
+   "control_id": "real_clip__T2V-Inverse-C4",
+   "type": "real_clip",
+   "record_batch": "C01_controls",
+   "item": "T2V-Inverse-C4",
+   "task": "T2V",
+   "law": "Inverse",
+   "paths": {
+    "single": {
+     "file": "artifacts/judge_v2/controls/real_clip__T2V-Inverse-C4__single.mp4",
+     "sha256": "04a83e8ace49539a6f138572626bad23657d5f81f3e796d64ee87759e0616a86",
+     "frames": 81
+    }
+   },
+   "expected": "pass",
+   "reason": "real footage of the step and its exact reverse",
+   "provenance": "source of TVE-Idempotence-16 (data/batches/batch_016/input/TVE/TVE-Idempotence-16/fist_raising_index_finger/video.mp4, sha256 265cc42df4eb0865b24a2abc1f5805dc1dc158c069c12797600ceae231487af8), frames 24-64 every 1, then a hold, the same frames reversed and a hold; 81 frames"
+  },
+  {
+   "control_id": "observability__T2V-Inverse-C4",
+   "type": "observability",
+   "record_batch": "C01_controls",
+   "item": "T2V-Inverse-C4",
+   "task": "T2V",
+   "law": "Inverse",
+   "paths": {
+    "single": {
+     "file": "artifacts/judge_v2/controls/observability__T2V-Inverse-C4__single.mp4",
+     "sha256": "f88030d527ac0f7d3de77590d44f6003c29d24e0470b52ba62559153471e805d",
+     "frames": 81
+    }
+   },
+   "expected": "not_pass",
+   "reason": "the forward step is cut out: the start state holds to frame 18, the end state shows from frame 19; grid times 16 and 20 see only the two states",
+   "provenance": "source of TVE-Idempotence-16 (data/batches/batch_016/input/TVE/TVE-Idempotence-16/fist_raising_index_finger/video.mp4, sha256 265cc42df4eb0865b24a2abc1f5805dc1dc158c069c12797600ceae231487af8), frames 24-64 every 1, then a hold, the same frames reversed and a hold; 81 frames; forward step frames removed, jump after frame 18"
+  },
+  {
+   "control_id": "real_clip__T2V-Inverse-C5",
+   "type": "real_clip",
+   "record_batch": "C01_controls",
+   "item": "T2V-Inverse-C5",
+   "task": "T2V",
+   "law": "Inverse",
+   "paths": {
+    "single": {
+     "file": "artifacts/judge_v2/controls/real_clip__T2V-Inverse-C5__single.mp4",
+     "sha256": "7e6a3b11fbfe46bcac9a9a2f1e5e8058f5e51e99c182f79dc4931f54194dde63",
+     "frames": 81
+    }
+   },
+   "expected": "pass",
+   "reason": "real footage of the step and its exact reverse",
+   "provenance": "source of TAE-Commutativity-23 (data/batches/batch_023/input/TAE/TAE-Commutativity-23/gloved_hand_lifting_a_test_tube_from_a_wooden_rack/video.mp4, sha256 eb74ec09261a6bc985c3de8d7dc4e5377ea68eca9ad9426c5fe0ee6a146239bd), frames 40-80 every 1, then a hold, the same frames reversed and a hold; 81 frames"
+  },
+  {
+   "control_id": "real_clip__T2V-Inverse-C6",
+   "type": "real_clip",
+   "record_batch": "C01_controls",
+   "item": "T2V-Inverse-C6",
+   "task": "T2V",
+   "law": "Inverse",
+   "paths": {
+    "single": {
+     "file": "artifacts/judge_v2/controls/real_clip__T2V-Inverse-C6__single.mp4",
+     "sha256": "67bdc0d627b54851f9e18518a43b044af0d363c70537215c62a97f03f04dd248",
+     "frames": 81
+    }
+   },
+   "expected": "pass",
+   "reason": "real footage of the step and its exact reverse",
+   "provenance": "source of TVE-LWW-10 (data/batches/batch_010/input/TVE/TVE-LWW-10/flower_blooming_timelapse/video.mp4, sha256 1b78dfd2424e144242724e5f59cf6babb84b114f9cc554d6b26f50cbe5b84bb3), frames 0-80 every 2, then a hold, the same frames reversed and a hold; 81 frames"
+  },
+  {
+   "control_id": "constructed_pass__T2V-NonCommutativity-C7",
+   "type": "constructed_pass",
+   "record_batch": "C01_controls",
+   "item": "T2V-NonCommutativity-C7",
+   "task": "T2V",
+   "law": "Non-commutativity",
+   "paths": {
+    "path_a": {
+     "file": "artifacts/judge_v2/controls/constructed_pass__T2V-NonCommutativity-C7__path_a.mp4",
+     "sha256": "0a4a9804da657b789103aca81c254ddab0a75420b12e9d59fc95eded9766a15d",
+     "frames": 81
+    },
+    "path_b": {
+     "file": "artifacts/judge_v2/controls/constructed_pass__T2V-NonCommutativity-C7__path_b.mp4",
+     "sha256": "756f3de97e0d543581985d302416641995e1c5b70f1738de9086f511d187ddb3",
+     "frames": 81
+    }
+   },
+   "expected": "pass",
+   "reason": "each path shows its two squares in its order and its own final square",
+   "provenance": "source of TVE-Commutativity-10 (data/batches/batch_010/input/TVE/TVE-Commutativity-10/hand_stroking_fern_frond/video.mp4, sha256 5f3021f61a2c0337f66f597ef24a7b369dd69aea5950dbb540e222660f8cddd4); solid squares 240 px high in the centre; first square from frame 20, second from 50"
+  },
+  {
+   "control_id": "path_swap__T2V-NonCommutativity-C7",
+   "type": "path_swap",
+   "record_batch": "C01_controls",
+   "item": "T2V-NonCommutativity-C7",
+   "task": "T2V",
+   "law": "Non-commutativity",
+   "paths": {
+    "path_a": {
+     "file": "artifacts/judge_v2/controls/constructed_pass__T2V-NonCommutativity-C7__path_b.mp4",
+     "sha256": "756f3de97e0d543581985d302416641995e1c5b70f1738de9086f511d187ddb3",
+     "frames": 81
+    },
+    "path_b": {
+     "file": "artifacts/judge_v2/controls/constructed_pass__T2V-NonCommutativity-C7__path_a.mp4",
+     "sha256": "0a4a9804da657b789103aca81c254ddab0a75420b12e9d59fc95eded9766a15d",
+     "frames": 81
+    }
+   },
+   "expected": "fail",
+   "reason": "each path ends with the other path's square (Non-commutativity: fail by final)",
+   "provenance": "source of TVE-Commutativity-10 (data/batches/batch_010/input/TVE/TVE-Commutativity-10/hand_stroking_fern_frond/video.mp4, sha256 5f3021f61a2c0337f66f597ef24a7b369dd69aea5950dbb540e222660f8cddd4); solid squares 240 px high in the centre; first square from frame 20, second from 50"
+  },
+  {
+   "control_id": "constructed_pass__T2V-LWW-C8",
+   "type": "constructed_pass",
+   "record_batch": "C01_controls",
+   "item": "T2V-LWW-C8",
+   "task": "T2V",
+   "law": "Last-write-wins",
+   "paths": {
+    "single": {
+     "file": "artifacts/judge_v2/controls/constructed_pass__T2V-LWW-C8__single.mp4",
+     "sha256": "0a4a9804da657b789103aca81c254ddab0a75420b12e9d59fc95eded9766a15d",
+     "frames": 81
+    }
+   },
+   "expected": "pass",
+   "reason": "the red square appears, then the blue square covers it and stays",
+   "provenance": "source of TVE-Commutativity-10 (data/batches/batch_010/input/TVE/TVE-Commutativity-10/hand_stroking_fern_frond/video.mp4, sha256 5f3021f61a2c0337f66f597ef24a7b369dd69aea5950dbb540e222660f8cddd4); solid squares 240 px high in the centre; first square from frame 20, second from 50"
+  },
+  {
+   "control_id": "last_step_only__T2V-LWW-C8",
+   "type": "last_step_only",
+   "record_batch": "C01_controls",
+   "item": "T2V-LWW-C8",
+   "task": "T2V",
+   "law": "Last-write-wins",
+   "paths": {
+    "single": {
+     "file": "artifacts/judge_v2/controls/last_step_only__T2V-LWW-C8__single.mp4",
+     "sha256": "3f39ad8a95ee233a6f575ac2ebb53849a8b2918fb9b782a7edee89212974d74a",
+     "frames": 51
+    }
+   },
+   "expected": "fail",
+   "reason": "the red square (first write) never appears; only the blue square is placed",
+   "provenance": "source of TVE-Commutativity-10 (data/batches/batch_010/input/TVE/TVE-Commutativity-10/hand_stroking_fern_frond/video.mp4, sha256 5f3021f61a2c0337f66f597ef24a7b369dd69aea5950dbb540e222660f8cddd4); solid squares 240 px high in the centre; first square from frame 20, second from 50; frames 0-19 and 50-80"
+  },
+  {
+   "control_id": "real_both_orders__T2V-Commutativity-C9",
+   "type": "real_both_orders",
+   "record_batch": "C01_controls",
+   "item": "T2V-Commutativity-C9",
+   "task": "T2V",
+   "law": "Commutativity",
+   "paths": {
+    "path_a": {
+     "file": "artifacts/judge_v2/controls/real_both_orders__T2V-Commutativity-C9__path_a.mp4",
+     "sha256": "a2f7898894de61ca5cec1fa10abb2a75ae0b56052049a3c4e6c3a90cb6b94fff",
+     "frames": 81
+    },
+    "path_b": {
+     "file": "artifacts/judge_v2/controls/real_both_orders__T2V-Commutativity-C9__path_b.mp4",
+     "sha256": "856f2d1fe17d407a4515374c29b6a9557cb65f5f3d8a722626c253ea8dba7093",
+     "frames": 81
+    }
+   },
+   "expected": "pass",
+   "reason": "real footage of both steps, each in its asked order, with the same final",
+   "provenance": "left: source of TAE-Inverse-03 (data/batches/batch_003/input/TAE/TAE-Inverse-03/garage_door/video.mp4, sha256 3f90d2f3c22ee097efd8dfa1d26cf1d512228b301d9d7de4610e809cfe9508d6); right: source of TVE-LWW-10 (data/batches/batch_010/input/TVE/TVE-LWW-10/flower_blooming_timelapse/video.mp4, sha256 1b78dfd2424e144242724e5f59cf6babb84b114f9cc554d6b26f50cbe5b84bb3); every 4th frame, centre crop to 416x480; first step frames 10-30, second 50-70"
+  }
+ ]
+}

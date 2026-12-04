@@ -1,0 +1,76 @@
+{
+  "sample_id": "TAE-LWW-99",
+  "task": "TAE",
+  "law": "Last-write-wins",
+  "role": "source",
+  "curation_slot": "TAE-LWW-99/source1",
+  "asset_slug": "drummer_sticks",
+  "asset_name": "drummer sticks",
+  "search_query": "drummer playing drums",
+  "provider": "Pexels",
+  "provider_id": "8198300",
+  "source_page_url": "https://www.pexels.com/video/a-musician-playing-the-drum-8198300/",
+  "creator": "RDNE Stock project",
+  "license": "Pexels",
+  "license_tier": "A",
+  "license_url": "https://www.pexels.com/license/",
+  "accessed_at_utc": "2026-10-09T16:03:07+00:00",
+  "source_media_type": "video",
+  "source_file_url": "https://videos.pexels.com/video-files/8198300/8198300-hd_1920_1080_30fps.mp4",
+  "transform": {
+    "mode": "window_d158",
+    "provider_file_url": "https://videos.pexels.com/video-files/8198300/8198300-hd_1920_1080_30fps.mp4",
+    "provider_file_sha256": "0d73fac55a6c8e54fffe14eb5a06f1f3840b1f2a81f95dfd61ce6f395a5555bb",
+    "start_s": 2.0,
+    "end_s": 7.0625,
+    "retime_factor": null,
+    "crop": null,
+    "pre_filter": null,
+    "frames": 81,
+    "fps": 16,
+    "ffmpeg_command": "ffmpeg -ss 2.000 -i <provider_file> -vf scale=1280:720:flags=lanczos,setsar=1,fps=16 -frames:v 81 -an -c:v libx264 -crf 18 -pix_fmt yuv420p video.mp4",
+    "pre_d158_sha256": null
+  },
+  "output": {
+    "width": 1280,
+    "height": 720,
+    "fps": 16.0,
+    "frame_count": 81,
+    "duration": 5.0625,
+    "file": "video.mp4",
+    "sha256": "e9104acbb6c4938907222942b36eab707a17541cc61a560237f615478b76c875",
+    "bytes": 1571201
+  },
+  "face_review": {
+    "policy": "A visible face is permitted when the licence permits use.",
+    "automated_sampled_frames": null,
+    "automated_face_hits": null,
+    "manual_contact_sheet_review": "accepted_after_check_sheets_confirmation",
+    "contact_sheet": "contact_sheet.jpg",
+    "manual_reviewed_at_utc": "2026-10-09T16:03:07+00:00",
+    "manual_review_note": "Caller confirmed the review evidence with --confirm-sheets."
+  },
+  "selection_notes": "Picked on the D193 candidate board.",
+  "license_review": {
+    "result": "accepted_tier_A",
+    "reviewed_at_utc": "2026-10-09T16:03:07+00:00",
+    "note": "Pexels (https://www.pexels.com/license/); picked asset."
+  },
+  "personality_rights": {
+    "source_statement": "Not recorded at acquisition.",
+    "negative_or_offensive_context": false,
+    "note": "Caller confirmed the whole media review with --confirm-sheets."
+  },
+  "identity_gate": {
+    "board_option": "8198300",
+    "provider_id": "8198300",
+    "direct_url": "https://videos.pexels.com/video-files/8198300/8198300-hd_1920_1080_30fps.mp4",
+    "contact_sheet": "contact_sheet.jpg",
+    "content_identity_match": true,
+    "reviewed_by": "install caller (--confirm-sheets)",
+    "reviewed_at_utc": "2026-10-09T16:03:07+00:00",
+    "human_confirmation": "pending",
+    "method": "Picked provider ID and review evidence compared by caller."
+  },
+  "plurality": "single_or_scene"
+}

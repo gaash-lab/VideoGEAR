@@ -1,0 +1,5190 @@
+{
+ "schema_version": 2,
+ "batch": "R18_C_TVE",
+ "source": "packets/R18_C_TVE.md (input-only); Tier C; dataset v2026-10-17",
+ "records": [
+  {
+   "schema_version": 2,
+   "item_id": "TVE-Commutativity-21",
+   "task": "TVE",
+   "law": "Commutativity",
+   "prompt_sha256": "ae3518c268f67dd390af6a321821c819ff6008e1e2d7d5aaf96fa2d4a0bcb419",
+   "slots": [
+    {
+     "id": "sky",
+     "question": "What colour is the sky?",
+     "values": [
+      "cloudy evening grey",
+      "solid yellow",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "lane",
+     "question": "What colour is the asphalt lane the woman skips on?",
+     "values": [
+      "grey",
+      "solid red",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "sky": "cloudy evening grey",
+    "lane": "grey"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "sky",
+       "text": "The whole cloudy sky is recoloured solid yellow, and the woman, the rope and the bushes in front of it stay as they are.",
+       "sets": {
+        "sky": "solid yellow"
+       },
+       "details": []
+      },
+      {
+       "id": "lane",
+       "text": "The whole asphalt lane is recoloured solid red, and the woman standing on it stays as she is.",
+       "sets": {
+        "lane": "solid red"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "sky": "solid yellow",
+      "lane": "solid red"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "lane",
+       "text": "The whole asphalt lane is recoloured solid red, and the woman standing on it stays as she is.",
+       "sets": {
+        "lane": "solid red"
+       },
+       "details": []
+      },
+      {
+       "id": "sky",
+       "text": "The whole cloudy sky is recoloured solid yellow, and the woman, the rope and the bushes in front of it stay as they are.",
+       "sets": {
+        "sky": "solid yellow"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "sky": "solid yellow",
+      "lane": "solid red"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A woman skips rope on a grey asphalt lane between two grassy slopes under a cloudy evening sky, filmed by a fixed camera.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The woman, her rope, her skipping, the bushes and the green slopes stay as filmed.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "sky",
+     "lane"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-Commutativity-22",
+   "task": "TVE",
+   "law": "Commutativity",
+   "prompt_sha256": "fe3f68ff97748574b337d9f422e0485657e70fd85944cce191fdb735f7228b9f",
+   "slots": [
+    {
+     "id": "orange",
+     "question": "What colour is the hull of the kayak that is blue at the start?",
+     "values": [
+      "blue",
+      "bright orange",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "green",
+     "question": "What colour is the hull of the kayak that is pale yellow at the start?",
+     "values": [
+      "pale yellow",
+      "bright green",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "orange": "blue",
+    "green": "pale yellow"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "orange",
+       "text": "The hull of the blue kayak is recoloured bright orange and stays orange as the group turns.",
+       "sets": {
+        "orange": "bright orange"
+       },
+       "details": []
+      },
+      {
+       "id": "green",
+       "text": "The hull of the pale yellow kayak is recoloured bright green and stays green as the group turns.",
+       "sets": {
+        "green": "bright green"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "orange": "bright orange",
+      "green": "bright green"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "green",
+       "text": "The hull of the pale yellow kayak is recoloured bright green and stays green as the group turns.",
+       "sets": {
+        "green": "bright green"
+       },
+       "details": []
+      },
+      {
+       "id": "orange",
+       "text": "The hull of the blue kayak is recoloured bright orange and stays orange as the group turns.",
+       "sets": {
+        "orange": "bright orange"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "orange": "bright orange",
+      "green": "bright green"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Seen from directly above, four kayaks float side by side on dark blue-green water, one blue, one pale yellow and two red, each with one person, and the group turns slowly.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The people, the paddles, the two red kayaks, the water and the slow turn of the group stay as in the source.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "orange",
+     "green"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-Commutativity-23",
+   "task": "TVE",
+   "law": "Commutativity",
+   "prompt_sha256": "ca759369429ecbe9eca4a604f3b09567f9d3ba6b30e8967b88380d64397d9285",
+   "slots": [
+    {
+     "id": "liquid",
+     "question": "What colour is the liquid in the left flask?",
+     "values": [
+      "red",
+      "solid yellow",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "bg",
+     "question": "What colour is the background behind the flasks?",
+     "values": [
+      "dark blue",
+      "solid orange",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "liquid": "red",
+    "bg": "dark blue"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "liquid",
+       "text": "The red liquid in the left flask is recoloured solid yellow.",
+       "sets": {
+        "liquid": "solid yellow"
+       },
+       "details": []
+      },
+      {
+       "id": "bg",
+       "text": "The dark blue background behind the flasks is recoloured solid orange.",
+       "sets": {
+        "bg": "solid orange"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "liquid": "solid yellow",
+      "bg": "solid orange"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "bg",
+       "text": "The dark blue background behind the flasks is recoloured solid orange.",
+       "sets": {
+        "bg": "solid orange"
+       },
+       "details": []
+      },
+      {
+       "id": "liquid",
+       "text": "The red liquid in the left flask is recoloured solid yellow.",
+       "sets": {
+        "liquid": "solid yellow"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "liquid": "solid yellow",
+      "bg": "solid orange"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Two round glass flasks with white foam rising out of their necks stand in front of a dark blue background: a sharp flask of red liquid on the left and an out-of-focus flask on the right.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The rising foam and the flask on the right stay as filmed.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "liquid",
+     "bg"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-Commutativity-24",
+   "task": "TVE",
+   "law": "Commutativity",
+   "prompt_sha256": "a651e5cbd43a48a64896341512e55945770d0befb55761c5fcb1b0f14fb8d15e",
+   "slots": [
+    {
+     "id": "sphere",
+     "question": "What colour is the large sphere at the upper left?",
+     "values": [
+      "pale yellow",
+      "solid bright blue",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "tile",
+     "question": "What colour is the large tile in the lower middle?",
+     "values": [
+      "speckled grey",
+      "solid black",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "sphere": "pale yellow",
+    "tile": "speckled grey"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "sphere",
+       "text": "The large pale yellow sphere at the upper left is recoloured solid bright blue.",
+       "sets": {
+        "sphere": "solid bright blue"
+       },
+       "details": []
+      },
+      {
+       "id": "tile",
+       "text": "The large speckled grey tile in the lower middle is recoloured solid black.",
+       "sets": {
+        "tile": "solid black"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "sphere": "solid bright blue",
+      "tile": "solid black"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "tile",
+       "text": "The large speckled grey tile in the lower middle is recoloured solid black.",
+       "sets": {
+        "tile": "solid black"
+       },
+       "details": []
+      },
+      {
+       "id": "sphere",
+       "text": "The large pale yellow sphere at the upper left is recoloured solid bright blue.",
+       "sets": {
+        "sphere": "solid bright blue"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "sphere": "solid bright blue",
+      "tile": "solid black"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A still flat lay is seen from above: a large pale yellow sphere at the upper left, a small pale yellow sphere, a small pale yellow cube and a small pink cube on a white surface, a large speckled grey tile in the lower middle, and a pink board and a dark pink sphere at the right.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The small spheres, the cubes, the pink board, the dark pink sphere, the white surface and the fixed camera stay as in the source.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "sphere",
+     "tile"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-Commutativity-25",
+   "task": "TVE",
+   "law": "Commutativity",
+   "prompt_sha256": "db3b66eb1a46f45a72a72ed28a050e3891ab4094203a07a8ea8cc0dbde10c907",
+   "slots": [
+    {
+     "id": "flip",
+     "question": "Which way round is the picture?",
+     "values": [
+      "as filmed, with the hands reaching in from the upper right",
+      "mirrored left to right, with the hands reaching in from the upper left",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "colour",
+     "question": "What colours does the picture show?",
+     "values": [
+      "full colour",
+      "only shades of grey",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "flip": "as filmed, with the hands reaching in from the upper right",
+    "colour": "full colour"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "flip",
+       "text": "The whole picture is flipped left to right, like a mirror image.",
+       "sets": {
+        "flip": "mirrored left to right, with the hands reaching in from the upper left"
+       },
+       "details": []
+      },
+      {
+       "id": "colour",
+       "text": "All colour is removed from the frame, so that only shades of grey remain.",
+       "sets": {
+        "colour": "only shades of grey"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "flip": "mirrored left to right, with the hands reaching in from the upper left",
+      "colour": "only shades of grey"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "colour",
+       "text": "All colour is removed from the frame, so that only shades of grey remain.",
+       "sets": {
+        "colour": "only shades of grey"
+       },
+       "details": []
+      },
+      {
+       "id": "flip",
+       "text": "The whole picture is flipped left to right, like a mirror image.",
+       "sets": {
+        "flip": "mirrored left to right, with the hands reaching in from the upper left"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "flip": "mirrored left to right, with the hands reaching in from the upper left",
+      "colour": "only shades of grey"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Two hands reach in from the upper right, unlock a padlock and lift it off a chain that lies on a sunlit riveted metal plate.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The hands, the padlock and the chain move as filmed.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "flip",
+     "colour"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-Commutativity-26",
+   "task": "TVE",
+   "law": "Commutativity",
+   "prompt_sha256": "b570063a423109fc9c0920d104c769e821618f0c7877948b49860dbd077c92e3",
+   "slots": [
+    {
+     "id": "shirt",
+     "question": "What colour is the sweatshirt of the person on the right?",
+     "values": [
+      "white",
+      "solid bright blue",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "top",
+     "question": "What colour is the top of the person on the left, apart from its dark sleeves?",
+     "values": [
+      "beige",
+      "solid bright yellow",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "shirt": "white",
+    "top": "beige"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "shirt",
+       "text": "The white sweatshirt of the person on the right is recoloured solid bright blue.",
+       "sets": {
+        "shirt": "solid bright blue"
+       },
+       "details": []
+      },
+      {
+       "id": "top",
+       "text": "The beige top of the person on the left, without its dark sleeves, is recoloured solid bright yellow.",
+       "sets": {
+        "top": "solid bright yellow"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "shirt": "solid bright blue",
+      "top": "solid bright yellow"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "top",
+       "text": "The beige top of the person on the left, without its dark sleeves, is recoloured solid bright yellow.",
+       "sets": {
+        "top": "solid bright yellow"
+       },
+       "details": []
+      },
+      {
+       "id": "shirt",
+       "text": "The white sweatshirt of the person on the right is recoloured solid bright blue.",
+       "sets": {
+        "shirt": "solid bright blue"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "shirt": "solid bright blue",
+      "top": "solid bright yellow"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "In a close view, two people at a dark wooden table fit small orange wooden puzzle pieces together in their hands: the person on the right wears a white sweatshirt, the person on the left a beige top with dark sleeves, and an open wooden box of pieces stands at the lower right; the camera moves slowly closer.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The dark sleeves, the hands, the orange puzzle pieces, the table, the box and the camera movement stay as in the source.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "shirt",
+     "top"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-Commutativity-27",
+   "task": "TVE",
+   "law": "Commutativity",
+   "prompt_sha256": "441ae1556eee12a318a5e6dd970717ec711b1ac2fb43c971b31753d749c02ab6",
+   "slots": [
+    {
+     "id": "left",
+     "question": "What covers the left fifth of the frame?",
+     "values": [
+      "the dark stage",
+      "a solid yellow stripe from the top edge to the bottom edge",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "right",
+     "question": "What covers the right fifth of the frame?",
+     "values": [
+      "the dark stage",
+      "a solid green stripe from the top edge to the bottom edge",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "left": "the dark stage",
+    "right": "the dark stage"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "left",
+       "text": "The left fifth of the frame, from the top edge to the bottom edge, is covered with a solid yellow stripe.",
+       "sets": {
+        "left": "a solid yellow stripe from the top edge to the bottom edge"
+       },
+       "details": []
+      },
+      {
+       "id": "right",
+       "text": "The right fifth of the frame, from the top edge to the bottom edge, is covered with a solid green stripe.",
+       "sets": {
+        "right": "a solid green stripe from the top edge to the bottom edge"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "left": "a solid yellow stripe from the top edge to the bottom edge",
+      "right": "a solid green stripe from the top edge to the bottom edge"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "right",
+       "text": "The right fifth of the frame, from the top edge to the bottom edge, is covered with a solid green stripe.",
+       "sets": {
+        "right": "a solid green stripe from the top edge to the bottom edge"
+       },
+       "details": []
+      },
+      {
+       "id": "left",
+       "text": "The left fifth of the frame, from the top edge to the bottom edge, is covered with a solid yellow stripe.",
+       "sets": {
+        "left": "a solid yellow stripe from the top edge to the bottom edge"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "left": "a solid yellow stripe from the top edge to the bottom edge",
+      "right": "a solid green stripe from the top edge to the bottom edge"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Three dancers move close together in a spotlight in the middle of a dark stage, filmed by a camera that pans slowly.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The dancers stay as filmed.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the two added stripes, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "left",
+     "right"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged | fix 2026-10-28T17:08Z (ops_d286_review.json, claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-Commutativity-28",
+   "task": "TVE",
+   "law": "Commutativity",
+   "prompt_sha256": "5ecfcc613a0739030d835f40ee452c2bd1369250239610ab4af2a1972f15a87f",
+   "slots": [
+    {
+     "id": "sofa",
+     "question": "What colour is the sofa?",
+     "values": [
+      "grey",
+      "solid dark green",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "table",
+     "question": "What colour is the coffee table, top and legs?",
+     "values": [
+      "natural wood",
+      "solid bright red",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "sofa": "grey",
+    "table": "natural wood"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "sofa",
+       "text": "The whole grey sofa is recoloured solid dark green.",
+       "sets": {
+        "sofa": "solid dark green"
+       },
+       "details": []
+      },
+      {
+       "id": "table",
+       "text": "The whole wooden table, top and legs, is recoloured solid bright red.",
+       "sets": {
+        "table": "solid bright red"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "sofa": "solid dark green",
+      "table": "solid bright red"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "table",
+       "text": "The whole wooden table, top and legs, is recoloured solid bright red.",
+       "sets": {
+        "table": "solid bright red"
+       },
+       "details": []
+      },
+      {
+       "id": "sofa",
+       "text": "The whole grey sofa is recoloured solid dark green.",
+       "sets": {
+        "sofa": "solid dark green"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "sofa": "solid dark green",
+      "table": "solid bright red"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Three small white ribbed pots of cacti stand in a row on a round wooden coffee table in front of a grey sofa; the shot is static.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The three white pots, the cacti, the hand, the blue cloth and the movements stay as in the source.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "sofa",
+     "table"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-Commutativity-29",
+   "task": "TVE",
+   "law": "Commutativity",
+   "prompt_sha256": "4710b52e1b898992f43d0d158fa66d4a707f7edad9607379a5c7184d5a8168c5",
+   "slots": [
+    {
+     "id": "basin",
+     "question": "What colour is the inside of the left basin?",
+     "values": [
+      "steel",
+      "solid blue",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "counter",
+     "question": "What colour is the stone counter around the sink?",
+     "values": [
+      "speckled stone",
+      "solid green",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "basin": "steel",
+    "counter": "speckled stone"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "basin",
+       "text": "The inside of the dry left basin is recoloured solid blue.",
+       "sets": {
+        "basin": "solid blue"
+       },
+       "details": []
+      },
+      {
+       "id": "counter",
+       "text": "The speckled stone counter around the sink is recoloured solid green.",
+       "sets": {
+        "counter": "solid green"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "basin": "solid blue",
+      "counter": "solid green"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "counter",
+       "text": "The speckled stone counter around the sink is recoloured solid green.",
+       "sets": {
+        "counter": "solid green"
+       },
+       "details": []
+      },
+      {
+       "id": "basin",
+       "text": "The inside of the dry left basin is recoloured solid blue.",
+       "sets": {
+        "basin": "solid blue"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "basin": "solid blue",
+      "counter": "solid green"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Seen from above at a slant, a double steel sink is set in a speckled stone counter: water runs from a tall tap into the right basin, the left basin is dry, and the camera moves in slowly.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The running water, the right basin, the tap and the camera movement stay as filmed.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "basin",
+     "counter"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-Commutativity-30",
+   "task": "TVE",
+   "law": "Commutativity",
+   "prompt_sha256": "37ae363b2eb17cceb5131699c2289f89fa38e9a1aade81b5c4b69a95c3cd835e",
+   "slots": [
+    {
+     "id": "left",
+     "question": "What colour is the metal front of the left dryer around its round door?",
+     "values": [
+      "steel",
+      "solid blue",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "right",
+     "question": "What colour is the metal front of the right dryer around its round door?",
+     "values": [
+      "steel",
+      "solid red",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "left": "steel",
+    "right": "steel"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "left",
+       "text": "The metal front of the left dryer around its round door is recoloured solid blue.",
+       "sets": {
+        "left": "solid blue"
+       },
+       "details": []
+      },
+      {
+       "id": "right",
+       "text": "The metal front of the right dryer around its round door is recoloured solid red.",
+       "sets": {
+        "right": "solid red"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "left": "solid blue",
+      "right": "solid red"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "right",
+       "text": "The metal front of the right dryer around its round door is recoloured solid red.",
+       "sets": {
+        "right": "solid red"
+       },
+       "details": []
+      },
+      {
+       "id": "left",
+       "text": "The metal front of the left dryer around its round door is recoloured solid blue.",
+       "sets": {
+        "left": "solid blue"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "left": "solid blue",
+      "right": "solid red"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Two steel tumble dryers stand side by side, filmed from the front by a fixed camera; laundry tumbles behind the round glass door of each machine, coloured laundry at the left and white laundry at the right.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The tumbling laundry, the round glass doors and the camera stay as filmed.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "left",
+     "right"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-Idempotence-21",
+   "task": "TVE",
+   "law": "Idempotence",
+   "prompt_sha256": "4ddc71659e8fad77391a74475cc1570b14dce806f0fff87fe6e7e1db59b50354",
+   "slots": [
+    {
+     "id": "colour",
+     "question": "What colours does the picture show?",
+     "values": [
+      "full colour, with a blue sky and rainbow-patterned shorts",
+      "only shades of grey",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "colour": "full colour, with a blue sky and rainbow-patterned shorts"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "The whole picture is converted to black and white, so that the sky, the sea, the sand and the shorts show only shades of grey.",
+       "sets": {
+        "colour": "only shades of grey"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "The same black-and-white conversion is applied to the whole picture once more, and the picture looks the same.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "colour": "only shades of grey"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A shirtless man in rainbow-patterned shorts swings a black kettlebell on a sandy beach under a blue sky while the camera circles around him.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "His swings and the circling camera stay as filmed.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-Idempotence-22",
+   "task": "TVE",
+   "law": "Idempotence",
+   "prompt_sha256": "69c103e2a65af769e7153c218733f5db5188626bb439823358afa9e495ea6841",
+   "slots": [
+    {
+     "id": "shirt",
+     "question": "What colour is the runner's sweatshirt?",
+     "values": [
+      "red",
+      "vivid cyan blue",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "shirt": "red"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "The runner's red sweatshirt is recoloured vivid cyan blue.",
+       "sets": {
+        "shirt": "vivid cyan blue"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "The same cyan blue recolour is applied to the sweatshirt once more, and the sweatshirt stays the same vivid cyan blue.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "shirt": "vivid cyan blue"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Seen from behind and above, a runner in a red sweatshirt, a head cover with a red pattern, black leggings and white shoes jogs away from the camera along a grey asphalt park walkway with a double white centre line, past bare trees on the right.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The running stride, the head cover with its red pattern, the leggings, the walkway, the trees and the camera motion stay as in the source.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-Idempotence-23",
+   "task": "TVE",
+   "law": "Idempotence",
+   "prompt_sha256": "265c099f5cf4653f810874688365dd9b501b5fd3e53b23d3d92b81986b3fe151",
+   "slots": [
+    {
+     "id": "liquid",
+     "question": "What colour is the liquid in the beaker?",
+     "values": [
+      "orange, with a red dye cloud",
+      "solid blue",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "liquid": "orange, with a red dye cloud"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "All the liquid in the beaker, together with the dye cloud, is recoloured solid blue.",
+       "sets": {
+        "liquid": "solid blue"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "The liquid in the beaker is recoloured solid blue once more, and no pixel changes.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "liquid": "solid blue"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A glass beaker of orange liquid stands on a white surface in front of a white background, with a cloud of red dye slowly swirling inside the liquid.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The beaker, the swirling motion and the camera stay as filmed.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-Idempotence-24",
+   "task": "TVE",
+   "law": "Idempotence",
+   "prompt_sha256": "4b1bf8e7ed44825200af68f140c94b16c42cbeee40f3635d0507440aefd9a9c2",
+   "slots": [
+    {
+     "id": "cup",
+     "question": "What colour is the body of the cup?",
+     "values": [
+      "white",
+      "solid dark green from its bottom up to the lid",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "cup": "white"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "The body of the cup is recoloured solid dark green from its bottom up to the lid.",
+       "sets": {
+        "cup": "solid dark green from its bottom up to the lid"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "The same dark green recolour is applied to the body of the cup once more, and the cup stays exactly as dark green.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "cup": "solid dark green from its bottom up to the lid"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A white cup with a clear lid stands in the middle of a gold tray on a white stand in front of a beige wall.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The clear lid, the gold tray, the white stand, the beige wall and the fixed camera stay as in the source.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-Idempotence-25",
+   "task": "TVE",
+   "law": "Idempotence",
+   "prompt_sha256": "49cc7ef61e15841bfd972da9f44a3c27f7e97a2039763f247a710f3302a3a5cf",
+   "slots": [
+    {
+     "id": "table",
+     "question": "What colour is the table surface?",
+     "values": [
+      "white",
+      "solid yellow",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "table": "white"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "The whole white table surface is recoloured solid yellow.",
+       "sets": {
+        "table": "solid yellow"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "The table surface is recoloured solid yellow once more; it is yellow already, so the frame stays as it is.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "table": "solid yellow"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Seen from straight above, two rows of small steel screwdriver bits and, below them, a red screwdriver handle lie on a white table; a hand comes in from the right and picks the handle up, and another hand reaches in from the left.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The steel bits, the red handle and the hands keep their own colours and move as filmed.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-Idempotence-26",
+   "task": "TVE",
+   "law": "Idempotence",
+   "prompt_sha256": "d3ca9cb814c198d56fe2e627228c52b25570afad5a881f4f1324ee5f233bf808",
+   "slots": [
+    {
+     "id": "wall",
+     "question": "What colour is the large wall behind the people?",
+     "values": [
+      "white",
+      "solid dark green",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "wall": "white"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "The large white wall behind the people is recoloured solid dark green from edge to edge.",
+       "sets": {
+        "wall": "solid dark green"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "The same dark green recolour is applied to the wall once more, and the wall stays the same dark green.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "wall": "solid dark green"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "In front of a large plain white wall with a wooden door at the right, a woman in a black sleeveless dress carries a cardboard box and sets it down on a row of boxes beside a boy in a red top; a man in a navy shirt comes in from the left with another box and leans over the boxes, a girl in a maroon cardigan comes in at the right, and the camera pans slowly to the right.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The people, their brown boxes, their movements, the wooden door and the camera pan stay as in the source.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-Idempotence-27",
+   "task": "TVE",
+   "law": "Idempotence",
+   "prompt_sha256": "fe13d66a7d1caa2a45e9652d9384c0989e3499c7e23ed0d150a0ac8006f76236",
+   "slots": [
+    {
+     "id": "skirt",
+     "question": "What colour is the skirt of the dancer at the right?",
+     "values": [
+      "orange",
+      "solid blue",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "skirt": "orange"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "The orange skirt of the dancer at the right is recoloured solid blue.",
+       "sets": {
+        "skirt": "solid blue"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "That skirt is recoloured solid blue once more; it is blue already, so nothing changes.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "skirt": "solid blue"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Two dancers in wide folk dresses sit hand in hand on the rim of a fountain in a square: the one at the left wears a dark red skirt with yellow and white frills, the one at the right an orange skirt and a white hat, and people walk past behind them.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The dancer at the left with her dark red skirt, the white hat, the fountain and the passers-by stay as filmed.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-Idempotence-28",
+   "task": "TVE",
+   "law": "Idempotence",
+   "prompt_sha256": "e34a0455af4d9473c786428d5f6010044383ac03e08ca1a9e09f4bff655767a4",
+   "slots": [
+    {
+     "id": "tiles",
+     "question": "What colour are the marble tiles of the wall?",
+     "values": [
+      "beige marble",
+      "solid dark blue",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "tiles": "beige marble"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "The marble tiles of the wall are recoloured solid dark blue.",
+       "sets": {
+        "tiles": "solid dark blue"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "The solid dark blue is applied to the wall tiles once more; they have it already, so nothing changes.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "tiles": "solid dark blue"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "In a close view, a chrome bathtub tap with a curved spout and two lever handles stands on a beige marble ledge above a white tub, in front of a wall of beige marble tiles; water runs from the spout, a hand turns the left lever, moves through the falling water and turns the right lever, a small white soap dish stands on the ledge at the left, and the camera hardly moves.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The tap, the running water, the hand and its movements, the beige ledge, the white tub, the soap dish and the camera stay as in the source.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-Idempotence-29",
+   "task": "TVE",
+   "law": "Idempotence",
+   "prompt_sha256": "77ab88aa31f578e83ff77ff64ec93eb25b28af731a136ff6d15414546baeca7f",
+   "slots": [
+    {
+     "id": "dispenser",
+     "question": "What colour is the soap dispenser, with its pump?",
+     "values": [
+      "steel",
+      "solid red",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "dispenser": "steel"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "The whole steel soap dispenser, its pump included, is recoloured solid red.",
+       "sets": {
+        "dispenser": "solid red"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "The dispenser is recoloured solid red once more; it is red all over already, so nothing changes.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "dispenser": "solid red"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A steel soap dispenser with a pump stands in the middle of the frame in a kitchen, with white cups at the left.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The hands, the yellow sponge, the white cups and the kitchen stay as filmed.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-Idempotence-30",
+   "task": "TVE",
+   "law": "Idempotence",
+   "prompt_sha256": "c5e75269205028f8e1a4545faadd4aadf35a9836f30959052491869ea9c35037",
+   "slots": [
+    {
+     "id": "body",
+     "question": "What colour is the body of the robot vacuum?",
+     "values": [
+      "white",
+      "solid green",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "body": "white"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "The white body of the robot vacuum is recoloured solid green.",
+       "sets": {
+        "body": "solid green"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "The same recolour is applied to the body of the robot vacuum once more; it is green already and keeps that colour to the end.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "body": "solid green"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Seen from floor height, a white robot vacuum with an orange button on top turns slowly on the spot on a dark wooden floor beside the legs of a wooden table, while the camera drifts a little.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The robot's movement, the orange button, the floor, the table legs and the camera stay as filmed.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-Identity-21",
+   "task": "TVE",
+   "law": "Identity",
+   "prompt_sha256": "5165fbe78ecb6e8a4ac12757b6bd682b6d581ca26021564b8228387eb1bad59a",
+   "slots": [
+    {
+     "id": "leg",
+     "question": "What does the woman do with her bent leg?",
+     "values": [
+      "lifts it until it points straight up and holds it there",
+      "keeps it bent",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "leg": "lifts it until it points straight up and holds it there"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "leg": "lifts it until it points straight up and holds it there"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Apart from the motion of the source video, nothing appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A woman with red-brown hair in a bun and a cream bodysuit holds downward facing dog with one knee bent on a white mat on sandy ground under trees, with a river, a bridge and a tower behind her and a pair of sandals at the right end of the mat, seen by a fixed camera.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The woman, her leg lift and hold, the mat, the sandals, the trees, the river, the bridge, the dappled sunlight and the fixed camera stay exactly as filmed.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-Identity-22",
+   "task": "TVE",
+   "law": "Identity",
+   "prompt_sha256": "db5c304fcf0c50215d07ae2aaad18645b5ff6c6e2c2942a3ab8d0974c13b9640",
+   "slots": [
+    {
+     "id": "cars",
+     "question": "What do the two vehicles do?",
+     "values": [
+      "a yellow taxi minivan turns across the crosswalk into the avenue and a steel-grey pickup truck follows it through the same turn",
+      "they stand still or move another way",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "cars": "a yellow taxi minivan turns across the crosswalk into the avenue and a steel-grey pickup truck follows it through the same turn"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "cars": "a yellow taxi minivan turns across the crosswalk into the avenue and a steel-grey pickup truck follows it through the same turn"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Apart from the motion of the source video, nothing appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "At a city crossing in daylight, a yellow taxi minivan turns across the crosswalk into the avenue, an angular steel-grey pickup truck follows it, and people walk on the pavement in front of the shop windows.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The taxi, the pickup truck, the people, the buildings and the camera stay as filmed.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-Identity-23",
+   "task": "TVE",
+   "law": "Identity",
+   "prompt_sha256": "b78d0139e4e2e358ba9379692594d40f796bf5d6609801c015e81c3425026c91",
+   "slots": [
+    {
+     "id": "bar",
+     "question": "What does the white stir bar do?",
+     "values": [
+      "spins at the bottom of the beaker",
+      "stays still",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "bar": "spins at the bottom of the beaker"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "bar": "spins at the bottom of the beaker"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Apart from the motion of the source video, nothing appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A glass beaker of clear water stands on a magnetic stirrer with a round white plate: a white stir bar spins at the bottom, a glass probe with a blue tip and a thin glass tube hang still in the water, and a black clamp and thin white hoses are at the right.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The spinning stir bar, the still probe, the clear water, the bright reflections on the glass, the pale room behind and the fixed camera stay exactly as in the source.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-Identity-24",
+   "task": "TVE",
+   "law": "Identity",
+   "prompt_sha256": "05cc15be503b91220b105e5634417b1716895d3787309bc5d0ab04474dd36b32",
+   "slots": [
+    {
+     "id": "hands",
+     "question": "How do the clock hands move?",
+     "values": [
+      "they race around the dial much faster than a real clock",
+      "at a normal speed, or not at all",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "hands": "they race around the dial much faster than a real clock"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "hands": "they race around the dial much faster than a real clock"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Apart from the motion of the source video, nothing appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A round analog clock with a silver rim stands in the middle of a plain bright green background, and its hands race around the dial.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The clock, the racing hands, the green background and the fixed camera stay as filmed.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged | fix 2026-10-28T17:08Z (ops_d286_review.json, claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-Identity-25",
+   "task": "TVE",
+   "law": "Identity",
+   "prompt_sha256": "ac073bb34aa6382fc2b46e2d0e183ce76e2be440f8936a47b2aca6f84ebbb184",
+   "slots": [
+    {
+     "id": "drill",
+     "question": "What colour is the drill?",
+     "values": [
+      "teal",
+      "another colour",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "drill": "teal"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "drill": "teal"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Apart from the motion of the source video, nothing appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A teal drill points down at a screw in a pale wooden beam, beside a white-gloved hand in sunlight.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The teal drill, the white glove, the pale beams, the sunlight and shadows, and all source movement and framing stay as filmed.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-Identity-26",
+   "task": "TVE",
+   "law": "Identity",
+   "prompt_sha256": "9fda61c2b6ac8dca424e55dbad4407666b21439839b5e47b2322e36c3f6d66a1",
+   "slots": [
+    {
+     "id": "bowls",
+     "question": "What stands in the middle of the table?",
+     "values": [
+      "two bowls of noodles with vegetables",
+      "nothing",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "bowls": "two bowls of noodles with vegetables"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "bowls": "two bowls of noodles with vegetables"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Apart from the motion of the source video, nothing appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Seen from straight above, two bowls of noodles with vegetables stand in the middle of a round wooden table, and the hands of the people around the table rest on it or move with chopsticks.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The bowls, the hands, the chopsticks, the table and the camera stay as filmed.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-Identity-27",
+   "task": "TVE",
+   "law": "Identity",
+   "prompt_sha256": "580a585887feb0154375e7138b4502d9462e413593e5588c7063d945294c7132",
+   "slots": [
+    {
+     "id": "arms",
+     "question": "What do the three women do with their arms?",
+     "values": [
+      "hold them raised above their heads with the wrists crossed and move their hands like wings",
+      "keep them down",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "arms": "hold them raised above their heads with the wrists crossed and move their hands like wings"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "arms": "hold them raised above their heads with the wrists crossed and move their hands like wings"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Apart from the motion of the source video, nothing appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "In a close view from slightly below, three women in mustard long-sleeve tops stand in front of a dark grey wall; they look up, raise both arms above their heads with the wrists crossed and move their hands like wings; the camera hardly moves.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The three women, their mustard tops, their arm and hand movements, the dark wall and the camera stay exactly as in the source.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-Identity-28",
+   "task": "TVE",
+   "law": "Identity",
+   "prompt_sha256": "b5a81c3e7361a03eeffe7930beaeb28d5d6d8952eaba326c8410121fe6d6e9b2",
+   "slots": [
+    {
+     "id": "keys",
+     "question": "What colour are the four keys under the left hand?",
+     "values": [
+      "red",
+      "another colour",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "keys": "red"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "keys": "red"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Apart from the motion of the source video, nothing appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "In a close view from above, two hands type on a dark keyboard, and four keys under the left hand are red.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The typing hands, the keyboard with its red keys, the light and the camera stay as filmed.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-Identity-29",
+   "task": "TVE",
+   "law": "Identity",
+   "prompt_sha256": "3fcfa32ecb0ae3401116120c14eda1d3e63bd4dd791ecc5ffd5a7615d5688b46",
+   "slots": [
+    {
+     "id": "jets",
+     "question": "What do the water jets do?",
+     "values": [
+      "rise and fall in pulses along the pool",
+      "stay still, or are gone",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "jets": "rise and fall in pulses along the pool"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "jets": "rise and fall in pulses along the pool"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Apart from the motion of the source video, nothing appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "In warm evening light, a row of thin water jets rises and falls in pulses along a long shallow pool in a city park, beside a grey stone wall with climbing plants at the right; yellow-green trees, flower beds and a few small people are far behind, a blurred leaf shows at the lower left edge, and the camera is locked off.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The pool, every jet and its rise and fall, the wall, the trees, the people and the camera stay exactly as in the source.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-Identity-30",
+   "task": "TVE",
+   "law": "Identity",
+   "prompt_sha256": "cf0915446d0df78284119c2dfee51a4cf3797ac22009db87d92b3bd0bc623ad5",
+   "slots": [
+    {
+     "id": "wipe",
+     "question": "What does the person in the white suit do?",
+     "values": [
+      "wipes the round white table with a cloth, a spray bottle in the other hand",
+      "stands still",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "wipe": "wipes the round white table with a cloth, a spray bottle in the other hand"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "wipe": "wipes the round white table with a cloth, a spray bottle in the other hand"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Apart from the motion of the source video, nothing appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "In a kitchen with a bar counter and two black stools at the left and a white fridge and a wooden folding screen at the right, a person in a white protective suit with a hood and blue gloves wipes a round white table with a cloth and holds a spray bottle in the other hand; the camera drifts slowly to the right.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The person and the wiping, the table, the kitchen, the colours and the camera drift stay as filmed.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-Inverse-21",
+   "task": "TVE",
+   "law": "Inverse",
+   "prompt_sha256": "106a32398055e16cc55b52ff89dd53f44e7bdd1db9baab980b5c057edb802177",
+   "slots": [
+    {
+     "id": "board",
+     "question": "What colour is the long surfboard in front of the woman?",
+     "values": [
+      "pink",
+      "solid yellow",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "board": "pink"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "go",
+       "text": "The pink surfboard turns solid yellow.",
+       "sets": {
+        "board": "solid yellow"
+       },
+       "details": []
+      },
+      {
+       "id": "back",
+       "text": "The surfboard turns back to its original pink and stays so to the end.",
+       "sets": {
+        "board": "pink"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "board": "pink"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "On a sandy beach, a woman in a black wetsuit with a turquoise top holds cobra pose on the sand in front of a long pink surfboard, and an older man rises into the same pose behind her beside a blue board, while the camera rises slowly, with the sea and white waves behind.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The couple, their poses, the blue board, the sea, the waves and the rising camera stay as filmed.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-Inverse-22",
+   "task": "TVE",
+   "law": "Inverse",
+   "prompt_sha256": "45030e497aced832b5cbad4cf89b016356b54a89b73d62bf30f76e074a2db805",
+   "slots": [
+    {
+     "id": "umbrella",
+     "question": "What colour is the canopy of the woman's umbrella, on the right?",
+     "values": [
+      "black",
+      "solid yellow",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "umbrella": "black"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "go",
+       "text": "The canopy of the woman's umbrella, the one on the right, is recoloured solid yellow.",
+       "sets": {
+        "umbrella": "solid yellow"
+       },
+       "details": []
+      },
+      {
+       "id": "back",
+       "text": "That canopy is recoloured black, so that both umbrellas are black as at the start.",
+       "sets": {
+        "umbrella": "black"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "umbrella": "black"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A man in a grey-green puffer jacket and a woman in a pink puffer jacket walk toward the camera on a wet pavement, each under a black umbrella and holding a paper cup.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The man's black umbrella, both people, their cups and their walk stay as filmed.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-Inverse-23",
+   "task": "TVE",
+   "law": "Inverse",
+   "prompt_sha256": "de6c30b787ac5516722805a02cf53b15649bd1d1e3710af42ac1eaecd4b92960",
+   "slots": [
+    {
+     "id": "filings",
+     "question": "What colour are the iron filings?",
+     "values": [
+      "dark grey",
+      "bright red",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "filings": "dark grey"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "go",
+       "text": "All the iron filings are recoloured from dark grey to bright red, so red filings move on the white surface.",
+       "sets": {
+        "filings": "bright red"
+       },
+       "details": []
+      },
+      {
+       "id": "back",
+       "text": "All the filings return to their dark grey, so the video looks like the source.",
+       "sets": {
+        "filings": "dark grey"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "filings": "dark grey"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Dark grey iron filings lie on a white surface; a hidden magnet moves under the surface from the left to the right, and above it the filings stand up in a spiky tuft that travels with the magnet.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The travelling tuft, the white surface and the fixed camera stay as in the source.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-Inverse-24",
+   "task": "TVE",
+   "law": "Inverse",
+   "prompt_sha256": "360374451d600b46174e594c973c9fefe592f829c85d221a20090dffa1c608ad",
+   "slots": [
+    {
+     "id": "button",
+     "question": "What colour is the nearest, largest button?",
+     "values": [
+      "yellow",
+      "solid red",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "button": "yellow"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "go",
+       "text": "The nearest, largest yellow button is recoloured solid red, and the finger stays as it is.",
+       "sets": {
+        "button": "solid red"
+       },
+       "details": []
+      },
+      {
+       "id": "back",
+       "text": "That button is recoloured yellow, so that all three buttons are yellow as at the start.",
+       "sets": {
+        "button": "yellow"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "button": "yellow"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "The front of a gas pump has three yellow selection buttons in a row, the largest one nearest the camera, while the hand-held camera drifts a little; near the end a finger presses the nearest button and pulls away.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The other two buttons, the finger and the camera drift stay as filmed.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-Inverse-25",
+   "task": "TVE",
+   "law": "Inverse",
+   "prompt_sha256": "b113bdb120987468d31172729c0fef397fe0bedbed589f0f7dee7a4febaa6ac3",
+   "slots": [
+    {
+     "id": "figure",
+     "question": "What colour is the miniature figure?",
+     "values": [
+      "olive green, with its source shading and highlights",
+      "solid bright yellow",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "figure": "olive green, with its source shading and highlights"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "go",
+       "text": "The whole miniature figure is recoloured solid bright yellow, and the brush tip that touches it keeps its own look.",
+       "sets": {
+        "figure": "solid bright yellow"
+       },
+       "details": []
+      },
+      {
+       "id": "back",
+       "text": "The whole figure returns to its original olive-green look, with its source shading and highlights.",
+       "sets": {
+        "figure": "olive green, with its source shading and highlights"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "figure": "olive green, with its source shading and highlights"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "An olive-green miniature soldier with bent knees is held by metal tweezers from the lower right against a dark background; a red-handled brush comes from the upper left and touches the figure at times, and the figure shifts slightly.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The brush and its tip, the tweezers, the background and the source motion stay as filmed.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-Inverse-26",
+   "task": "TVE",
+   "law": "Inverse",
+   "prompt_sha256": "50d5f16deab2ac9327d2e08bb0702ded6816610402aff65e0145c25d30f6ebfe",
+   "slots": [
+    {
+     "id": "shirt",
+     "question": "What colour is the T-shirt of the man at the left?",
+     "values": [
+      "peach",
+      "solid green",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "shirt": "peach"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "go",
+       "text": "The peach T-shirt of the man at the left is recoloured solid green.",
+       "sets": {
+        "shirt": "solid green"
+       },
+       "details": []
+      },
+      {
+       "id": "back",
+       "text": "That T-shirt is recoloured peach, so that the video looks as it did at the start.",
+       "sets": {
+        "shirt": "peach"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "shirt": "peach"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Two men sit at a wooden table in front of a pale wall: the man at the left wears a peach T-shirt and holds a clear water bottle with a blue cap, and the man at the right wears a black T-shirt.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "Both men and the bottle move as filmed.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-Inverse-27",
+   "task": "TVE",
+   "law": "Inverse",
+   "prompt_sha256": "c7bf49f900340325c5fead5d20f00afc67d25bfe72bc79b6b6c9963bfb2c15b2",
+   "slots": [
+    {
+     "id": "top",
+     "question": "What colour is the woman's top, sleeves included?",
+     "values": [
+      "purple",
+      "solid bright yellow",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "top": "purple"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "go",
+       "text": "The purple parts of the woman's top, sleeves included, are recoloured solid bright yellow.",
+       "sets": {
+        "top": "solid bright yellow"
+       },
+       "details": []
+      },
+      {
+       "id": "back",
+       "text": "That top is recoloured to its original purple, so it looks as in the source.",
+       "sets": {
+        "top": "purple"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "top": "purple"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "In a white studio with tall windows and radiators, a man in black and a woman in a purple long-sleeve top, a black see-through skirt and pointe shoes dance a ballet duet; she turns and rises on her toes while he holds her waist, and the low camera moves with them.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The two dancers, their movements, the studio and the camera movement stay as in the source.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-Inverse-28",
+   "task": "TVE",
+   "law": "Inverse",
+   "prompt_sha256": "15860814d578b9cc3a5de6b48cacc9030284b7983853fad5064fe5c9ba8ac777",
+   "slots": [
+    {
+     "id": "top",
+     "question": "What colour is the woman's long-sleeved top?",
+     "values": [
+      "black",
+      "solid red",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "top": "black"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "go",
+       "text": "Her black top is recoloured solid red.",
+       "sets": {
+        "top": "solid red"
+       },
+       "details": []
+      },
+      {
+       "id": "back",
+       "text": "The top is recoloured black, as it was at the start.",
+       "sets": {
+        "top": "black"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "top": "black"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Seen from above, a woman in a black long-sleeved top colours three fashion sketches on a large sheet of paper with a pencil.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "Her movement, the paper and the sketches stay as filmed.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-Inverse-29",
+   "task": "TVE",
+   "law": "Inverse",
+   "prompt_sha256": "1e93148fae46e32c1e2b88b4dd4396c88de155431fa9a19597fda8e8ee52fd0e",
+   "slots": [
+    {
+     "id": "cloth",
+     "question": "What colour is the cloth on and behind the table?",
+     "values": [
+      "cream",
+      "solid light blue",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "cloth": "cream"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "go",
+       "text": "The whole cream cloth, behind and under the objects, is recoloured solid light blue.",
+       "sets": {
+        "cloth": "solid light blue"
+       },
+       "details": []
+      },
+      {
+       "id": "back",
+       "text": "That cloth is recoloured to its cream colour, so that it looks as in the source.",
+       "sets": {
+        "cloth": "cream"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "cloth": "cream"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A cream cloth covers a table and hangs behind it; on it stand a glass of strawberries, a small glass plate of strawberries and an empty stemmed wine glass, and a hand comes in from the right with a glass carafe of water with strawberries in it and pours water into the wine glass; the camera holds steady.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The hand, the carafe, the pouring, the glasses and the strawberries stay as in the source.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-Inverse-30",
+   "task": "TVE",
+   "law": "Inverse",
+   "prompt_sha256": "3e471bd4b9ccfc9a54f00af0c85bbd2fdc1149c029a0eaa126cdfaef5e83b33c",
+   "slots": [
+    {
+     "id": "sofa",
+     "question": "What colour is the upholstery of the sofa?",
+     "values": [
+      "yellow",
+      "solid blue",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "sofa": "yellow"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "go",
+       "text": "The yellow upholstery of the sofa is recoloured solid blue.",
+       "sets": {
+        "sofa": "solid blue"
+       },
+       "details": []
+      },
+      {
+       "id": "back",
+       "text": "The sofa returns to the yellow it has in the source.",
+       "sets": {
+        "sofa": "yellow"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "sofa": "yellow"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A girl in a white blouse sits on a yellow sofa with two green cushions and holds a white spray bottle.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The girl, her movements, the green cushions and the camera stay as filmed.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-LWW-21",
+   "task": "TVE",
+   "law": "Last-write-wins",
+   "prompt_sha256": "ce04b47678acf250b4c9386dcc6bf3639d22f346ef94530ab256bcb75732accc",
+   "slots": [
+    {
+     "id": "shirt",
+     "question": "What colour is the woman's T-shirt?",
+     "values": [
+      "grey-brown",
+      "solid red",
+      "solid green",
+      "partly red and partly green",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "shirt": "grey-brown"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "Her grey-brown T-shirt is recoloured solid red.",
+       "sets": {
+        "shirt": "solid red"
+       },
+       "details": []
+      },
+      {
+       "id": "two",
+       "text": "That T-shirt is recoloured solid green.",
+       "sets": {
+        "shirt": "solid green"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "shirt": "solid green"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A woman propped on her forearms holds a plank on a pale blue mat in front of large windows, filmed from the side by a fixed camera.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "Her forearm plank, the mat and the windows stay as filmed.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-LWW-22",
+   "task": "TVE",
+   "law": "Last-write-wins",
+   "prompt_sha256": "41fdc8ad59b4352c95b916657ed9b3d54bddded13a22abc7d24a8c58133c0ae6",
+   "slots": [
+    {
+     "id": "jacket",
+     "question": "What colour is the man's jacket, with its hood?",
+     "values": [
+      "blue",
+      "bright scarlet red",
+      "deep charcoal black",
+      "partly red and partly black",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "jacket": "blue"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "The whole jacket, with its hood, is recoloured bright scarlet red.",
+       "sets": {
+        "jacket": "bright scarlet red"
+       },
+       "details": []
+      },
+      {
+       "id": "two",
+       "text": "That same jacket and hood are recoloured deep charcoal black, which fully replaces the red to the end of the video.",
+       "sets": {
+        "jacket": "deep charcoal black"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "jacket": "deep charcoal black"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A man in a blue hooded padded jacket, with the hood up, looks at the camera on a pale snowy plain.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "His movement, his face, the snowy plain and the camera motion stay as in the source.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-LWW-23",
+   "task": "TVE",
+   "law": "Last-write-wins",
+   "prompt_sha256": "38db5971e0ad34c9a3c7bf3d3b33e6fd3ff5954dbfe980e4f5208e91ec07908c",
+   "slots": [
+    {
+     "id": "water",
+     "question": "What colour is the water in the middle beaker?",
+     "values": [
+      "clear",
+      "solid red",
+      "solid green",
+      "partly red and partly green",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "water": "clear"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "The clear water in the middle beaker is recoloured solid red.",
+       "sets": {
+        "water": "solid red"
+       },
+       "details": []
+      },
+      {
+       "id": "two",
+       "text": "That water is recoloured solid green.",
+       "sets": {
+        "water": "solid green"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "water": "solid green"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "In a close view, a glass bottle stands on the left of a wooden bench, a beaker half full of clear water in the middle and a petri dish at the right edge, with a gloved hand resting behind them.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The glassware and the hand stay as filmed.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-LWW-24",
+   "task": "TVE",
+   "law": "Last-write-wins",
+   "prompt_sha256": "b8c0743759374ac5ddfbff2de780304fa1767e01cb7f2a0a1b5c609c38f2928d",
+   "slots": [
+    {
+     "id": "handle",
+     "question": "What colour is the long door handle of the oven?",
+     "values": [
+      "brass",
+      "solid bright red",
+      "solid bright blue",
+      "partly red and partly blue",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "handle": "brass"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "The long brass door handle is recoloured solid bright red along its whole length.",
+       "sets": {
+        "handle": "solid bright red"
+       },
+       "details": []
+      },
+      {
+       "id": "two",
+       "text": "That same handle is recoloured solid bright blue along its whole length, which replaces the red completely.",
+       "sets": {
+        "handle": "solid bright blue"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "handle": "solid bright blue"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "The front of a cream oven has three gold knobs at the top and a long brass door handle across the lower half; a hand turns the left knob at the upper left.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The cream oven front, the gold knobs, the hand and its movement, and the fixed camera stay as in the source.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-LWW-25",
+   "task": "TVE",
+   "law": "Last-write-wins",
+   "prompt_sha256": "f2922c1f9f4adbbe83fe06b00cf92c9e40418e2bb60f8136038e7f73a28d6e46",
+   "slots": [
+    {
+     "id": "table",
+     "question": "What colour is the table top?",
+     "values": [
+      "white",
+      "solid orange",
+      "solid purple",
+      "partly orange and partly purple",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "table": "white"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "The white table top is recoloured solid orange.",
+       "sets": {
+        "table": "solid orange"
+       },
+       "details": []
+      },
+      {
+       "id": "two",
+       "text": "That same surface is recoloured solid purple.",
+       "sets": {
+        "table": "solid purple"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "table": "solid purple"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "In a close, low view of a white table, a hand squeezes a blue glue bottle with a yellow tip onto a small model part while a finger of the other hand steadies the part; the hands pull away and the glue hand comes back.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The hands, the bottle and the model part stay as filmed.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-LWW-26",
+   "task": "TVE",
+   "law": "Last-write-wins",
+   "prompt_sha256": "d65a06f9aa56b4a81a1822dbe434c2768cd4b5395f4ab830ce16c40c1c22cb8e",
+   "slots": [
+    {
+     "id": "pan",
+     "question": "What colour is the saucepan, with its handle?",
+     "values": [
+      "steel",
+      "solid bright red",
+      "solid bright blue",
+      "partly red and partly blue",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "pan": "steel"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "The whole steel saucepan, with its handle, is recoloured solid bright red.",
+       "sets": {
+        "pan": "solid bright red"
+       },
+       "details": []
+      },
+      {
+       "id": "two",
+       "text": "That same saucepan is recoloured solid bright blue.",
+       "sets": {
+        "pan": "solid bright blue"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "pan": "solid bright blue"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Seen from the chest down at a kitchen stove, two people, one in an orange shirt over a white top and one in a white shirt, plate spaghetti with a wooden fork from a steel saucepan with a long handle, which stands on a gas hob, onto teal plates; peppers and tomatoes lie at the lower left.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The people, their movements, the pale spaghetti, the teal plates and the camera stay as in the source.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-LWW-27",
+   "task": "TVE",
+   "law": "Last-write-wins",
+   "prompt_sha256": "102f67d184ee3dffb6bbffb7b351633b5371fa10911b50e20ed8ebf932b370ea",
+   "slots": [
+    {
+     "id": "band",
+     "question": "What covers the top fifth of the frame?",
+     "values": [
+      "the dancers and the stage, as filmed",
+      "a solid yellow band, with no purple band",
+      "a solid purple band, with no yellow band",
+      "both bands",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "band": "the dancers and the stage, as filmed"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "A solid yellow band, a fifth of the frame high and fixed to the screen, covers the top edge of the frame.",
+       "sets": {
+        "band": "a solid yellow band, with no purple band"
+       },
+       "details": []
+      },
+      {
+       "id": "two",
+       "text": "That band is swapped for a solid purple band of the same height at the top edge, leaving no yellow.",
+       "sets": {
+        "band": "a solid purple band, with no yellow band"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "band": "a solid purple band, with no yellow band"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Folk dancers in white hats spin in wide embroidered skirts on an outdoor stage in bright daylight; the nearest dancer fills the left half of the frame.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The dancers stay as filmed.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the added band, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-LWW-28",
+   "task": "TVE",
+   "law": "Last-write-wins",
+   "prompt_sha256": "e2fc1ccbe2062618d68410c4ba8b526561241129dfa4522c0ebde168f38d2e29",
+   "slots": [
+    {
+     "id": "screen",
+     "question": "What colour is the part of the monitor screen that the notes and the hands do not cover?",
+     "values": [
+      "a dark trading chart",
+      "solid bright red",
+      "solid bright blue",
+      "partly red and partly blue",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "screen": "a dark trading chart"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "Every part of the screen that the notes and the hands do not cover is recoloured solid bright red.",
+       "sets": {
+        "screen": "solid bright red"
+       },
+       "details": []
+      },
+      {
+       "id": "two",
+       "text": "That same part of the screen is recoloured solid bright blue.",
+       "sets": {
+        "screen": "solid bright blue"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "screen": "solid bright blue"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "In a close view, the top of a computer monitor stands in front of a pale wall; its screen shows a dark trading chart, two paper notes are stuck at the upper left of the screen, and two hands come in and stick a third paper note on the top edge of the screen; the camera stays fixed.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The monitor frame, the notes, the hands and their movements and the camera stay as in the source.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-LWW-29",
+   "task": "TVE",
+   "law": "Last-write-wins",
+   "prompt_sha256": "7711f29a818d8bc20463b76882f983704f33a03437dda591d57e34f78cbd5af6",
+   "slots": [
+    {
+     "id": "tap",
+     "question": "What colour is the tap?",
+     "values": [
+      "steel",
+      "solid pink",
+      "solid green",
+      "partly pink and partly green",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "tap": "steel"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "The whole steel tap is recoloured solid pink.",
+       "sets": {
+        "tap": "solid pink"
+       },
+       "details": []
+      },
+      {
+       "id": "two",
+       "text": "The tap is recoloured solid green.",
+       "sets": {
+        "tap": "solid green"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "tap": "solid green"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "In a close view, water runs from a steel tap into a white basin, with out-of-focus objects behind.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The running water and the basin stay as filmed.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-LWW-30",
+   "task": "TVE",
+   "law": "Last-write-wins",
+   "prompt_sha256": "c03084fcb4512af5c1459499985485953dd211f9e4e1162521cb519ade048b13",
+   "slots": [
+    {
+     "id": "robot",
+     "question": "What colour is the robot vacuum?",
+     "values": [
+      "black",
+      "solid red",
+      "solid blue",
+      "partly red and partly blue",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "robot": "black"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "The whole black robot vacuum is recoloured solid red.",
+       "sets": {
+        "robot": "solid red"
+       },
+       "details": []
+      },
+      {
+       "id": "two",
+       "text": "The robot vacuum is recoloured solid blue, replacing the red completely, and stays solid blue to the end.",
+       "sets": {
+        "robot": "solid blue"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "robot": "solid blue"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A black robot vacuum drives away from its dock across a pale wooden floor towards the right, beside a wooden console table with a wicker bag on its lower shelf; the camera slowly tilts downward.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The robot's movement, the floor, the table and the camera stay as filmed.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged | fix 2026-10-28T17:08Z (ops_d286_review.json, claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-NonCommutativity-21",
+   "task": "TVE",
+   "law": "Non-commutativity",
+   "prompt_sha256": "090766c414d4e660b54f3af0af5a9d19e7b77902dcd3893e5713fc359a68aec1",
+   "slots": [
+    {
+     "id": "table",
+     "question": "What colour is the coffee table?",
+     "values": [
+      "dark, in its natural colour",
+      "solid red",
+      "grey, like the rest of the black-and-white picture",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "rest",
+     "question": "What colours does the rest of the picture show?",
+     "values": [
+      "full colour",
+      "only shades of grey",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "table": "dark, in its natural colour",
+    "rest": "full colour"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "grey",
+       "text": "All colour is drained from the entire picture, leaving it black and white.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "red",
+       "text": "The dark coffee table is painted solid red.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "table": "solid red",
+      "rest": "only shades of grey"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "red",
+       "text": "The dark coffee table is painted solid red.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "grey",
+       "text": "All colour is drained from the entire picture, leaving it black and white.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "table": "grey, like the rest of the black-and-white picture",
+      "rest": "only shades of grey"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "In a bright living room, an older bearded man in a grey T-shirt and grey trousers puts his hands on the edge of a low dark coffee table, steps back and does incline push-ups on the table, while the camera follows him.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "His movements and the camera stay as filmed.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "table"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-NonCommutativity-22",
+   "task": "TVE",
+   "law": "Non-commutativity",
+   "prompt_sha256": "263de99a2e0525d6a3cc50228d4bfbb92697d25ccf008be2b58acd60ec3d0963",
+   "slots": [
+    {
+     "id": "jersey",
+     "question": "What colour is the cyclist's jersey?",
+     "values": [
+      "blue and purple",
+      "grey, like the rest of the frame",
+      "solid red",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "rest",
+     "question": "What colours does the rest of the frame show?",
+     "values": [
+      "full colour",
+      "only shades of grey",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "jersey": "blue and purple",
+    "rest": "full colour"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "red",
+       "text": "The cyclist's jersey is recoloured solid red.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "grey",
+       "text": "Every colour that is in the frame at that moment is turned into shades of grey.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "jersey": "grey, like the rest of the frame",
+      "rest": "only shades of grey"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "grey",
+       "text": "Every colour that is in the frame at that moment is turned into shades of grey.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "red",
+       "text": "The cyclist's jersey is recoloured solid red.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "jersey": "solid red",
+      "rest": "only shades of grey"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A cyclist in a blue and purple jersey and black shorts stands beside a blue road bike in front of a fenced house, swings a leg over the saddle and sets a foot on the pedal.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The cyclist's movement stays as filmed.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "jersey"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-NonCommutativity-23",
+   "task": "TVE",
+   "law": "Non-commutativity",
+   "prompt_sha256": "547bcfcd0338cb282a2eb8307c3832137d2e174582d1df9e4e177a481b63eb5b",
+   "slots": [
+    {
+     "id": "dye",
+     "question": "What colour are the dye clouds in the water?",
+     "values": [
+      "yellow",
+      "bright red",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "plume",
+     "question": "What colour is the ink plume?",
+     "values": [
+      "dark green with thin blue wisps",
+      "bright yellow",
+      "bright red",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "dye": "yellow",
+    "plume": "dark green with thin blue wisps"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "red",
+       "text": "Everything that is yellow in the frame at that moment is recoloured bright red.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "plume",
+       "text": "The dark ink plume, with its thin blue wisps, is recoloured bright yellow.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "dye": "bright red",
+      "plume": "bright yellow"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "plume",
+       "text": "The dark ink plume, with its thin blue wisps, is recoloured bright yellow.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "red",
+       "text": "Everything that is yellow in the frame at that moment is recoloured bright red.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "dye": "bright red",
+      "plume": "bright red"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A conical glass flask of water stands on a white table in front of a white background: clouds of yellow dye float in the water and a dark green ink plume with thin blue wisps sinks from the surface to the bottom.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The flask, the slow motion of the dye and the ink, and the fixed camera stay as in the source.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "plume"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-NonCommutativity-24",
+   "task": "TVE",
+   "law": "Non-commutativity",
+   "prompt_sha256": "9dffb7c7026875c4cc101f62f5cd2a5d2c027c34c441388f75a0ffb1e4f01d7c",
+   "slots": [
+    {
+     "id": "keyboard",
+     "question": "What colour is the keyboard?",
+     "values": [
+      "white",
+      "solid red",
+      "solid blue",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "keyboard": "white"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "blue",
+       "text": "The whole white keyboard is recoloured solid blue, and the hands keep their own colours.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "red",
+       "text": "Every blue area that is in the picture at that moment is recoloured solid red.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "keyboard": "solid red"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "red",
+       "text": "Every blue area that is in the picture at that moment is recoloured solid red.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "blue",
+       "text": "The whole white keyboard is recoloured solid blue, and the hands keep their own colours.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "keyboard": "solid blue"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "In a close, low view with a white background, two hands type on a white computer keyboard; no blue appears anywhere in the picture.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The typing hands stay as filmed.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "keyboard"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-NonCommutativity-25",
+   "task": "TVE",
+   "law": "Non-commutativity",
+   "prompt_sha256": "8e88866e9841377f44abd90ac1f536d79fa5166019d6a2052cc1de3749c84ae3",
+   "slots": [
+    {
+     "id": "rect",
+     "question": "Where is the solid orange rectangle?",
+     "values": [
+      "no rectangle",
+      "at the lower left of the frame",
+      "at the upper left of the frame",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "flip",
+     "question": "Which way up is the mechanic?",
+     "values": [
+      "upright",
+      "upside down",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "rect": "no rectangle",
+    "flip": "upright"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "rect",
+       "text": "A solid orange rectangle, one third of the frame wide and one third high, is put at the top left of the screen, anchored to that corner.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "mirror",
+       "text": "The complete image, with any added rectangle, is mirrored across its horizontal centre line, so the top edge becomes the bottom edge.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "rect": "at the lower left of the frame",
+      "flip": "upside down"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "mirror",
+       "text": "The complete image, with any added rectangle, is mirrored across its horizontal centre line, so the top edge becomes the bottom edge.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "rect",
+       "text": "A solid orange rectangle, one third of the frame wide and one third high, is put at the top left of the screen, anchored to that corner.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "rect": "at the upper left of the frame",
+      "flip": "upside down"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A mechanic in blue overalls holds a small dark part at chest height with both hands above a large silver engine cylinder head, with a car wheel at the upper right.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The mechanic, the part, the cylinder head, the wheel and the action stay as filmed.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the added rectangle, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "rect"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-NonCommutativity-26",
+   "task": "TVE",
+   "law": "Non-commutativity",
+   "prompt_sha256": "eb9739223b6a2ec4d7addaaa5e3ad8151309fb293bb08a2a1781409e032115f0",
+   "slots": [
+    {
+     "id": "man",
+     "question": "What colour is the box that the man at the left holds?",
+     "values": [
+      "brown",
+      "solid blue",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "woman",
+     "question": "What colour is the box that the woman at the right holds?",
+     "values": [
+      "brown",
+      "solid blue",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "man": "brown",
+    "woman": "brown"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "blue",
+       "text": "The box that the man at the left holds is recoloured solid blue.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "copy",
+       "text": "The box that the woman at the right holds is given the colour that the man's box has at that moment.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "man": "solid blue",
+      "woman": "solid blue"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "copy",
+       "text": "The box that the woman at the right holds is given the colour that the man's box has at that moment.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "blue",
+       "text": "The box that the man at the left holds is recoloured solid blue.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "man": "solid blue",
+      "woman": "brown"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "In a bright room with tall windows, a man in a tan coat at the left and a woman in a dark coat at the right each hold a brown cardboard box.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "Both people stay as filmed.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "woman"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-NonCommutativity-27",
+   "task": "TVE",
+   "law": "Non-commutativity",
+   "prompt_sha256": "1067236ebeedc8241aabe2663ca403fc5a261debabba33854fc60315e2ffd736",
+   "slots": [
+    {
+     "id": "floor",
+     "question": "What colour is the parquet floor?",
+     "values": [
+      "parquet wood",
+      "grey, like the rest of the black-and-white picture",
+      "solid bright blue",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "rest",
+     "question": "What colours do the dancers show?",
+     "values": [
+      "full colour",
+      "only shades of grey",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "floor": "parquet wood",
+    "rest": "full colour"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "blue",
+       "text": "The whole parquet floor is recoloured solid bright blue.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "grey",
+       "text": "Every part of the frame is made black and white, with no colour left.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "floor": "grey, like the rest of the black-and-white picture",
+      "rest": "only shades of grey"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "grey",
+       "text": "Every part of the frame is made black and white, with no colour left.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "blue",
+       "text": "The whole parquet floor is recoloured solid bright blue.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "floor": "solid bright blue",
+      "rest": "only shades of grey"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Seen from high above, three dancers walk toward the camera on a large parquet floor and begin to dance: a dancer with bleached hair in a black leather jacket at the left, a dancer in a white T-shirt with a black harness in the middle and a dancer in a black mesh top and a black skirt at the right; the camera does not move.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The dancers, their movements and the camera stay as filmed.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "floor"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-NonCommutativity-28",
+   "task": "TVE",
+   "law": "Non-commutativity",
+   "prompt_sha256": "05326efbcea73654b6d985f349085566fcfd2060198ad052ae2f16b8193e54ad",
+   "slots": [
+    {
+     "id": "disc",
+     "question": "What is at the top edge of the frame, in the middle?",
+     "values": [
+      "no disc",
+      "a grey disc",
+      "a solid red disc",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "rest",
+     "question": "What colours does the rest of the frame show?",
+     "values": [
+      "full colour",
+      "only shades of grey",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "disc": "no disc",
+    "rest": "full colour"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "disc",
+       "text": "A solid red disc, a sixth of the frame wide and fixed to the screen, is put at the top edge of the frame in the middle.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "grey",
+       "text": "All colour is taken out of whatever the frame shows at that moment, leaving shades of grey.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "disc": "a grey disc",
+      "rest": "only shades of grey"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "grey",
+       "text": "All colour is taken out of whatever the frame shows at that moment, leaving shades of grey.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "disc",
+       "text": "A solid red disc, a sixth of the frame wide and fixed to the screen, is put at the top edge of the frame in the middle.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "disc": "a solid red disc",
+      "rest": "only shades of grey"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Seen from above, two hands fold a sheet of origami paper on a white desk, with a small framed picture, a pine cone and other folded papers lying around.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The hands and the folding stay as filmed.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the added disc, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "disc"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-NonCommutativity-29",
+   "task": "TVE",
+   "law": "Non-commutativity",
+   "prompt_sha256": "b9875ab11c76edb85a40c06d0e415a3e063db0e6e03c711b00d573727334779d",
+   "slots": [
+    {
+     "id": "table",
+     "question": "What colour is the table top?",
+     "values": [
+      "orange-brown wood",
+      "solid purple",
+      "solid bright green",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "table": "orange-brown wood"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "green",
+       "text": "The wooden table top is recoloured solid bright green.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "purple",
+       "text": "Every green part of the frame is recoloured solid purple.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "table": "solid purple"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "purple",
+       "text": "Every green part of the frame is recoloured solid purple.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "green",
+       "text": "The wooden table top is recoloured solid bright green.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "table": "solid bright green"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "In a close, soft-focus view, a square glass bottle of whiskey lies tilted at the lower left on an orange-brown wooden table, with a clear glass decanter behind it and a dark blue-grey background; a hand reaches over and puts a black cap on the bottle neck; the camera is static.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The bottle, the decanter, the background, the hand and its movements stay as in the source.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "table"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "TVE-NonCommutativity-30",
+   "task": "TVE",
+   "law": "Non-commutativity",
+   "prompt_sha256": "1d213b1e6554df1922c2c6a23cbf23fbaf20a80d8550770e792883c47f6aab89",
+   "slots": [
+    {
+     "id": "pad",
+     "question": "What colour is the mop pad?",
+     "values": [
+      "white",
+      "solid green",
+      "solid red",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "trousers",
+     "question": "What colour are the person's trousers?",
+     "values": [
+      "orange-red",
+      "solid green",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "pad": "white",
+    "trousers": "orange-red"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "red",
+       "text": "The white mop pad is recoloured solid red.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "green",
+       "text": "Everything that is red or orange-red in the frame at that moment, the trousers included, is recoloured solid green.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "pad": "solid green",
+      "trousers": "solid green"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "green",
+       "text": "Everything that is red or orange-red in the frame at that moment, the trousers included, is recoloured solid green.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "red",
+       "text": "The white mop pad is recoloured solid red.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "pad": "solid red",
+      "trousers": "solid green"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Seen from floor height, a flat white mop pad on a grey frame slides a little on a grey floor; behind it stand the legs of a person in orange-red trousers and pale trainers, a blue bucket and the legs of dark chairs.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The movement of the mop, the legs, the blue bucket and the camera stay as filmed.",
+     "weight": "core"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "pad"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R18_C_TVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R18_C_TVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier C (R18_C_TVE); prompts unchanged"
+   }
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+Sample ID: RVE-NonCommutativity-99
+Task: RVE
+Law: Non-commutativity
+Input specification: One source video + one reference image + text prompt -> one video for each path.
+Human-face policy: permit a visible face when the licence permits the use.
+Video policy: landscape only; prefer 720p or 1080p; Pexels first.
+Match policy: exact object/view/count/state and unobstructed visibility come first; only color/material may vary.
+
+Assets needed:
+- source | 81 frames | toy piano hands | folder: toy_piano_hands | search: playing piano
+- reference | 1 frames | portable speaker | folder: portable_speaker | search: speaker isolated
+
+Prompt: Edit the source video, producing one video for each path. Use the portable speaker reference image. Use the same source for both paths: a close view of a child's hands pressing keys on a pink toy piano. Preserve the hands, their playing, the keys, the piano and the source camera motion. Keep the new layers fixed to the screen in the upper-left corner, inset from its edges and clear of the hands and keys. Path A. First, place the entire speaker photograph as an opaque landscape inset, a quarter of the screen wide, above whatever occupies that spot. Then, place an opaque orange rectangle slightly larger than the inset over that spot, above whatever occupies it. Path B. First, place an opaque orange rectangle slightly larger than the inset over that spot, above whatever occupies it. Then, place the entire speaker photograph as an opaque landscape inset, a quarter of the screen wide, above whatever occupies that spot.

@@ -1,0 +1,5736 @@
+{
+ "schema_version": 2,
+ "batch": "R10_B_SRVG",
+ "source": "packets/R10_B_SRVG.md (input-only); Tier B; dataset v2026-10-17",
+ "records": [
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-Commutativity-11",
+   "task": "SRVG",
+   "law": "Commutativity",
+   "prompt_sha256": "b3a430d8b55f2f5ce94e89b23530b6f9bdb9d0cab4214177c7a4cb15a3f9253a",
+   "slots": [
+    {
+     "id": "orange",
+     "question": "Where is the orange ball?",
+     "values": [
+      "on the court next to the paddle's handle",
+      "in the centre of the red paddle face",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "white",
+     "question": "Where is the white table tennis ball?",
+     "values": [
+      "in a hand at the bottom edge of the frame",
+      "on the dark red court area to the right of the white line",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "orange": "on the court next to the paddle's handle",
+    "white": "in a hand at the bottom edge of the frame"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "orange",
+       "text": "A hand places the orange ball in the centre of the red paddle face.",
+       "sets": {
+        "orange": "in the centre of the red paddle face"
+       },
+       "details": []
+      },
+      {
+       "id": "white",
+       "text": "A hand places the white ball on the dark red court area to the right of the white line.",
+       "sets": {
+        "white": "on the dark red court area to the right of the white line"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "orange": "in the centre of the red paddle face",
+      "white": "on the dark red court area to the right of the white line"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "white",
+       "text": "A hand places the white ball on the dark red court area to the right of the white line.",
+       "sets": {
+        "white": "on the dark red court area to the right of the white line"
+       },
+       "details": []
+      },
+      {
+       "id": "orange",
+       "text": "A hand places the orange ball in the centre of the red paddle face.",
+       "sets": {
+        "orange": "in the centre of the red paddle face"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "orange": "in the centre of the red paddle face",
+      "white": "on the dark red court area to the right of the white line"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A red paddle with a black handle lies on a blue court beside a white corner line.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The court is seen from above.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The paddle, the orange ball and the court look like those in {image}.",
+     "weight": "core",
+     "ref": "red_table_tennis_paddle_with_a_ball_on_a_court"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the court, the paddle, the orange ball, the white ball and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "orange",
+     "white"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-Commutativity-12",
+   "task": "SRVG",
+   "law": "Commutativity",
+   "prompt_sha256": "5b56c8a615dcc3a0d406a8d7eda62f9e198713014f695d9de129c0fa35fb3825",
+   "slots": [
+    {
+     "id": "spoon",
+     "question": "Where is the wooden spoon?",
+     "values": [
+      "in the mother's hand, in the black pot",
+      "lying flat on the counter to the left of the pot",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "pepper",
+     "question": "Where is the whole red pepper?",
+     "values": [
+      "on the green chopping board",
+      "on the bare counter just right of the pot",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "spoon": "in the mother's hand, in the black pot",
+    "pepper": "on the green chopping board"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "spoon",
+       "text": "The mother lays the wooden spoon flat on the counter to the left of the pot.",
+       "sets": {
+        "spoon": "lying flat on the counter to the left of the pot"
+       },
+       "details": []
+      },
+      {
+       "id": "pepper",
+       "text": "The son lifts the red pepper off the chopping board and sets it on the bare counter just right of the pot.",
+       "sets": {
+        "pepper": "on the bare counter just right of the pot"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "spoon": "lying flat on the counter to the left of the pot",
+      "pepper": "on the bare counter just right of the pot"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "pepper",
+       "text": "The son lifts the red pepper off the chopping board and sets it on the bare counter just right of the pot.",
+       "sets": {
+        "pepper": "on the bare counter just right of the pot"
+       },
+       "details": []
+      },
+      {
+       "id": "spoon",
+       "text": "The mother lays the wooden spoon flat on the counter to the left of the pot.",
+       "sets": {
+        "spoon": "lying flat on the counter to the left of the pot"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "spoon": "lying flat on the counter to the left of the pot",
+      "pepper": "on the bare counter just right of the pot"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "In a kitchen, a mother in a white T-shirt stirs a black pot with a wooden spoon while she and her son in a green T-shirt finish a high five.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "board",
+     "kind": "scene",
+     "text": "A whole red pepper, a green pepper and orange slices lie on a green chopping board at the front right, sharp and in full view.",
+     "weight": "detail",
+     "when": "start"
+    },
+    {
+     "id": "rest",
+     "kind": "scene",
+     "text": "The green pepper and the orange slices stay on the chopping board.",
+     "weight": "detail",
+     "when": "end"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The mother, the son and the kitchen look like those in {image}.",
+     "weight": "core",
+     "ref": "mother_and_son_exchanging_a_high_five_while_cooking"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the kitchen, the pot, the spoon, the chopping board, the peppers, the orange slices, the mother and the son, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "spoon",
+     "pepper"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-Commutativity-13",
+   "task": "SRVG",
+   "law": "Commutativity",
+   "prompt_sha256": "c17d553e6dbc8bf12308f4bc373e5861d041508cd495404a4e90108c5f5003fb",
+   "slots": [
+    {
+     "id": "bucket",
+     "question": "What stands on the ground to the left of the hive stack?",
+     "values": [
+      "nothing",
+      "a red bucket",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "lid",
+     "question": "What is on top of the front hive box?",
+     "values": [
+      "nothing; the box is open",
+      "a white lid lying flat",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "bucket": "nothing",
+    "lid": "nothing; the box is open"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "bucket",
+       "text": "A gloved hand sets a red bucket on the ground to the left of the hive stack.",
+       "sets": {
+        "bucket": "a red bucket"
+       },
+       "details": []
+      },
+      {
+       "id": "lid",
+       "text": "A gloved hand lays a white lid flat on top of the front hive box.",
+       "sets": {
+        "lid": "a white lid lying flat"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "bucket": "a red bucket",
+      "lid": "a white lid lying flat"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "lid",
+       "text": "A gloved hand lays a white lid flat on top of the front hive box.",
+       "sets": {
+        "lid": "a white lid lying flat"
+       },
+       "details": []
+      },
+      {
+       "id": "bucket",
+       "text": "A gloved hand sets a red bucket on the ground to the left of the hive stack.",
+       "sets": {
+        "bucket": "a red bucket"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "bucket": "a red bucket",
+      "lid": "a white lid lying flat"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A beekeeper in a white suit and veil holds a honey frame above an open wooden hive stack in a shady garden, with a green crate under the stack.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The beekeeper, the hive stack and the garden look like those in {image}.",
+     "weight": "core",
+     "ref": "beekeeper_checking_a_hive_outdoors"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the garden, the hive stack, the green crate, the beekeeper with the honey frame, the bucket, the lid and a gloved hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "bucket",
+     "lid"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-Commutativity-14",
+   "task": "SRVG",
+   "law": "Commutativity",
+   "prompt_sha256": "7274a45345e44147e90b6d0fbce28d342c9035ccf4c8f6ead10b8ddfd0595aa9",
+   "slots": [
+    {
+     "id": "middle",
+     "question": "Where is the middle bronze hemisphere?",
+     "values": [
+      "in the diagonal line",
+      "near the left edge of the frame, out of the line",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "near",
+     "question": "How does the nearest bronze hemisphere rest?",
+     "values": [
+      "dome-up",
+      "tipped over, with its flat side facing up",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "middle": "in the diagonal line",
+    "near": "dome-up"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "middle",
+       "text": "The middle hemisphere slides straight to the left along the floor, out of the line, until it is near the left edge of the frame.",
+       "sets": {
+        "middle": "near the left edge of the frame, out of the line"
+       },
+       "details": []
+      },
+      {
+       "id": "near",
+       "text": "The nearest hemisphere tips over and settles with its flat side facing up.",
+       "sets": {
+        "near": "tipped over, with its flat side facing up"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "middle": "near the left edge of the frame, out of the line",
+      "near": "tipped over, with its flat side facing up"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "near",
+       "text": "The nearest hemisphere tips over and settles with its flat side facing up.",
+       "sets": {
+        "near": "tipped over, with its flat side facing up"
+       },
+       "details": []
+      },
+      {
+       "id": "middle",
+       "text": "The middle hemisphere slides straight to the left along the floor, out of the line, until it is near the left edge of the frame.",
+       "sets": {
+        "middle": "near the left edge of the frame, out of the line"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "middle": "near the left edge of the frame, out of the line",
+      "near": "tipped over, with its flat side facing up"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "Three bronze hemispheres stand dome-up in a diagonal line from the far left to the near right on a dark textured floor, with purple light from the left.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "far",
+     "kind": "scene",
+     "text": "The farthest hemisphere stays in its place, dome-up.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The hemispheres, the floor, the light and the camera view look like those in {image}.",
+     "weight": "core",
+     "ref": "three_bronze_hemispheres_cgi_render"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the floor and the three hemispheres, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "middle",
+     "near"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-Commutativity-15",
+   "task": "SRVG",
+   "law": "Commutativity",
+   "prompt_sha256": "27504d63b9b30eb81ff4959b874f368b5b53a6911d915b666c95617c250c9da2",
+   "slots": [
+    {
+     "id": "sprig",
+     "question": "What lies on the bare marble at the top left?",
+     "values": [
+      "nothing",
+      "one rosemary sprig",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "salt",
+     "question": "Where is the upper white salt dish?",
+     "values": [
+      "in its starting place beside the tray",
+      "on the bare marble at the right edge",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "sprig": "nothing",
+    "salt": "in its starting place beside the tray"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "sprig",
+       "text": "The left hand lifts one rosemary sprig from the tray and lays it on the bare marble at the top left.",
+       "sets": {
+        "sprig": "one rosemary sprig"
+       },
+       "details": []
+      },
+      {
+       "id": "salt",
+       "text": "The right hand moves the upper salt dish to the bare marble at the right edge.",
+       "sets": {
+        "salt": "on the bare marble at the right edge"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "sprig": "one rosemary sprig",
+      "salt": "on the bare marble at the right edge"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "salt",
+       "text": "The right hand moves the upper salt dish to the bare marble at the right edge.",
+       "sets": {
+        "salt": "on the bare marble at the right edge"
+       },
+       "details": []
+      },
+      {
+       "id": "sprig",
+       "text": "The left hand lifts one rosemary sprig from the tray and lays it on the bare marble at the top left.",
+       "sets": {
+        "sprig": "one rosemary sprig"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "sprig": "one rosemary sprig",
+      "salt": "on the bare marble at the right edge"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "An oval wooden tray of rosemary sprigs and two small white dishes of salt lie on black marble, with two hands resting beside them.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The scene is seen from above.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The tray, the rosemary, the salt dishes, the hands and the marble look like those in {image}.",
+     "weight": "core",
+     "ref": "rosemary_sprigs_on_a_wooden_tray"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the marble, the tray, the rosemary sprigs, the two salt dishes and two hands, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "sprig",
+     "salt"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-Commutativity-16",
+   "task": "SRVG",
+   "law": "Commutativity",
+   "prompt_sha256": "df65484258586481179aa41846825b0808c5aecb2ea63846bc3f1ccd959da017",
+   "slots": [
+    {
+     "id": "left",
+     "question": "What hangs over the middle of the forearm on the left of the frame?",
+     "values": [
+      "nothing",
+      "a bright red cloth napkin",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "right",
+     "question": "What hangs over the middle of the forearm on the right of the frame?",
+     "values": [
+      "nothing",
+      "a bright yellow cloth napkin",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "left": "nothing",
+    "right": "nothing"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "left",
+       "text": "Another person's hand comes in from the left edge of the frame and hangs a bright red cloth napkin over the middle of the forearm on the left of the frame.",
+       "sets": {
+        "left": "a bright red cloth napkin"
+       },
+       "details": []
+      },
+      {
+       "id": "right",
+       "text": "Another person's hand comes in from the right edge of the frame and hangs a bright yellow cloth napkin over the middle of the forearm on the right of the frame.",
+       "sets": {
+        "right": "a bright yellow cloth napkin"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "left": "a bright red cloth napkin",
+      "right": "a bright yellow cloth napkin"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "right",
+       "text": "Another person's hand comes in from the right edge of the frame and hangs a bright yellow cloth napkin over the middle of the forearm on the right of the frame.",
+       "sets": {
+        "right": "a bright yellow cloth napkin"
+       },
+       "details": []
+      },
+      {
+       "id": "left",
+       "text": "Another person's hand comes in from the left edge of the frame and hangs a bright red cloth napkin over the middle of the forearm on the left of the frame.",
+       "sets": {
+        "left": "a bright red cloth napkin"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "left": "a bright red cloth napkin",
+      "right": "a bright yellow cloth napkin"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "Two raised forearms rise from the lower corners of the frame, with the hands clasped and the fingers interlocked above them, against a plain dark grey background.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "clasp",
+     "kind": "scene",
+     "text": "The hands stay clasped, with the fingers interlocked.",
+     "weight": "detail"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The camera does not move.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The forearms, the clasped hands and the background look like those in {image}.",
+     "weight": "core",
+     "ref": "interlocked_fingers_clasped_hands"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the background, the two forearms with the clasped hands, the napkins and another person's hands, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "left",
+     "right"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-Commutativity-17",
+   "task": "SRVG",
+   "law": "Commutativity",
+   "prompt_sha256": "349049e8135f8c13fd6e58ee7d499399f4fed0a0e8bad5a1f72f909df15d8efd",
+   "slots": [
+    {
+     "id": "cone",
+     "question": "Where is the pine cone?",
+     "values": [
+      "in the hand",
+      "on the left part of the large flat rock at the top",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "berry",
+     "question": "Where is the red berry cluster?",
+     "values": [
+      "in the hand",
+      "on the right part of the large flat rock at the top",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "cone": "in the hand",
+    "berry": "in the hand"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "cone",
+       "text": "The hand lays the pine cone on the left part of the large flat rock at the top.",
+       "sets": {
+        "cone": "on the left part of the large flat rock at the top"
+       },
+       "details": []
+      },
+      {
+       "id": "berry",
+       "text": "The hand lays the red berry cluster on the right part of the large flat rock at the top.",
+       "sets": {
+        "berry": "on the right part of the large flat rock at the top"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "cone": "on the left part of the large flat rock at the top",
+      "berry": "on the right part of the large flat rock at the top"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "berry",
+       "text": "The hand lays the red berry cluster on the right part of the large flat rock at the top.",
+       "sets": {
+        "berry": "on the right part of the large flat rock at the top"
+       },
+       "details": []
+      },
+      {
+       "id": "cone",
+       "text": "The hand lays the pine cone on the left part of the large flat rock at the top.",
+       "sets": {
+        "cone": "on the left part of the large flat rock at the top"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "cone": "on the left part of the large flat rock at the top",
+      "berry": "on the right part of the large flat rock at the top"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "Grey rocks rest between fallen yellow and brown leaves, with a large flat dark rock at the top, and a hand holds a pine cone and a red berry cluster.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The rocks and the leaves look like those in {image}.",
+     "weight": "core",
+     "ref": "grey_rocks_among_fallen_leaves"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the rocks, the leaves, the pine cone, the berry cluster and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "cone",
+     "berry"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-Commutativity-18",
+   "task": "SRVG",
+   "law": "Commutativity",
+   "prompt_sha256": "9cc165df8817fba4df8783414c888d00641fb385af0e1d073a977334d4d9c93a",
+   "slots": [
+    {
+     "id": "bag",
+     "question": "Where is the bright red handbag?",
+     "values": [
+      "on the floor in front of the blocks",
+      "on top of the left cube",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "shoe",
+     "question": "Where is the white sneaker?",
+     "values": [
+      "on the floor in front of the blocks",
+      "on top of the low block at the right",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "bag": "on the floor in front of the blocks",
+    "shoe": "on the floor in front of the blocks"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "bag",
+       "text": "A hand places the red handbag on top of the left cube.",
+       "sets": {
+        "bag": "on top of the left cube"
+       },
+       "details": []
+      },
+      {
+       "id": "shoe",
+       "text": "A hand places the white sneaker on top of the low block at the right.",
+       "sets": {
+        "shoe": "on top of the low block at the right"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "bag": "on top of the left cube",
+      "shoe": "on top of the low block at the right"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "shoe",
+       "text": "A hand places the white sneaker on top of the low block at the right.",
+       "sets": {
+        "shoe": "on top of the low block at the right"
+       },
+       "details": []
+      },
+      {
+       "id": "bag",
+       "text": "A hand places the red handbag on top of the left cube.",
+       "sets": {
+        "bag": "on top of the left cube"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "bag": "on top of the left cube",
+      "shoe": "on top of the low block at the right"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "Three matte green display blocks stand in a green studio, with a palm leaf shadow on the wall at the right: a cube at the left, a taller block in the middle and a low wide block at the right.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "In a close view, the three blocks fill most of the frame width.",
+     "weight": "detail"
+    },
+    {
+     "id": "mid",
+     "kind": "scene",
+     "text": "The middle block stays empty.",
+     "weight": "detail"
+    },
+    {
+     "id": "floor",
+     "kind": "scene",
+     "text": "Nothing is left on the floor in front of the blocks.",
+     "weight": "detail",
+     "when": "end"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The three green blocks, the studio and the palm leaf shadow look like those in {image}.",
+     "weight": "core",
+     "ref": "three_green_display_blocks_with_palm_shadow"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the studio, the three blocks, the palm leaf shadow, the handbag, the sneaker and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "bag",
+     "shoe"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-Commutativity-19",
+   "task": "SRVG",
+   "law": "Commutativity",
+   "prompt_sha256": "f533ad5af331c85dec329303149070292935f0d809f36aa010f384d5d79e8c8e",
+   "slots": [
+    {
+     "id": "feather",
+     "question": "Where is the speckled brown feather?",
+     "values": [
+      "in the hand",
+      "on the left half of the largest pale boulder",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "apple",
+     "question": "Where is the red apple?",
+     "values": [
+      "in the hand",
+      "on the right half of the largest pale boulder",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "feather": "in the hand",
+    "apple": "in the hand"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "feather",
+       "text": "The hand lays the feather on the left half of the largest pale boulder.",
+       "sets": {
+        "feather": "on the left half of the largest pale boulder"
+       },
+       "details": []
+      },
+      {
+       "id": "apple",
+       "text": "The hand lays the red apple on the right half of the largest pale boulder.",
+       "sets": {
+        "apple": "on the right half of the largest pale boulder"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "feather": "on the left half of the largest pale boulder",
+      "apple": "on the right half of the largest pale boulder"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "apple",
+       "text": "The hand lays the red apple on the right half of the largest pale boulder.",
+       "sets": {
+        "apple": "on the right half of the largest pale boulder"
+       },
+       "details": []
+      },
+      {
+       "id": "feather",
+       "text": "The hand lays the feather on the left half of the largest pale boulder.",
+       "sets": {
+        "feather": "on the left half of the largest pale boulder"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "feather": "on the left half of the largest pale boulder",
+      "apple": "on the right half of the largest pale boulder"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "Mossy boulders lie on the sunny floor of a spruce forest, with the largest pale boulder in the middle, and a hand holds a speckled brown feather and a red apple.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The boulders and the forest look like those in {image}.",
+     "weight": "core",
+     "ref": "mossy_boulders_in_a_spruce_forest"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the forest, the boulders, the feather, the apple and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "feather",
+     "apple"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-Commutativity-20",
+   "task": "SRVG",
+   "law": "Commutativity",
+   "prompt_sha256": "7d38e0c3b38125b97d5673a9cd0cbeb0ffd6320898537fb05ec9896030803951",
+   "slots": [
+    {
+     "id": "blue",
+     "question": "Where is the bright blue fish?",
+     "values": [
+      "not in the frame",
+      "in front of the star coral at the right of the frame",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "yellow",
+     "question": "Where is the bright yellow fish?",
+     "values": [
+      "not in the frame",
+      "at the left of the frame, above the grouper's eye",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "blue": "not in the frame",
+    "yellow": "not in the frame"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "blue",
+       "text": "A bright blue fish swims in from the right edge and stays in front of the star coral at the right of the frame.",
+       "sets": {
+        "blue": "in front of the star coral at the right of the frame"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The blue fish is about a fifth of the frame wide."
+        }
+       ]
+      },
+      {
+       "id": "yellow",
+       "text": "A bright yellow fish swims in from the left edge and stays at the left of the frame, above the grouper's eye.",
+       "sets": {
+        "yellow": "at the left of the frame, above the grouper's eye"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The yellow fish is about a fifth of the frame wide."
+        }
+       ]
+      }
+     ],
+     "final": {
+      "blue": "in front of the star coral at the right of the frame",
+      "yellow": "at the left of the frame, above the grouper's eye"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "yellow",
+       "text": "A bright yellow fish swims in from the left edge and stays at the left of the frame, above the grouper's eye.",
+       "sets": {
+        "yellow": "at the left of the frame, above the grouper's eye"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The yellow fish is about a fifth of the frame wide."
+        }
+       ]
+      },
+      {
+       "id": "blue",
+       "text": "A bright blue fish swims in from the right edge and stays in front of the star coral at the right of the frame.",
+       "sets": {
+        "blue": "in front of the star coral at the right of the frame"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The blue fish is about a fifth of the frame wide."
+        }
+       ]
+      }
+     ],
+     "final": {
+      "blue": "in front of the star coral at the right of the frame",
+      "yellow": "at the left of the frame, above the grouper's eye"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A red-and-white banded coral shrimp with long white antennae clings under the edge of a yellow-brown star coral at the upper right, and an orange-spotted grouper rests behind it at the lower left.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "scene",
+     "text": "The shrimp and the grouper stay as they are at the start.",
+     "weight": "detail"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "A fixed camera shows the scene close up.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The shrimp, the star coral and the grouper look like those in {image}.",
+     "weight": "core",
+     "ref": "banded_coral_shrimp_under_star_coral_with_grouper"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the coral, the shrimp, the grouper, the blue fish and the yellow fish, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "blue",
+     "yellow"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-Idempotence-11",
+   "task": "SRVG",
+   "law": "Idempotence",
+   "prompt_sha256": "6b258aa772297db5b145a872cfc05070ab5295cae336d854157b03657d83a77c",
+   "slots": [
+    {
+     "id": "cones",
+     "question": "How many orange traffic cones stand on the grass directly in front of the left stand?",
+     "values": [
+      "none",
+      "one",
+      "two or more"
+     ],
+     "count": true
+    }
+   ],
+   "start": {
+    "cones": "none"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "A hand stands a bright orange traffic cone on the grass directly in front of the left stand.",
+       "sets": {
+        "cones": "one"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "The hand sets the cone on that same spot once more, and it stays.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "cones": "one"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "Two square target faces with blue, red and yellow rings stand on wooden stands, side by side on green grass.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "right",
+     "kind": "scene",
+     "text": "Nothing stands in front of the right stand.",
+     "weight": "detail",
+     "when": "end"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The target faces and their stands look like those in {image}.",
+     "weight": "core",
+     "ref": "archery_target_range_with_target_faces"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the grass, the two square target faces, the two target stands, the cone and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-Idempotence-12",
+   "task": "SRVG",
+   "law": "Idempotence",
+   "prompt_sha256": "a536eaaf57fa2a25a99378403d2c74d5233e131392b908bdc1a5e67c9c9b337c",
+   "slots": [
+    {
+     "id": "tail",
+     "question": "Where is the long dark ponytail of the woman in pale yellow?",
+     "values": [
+      "hanging down the middle of her back",
+      "moved forward over her left shoulder",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "tail": "hanging down the middle of her back"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "The woman in pale yellow reaches up with her left hand and moves her ponytail forward over her left shoulder.",
+       "sets": {
+        "tail": "moved forward over her left shoulder"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "She moves her ponytail forward over her left shoulder once more.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "tail": "moved forward over her left shoulder"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "Two women are seen from behind beside a chain-link fence in low evening sun; the one in the light blue T-shirt has her left arm around the upper back of the one in the pale yellow T-shirt.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The side hug, the fence and the light stay the same.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The two women look like those in {image}.",
+     "weight": "core",
+     "ref": "two_friends_sharing_a_side_hug_on_a_city_street"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the street, the fence and the two women, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-Idempotence-13",
+   "task": "SRVG",
+   "law": "Idempotence",
+   "prompt_sha256": "8ea8d92dd91fb6fa599dd77899ca0b35410249783dfc38ac74e34ddc1ee051f0",
+   "slots": [
+    {
+     "id": "door",
+     "question": "Where is the brown slatted door of the coop?",
+     "values": [
+      "held open by the man",
+      "shut, lying flat against the coop wall",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "door": "held open by the man"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "The man pushes the door shut until it lies flat against the coop wall.",
+       "sets": {
+        "door": "shut, lying flat against the coop wall"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "He pushes the shut door once more, and it does not move.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "door": "shut, lying flat against the coop wall"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A man in a purple shirt, jeans and a brown hat stands beside a green wooden chicken coop and holds its open brown slatted door, with chickens near the doorway on the wood chips.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cut",
+     "kind": "cutout",
+     "text": "No woman with a bowl appears.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The man, the coop and the chickens look like those in {image}.",
+     "weight": "core",
+     "ref": "man_feeding_chickens_beside_an_open_chicken_coop"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the coop, the wood chips, the chickens and the man, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-Idempotence-14",
+   "task": "SRVG",
+   "law": "Idempotence",
+   "prompt_sha256": "0afca660207a10ac57304b6e6a8ebc10547549e8bf09487de8fc14c231643855",
+   "slots": [
+    {
+     "id": "centre",
+     "question": "What is the centre of the magenta wireframe grid like?",
+     "values": [
+      "raised into hills",
+      "flat, level with the rest of the grid",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "centre": "raised into hills"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "A large flat white plate descends onto the raised centre, presses the hills down level with the rest of the grid, and lifts away.",
+       "sets": {
+        "centre": "flat, level with the rest of the grid"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "The plate descends onto the same place once more, presses down and lifts away.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "centre": "flat, level with the rest of the grid"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A magenta wireframe grid lies over a shiny surface under a purple-to-blue sky, with raised hills at its centre.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "plate",
+     "kind": "scene",
+     "text": "The plate is not on the grid.",
+     "weight": "detail",
+     "when": "end"
+    },
+    {
+     "id": "sky",
+     "kind": "keep",
+     "text": "The sky stays the same.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The grid, the surface, the sky and the low camera view look like those in {image}.",
+     "weight": "core",
+     "ref": "neon_geometric_grid_illustration"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the grid, the surface, the sky and the white plate, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-Idempotence-15",
+   "task": "SRVG",
+   "law": "Idempotence",
+   "prompt_sha256": "cce49497ca7cbe80fbe20804930dacac01e796f203eb17ebc7a19102c7c6010c",
+   "slots": [
+    {
+     "id": "plate",
+     "question": "Where is the plate of peeled garlic cloves?",
+     "values": [
+      "at the left edge of the kitchen counter",
+      "in the centre of the cutting board",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "plate": "at the left edge of the kitchen counter"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "A hand moves the plate to the centre of the cutting board.",
+       "sets": {
+        "plate": "in the centre of the cutting board"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "The hand pushes the plate toward the centre of the board once more, and it does not shift.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "plate": "in the centre of the cutting board"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A white plate with a painted fish rim, heaped with peeled garlic cloves, stands on a kitchen counter beside an empty wooden cutting board.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The plate and the garlic cloves look like those in {image}.",
+     "weight": "core",
+     "ref": "plate_of_peeled_garlic_cloves"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the counter, the cutting board, the plate of garlic and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-Idempotence-16",
+   "task": "SRVG",
+   "law": "Idempotence",
+   "prompt_sha256": "802ca54629565a29cc9c9cc9e111f855ff9b1a31cd5d9e4e904aa879e1b6bf2a",
+   "slots": [
+    {
+     "id": "hand",
+     "question": "Where is the hand below the tattooed forearm?",
+     "values": [
+      "on the dresser edge, at the right of the frame",
+      "lying flat on the back of the other hand",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "hand": "on the dresser edge, at the right of the frame"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "The hand below the tattooed forearm, on the right of the frame, lifts, moves to the left and lies flat on the back of the other hand, so that it covers it.",
+       "sets": {
+        "hand": "lying flat on the back of the other hand"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "The hand lies flat on the back of the other hand once more, and nothing moves.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "hand": "lying flat on the back of the other hand"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "Two hands rest side by side on the rounded front edge of a dark wooden dresser, with their fingers hanging over the edge, a tattooed forearm above the hand on the right of the frame, the drawer front below and a white wall behind, in soft light.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "under",
+     "kind": "scene",
+     "text": "The hand underneath stays where it is.",
+     "weight": "core"
+    },
+    {
+     "id": "edge",
+     "kind": "scene",
+     "text": "No hand is on the dresser edge at the right of the frame.",
+     "weight": "detail",
+     "when": "end"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The camera does not move.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The two hands, the forearm and the dresser look like those in {image}.",
+     "weight": "core",
+     "ref": "two_relaxed_hands_on_wooden_dresser_edge"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the dresser, the wall, the two hands and their forearms, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-Idempotence-17",
+   "task": "SRVG",
+   "law": "Idempotence",
+   "prompt_sha256": "2d18bb88aa3ec9d11474bafec5b8fd7b40bcc233a44c8459142df280cca37f8e",
+   "slots": [
+    {
+     "id": "pegs",
+     "question": "How many red clothes pegs are on the thick twig at the upper left?",
+     "values": [
+      "none",
+      "one",
+      "two or more"
+     ],
+     "count": true
+    }
+   ],
+   "start": {
+    "pegs": "none"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "A hand clips a bright red clothes peg onto the thick twig at the upper left, beside the web.",
+       "sets": {
+        "pegs": "one"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "The hand clips the peg on that twig once more, and nothing changes.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "pegs": "one"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A dew-covered spider web hangs between bare brown twigs.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "web",
+     "kind": "keep",
+     "text": "The web stays the same.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The spider web and the twigs look like those in {image}.",
+     "weight": "core",
+     "ref": "dew_covered_spider_web_on_twigs"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the twigs, the web, the peg and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-Idempotence-18",
+   "task": "SRVG",
+   "law": "Idempotence",
+   "prompt_sha256": "824bea2b203bc3a872977e9aadd0c5b95e0ad7f2c3f6f263f49f3f2a2d88a5f4",
+   "slots": [
+    {
+     "id": "bottle",
+     "question": "Where is the clear glass soda water bottle?",
+     "values": [
+      "on the glass surface to the left of the coaster",
+      "upright in the centre of the white coaster",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "bottle": "on the glass surface to the left of the coaster"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "A hand lifts the bottle and sets it down upright in the centre of the white coaster.",
+       "sets": {
+        "bottle": "upright in the centre of the white coaster"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "The hand lifts the bottle and sets it down in the centre of the coaster once more, and nothing changes.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "bottle": "upright in the centre of the white coaster"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A clear glass soda water bottle with a gold cap and a round white label with green and red rings stands on a dark reflective glass surface in front of a blurred warm orange background.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "coaster",
+     "kind": "scene",
+     "text": "A round white coaster, wider than the bottle, lies on the glass surface to the right of the bottle.",
+     "weight": "detail",
+     "when": "start"
+    },
+    {
+     "id": "empty",
+     "kind": "scene",
+     "text": "The place where the bottle stood at the start is empty.",
+     "weight": "detail",
+     "when": "end"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The camera does not move.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The bottle, its gold cap and label, the glass surface and the background look like those in {image}.",
+     "weight": "core",
+     "ref": "chang_soda_water_bottle_on_dark_glass"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the glass surface, the background, the bottle, the coaster and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-Idempotence-19",
+   "task": "SRVG",
+   "law": "Idempotence",
+   "prompt_sha256": "c83fd05ef3e2964539bd1066428e95e0593882279fb34e87cf6e7502564c5c3c",
+   "slots": [
+    {
+     "id": "branch",
+     "question": "What leans upright against the base of the acacia trunk?",
+     "values": [
+      "nothing",
+      "one long grey dead branch",
+      "two or more branches",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "branch": "nothing"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "A hand leans a long grey dead branch upright against the base of the trunk.",
+       "sets": {
+        "branch": "one long grey dead branch"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "The hand leans the branch there once more, and it stays as it is.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "branch": "one long grey dead branch"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A lone flat-topped acacia tree stands on golden grassland under a clear blue sky, with a lioness standing in its fork.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The acacia tree, the lioness and the grassland look like those in {image}.",
+     "weight": "core",
+     "ref": "lone_acacia_tree_with_a_lioness"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the grassland, the sky, the acacia tree, the lioness, the branch and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-Idempotence-20",
+   "task": "SRVG",
+   "law": "Idempotence",
+   "prompt_sha256": "4746ce662c4a865473ecbbf8b1d172cafe5952e11e03b725bb66c4485ef9d2ee",
+   "slots": [
+    {
+     "id": "stars",
+     "question": "How many dark red sea stars lie on the sand at the bottom right of the frame?",
+     "values": [
+      "none",
+      "one",
+      "two or more"
+     ],
+     "count": true
+    }
+   ],
+   "start": {
+    "stars": "none"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "A diver's gloved hand lays a dark red sea star flat on the bare sand at the bottom right of the frame, beside the stingray.",
+       "sets": {
+        "stars": "one"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The sea star is about a fifth of the frame wide."
+        }
+       ]
+      },
+      {
+       "id": "repeat",
+       "text": "The hand lays that sea star on the same spot once more, and nothing changes.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "stars": "one"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A stingray with an orange-brown disc, bright blue spots and a raised golden eye, with the open spiracle behind the eye, lies half buried in pale sand under clear sunlit water, with sand grains dusted over its back.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "ray",
+     "kind": "keep",
+     "text": "The stingray stays still.",
+     "weight": "detail"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "A fixed camera shows the stingray close up.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The stingray looks like the one in {image}.",
+     "weight": "core",
+     "ref": "blue_spotted_stingray_half_buried_in_sand"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the sand, the water, the stingray, the sea star and a gloved hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-Identity-11",
+   "task": "SRVG",
+   "law": "Identity",
+   "prompt_sha256": "26b2002b82bc25da179319c88b86689c73c682c49df45edfdcdc5ea58fa66511",
+   "slots": [
+    {
+     "id": "guard",
+     "question": "What are the two fencers doing?",
+     "values": [
+      "facing each other in guard, blades raised toward each other, tips apart",
+      "moving, lunging or in another pose",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "guard": "facing each other in guard, blades raised toward each other, tips apart"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "guard": "facing each other in guard, blades raised toward each other, tips apart"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Nothing moves, appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "Both fencers, their blades and the scoring box stay the same.",
+     "weight": "core"
+    },
+    {
+     "id": "light",
+     "kind": "keep",
+     "text": "The light and the framing stay the same.",
+     "weight": "detail"
+    },
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "Two masked fencers in white kit stand on a metal piste in a tall gym with arched windows, with a scoring box on a stand between them.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The fencers, the piste and the gym look like those in {image}.",
+     "weight": "core",
+     "ref": "two_fencers_in_action"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the gym, the piste, the scoring box on its stand, the two fencers and their blades, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-Identity-12",
+   "task": "SRVG",
+   "law": "Identity",
+   "prompt_sha256": "b6a9490a3b479e3bf61ac340fbf8302313f29cb3ad4eb1a6bb4426e46fad43cf",
+   "slots": [
+    {
+     "id": "shake",
+     "question": "What are the two men at the desk doing?",
+     "values": [
+      "shaking hands across the desk",
+      "not shaking hands",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "shake": "shaking hands across the desk"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "shake": "shaking hands across the desk"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Nothing moves, appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The three people, the handshake and the desk stay the same.",
+     "weight": "core"
+    },
+    {
+     "id": "light",
+     "kind": "keep",
+     "text": "The lighting and the camera stay the same.",
+     "weight": "detail"
+    },
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A bald man with glasses in a black suit and a bald, bearded man in a navy suit shake hands across a white desk, with a woman in a camel coat standing at the right, a small statue of Justice on the desk and white panelled walls behind them.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The three people and the office look like those in {image}.",
+     "weight": "core",
+     "ref": "two_businesspeople_shaking_hands_beside_an_office_desk"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the office, the desk, the statue, the two men and the woman, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-Identity-13",
+   "task": "SRVG",
+   "law": "Identity",
+   "prompt_sha256": "839826edf2c060876bc0d38a6364641b4b5fe2ba29dc84b59aceb3bffba75aa0",
+   "slots": [
+    {
+     "id": "man",
+     "question": "What is the man on the boardwalk doing?",
+     "values": [
+      "standing still with his back to the camera, the camera hanging from his right hand",
+      "walking, turning or lifting the camera",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "man": "standing still with his back to the camera, the camera hanging from his right hand"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "man": "standing still with his back to the camera, the camera hanging from his right hand"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Nothing moves, appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The man keeps his pose and his place.",
+     "weight": "core"
+    },
+    {
+     "id": "light",
+     "kind": "keep",
+     "text": "The reeds, the lighting and the framing stay the same.",
+     "weight": "detail"
+    },
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A man in a cream long-sleeved shirt and dark trousers stands in the middle of a boardwalk, with tall green reeds and rope railings on both sides under a pale sky.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The man, the boardwalk and the reeds look like those in {image}.",
+     "weight": "core",
+     "ref": "man_standing_on_a_wooden_boardwalk_among_reeds"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the boardwalk, the railings, the reeds, the sky, the man and his camera, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-Identity-14",
+   "task": "SRVG",
+   "law": "Identity",
+   "prompt_sha256": "7773f26ed9734fb07a7ebb2e400a44adf3942b514ffc0a72bcfdf9e6dbdc24bf",
+   "slots": [
+    {
+     "id": "row",
+     "question": "How do the five blue glass blades stand?",
+     "values": [
+      "in an overlapping row",
+      "not in an overlapping row",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "row": "in an overlapping row"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "row": "in an overlapping row"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Nothing moves, appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The blades, their overlap and the highlights stay the same.",
+     "weight": "core"
+    },
+    {
+     "id": "bg",
+     "kind": "keep",
+     "text": "The background and the camera stay the same.",
+     "weight": "detail"
+    },
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "Five curved, wave-shaped translucent blue glass blades with dark edges and soft highlights stand in an overlapping row against a blue background that is lighter at the top left.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The blades and the background look like those in {image}.",
+     "weight": "core",
+     "ref": "blue_glass_wave_blades_cgi_render"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the background and the five blades, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-Identity-15",
+   "task": "SRVG",
+   "law": "Identity",
+   "prompt_sha256": "921860d752a817c0b183b552c27eb4990554abe9e2900e829600e5a1802e5880",
+   "slots": [
+    {
+     "id": "pepper",
+     "question": "How does the yellow bell pepper lie?",
+     "values": [
+      "still, in its place on the purple background",
+      "moved or turned",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "pepper": "still, in its place on the purple background"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "pepper": "still, in its place on the purple background"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Nothing moves, appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The pepper, its green stem and its glossy highlights stay the same.",
+     "weight": "core"
+    },
+    {
+     "id": "bg",
+     "kind": "keep",
+     "text": "The purple background, the lighting and the camera stay the same.",
+     "weight": "detail"
+    },
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A glossy yellow bell pepper with a green stem lies on a vibrant purple background.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The pepper is seen from overhead.",
+     "weight": "detail"
+    },
+    {
+     "id": "whole",
+     "kind": "scene",
+     "text": "The whole pepper is in view.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The pepper looks like the yellow bell pepper in {image}.",
+     "weight": "core",
+     "ref": "single_ripe_yellow_bell_pepper"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the background and the pepper, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-Identity-16",
+   "task": "SRVG",
+   "law": "Identity",
+   "prompt_sha256": "5e8e61b258218b3a3aab42a66488a2e91da6199c0c6fc7f4d7ed5fc65f7a2bf7",
+   "slots": [
+    {
+     "id": "hand",
+     "question": "How is the hand held?",
+     "values": [
+      "out, palm up, with relaxed, slightly curled fingers",
+      "closed or turned over",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "hand": "out, palm up, with relaxed, slightly curled fingers"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "hand": "out, palm up, with relaxed, slightly curled fingers"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Nothing moves, appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The hand and its open palm stay the same.",
+     "weight": "core"
+    },
+    {
+     "id": "light",
+     "kind": "keep",
+     "text": "The lawn, the sunlight and the camera stay the same.",
+     "weight": "detail"
+    },
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A light-skinned hand is held out palm up above a sunny green lawn.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The hand looks like the one in {image}.",
+     "weight": "core",
+     "ref": "open_human_palm_facing_upward"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the lawn and the hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-Identity-17",
+   "task": "SRVG",
+   "law": "Identity",
+   "prompt_sha256": "f41ae8c9f828515596e2c4d57d605b2da1f02b698110c8b1d17c582700335a3d",
+   "slots": [
+    {
+     "id": "berg",
+     "question": "Where is the large blue-white iceberg?",
+     "values": [
+      "floating in its place, with the tall ice pillar at its left",
+      "drifted away or broken",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "berg": "floating in its place, with the tall ice pillar at its left"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "berg": "floating in its place, with the tall ice pillar at its left"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Nothing moves, appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The iceberg, the ice pillar, the small floe, the cliffs, the fog and the water stay the same.",
+     "weight": "core"
+    },
+    {
+     "id": "light",
+     "kind": "keep",
+     "text": "The light and the fixed camera stay the same.",
+     "weight": "detail"
+    },
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A large blue-white iceberg with a tall narrow ice pillar at its left floats on calm dark blue water, with a small low ice floe at the far right, dark rocky cliffs behind, white sea fog hanging across the cliffs and around the iceberg, and blue sky with bright sunlight at the upper right.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The iceberg, the cliffs and the fog look like those in {image}.",
+     "weight": "core",
+     "ref": "iceberg_in_drifting_sea_fog_below_cliffs"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the water, the cliffs, the fog, the sky, the iceberg and the small floe, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-Identity-18",
+   "task": "SRVG",
+   "law": "Identity",
+   "prompt_sha256": "959f70773cd6606b0e0d47c8a24c6c7226fd4722ebeeab1c8e8491fbb78e4e25",
+   "slots": [
+    {
+     "id": "bottle",
+     "question": "How does the black perfume bottle stand?",
+     "values": [
+      "upright in its place on the dark surface",
+      "moved or tipped",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "bottle": "upright in its place on the dark surface"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "bottle": "upright in its place on the dark surface"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Nothing moves, appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The bottle, its place, the side light and the shadows stay the same.",
+     "weight": "core"
+    },
+    {
+     "id": "cam",
+     "kind": "keep",
+     "text": "The camera does not move.",
+     "weight": "detail"
+    },
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A matte black cylindrical perfume bottle with a black cap and a black front label stands on a dark surface, lit from the left against a dark grey backdrop.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The perfume bottle looks like the one in {image}.",
+     "weight": "core",
+     "ref": "matte_black_perfume_bottle"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the surface, the backdrop and the bottle, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-Identity-19",
+   "task": "SRVG",
+   "law": "Identity",
+   "prompt_sha256": "19b190a92d168861b6197afe2f6f971dd26a15ac398169729e2cff7c856b28f0",
+   "slots": [
+    {
+     "id": "cacti",
+     "question": "How many tall saguaro cacti stand in the scene?",
+     "values": [
+      "one",
+      "two",
+      "three",
+      "four or more"
+     ],
+     "count": true
+    }
+   ],
+   "start": {
+    "cacti": "three"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "cacti": "three"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Nothing moves, appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The three saguaros, the barrel cactus, the shrubs, the ground and the mountains stay the same.",
+     "weight": "core"
+    },
+    {
+     "id": "light",
+     "kind": "keep",
+     "text": "The light and the fixed camera stay the same.",
+     "weight": "detail"
+    },
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "Three tall unbranched saguaro cacti stand among green palo verde trees and grey shrubs, the tallest in the centre, one at the left and a shorter one at the right, with a round barrel cactus with a red-orange top in front, slightly right of centre.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "ground",
+     "kind": "scene",
+     "text": "Blurred cholla branches are in the lower-right foreground, the ground is pale gravel, and hazy mountains stand under a blue sky with white clouds.",
+     "weight": "detail",
+     "when": "start"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The cacti, the shrubs and the mountains look like those in {image}.",
+     "weight": "core",
+     "ref": "three_saguaros_and_barrel_cactus_in_desert"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the desert ground, the cacti, the trees, the shrubs, the mountains and the sky, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-Identity-20",
+   "task": "SRVG",
+   "law": "Identity",
+   "prompt_sha256": "b5f35c1ed20fc166e3cf128451eac48146263b8b3e36485b884382ba0c96a503",
+   "slots": [
+    {
+     "id": "fish",
+     "question": "Where is the orange clownfish?",
+     "values": [
+      "among the white tentacles of the anemone",
+      "away from the anemone",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "fish": "among the white tentacles of the anemone"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "fish": "among the white tentacles of the anemone"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Apart from the gentle waving of the anemone's tentacles, nothing moves, appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The clownfish stays in the anemone.",
+     "weight": "core"
+    },
+    {
+     "id": "wave",
+     "kind": "keep",
+     "text": "The tentacles keep waving gently.",
+     "weight": "detail"
+    },
+    {
+     "id": "light",
+     "kind": "keep",
+     "text": "The light and the fixed close camera stay the same.",
+     "weight": "detail"
+    },
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "An orange clownfish with white bands is among the white tentacles of a sea anemone above a gravel floor.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The clownfish and the anemone look like those in {image}.",
+     "weight": "core",
+     "ref": "clownfish_in_a_white_anemone"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the gravel floor, the anemone and the clownfish, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-Inverse-11",
+   "task": "SRVG",
+   "law": "Inverse",
+   "prompt_sha256": "7dfc5950b3bbf31c103fba3712e637dd3f6480fade678208b48442b8bf73f276",
+   "slots": [
+    {
+     "id": "bells",
+     "question": "Where are the two grey hex dumbbells?",
+     "values": [
+      "on the mat behind the bar",
+      "on the bare wooden floor in front of the mat",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "bells": "on the mat behind the bar"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "go",
+       "text": "A hand slides both dumbbells out from behind the bar onto the bare wooden floor in front of the mat.",
+       "sets": {
+        "bells": "on the bare wooden floor in front of the mat"
+       },
+       "details": []
+      },
+      {
+       "id": "back",
+       "text": "The hand slides both dumbbells back to their starting places on the mat behind the bar.",
+       "sets": {
+        "bells": "on the mat behind the bar"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "bells": "on the mat behind the bar"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A loaded curl bar lies across a black rubber mat on a wooden floor, in front of a pale wall with window light.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The curl bar and the mat stay the same.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The curl bar, the dumbbells and the mat look like those in {image}.",
+     "weight": "core",
+     "ref": "fitness_and_workout_equipment_on_the_floor"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the floor, the wall, the mat, the curl bar, the two dumbbells and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-Inverse-12",
+   "task": "SRVG",
+   "law": "Inverse",
+   "prompt_sha256": "8449665328405464b55d8ffb020dd3b1d8012c3f4c7f457d16a2566acdb145e4",
+   "slots": [
+    {
+     "id": "arm",
+     "question": "Where is the woman's right arm?",
+     "values": [
+      "stretched out of the open car window",
+      "fully inside the car, with no arm outside the window",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "arm": "stretched out of the open car window"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "go",
+       "text": "The woman pulls her arm fully back inside the car.",
+       "sets": {
+        "arm": "fully inside the car, with no arm outside the window"
+       },
+       "details": []
+      },
+      {
+       "id": "back",
+       "text": "She reaches her right arm back out through the window.",
+       "sets": {
+        "arm": "stretched out of the open car window"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "arm": "stretched out of the open car window"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A woman in a dark cap and a pink T-shirt sits in a dark blue car on a forest road.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The woman and the car look like those in {image}.",
+     "weight": "core",
+     "ref": "woman_extending_one_hand_from_a_car_window"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the forest road, the car and the woman, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-Inverse-13",
+   "task": "SRVG",
+   "law": "Inverse",
+   "prompt_sha256": "a84a0f8a15fedef541ff7ef17a2dfaf6826696211753541a9f79e98cda0e31ce",
+   "slots": [
+    {
+     "id": "oyster",
+     "question": "Where is the large mud-covered oyster?",
+     "values": [
+      "in the hand at the left of the frame, beside the cluster",
+      "lying on the red mat",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "oyster": "in the hand at the left of the frame, beside the cluster"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "go",
+       "text": "The hand at the left of the frame lowers the large mud-covered oyster and lays it on the red mat.",
+       "sets": {
+        "oyster": "lying on the red mat"
+       },
+       "details": []
+      },
+      {
+       "id": "back",
+       "text": "The same hand picks the oyster up and returns it to its starting place beside the cluster.",
+       "sets": {
+        "oyster": "in the hand at the left of the frame, beside the cluster"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "oyster": "in the hand at the left of the frame, beside the cluster"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "Two hands in blue rubber-coated gloves hold a cluster of muddy oysters.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The view is wide enough that the red rubber floor mat fills the lower third of the frame.",
+     "weight": "detail"
+    },
+    {
+     "id": "mat",
+     "kind": "scene",
+     "text": "No oyster lies on the mat.",
+     "weight": "detail",
+     "when": "end"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The gloved hands and the oysters look like those in {image}.",
+     "weight": "core",
+     "ref": "worker_holding_harvested_oysters"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the mat, the oysters and two gloved hands, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-Inverse-14",
+   "task": "SRVG",
+   "law": "Inverse",
+   "prompt_sha256": "f48eab2c90799e9715351009a9e0748ab33df2c2c05e17ff12a381ec69ef30bd",
+   "slots": [
+    {
+     "id": "crystal",
+     "question": "How are the two large red crystal pieces placed?",
+     "values": [
+      "one above the other, with a gap between them",
+      "joined into one whole crystal",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "crystal": "one above the other, with a gap between them"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "go",
+       "text": "The two large pieces move toward each other until they meet and form one whole crystal.",
+       "sets": {
+        "crystal": "joined into one whole crystal"
+       },
+       "details": []
+      },
+      {
+       "id": "back",
+       "text": "The pieces move apart to the starting gap.",
+       "sets": {
+        "crystal": "one above the other, with a gap between them"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "crystal": "one above the other, with a gap between them"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "Two large red crystal pieces float one above the other on a pale lilac background.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "shards",
+     "kind": "scene",
+     "text": "Small red shards are scattered around the pieces.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The crystal pieces and the background look like those in {image}.",
+     "weight": "core",
+     "ref": "broken_red_crystal_cgi_render"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the background, the two crystal pieces and the small shards, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-Inverse-15",
+   "task": "SRVG",
+   "law": "Inverse",
+   "prompt_sha256": "bcc0b2b1d6c1df35dff8bd9ba4f6f2db0f51f52441b180a4f8e9e619423b3daa",
+   "slots": [
+    {
+     "id": "mill",
+     "question": "How does the wooden pepper mill stand?",
+     "values": [
+      "upright, to the left of the salt shaker",
+      "leaning to the left at a clear slant, its base on the table",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "mill": "upright, to the left of the salt shaker"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "go",
+       "text": "A hand tilts the pepper mill to the left, away from the salt shaker, until it leans at a clear slant, its base still on the table.",
+       "sets": {
+        "mill": "leaning to the left at a clear slant, its base on the table"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The mill does not grind."
+        }
+       ]
+      },
+      {
+       "id": "back",
+       "text": "The hand tilts the pepper mill back upright to its starting place and lets go.",
+       "sets": {
+        "mill": "upright, to the left of the salt shaker"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "mill": "upright, to the left of the salt shaker"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A light natural-wood pepper mill stands upright to the left of a glass salt shaker with a metal cap, filled with white salt, on a weathered white wooden table in bright sunlight, with a dark blurred background.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "bare",
+     "kind": "scene",
+     "text": "Nothing else is on the table.",
+     "weight": "detail"
+    },
+    {
+     "id": "clean",
+     "kind": "scene",
+     "text": "The table stays clean, with no ground pepper on it.",
+     "weight": "detail",
+     "when": "end"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The pepper mill looks like the one in {image}.",
+     "weight": "core",
+     "ref": "wooden_pepper_mill_grinder"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the table, the background, the pepper mill, the salt shaker and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-Inverse-16",
+   "task": "SRVG",
+   "law": "Inverse",
+   "prompt_sha256": "d80302dcc67e57bd24235ef2396094bcadde05234cafc8675e7a47c1367af303",
+   "slots": [
+    {
+     "id": "finger",
+     "question": "What is the index finger of the raised hand doing?",
+     "values": [
+      "pointing straight up",
+      "curled down, with the hand a closed fist",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "finger": "pointing straight up"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "go",
+       "text": "The index finger curls down, so the hand is a closed fist.",
+       "sets": {
+        "finger": "curled down, with the hand a closed fist"
+       },
+       "details": []
+      },
+      {
+       "id": "back",
+       "text": "The index finger straightens up.",
+       "sets": {
+        "finger": "pointing straight up"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "finger": "pointing straight up"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A raised dark-skinned arm with its hand points the index finger straight up against a plain grey wall.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The arm and the hand look like those in {image}.",
+     "weight": "core",
+     "ref": "extended_index_finger_pointing"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the wall and the arm with its hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-Inverse-17",
+   "task": "SRVG",
+   "law": "Inverse",
+   "prompt_sha256": "181c9c179159dbef7f08f58fc41e98f4793fe43e035564e41338871578a9a8fa",
+   "slots": [
+    {
+     "id": "scarf",
+     "question": "What hangs over the frosted branch at the centre of the frame?",
+     "values": [
+      "nothing",
+      "a bright red wool scarf",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "scarf": "nothing"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "go",
+       "text": "A gloved hand comes in from the right and hangs a bright red wool scarf over the frosted branch at the centre of the frame, so that the scarf hangs down in front of the needles.",
+       "sets": {
+        "scarf": "a bright red wool scarf"
+       },
+       "details": []
+      },
+      {
+       "id": "back",
+       "text": "The gloved hand lifts the scarf off the branch and takes it out of the frame.",
+       "sets": {
+        "scarf": "nothing"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "scarf": "nothing"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "Close-up branches of blue-green needle clusters coated with white frost crystals are lit from behind by warm golden low sun, in front of a soft blurred background.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "same",
+     "kind": "scene",
+     "text": "The frosted branches look as they did at the start, with the same golden backlight.",
+     "weight": "detail",
+     "when": "end"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The camera does not move.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The frosted needles and the light look like those in {image}.",
+     "weight": "core",
+     "ref": "delicate_hoarfrost_crystals_on_evergreen_pine_needles"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the background, the frosted branches, the scarf and a gloved hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-Inverse-18",
+   "task": "SRVG",
+   "law": "Inverse",
+   "prompt_sha256": "4d548fd8f5376fcb5a05193b42634ffed93b5a86ad6eb5fb6375b894413168a4",
+   "slots": [
+    {
+     "id": "bullet",
+     "question": "Where is the nude pink lipstick bullet?",
+     "values": [
+      "out of the case, at its starting height",
+      "sunk fully into the gold sleeve",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "bullet": "out of the case, at its starting height"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "go",
+       "text": "A hand twists the base until the pink bullet sinks fully into the gold sleeve.",
+       "sets": {
+        "bullet": "sunk fully into the gold sleeve"
+       },
+       "details": []
+      },
+      {
+       "id": "back",
+       "text": "The hand twists the base back until the bullet rises to its starting height.",
+       "sets": {
+        "bullet": "out of the case, at its starting height"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "bullet": "out of the case, at its starting height"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "An open lipstick in a gold and black case lies on draped beige satin, with its black cap beside it.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The lipstick, its case and cap and the satin look like those in {image}.",
+     "weight": "core",
+     "ref": "open_nude_lipstick_on_beige_satin"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the satin, the lipstick case, its cap and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-Inverse-19",
+   "task": "SRVG",
+   "law": "Inverse",
+   "prompt_sha256": "31ffe147b8b5e23e81a494837564d8ada797e80905024d7f392dc8e26dac6fbc",
+   "slots": [
+    {
+     "id": "bird",
+     "question": "What stands in the water just in front of the largest flared trunk?",
+     "values": [
+      "nothing; no bird is in the frame",
+      "a large white egret",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "bird": "nothing; no bird is in the frame"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "go",
+       "text": "A large white egret flies in from the left, lands in the water just in front of the largest trunk and stands still there.",
+       "sets": {
+        "bird": "a large white egret"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The egret is about as tall as the flared base of that trunk."
+        }
+       ]
+      },
+      {
+       "id": "back",
+       "text": "The egret takes off and flies out of the frame to the left.",
+       "sets": {
+        "bird": "nothing; no bird is in the frame"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "bird": "nothing; no bird is in the frame"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A grove of bald cypress trees with flared, ridged trunks stands in calm green-brown water under bright green feathery foliage, with the largest flared trunk just right of centre in the foreground.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "same",
+     "kind": "scene",
+     "text": "The trunks and the water look as they did at the start.",
+     "weight": "detail",
+     "when": "end"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The camera does not move.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The cypress trunks and the water look like those in {image}.",
+     "weight": "core",
+     "ref": "bald_cypress_trunks_standing_in_water"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the water, the cypress trees and the egret, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-Inverse-20",
+   "task": "SRVG",
+   "law": "Inverse",
+   "prompt_sha256": "c2aac5b9c57809285db19918373217dfd2d29bfc3dacac0864e84e64bee59079",
+   "slots": [
+    {
+     "id": "urchin",
+     "question": "Where is the round pale sea urchin?",
+     "values": [
+      "on the rock just above the sea star's upper arm",
+      "lifted away, out of the frame",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "urchin": "on the rock just above the sea star's upper arm"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "go",
+       "text": "A gloved hand lifts the sea urchin off the rock and holds it up out of the frame.",
+       "sets": {
+        "urchin": "lifted away, out of the frame"
+       },
+       "details": []
+      },
+      {
+       "id": "back",
+       "text": "The hand puts the urchin back on the rock in its starting place.",
+       "sets": {
+        "urchin": "on the rock just above the sea star's upper arm"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "urchin": "on the rock just above the sea star's upper arm"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A green sea star with red knobs lies on a pale reef rock.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The sea star, the sea urchin and the rock look like those in {image}.",
+     "weight": "core",
+     "ref": "knobbed_sea_star_below_a_sea_urchin"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the reef rock, the sea star, the sea urchin and a gloved hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-LWW-11",
+   "task": "SRVG",
+   "law": "Last-write-wins",
+   "prompt_sha256": "9bd8265d94fc291a266c31f3277dcaf9ba2b5f5f6e7abb2c3ac137aa9b2e6255",
+   "slots": [
+    {
+     "id": "step",
+     "question": "What is in the middle of the highest step of the podium?",
+     "values": [
+      "nothing",
+      "a shiny gold trophy cup, with no wreath",
+      "a green laurel wreath, with no trophy",
+      "both the trophy and the wreath",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "step": "nothing"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "A hand sets a shiny gold trophy cup in the middle of the highest step.",
+       "sets": {
+        "step": "a shiny gold trophy cup, with no wreath"
+       },
+       "details": []
+      },
+      {
+       "id": "two",
+       "text": "The hand takes the trophy away and lays a green laurel wreath flat in that same spot.",
+       "sets": {
+        "step": "a green laurel wreath, with no trophy"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "step": "a green laurel wreath, with no trophy"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "An empty red three-step podium with silver tread-plate tops stands on a grey track.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The podium is seen from above.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The podium and the track look like those in {image}.",
+     "weight": "core",
+     "ref": "empty_athletics_podium_on_an_outdoor_track"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the track, the podium, the trophy, the wreath and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-LWW-12",
+   "task": "SRVG",
+   "law": "Last-write-wins",
+   "prompt_sha256": "4ae82a148e6699f6cf407c5792a1e0e120420dd6b093627fa29b7c7f7acb7054",
+   "slots": [
+    {
+     "id": "eyes",
+     "question": "What does the woman wear over her eyes?",
+     "values": [
+      "no glasses",
+      "a pair of dark sunglasses, with no clear glasses",
+      "a pair of clear glasses with thin gold frames, with no sunglasses",
+      "both pairs",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "eyes": "no glasses"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "The woman puts on a pair of dark sunglasses.",
+       "sets": {
+        "eyes": "a pair of dark sunglasses, with no clear glasses"
+       },
+       "details": []
+      },
+      {
+       "id": "two",
+       "text": "She takes the sunglasses off, sets them out of view and puts on a pair of clear glasses with thin gold frames in the same place.",
+       "sets": {
+        "eyes": "a pair of clear glasses with thin gold frames, with no sunglasses"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "eyes": "a pair of clear glasses with thin gold frames, with no sunglasses"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A woman with long auburn hair, in a black dress with white polka dots, sits in a carved wooden armchair in a room with large black-and-white portraits on the wall, holding a white tissue to her nose.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "lap",
+     "kind": "scene",
+     "text": "The white tissue lies in her lap.",
+     "weight": "detail",
+     "when": "end"
+    },
+    {
+     "id": "gone",
+     "kind": "scene",
+     "text": "The dark sunglasses are out of view.",
+     "weight": "detail",
+     "when": "end"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The chair and the room stay the same.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The woman, the armchair and the room look like those in {image}.",
+     "weight": "core",
+     "ref": "woman_sneezing_into_a_tissue_indoors"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the room, the portraits, the armchair, the tissue, the woman and the two pairs of glasses, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-LWW-13",
+   "task": "SRVG",
+   "law": "Last-write-wins",
+   "prompt_sha256": "0d0a813051392678d008732f9e32307083eaccd62bb6a574e8d8600e0fbcb0c5",
+   "slots": [
+    {
+     "id": "spot",
+     "question": "What stands on the soil just right of the large front-left sign?",
+     "values": [
+      "nothing",
+      "a bright red flower pot, with no watering can",
+      "a yellow watering can, with no flower pot",
+      "both the pot and the can",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "spot": "nothing"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "A hand stands a bright red flower pot on the soil just right of the large front-left sign.",
+       "sets": {
+        "spot": "a bright red flower pot, with no watering can"
+       },
+       "details": []
+      },
+      {
+       "id": "two",
+       "text": "The hand takes the red pot away and stands a yellow watering can in that same spot.",
+       "sets": {
+        "spot": "a yellow watering can, with no flower pot"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "spot": "a yellow watering can, with no flower pot"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A garden bed has white wooden row signs on stakes, a large sign in the front left and a black weed cloth on the right.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The garden bed and its signs look like those in {image}.",
+     "weight": "core",
+     "ref": "garden_row_signs_labeled_spinach_and_broccoli"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the garden bed, the signs on their stakes, the weed cloth, the pot, the watering can and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-LWW-14",
+   "task": "SRVG",
+   "law": "Last-write-wins",
+   "prompt_sha256": "95559987b35d269dbbc0cf6667f6c7603f945d43ddba7eb28accc762445bc4e3",
+   "slots": [
+    {
+     "id": "banner",
+     "question": "What colour is the wide banner across the top of the screen?",
+     "values": [
+      "blank pale",
+      "solid bright red",
+      "solid bright green",
+      "partly red and partly green",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "banner": "blank pale"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "The whole banner changes to solid bright red.",
+       "sets": {
+        "banner": "solid bright red"
+       },
+       "details": []
+      },
+      {
+       "id": "two",
+       "text": "The whole banner changes to solid bright green.",
+       "sets": {
+        "banner": "solid bright green"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "banner": "solid bright green"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A black screen with pale and yellow graphics, a yellow waveform at its centre and a wide blank pale banner across its top stands above a lit touch panel.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The screen fills most of the frame.",
+     "weight": "detail"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The waveform and the other graphics of the screen stay the same.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The screen and its graphics look like the first whole upright screen from the left in {image}.",
+     "weight": "core",
+     "ref": "sci_fi_bridge_console_screens"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the console, the screen with its graphics and the touch panel, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-LWW-15",
+   "task": "SRVG",
+   "law": "Last-write-wins",
+   "prompt_sha256": "d0f9b897dcb530ce7eb150070826e3acf6b6e80fd3f708b267f3da11d64ddbb8",
+   "slots": [
+    {
+     "id": "cutter",
+     "question": "What cookie cutter sits in the middle of the dough sheet?",
+     "values": [
+      "nothing",
+      "only a red round cookie cutter",
+      "only a blue star-shaped cookie cutter",
+      "both cutters",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "cutter": "nothing"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "A hand presses a red round cookie cutter into the middle of the dough sheet and leaves it there.",
+       "sets": {
+        "cutter": "only a red round cookie cutter"
+       },
+       "details": []
+      },
+      {
+       "id": "two",
+       "text": "The hand lifts the red cutter away and presses a blue star-shaped cutter into the same spot.",
+       "sets": {
+        "cutter": "only a blue star-shaped cookie cutter"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "cutter": "only a blue star-shaped cookie cutter"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "Small hands roll a sheet of pale dough with a wooden rolling pin on a dark floured board.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The hands, the dough, the rolling pin and the board look like those in {image}.",
+     "weight": "core",
+     "ref": "hands_rolling_dough_with_a_rolling_pin"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the board, the dough, the rolling pin, the cutters and the small hands, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-LWW-16",
+   "task": "SRVG",
+   "law": "Last-write-wins",
+   "prompt_sha256": "e20a481352c635716634b0bd9651842a4c8df998b2e70a082ba6a1c3dce30279",
+   "slots": [
+    {
+     "id": "hand",
+     "question": "What shape is the patient's bare hand in?",
+     "values": [
+      "open, palm up, with relaxed fingers",
+      "pointing the index finger straight out, the other fingers curled in",
+      "a tight fist",
+      "another shape",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "hand": "open, palm up, with relaxed fingers"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "The patient's bare hand points its index finger straight out and curls the other fingers in.",
+       "sets": {
+        "hand": "pointing the index finger straight out, the other fingers curled in"
+       },
+       "details": []
+      },
+      {
+       "id": "two",
+       "text": "The same hand closes into a tight fist, so that no finger points, and stays a fist.",
+       "sets": {
+        "hand": "a tight fist"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "hand": "a tight fist"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A patient's bare forearm and open hand lie palm up with relaxed fingers, with a silver link bracelet on the forearm, and two cream-gloved hands of a medical worker in a blue gown hold the wrist and the forearm above a peach blanket.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "hold",
+     "kind": "keep",
+     "text": "The gloved hands keep their hold on the wrist and the forearm.",
+     "weight": "detail"
+    },
+    {
+     "id": "band",
+     "kind": "keep",
+     "text": "The bracelet stays the same.",
+     "weight": "detail"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The camera does not move.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The forearm, the bracelet and the gloved hands look like those in {image}.",
+     "weight": "core",
+     "ref": "gloved_hands_checking_pulse_on_wrist"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the blanket, the patient's forearm and hand, the bracelet and the medical worker's gloved hands and gown, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-LWW-17",
+   "task": "SRVG",
+   "law": "Last-write-wins",
+   "prompt_sha256": "9cbf869985a67868143015c92e1f1e5b6622403a1e66e78d6b4c2332a176308b",
+   "slots": [
+    {
+     "id": "tent",
+     "question": "What stands in the middle of the boulder field?",
+     "values": [
+      "nothing",
+      "only a small red tent",
+      "only a yellow tent",
+      "both tents",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "tent": "nothing"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "A small red tent is pitched in the middle of the boulder field.",
+       "sets": {
+        "tent": "only a small red tent"
+       },
+       "details": []
+      },
+      {
+       "id": "two",
+       "text": "The red tent is taken down, and a yellow tent of the same size is pitched in the same spot.",
+       "sets": {
+        "tent": "only a yellow tent"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "tent": "only a yellow tent"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A bare granite mountain rises above a field of pale boulders, pines and yellow shrubs beneath a blue, cloud-dotted sky.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The mountain and the boulder field look like those in {image}.",
+     "weight": "core",
+     "ref": "granite_mountain_above_a_boulder_field"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the mountain, the boulder field, the pines, the shrubs, the sky and the tents, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again | fix 2026-10-28T17:08Z (ops_d286_review.json, claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-LWW-18",
+   "task": "SRVG",
+   "law": "Last-write-wins",
+   "prompt_sha256": "c8fdfb347346e94e154c2ffd147bb68ee00ade364c52e6dcd726d1004c453248",
+   "slots": [
+    {
+     "id": "card",
+     "question": "What card is on the middle of the chalkboard?",
+     "values": [
+      "no card",
+      "only a large plain yellow card",
+      "only a plain red card",
+      "both cards",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "card": "no card"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "The woman sticks a large plain yellow card on the middle of the chalkboard.",
+       "sets": {
+        "card": "only a large plain yellow card"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The card is half as wide as the chalkboard."
+        }
+       ]
+      },
+      {
+       "id": "two",
+       "text": "She pulls the yellow card off and sticks a plain red card of the same size on the same place.",
+       "sets": {
+        "card": "only a plain red card"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "card": "only a plain red card"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A black-framed chalkboard sign covered with white chalk writing stands at the left, and a woman in a grey hat and a striped T-shirt sits at the right, holding a white chalk marker.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The camera does not move.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The chalkboard sign and the woman look like those in {image}.",
+     "weight": "core",
+     "ref": "chalkboard_sign_with_seated_woman"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the chalkboard sign, the woman with her chalk marker and the cards, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-LWW-19",
+   "task": "SRVG",
+   "law": "Last-write-wins",
+   "prompt_sha256": "8c69cff5d186c9311d5a72aeaa9eb98f2589b5850d8035f2d51c414fab6ba08c",
+   "slots": [
+    {
+     "id": "patch",
+     "question": "What lies on the smooth patch in the middle of the cracked mud?",
+     "values": [
+      "nothing",
+      "a flat red-brown sandstone flake, with no grey stone",
+      "a larger flat grey stone, with no sandstone flake",
+      "both the flake and the stone",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "patch": "nothing"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "A hand lays a flat red-brown sandstone flake on the smooth patch in the middle.",
+       "sets": {
+        "patch": "a flat red-brown sandstone flake, with no grey stone"
+       },
+       "details": []
+      },
+      {
+       "id": "two",
+       "text": "The hand takes the flake away and lays a larger flat grey stone on that same patch.",
+       "sets": {
+        "patch": "a larger flat grey stone, with no sandstone flake"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "patch": "a larger flat grey stone, with no sandstone flake"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "Cracked dry brown mud with deep fissures and two small butterflies is seen in a close view.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The cracked mud and the butterflies look like those in {image}.",
+     "weight": "core",
+     "ref": "cracked_mud_with_small_butterflies"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the cracked mud, the two butterflies, the flake, the stone and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-LWW-20",
+   "task": "SRVG",
+   "law": "Last-write-wins",
+   "prompt_sha256": "003bf8891ceb29a58c73f281d2b01040cb840042b5fab8c4ca3acfff3f5492e6",
+   "slots": [
+    {
+     "id": "rock",
+     "question": "What lies on the patch of pale bare rock at the upper right?",
+     "values": [
+      "nothing",
+      "only a bright green marker disc",
+      "only a red marker disc",
+      "both discs",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "rock": "nothing"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "A diver's hand places a bright green marker disc on the pale bare rock.",
+       "sets": {
+        "rock": "only a bright green marker disc"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The disc is about a sixth of the frame wide."
+        }
+       ]
+      },
+      {
+       "id": "two",
+       "text": "The hand lifts the green disc away and puts a red marker disc of the same size in that exact place.",
+       "sets": {
+        "rock": "only a red marker disc"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "rock": "only a red marker disc"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A reef is seen from above, with three wavy giant clam mantles (a dark blue one at the upper left, a bright turquoise one in the centre and a dark blue one at the lower right), pink and cream branching corals at the left, a yellow sponge at the lower right, and a patch of pale bare rock at the upper right between two small tan coral lumps.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The clams and the corals look like those in {image}.",
+     "weight": "core",
+     "ref": "three_blue_giant_clam_mantles_among_corals"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the reef, the clams, the corals, the sponge, the discs and a diver's hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-NonCommutativity-11",
+   "task": "SRVG",
+   "law": "Non-commutativity",
+   "prompt_sha256": "06095fd6068cbebb5357ec42beeb5ddede43f53f794e31e5dd1c7635c2c68707",
+   "slots": [
+    {
+     "id": "board",
+     "question": "Where is the mint-green surfboard?",
+     "values": [
+      "lying deck up on the sand",
+      "standing upright in the sand just to the left of where it lay",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "spot",
+     "question": "What does the sand look like where the mint-green board lay at the start?",
+     "values": [
+      "covered by the lying board",
+      "evenly wet sand",
+      "a dry board-shaped patch, with wet sand around it",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "board": "lying deck up on the sand",
+    "spot": "covered by the lying board"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "lift",
+       "text": "A hand lifts the mint-green board and stands it upright in the sand just to the left of where it lay.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "wave",
+       "text": "One wave washes up over the spot where the mint-green board lay at the start.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "board": "standing upright in the sand just to the left of where it lay",
+      "spot": "evenly wet sand"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "wave",
+       "text": "One wave washes up over the spot where the mint-green board lay at the start.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "lift",
+       "text": "A hand lifts the mint-green board and stands it upright in the sand just to the left of where it lay.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "board": "standing upright in the sand just to the left of where it lay",
+      "spot": "a dry board-shaped patch, with wet sand around it"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A mint-green surfboard lies deck up, resting on its black fins, on dry sand just above the waterline, with a yellow surfboard behind it.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "yellow",
+     "kind": "scene",
+     "text": "The yellow surfboard stays where it is.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The two surfboards and the beach look like those in {image}.",
+     "weight": "core",
+     "ref": "two_surfboards_on_the_beach"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the beach, the water, the two surfboards and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "spot"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-NonCommutativity-12",
+   "task": "SRVG",
+   "law": "Non-commutativity",
+   "prompt_sha256": "c971752e7e3691184d7cb9f223617768b98e14141ddfeb8500ed28e6ad183a90",
+   "slots": [
+    {
+     "id": "grass",
+     "question": "What is seen on the grass in front of the man?",
+     "values": [
+      "the folded red cloth",
+      "the white phone lying on the spread red cloth",
+      "only the spread red cloth, covering the phone",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "grass": "the folded red cloth"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "cloth",
+       "text": "The man spreads the red cloth flat on the grass in front of him, over anything lying there.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "phone",
+       "text": "The man lays his phone on the grass in front of him, on top of anything lying there.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "grass": "the white phone lying on the spread red cloth"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "phone",
+       "text": "The man lays his phone on the grass in front of him, on top of anything lying there.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "cloth",
+       "text": "The man spreads the red cloth flat on the grass in front of him, over anything lying there.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "grass": "only the spread red cloth, covering the phone"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A smiling bearded man in a black T-shirt sits on the grass in front of a green hedge, holding his white phone up for a selfie, with a folded red cloth lying on the grass in front of him.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "size",
+     "kind": "scene",
+     "text": "The folded cloth is larger than the phone.",
+     "weight": "detail",
+     "when": "start"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The man looks like the one in {image}.",
+     "weight": "core",
+     "ref": "man_smiling_while_taking_a_selfie_outdoors"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the grass, the hedge, the man, his phone and the cloth, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "grass"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-NonCommutativity-13",
+   "task": "SRVG",
+   "law": "Non-commutativity",
+   "prompt_sha256": "45c151fc73bd311db760be76afb9f5daf6742f85f9d1637e87ac941e34f0289d",
+   "slots": [
+    {
+     "id": "outer",
+     "question": "What is the fisher's outer layer?",
+     "values": [
+      "her patterned shirt, with neither garment on",
+      "the yellow rain poncho, over the life vest",
+      "the orange life vest, over the poncho",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "outer": "her patterned shirt, with neither garment on"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "vest",
+       "text": "The fisher pulls the orange life vest on over her head.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "poncho",
+       "text": "The fisher pulls the yellow rain poncho on over her head.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "outer": "the yellow rain poncho, over the life vest"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "poncho",
+       "text": "The fisher pulls the yellow rain poncho on over her head.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "vest",
+       "text": "The fisher pulls the orange life vest on over her head.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "outer": "the orange life vest, over the poncho"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A grey-haired fisher in a patterned shirt and blue shorts stands on a wooden pier, with an orange life vest and a yellow rain poncho hanging over the railing beside her.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "net",
+     "kind": "scene",
+     "text": "A white cast net lies gathered on the deck at her feet.",
+     "weight": "detail",
+     "when": "start"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The fisher fills most of the frame height.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The fisher and the pier look like those in {image}.",
+     "weight": "core",
+     "ref": "fisher_casting_a_net_from_a_dock"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the pier, the railing, the cast net, the life vest, the poncho and the fisher, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "outer"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-NonCommutativity-14",
+   "task": "SRVG",
+   "law": "Non-commutativity",
+   "prompt_sha256": "96b053c6b2e6f5c4610d3d8b552deb1c67ee349cd66fe1d8fbcaa886c8830323",
+   "slots": [
+    {
+     "id": "area",
+     "question": "What is seen on the pale area in the middle?",
+     "values": [
+      "nothing; it is empty",
+      "the blue ball on the white sheet",
+      "only the white sheet, with a hump over the ball",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "area": "nothing; it is empty"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "sheet",
+       "text": "A large white sheet floats down and lies on the pale area, over anything there.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "ball",
+       "text": "A blue ball, smaller than the sheet, drops onto the pale area, on top of anything there.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "area": "the blue ball on the white sheet"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "ball",
+       "text": "A blue ball, smaller than the sheet, drops onto the pale area, on top of anything there.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "sheet",
+       "text": "A large white sheet floats down and lies on the pale area, over anything there.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "area": "only the white sheet, with a hump over the ball"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "Translucent red cubes fill the frame around an empty pale area in the middle.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The scene is seen from above.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The red cubes and the pale area look like those in {image}.",
+     "weight": "core",
+     "ref": "translucent_red_cube_field_cgi_render"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the red cubes, the pale area, the sheet and the ball, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "area"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-NonCommutativity-15",
+   "task": "SRVG",
+   "law": "Non-commutativity",
+   "prompt_sha256": "4742f9fd166ac8d069a7b7da520c40b0ee4a7edd24fb155954105a5fb4118506",
+   "slots": [
+    {
+     "id": "pan",
+     "question": "What is seen on the bottom of the black skillet?",
+     "values": [
+      "nothing; it is empty and black",
+      "only a thick, even white flour layer",
+      "a golden oil zigzag on the white flour",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "pan": "nothing; it is empty and black"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "oil",
+       "text": "A hand tips the bottle and pours a thick zigzag ribbon of golden oil across the bottom of the skillet.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "flour",
+       "text": "A hand holding a small sieve of white flour shakes it over the skillet, covering the whole bottom with a thick, even white layer.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "pan": "only a thick, even white flour layer"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "flour",
+       "text": "A hand holding a small sieve of white flour shakes it over the skillet, covering the whole bottom with a thick, even white layer.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "oil",
+       "text": "A hand tips the bottle and pours a thick zigzag ribbon of golden oil across the bottom of the skillet.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "pan": "a golden oil zigzag on the white flour"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A tall clear glass bottle with a steel pour spout stands upright at the left of a white kitchen counter, with a wide empty black skillet to its right that fills the middle of the frame.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "level",
+     "kind": "scene",
+     "text": "The bottle is about one third full of pale golden oil.",
+     "weight": "detail",
+     "when": "start"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The counter is seen from a high angle.",
+     "weight": "detail"
+    },
+    {
+     "id": "cut",
+     "kind": "cutout",
+     "text": "No spice shaker, green canister, black moka pot or grey jug appears.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The oil bottle looks like the tall clear glass bottle with a steel pour spout in {image}.",
+     "weight": "core",
+     "ref": "clear_glass_oil_bottle_with_steel_pourer"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the counter, the bottle, the skillet, the oil, a sieve of flour and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "pan"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-NonCommutativity-16",
+   "task": "SRVG",
+   "law": "Non-commutativity",
+   "prompt_sha256": "785a92c8b8cb8a3ea1e45d864e43c90deed0c3caa8be1040d0d4e57147bc3917",
+   "slots": [
+    {
+     "id": "heel",
+     "question": "What is seen on the heel of the foot?",
+     "values": [
+      "bare skin",
+      "only the red sock, covering the plaster",
+      "a white plaster on the red sock",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "heel": "bare skin"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "plaster",
+       "text": "A hand presses the white plaster onto the heel, on top of anything covering it.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "sock",
+       "text": "A hand pulls the red sock fully onto the foot, over anything on it.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "heel": "only the red sock, covering the plaster"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "sock",
+       "text": "A hand pulls the red sock fully onto the foot, over anything on it.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "plaster",
+       "text": "A hand presses the white plaster onto the heel, on top of anything covering it.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "heel": "a white plaster on the red sock"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A bare foot rests on its toes on a light wooden floor with the sole toward the camera, and a red sock and a large white plaster lie on the floor beside it.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The foot looks like the one in {image}.",
+     "weight": "core",
+     "ref": "bare_human_foot_sole"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the floor, the foot, the sock, the plaster and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "heel"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-NonCommutativity-17",
+   "task": "SRVG",
+   "law": "Non-commutativity",
+   "prompt_sha256": "a1bab8684086851a7605201f50201541db700337b03a93f08914c82c01456d3e",
+   "slots": [
+    {
+     "id": "tile",
+     "question": "Where is the dark grey slate tile?",
+     "values": [
+      "held above the centre",
+      "lying flat on the centre of the cracked mud",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "top",
+     "question": "What does the top of the slate tile look like?",
+     "values": [
+      "clean and dark",
+      "covered with white sand",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "tile": "held above the centre",
+    "top": "clean and dark"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "sand",
+       "text": "A hand scatters the white sand over the centre of the cracked mud.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "tile",
+       "text": "A hand lays the dark slate tile flat on the centre of the cracked mud.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "tile": "lying flat on the centre of the cracked mud",
+      "top": "clean and dark"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "tile",
+       "text": "A hand lays the dark slate tile flat on the centre of the cracked mud.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "sand",
+       "text": "A hand scatters the white sand over the centre of the cracked mud.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "tile": "lying flat on the centre of the cracked mud",
+      "top": "covered with white sand"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "Red-brown cracked mud with curled plates, small round pits and dark cracks lies under warm sunlight; one hand holds a handful of white sand and another hand holds a flat square tile of dark grey slate, both above the centre.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "text": "The mud is seen from above.",
+     "weight": "detail"
+    },
+    {
+     "id": "size",
+     "kind": "scene",
+     "text": "The tile is a third of the frame wide.",
+     "weight": "detail"
+    },
+    {
+     "id": "cut",
+     "kind": "cutout",
+     "text": "No small green sprig or pale stone appears at the top edge.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The cracked mud looks like the one in {image}.",
+     "weight": "core",
+     "ref": "dry_cracked_desert_mud_playa_surface"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the cracked mud, the sand, the slate tile and two hands, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "top"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-NonCommutativity-18",
+   "task": "SRVG",
+   "law": "Non-commutativity",
+   "prompt_sha256": "7cc0129848203a17dc6d0d8f2129f41389172fc70c6f6a0780721e2bf42a7d3f",
+   "slots": [
+    {
+     "id": "rim",
+     "question": "What is seen on the right side of the white plate rim?",
+     "values": [
+      "nothing; it is empty",
+      "only the lemon slice, covering the parsley",
+      "the green parsley sprig on the lemon slice",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "rim": "nothing; it is empty"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "parsley",
+       "text": "A hand places the small parsley sprig on the right side of the white rim, covering whatever is there.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "lemon",
+       "text": "A hand places the large lemon slice on the right side of the white rim, covering whatever is there.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "rim": "only the lemon slice, covering the parsley"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "lemon",
+       "text": "A hand places the large lemon slice on the right side of the white rim, covering whatever is there.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "parsley",
+       "text": "A hand places the small parsley sprig on the right side of the white rim, covering whatever is there.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "rim": "the green parsley sprig on the lemon slice"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A wide-rimmed white plate holding grilled chicken on rice with zucchini ribbons and strawberries stands on an outdoor table in sunlight, with a small parsley sprig and a large lemon slice on a saucer beside it.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The plate of food and the table look like those in {image}.",
+     "weight": "core",
+     "ref": "white_plate_of_chicken_and_rice_outdoors"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the table, the plate of food, the saucer, the parsley, the lemon slice and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "rim"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-NonCommutativity-19",
+   "task": "SRVG",
+   "law": "Non-commutativity",
+   "prompt_sha256": "4553ee76e78f741e405a3168971031314d510d8cad06546f4ef298377d50ebca",
+   "slots": [
+    {
+     "id": "top",
+     "question": "What is the top layer on the grey boulder?",
+     "values": [
+      "bare grey rock",
+      "the yellow blanket",
+      "the red blanket",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "top": "bare grey rock"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "red",
+       "text": "A hand spreads the red blanket over the whole top of the boulder.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "yellow",
+       "text": "A hand spreads the yellow blanket over the whole top of the boulder.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "top": "the yellow blanket"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "yellow",
+       "text": "A hand spreads the yellow blanket over the whole top of the boulder.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "red",
+       "text": "A hand spreads the red blanket over the whole top of the boulder.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "top": "the red blanket"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A large flat grey boulder with pale lichen spots lies among loose grey rocks and rust-brown grass on a scree slope in the lower-left foreground, with a steep brown ridge at the left and hazy blue mountain valleys at the right; two hands hold a folded red blanket and a folded yellow blanket above the boulder.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "whole",
+     "kind": "scene",
+     "text": "The whole boulder is in view.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The boulder and the slope look like those in {image}.",
+     "weight": "core",
+     "ref": "lichen_flecked_boulder_on_alpine_scree"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the slope, the rocks, the grass, the ridge, the mountains, the boulder, the two blankets and two hands, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "top"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "SRVG-NonCommutativity-20",
+   "task": "SRVG",
+   "law": "Non-commutativity",
+   "prompt_sha256": "df6afb75b4a6b2ecd59b881b4872de8e890b972e478db7d28748c0772f15fad0",
+   "slots": [
+    {
+     "id": "gravel",
+     "question": "What is seen on the gravel just below the boxfish?",
+     "values": [
+      "bare gravel",
+      "only the green leaf, covering the shell",
+      "the white shell on the green leaf",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "gravel": "bare gravel"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "shell",
+       "text": "A hand puts the white shell down on the gravel just below the boxfish, resting on whatever is there.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "leaf",
+       "text": "A hand spreads the large green leaf on the gravel just below the boxfish, covering whatever is there.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "gravel": "only the green leaf, covering the shell"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "leaf",
+       "text": "A hand spreads the large green leaf on the gravel just below the boxfish, covering whatever is there.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "shell",
+       "text": "A hand puts the white shell down on the gravel just below the boxfish, resting on whatever is there.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "gravel": "the white shell on the green leaf"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "scene",
+     "kind": "scene",
+     "text": "A pale dark-spotted boxfish hovers above a gravel floor in front of a blue background, with a white shell and a large green sea lettuce leaf resting on the gravel at the side.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "cut",
+     "kind": "cutout",
+     "text": "No second fish appears behind the boxfish.",
+     "weight": "detail",
+     "when": "visible"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The boxfish looks like the pale dark-spotted boxfish in {image}.",
+     "weight": "core",
+     "ref": "spotted_boxfish_in_an_aquarium"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from the gravel, the blue background, the boxfish, the shell, the leaf and a hand, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "gravel"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R10_B_SRVG.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R10_B_SRVG.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R10_B_SRVG); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+  "sample_id": "RVE-NonCommutativity-99",
+  "task": "RVE",
+  "law": "Non-commutativity",
+  "role": "source",
+  "curation_slot": "RVE-NonCommutativity-99/source1",
+  "asset_slug": "toy_piano_hands",
+  "asset_name": "toy piano hands",
+  "search_query": "playing piano",
+  "provider": "Pexels",
+  "provider_id": "10565772",
+  "source_page_url": "https://www.pexels.com/video/child-hands-on-toy-piano-10565772/",
+  "creator": "RDNE Stock project",
+  "license": "Pexels",
+  "license_tier": "A",
+  "license_url": "https://www.pexels.com/license/",
+  "accessed_at_utc": "2026-10-09T16:03:00+00:00",
+  "source_media_type": "video",
+  "source_file_url": "https://videos.pexels.com/video-files/10565772/10565772-hd_1920_1080_30fps.mp4",
+  "transform": {
+    "mode": "window_d158",
+    "provider_file_url": "https://videos.pexels.com/video-files/10565772/10565772-hd_1920_1080_30fps.mp4",
+    "provider_file_sha256": "ad00cbf8d9f343d4d65b2a02119fb577c44299357bb4405f4144a98c5e6b26c8",
+    "start_s": 0.0,
+    "end_s": 5.0625,
+    "retime_factor": null,
+    "crop": null,
+    "pre_filter": null,
+    "frames": 81,
+    "fps": 16,
+    "ffmpeg_command": "ffmpeg -ss 0.000 -i <provider_file> -vf scale=1280:720:flags=lanczos,setsar=1,fps=16 -frames:v 81 -an -c:v libx264 -crf 18 -pix_fmt yuv420p video.mp4",
+    "pre_d158_sha256": null
+  },
+  "output": {
+    "width": 1280,
+    "height": 720,
+    "fps": 16.0,
+    "frame_count": 81,
+    "duration": 5.0625,
+    "file": "video.mp4",
+    "sha256": "d02c5f6b4a4128061a288133339a4cdaca8ab37ace3b9418e54d1edab0f73cb9",
+    "bytes": 1252070
+  },
+  "face_review": {
+    "policy": "A visible face is permitted when the licence permits use.",
+    "automated_sampled_frames": null,
+    "automated_face_hits": null,
+    "manual_contact_sheet_review": "accepted_after_check_sheets_confirmation",
+    "contact_sheet": "contact_sheet.jpg",
+    "manual_reviewed_at_utc": "2026-10-09T16:03:00+00:00",
+    "manual_review_note": "Caller confirmed the review evidence with --confirm-sheets."
+  },
+  "selection_notes": "Picked on the D193 candidate board.",
+  "license_review": {
+    "result": "accepted_tier_A",
+    "reviewed_at_utc": "2026-10-09T16:03:00+00:00",
+    "note": "Pexels (https://www.pexels.com/license/); picked asset."
+  },
+  "personality_rights": {
+    "source_statement": "Not recorded at acquisition.",
+    "negative_or_offensive_context": false,
+    "note": "Caller confirmed the whole media review with --confirm-sheets."
+  },
+  "identity_gate": {
+    "board_option": "10565772",
+    "provider_id": "10565772",
+    "direct_url": "https://videos.pexels.com/video-files/10565772/10565772-hd_1920_1080_30fps.mp4",
+    "contact_sheet": "contact_sheet.jpg",
+    "content_identity_match": true,
+    "reviewed_by": "install caller (--confirm-sheets)",
+    "reviewed_at_utc": "2026-10-09T16:03:00+00:00",
+    "human_confirmation": "pending",
+    "method": "Picked provider ID and review evidence compared by caller."
+  },
+  "plurality": "single_or_scene"
+}

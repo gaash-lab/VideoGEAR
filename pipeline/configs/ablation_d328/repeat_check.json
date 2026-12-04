@@ -1,0 +1,36 @@
+{
+ "ltx_2_5": {
+  "paths": [
+   "T2V-LWW-21|single",
+   "T2V-NonCommutativity-01|path_b",
+   "T2V-NonCommutativity-05|path_a"
+  ],
+  "compare_with": "ablation_d290 seed0_repeat output (highq)",
+  "baseline_paths_if_equal": 84,
+  "rule": "all picks byte-equal (SHA-256 of the video) -> reuse the baseline for its paths; else run every enh_off row"
+ },
+ "wan2_1_vace_1_3b": {
+  "paths": [
+   "T2V-Commutativity-30|path_b",
+   "T2V-Inverse-25|single",
+   "T2V-LWW-01|single",
+   "T2V-NonCommutativity-06|path_a",
+   "T2V-NonCommutativity-29|path_b"
+  ],
+  "compare_with": "main-run output of record (artifacts/collected/<tier run>/wan2_1_vace_1_3b)",
+  "baseline_paths_if_equal": 84,
+  "rule": "all picks byte-equal (SHA-256 of the video) -> reuse the baseline for its paths; else run every enh_off row"
+ },
+ "cosmos3_edge": {
+  "paths": [
+   "T2V-Commutativity-17|path_b",
+   "T2V-Commutativity-19|path_a",
+   "T2V-Commutativity-21|path_a",
+   "T2V-Commutativity-21|path_b",
+   "T2V-LWW-25|single"
+  ],
+  "compare_with": "main-run output of record (artifacts/collected/<tier run>/cosmos3_edge)",
+  "baseline_paths_if_equal": 84,
+  "rule": "all picks byte-equal (SHA-256 of the video) -> reuse the baseline for its paths; else run every enh_off row"
+ }
+}

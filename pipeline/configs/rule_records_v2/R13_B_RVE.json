@@ -1,0 +1,5839 @@
+{
+ "schema_version": 2,
+ "batch": "R13_B_RVE",
+ "source": "packets/R13_B_RVE.md (input-only); Tier B; dataset v2026-10-17",
+ "records": [
+  {
+   "schema_version": 2,
+   "item_id": "RVE-Commutativity-11",
+   "task": "RVE",
+   "law": "Commutativity",
+   "prompt_sha256": "67b1f0780ff91111e31c0b3d36696b8a429d58e04fc25fc0a56790bd872cdf55",
+   "slots": [
+    {
+     "id": "tl",
+     "question": "What is shown in the top-left corner of the frame?",
+     "values": [
+      "only the rugby scene",
+      "a picture of a white rugby ball with green clovers",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "tr",
+     "question": "What is shown in the top-right corner of the frame?",
+     "values": [
+      "only the rugby scene",
+      "a picture of three orange plastic marker cones in a short row",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "tl": "only the rugby scene",
+    "tr": "only the rugby scene"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "tl",
+       "text": "A large picture of the white rugby ball with green clovers appears in the top-left corner of the frame, fixed to the screen.",
+       "sets": {
+        "tl": "a picture of a white rugby ball with green clovers"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The picture is one quarter of the frame wide."
+        }
+       ]
+      },
+      {
+       "id": "tr",
+       "text": "A large picture of three orange plastic marker cones standing in a short row appears in the top-right corner of the frame, fixed to the screen.",
+       "sets": {
+        "tr": "a picture of three orange plastic marker cones in a short row"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The picture is one quarter of the frame wide."
+        }
+       ]
+      }
+     ],
+     "final": {
+      "tl": "a picture of a white rugby ball with green clovers",
+      "tr": "a picture of three orange plastic marker cones in a short row"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "tr",
+       "text": "A large picture of three orange plastic marker cones standing in a short row appears in the top-right corner of the frame, fixed to the screen.",
+       "sets": {
+        "tr": "a picture of three orange plastic marker cones in a short row"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The picture is one quarter of the frame wide."
+        }
+       ]
+      },
+      {
+       "id": "tl",
+       "text": "A large picture of the white rugby ball with green clovers appears in the top-left corner of the frame, fixed to the screen.",
+       "sets": {
+        "tl": "a picture of a white rugby ball with green clovers"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The picture is one quarter of the frame wide."
+        }
+       ]
+      }
+     ],
+     "final": {
+      "tl": "a picture of a white rugby ball with green clovers",
+      "tr": "a picture of three orange plastic marker cones in a short row"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "On a floodlit rugby pitch, players in dark kit stand waiting in front of tall goalposts with red padding and a full crowd, while the camera sways slightly.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The players, the crowd and the camera motion stay as filmed.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The ball picture shows the rugby ball of {image}.",
+     "weight": "core",
+     "ref": "single_rugby_ball_printed_with_clovers"
+    },
+    {
+     "id": "cut",
+     "kind": "cutout",
+     "text": "The ball picture shows no goalposts or grass from the reference image.",
+     "weight": "detail",
+     "when": "visible"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the two pictures, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "tl",
+     "tr"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-Commutativity-12",
+   "task": "RVE",
+   "law": "Commutativity",
+   "prompt_sha256": "29fba9c8c9bb9290a0a3fa3efa1c8274cb5936f80cb8f1ac332dc06daba1af02",
+   "slots": [
+    {
+     "id": "wall",
+     "question": "What hangs on the white wall above the young man's head?",
+     "values": [
+      "nothing",
+      "a framed picture of businesspeople shaking hands",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "mug",
+     "question": "What colour is the mug on the table?",
+     "values": [
+      "grey",
+      "solid red",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "wall": "nothing",
+    "mug": "grey"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "wall",
+       "text": "The whole reference image is hung as a framed picture on the white wall above the young man's head.",
+       "sets": {
+        "wall": "a framed picture of businesspeople shaking hands"
+       },
+       "details": []
+      },
+      {
+       "id": "mug",
+       "text": "The grey mug on the table is recoloured solid red.",
+       "sets": {
+        "mug": "solid red"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "wall": "a framed picture of businesspeople shaking hands",
+      "mug": "solid red"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "mug",
+       "text": "The grey mug on the table is recoloured solid red.",
+       "sets": {
+        "mug": "solid red"
+       },
+       "details": []
+      },
+      {
+       "id": "wall",
+       "text": "The whole reference image is hung as a framed picture on the white wall above the young man's head.",
+       "sets": {
+        "wall": "a framed picture of businesspeople shaking hands"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "wall": "a framed picture of businesspeople shaking hands",
+      "mug": "solid red"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "In an office in the evening, a young man in a lavender sweater sits at a laptop with stickers while a woman in glasses and a grey blazer leans over him and a woman in black looks at her phone.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The three people and their movements stay as in the source.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The framed picture shows the whole of {image}.",
+     "weight": "core",
+     "ref": "businesspeople_shaking_hands_during_a_meeting"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the framed picture, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "wall",
+     "mug"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-Commutativity-13",
+   "task": "RVE",
+   "law": "Commutativity",
+   "prompt_sha256": "9c74ee87e2916e8595ef16ff8a5515d046588e4697feec8498c1dda2d322f6e7",
+   "slots": [
+    {
+     "id": "tl",
+     "question": "What is pinned to the top-left corner of the screen?",
+     "values": [
+      "nothing",
+      "the beekeeper photo with a thin white edge",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "tr",
+     "question": "What is pinned to the top-right corner of the screen?",
+     "values": [
+      "nothing",
+      "a picture of a clear glass jar full of golden honey with a thin white edge",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "tl": "nothing",
+    "tr": "nothing"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "tl",
+       "text": "The beekeeper photo is pinned to the top-left corner of the screen as a picture with a thin white edge.",
+       "sets": {
+        "tl": "the beekeeper photo with a thin white edge"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The picture is one quarter of the frame wide."
+        }
+       ]
+      },
+      {
+       "id": "tr",
+       "text": "A picture of a clear glass jar full of golden honey, with a thin white edge, is pinned to the top-right corner of the screen.",
+       "sets": {
+        "tr": "a picture of a clear glass jar full of golden honey with a thin white edge"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The picture is one quarter of the frame wide."
+        }
+       ]
+      }
+     ],
+     "final": {
+      "tl": "the beekeeper photo with a thin white edge",
+      "tr": "a picture of a clear glass jar full of golden honey with a thin white edge"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "tr",
+       "text": "A picture of a clear glass jar full of golden honey, with a thin white edge, is pinned to the top-right corner of the screen.",
+       "sets": {
+        "tr": "a picture of a clear glass jar full of golden honey with a thin white edge"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The picture is one quarter of the frame wide."
+        }
+       ]
+      },
+      {
+       "id": "tl",
+       "text": "The beekeeper photo is pinned to the top-left corner of the screen as a picture with a thin white edge.",
+       "sets": {
+        "tl": "the beekeeper photo with a thin white edge"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The picture is one quarter of the frame wide."
+        }
+       ]
+      }
+     ],
+     "final": {
+      "tl": "the beekeeper photo with a thin white edge",
+      "tr": "a picture of a clear glass jar full of golden honey with a thin white edge"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A beekeeper in a cream suit and yellow gloves lifts a honeycomb frame out of an open wooden hive and holds it up, while another beekeeper's gloved hands hold a frame at the top right edge and dark trees stand behind.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The beekeepers' motion and the almost still camera stay as filmed.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The top-left picture shows the whole of {image}.",
+     "weight": "core",
+     "ref": "beekeeper_holding_a_honeycomb_frame_with_bees"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the two pictures, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "tl",
+     "tr"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-Commutativity-14",
+   "task": "RVE",
+   "law": "Commutativity",
+   "prompt_sha256": "6f3d4861b8d5cf0a94db194e776ddc75fc33aeb95231764b043ec9cbd45ac962",
+   "slots": [
+    {
+     "id": "screen",
+     "question": "What does the monitor screen show?",
+     "values": [
+      "a blue circular interface",
+      "an orange ring on a teal graphic",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "wall",
+     "question": "What colour is the brick wall behind the monitor?",
+     "values": [
+      "pale",
+      "solid green",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "screen": "a blue circular interface",
+    "wall": "pale"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "screen",
+       "text": "The whole reference image is fitted onto the monitor screen so that it fills the screen.",
+       "sets": {
+        "screen": "an orange ring on a teal graphic"
+       },
+       "details": []
+      },
+      {
+       "id": "wall",
+       "text": "The pale brick wall behind the monitor is recoloured solid green.",
+       "sets": {
+        "wall": "solid green"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "screen": "an orange ring on a teal graphic",
+      "wall": "solid green"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "wall",
+       "text": "The pale brick wall behind the monitor is recoloured solid green.",
+       "sets": {
+        "wall": "solid green"
+       },
+       "details": []
+      },
+      {
+       "id": "screen",
+       "text": "The whole reference image is fitted onto the monitor screen so that it fills the screen.",
+       "sets": {
+        "screen": "an orange ring on a teal graphic"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "screen": "an orange ring on a teal graphic",
+      "wall": "solid green"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A computer monitor shows a blue circular interface in a dark room with a pale brick wall behind it, while the camera moves a little.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The monitor screen shows the whole of {image}.",
+     "weight": "core",
+     "ref": "orange_ring_on_teal_cgi_graphic"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the new screen picture, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "screen",
+     "wall"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-Commutativity-15",
+   "task": "RVE",
+   "law": "Commutativity",
+   "prompt_sha256": "e753cd63fb8a7382e4aa6a8e61fc3dacfcea7c1b3e9128d534c8faff6daaf36d",
+   "slots": [
+    {
+     "id": "ll",
+     "question": "What is shown at the lower left of the frame?",
+     "values": [
+      "only the table scene",
+      "a picture of one black olive ring",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "lr",
+     "question": "What is shown at the lower right of the frame?",
+     "values": [
+      "only the table scene",
+      "a picture of a green basil sprig",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "ll": "only the table scene",
+    "lr": "only the table scene"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "ll",
+       "text": "One black olive ring, a round ring of black olive with a dark brown inside and a round hole in the middle, is shown as a large opaque picture that stays at the lower left of the frame.",
+       "sets": {
+        "ll": "a picture of one black olive ring"
+       },
+       "details": []
+      },
+      {
+       "id": "lr",
+       "text": "The basil sprig is shown as an opaque picture of the same size that stays at the lower right of the frame.",
+       "sets": {
+        "lr": "a picture of a green basil sprig"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "ll": "a picture of one black olive ring",
+      "lr": "a picture of a green basil sprig"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "lr",
+       "text": "The basil sprig is shown as an opaque picture of the same size that stays at the lower right of the frame.",
+       "sets": {
+        "lr": "a picture of a green basil sprig"
+       },
+       "details": []
+      },
+      {
+       "id": "ll",
+       "text": "One black olive ring, a round ring of black olive with a dark brown inside and a round hole in the middle, is shown as a large opaque picture that stays at the lower left of the frame.",
+       "sets": {
+        "ll": "a picture of one black olive ring"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "ll": "a picture of one black olive ring",
+      "lr": "a picture of a green basil sprig"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A hand is at a topped pizza dough on a white table, with a steel bowl of flour at the left.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The hand and the dough stay as filmed.",
+     "weight": "detail"
+    },
+    {
+     "id": "size",
+     "kind": "scene",
+     "text": "Each of the two pictures is a quarter of the frame wide.",
+     "weight": "detail",
+     "when": "end"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The basil picture shows the basil sprig of {image}.",
+     "weight": "core",
+     "ref": "fresh_basil_sprig"
+    },
+    {
+     "id": "cut",
+     "kind": "cutout",
+     "text": "The basil picture shows no dark slate surface.",
+     "weight": "detail",
+     "when": "visible"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the two pictures, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "ll",
+     "lr"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-Commutativity-16",
+   "task": "RVE",
+   "law": "Commutativity",
+   "prompt_sha256": "1ff42c1857ae7b9833633b8ac2abb70295d3d301f8eca526f8f9571d45fa39f7",
+   "slots": [
+    {
+     "id": "neck",
+     "question": "What hangs around the person's neck, over the hoodie?",
+     "values": [
+      "nothing",
+      "a silver necklace with a round diamond cluster pendant",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "wall",
+     "question": "What colour is the backdrop behind the person?",
+     "values": [
+      "grey concrete",
+      "solid yellow",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "neck": "nothing",
+    "wall": "grey concrete"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "neck",
+       "text": "The silver necklace with its round diamond cluster pendant is hung around the person's neck, over the hoodie.",
+       "sets": {
+        "neck": "a silver necklace with a round diamond cluster pendant"
+       },
+       "details": []
+      },
+      {
+       "id": "wall",
+       "text": "The concrete backdrop is turned solid yellow.",
+       "sets": {
+        "wall": "solid yellow"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "neck": "a silver necklace with a round diamond cluster pendant",
+      "wall": "solid yellow"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "wall",
+       "text": "The concrete backdrop is turned solid yellow.",
+       "sets": {
+        "wall": "solid yellow"
+       },
+       "details": []
+      },
+      {
+       "id": "neck",
+       "text": "The silver necklace with its round diamond cluster pendant is hung around the person's neck, over the hoodie.",
+       "sets": {
+        "neck": "a silver necklace with a round diamond cluster pendant"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "neck": "a silver necklace with a round diamond cluster pendant",
+      "wall": "solid yellow"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A person with long braids in a white hoodie stands in a neutral posture facing the camera in front of a grey concrete wall.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The necklace looks like the silver bead chain necklace with a round diamond cluster pendant in {image}.",
+     "weight": "core",
+     "ref": "silver_necklace_with_diamond_cluster_pendant"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the necklace, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "neck",
+     "wall"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-Commutativity-17",
+   "task": "RVE",
+   "law": "Commutativity",
+   "prompt_sha256": "3bb135e971cd2a677c5c5189e5afe63624afc259e8ffdab1d8ff47eabd3c3a29",
+   "slots": [
+    {
+     "id": "ul",
+     "question": "What is shown in the upper-left corner of the screen?",
+     "values": [
+      "only the snowy park",
+      "a picture of a white enamel mug on a rock",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "ur",
+     "question": "What is shown in the upper-right corner of the screen?",
+     "values": [
+      "only the snowy park",
+      "a picture of pink knitted mittens with grey cuffs on dark blue",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "ul": "only the snowy park",
+    "ur": "only the snowy park"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "ul",
+       "text": "The whole mug reference image is shown as a big opaque picture pinned to the upper-left corner of the screen.",
+       "sets": {
+        "ul": "a picture of a white enamel mug on a rock"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The picture spans a quarter of the screen width."
+        }
+       ]
+      },
+      {
+       "id": "ur",
+       "text": "A big opaque picture of a pair of pink knitted mittens with grey cuffs on a plain dark blue background is pinned to the upper-right corner of the screen.",
+       "sets": {
+        "ur": "a picture of pink knitted mittens with grey cuffs on dark blue"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The picture spans a quarter of the screen width."
+        }
+       ]
+      }
+     ],
+     "final": {
+      "ul": "a picture of a white enamel mug on a rock",
+      "ur": "a picture of pink knitted mittens with grey cuffs on dark blue"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "ur",
+       "text": "A big opaque picture of a pair of pink knitted mittens with grey cuffs on a plain dark blue background is pinned to the upper-right corner of the screen.",
+       "sets": {
+        "ur": "a picture of pink knitted mittens with grey cuffs on dark blue"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The picture spans a quarter of the screen width."
+        }
+       ]
+      },
+      {
+       "id": "ul",
+       "text": "The whole mug reference image is shown as a big opaque picture pinned to the upper-left corner of the screen.",
+       "sets": {
+        "ul": "a picture of a white enamel mug on a rock"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The picture spans a quarter of the screen width."
+        }
+       ]
+      }
+     ],
+     "final": {
+      "ul": "a picture of a white enamel mug on a rock",
+      "ur": "a picture of pink knitted mittens with grey cuffs on dark blue"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A snow-covered wooden park bench with a snow-capped bin at its left stands in a pine forest, with light snow falling and a fixed camera.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The snowfall stays as filmed.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The upper-left picture shows the whole of {image}.",
+     "weight": "core",
+     "ref": "white_explore_enamel_mug_on_rock"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the two pictures, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "ul",
+     "ur"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-Commutativity-18",
+   "task": "RVE",
+   "law": "Commutativity",
+   "prompt_sha256": "ab3367f3c064fdbea995439786cde56533079d4d17fa9fc67e9b863f05e2f55f",
+   "slots": [
+    {
+     "id": "tr",
+     "question": "What is shown in the top-right corner of the frame?",
+     "values": [
+      "only the track scene",
+      "a photo of a black smartwatch",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "track",
+     "question": "What colour is the track surface?",
+     "values": [
+      "rust red",
+      "solid blue",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "tr": "only the track scene",
+    "track": "rust red"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "tr",
+       "text": "The whole smartwatch photo is shown as a still panel in the top-right corner.",
+       "sets": {
+        "tr": "a photo of a black smartwatch"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The panel is about a quarter of the frame width."
+        }
+       ]
+      },
+      {
+       "id": "track",
+       "text": "The rust-red track surface is made solid blue.",
+       "sets": {
+        "track": "solid blue"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "tr": "a photo of a black smartwatch",
+      "track": "solid blue"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "track",
+       "text": "The rust-red track surface is made solid blue.",
+       "sets": {
+        "track": "solid blue"
+       },
+       "details": []
+      },
+      {
+       "id": "tr",
+       "text": "The whole smartwatch photo is shown as a still panel in the top-right corner.",
+       "sets": {
+        "tr": "a photo of a black smartwatch"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The panel is about a quarter of the frame width."
+        }
+       ]
+      }
+     ],
+     "final": {
+      "tr": "a photo of a black smartwatch",
+      "track": "solid blue"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A close view shows a man with a tattooed arm tying the white lace of a running shoe on his prosthetic leg, on a red running track in sunlight.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The panel shows the whole of {image}.",
+     "weight": "core",
+     "ref": "black_smartwatch_on_dark_fabric"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the smartwatch panel, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "tr",
+     "track"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-Commutativity-19",
+   "task": "RVE",
+   "law": "Commutativity",
+   "prompt_sha256": "5f834112b320caeb020e1c8fe28e04549e645546b21f3aee1287edfe34b69791",
+   "slots": [
+    {
+     "id": "tl",
+     "question": "What covers the top-left corner of the frame?",
+     "values": [
+      "only the wave scene",
+      "a picture of yellow-brown kelp in blue-green water",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "tr",
+     "question": "What covers the top-right corner of the frame?",
+     "values": [
+      "only the wave scene",
+      "a picture of a white measuring staff in calm pale blue water",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "tl": "only the wave scene",
+    "tr": "only the wave scene"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "tl",
+       "text": "The whole kelp reference image is laid over the top-left corner of the frame as a solid panel.",
+       "sets": {
+        "tl": "a picture of yellow-brown kelp in blue-green water"
+       },
+       "details": []
+      },
+      {
+       "id": "tr",
+       "text": "A solid panel of the same size is laid over the top-right corner of the frame, with a picture of a white measuring staff with black scale lines that stands in calm pale blue water.",
+       "sets": {
+        "tr": "a picture of a white measuring staff in calm pale blue water"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "tl": "a picture of yellow-brown kelp in blue-green water",
+      "tr": "a picture of a white measuring staff in calm pale blue water"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "tr",
+       "text": "A solid panel of the same size is laid over the top-right corner of the frame, with a picture of a white measuring staff with black scale lines that stands in calm pale blue water.",
+       "sets": {
+        "tr": "a picture of a white measuring staff in calm pale blue water"
+       },
+       "details": []
+      },
+      {
+       "id": "tl",
+       "text": "The whole kelp reference image is laid over the top-left corner of the frame as a solid panel.",
+       "sets": {
+        "tl": "a picture of yellow-brown kelp in blue-green water"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "tl": "a picture of yellow-brown kelp in blue-green water",
+      "tr": "a picture of a white measuring staff in calm pale blue water"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A low, close view shows small waves washing over dark wet rocks in bright low sunlight, with a dark out-of-focus shore along the top of the frame.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The waves stay as filmed.",
+     "weight": "detail"
+    },
+    {
+     "id": "size",
+     "kind": "scene",
+     "text": "Each of the two panels is one quarter of the frame in width.",
+     "weight": "detail",
+     "when": "end"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The top-left panel shows the whole of {image}.",
+     "weight": "core",
+     "ref": "yellow_brown_giant_kelp_underwater"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the two panels, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "tl",
+     "tr"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-Commutativity-20",
+   "task": "RVE",
+   "law": "Commutativity",
+   "prompt_sha256": "6523b833aa537834ddbd0012286c81d479a84e39054262ca62ff3ac99d0c152b",
+   "slots": [
+    {
+     "id": "right",
+     "question": "What lies on the pebbles to the right of the spider conch?",
+     "values": [
+      "nothing, bare pebbles",
+      "a small tan spiral snail shell",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "conch",
+     "question": "What colour is the spider conch shell?",
+     "values": [
+      "its natural colours",
+      "solid red",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "right": "nothing, bare pebbles",
+    "conch": "its natural colours"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "right",
+       "text": "The tan snail shell is set on the bare pebbles to the right of the conch.",
+       "sets": {
+        "right": "a small tan spiral snail shell"
+       },
+       "details": []
+      },
+      {
+       "id": "conch",
+       "text": "The spider conch shell is recoloured solid red.",
+       "sets": {
+        "conch": "solid red"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "right": "a small tan spiral snail shell",
+      "conch": "solid red"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "conch",
+       "text": "The spider conch shell is recoloured solid red.",
+       "sets": {
+        "conch": "solid red"
+       },
+       "details": []
+      },
+      {
+       "id": "right",
+       "text": "The tan snail shell is set on the bare pebbles to the right of the conch.",
+       "sets": {
+        "right": "a small tan spiral snail shell"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "right": "a small tan spiral snail shell",
+      "conch": "solid red"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A large spiky spider conch shell lies still on a pebbly seabed in blue water.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "tan",
+     "kind": "scene",
+     "text": "The snail shell stays tan.",
+     "weight": "detail",
+     "when": "end"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The snail shell looks like the small tan spiral snail shell in {image}.",
+     "weight": "core",
+     "ref": "small_spiral_snail_shell_on_sand"
+    },
+    {
+     "id": "cut",
+     "kind": "cutout",
+     "text": "No dark sand from the reference image appears.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the snail shell, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "equal",
+    "slots": [
+     "right",
+     "conch"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-Idempotence-11",
+   "task": "RVE",
+   "law": "Idempotence",
+   "prompt_sha256": "8154d14bbf36ca7b3a2268490cee7fad16fac12cd6297fc2e3fd4714e0ac510b",
+   "slots": [
+    {
+     "id": "pics",
+     "question": "How many bottle pictures are shown in the upper-right corner of the frame?",
+     "values": [
+      "none",
+      "one",
+      "two or more"
+     ],
+     "count": true
+    }
+   ],
+   "start": {
+    "pics": "none"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "The bottle is shown upright as a large picture with a thin black border in the upper-right corner of the frame, fixed to the screen.",
+       "sets": {
+        "pics": "one"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The picture is as wide as a quarter of the frame."
+        }
+       ]
+      },
+      {
+       "id": "repeat",
+       "text": "The same bottle picture is placed in that same corner once more.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "pics": "one"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A woman in a white T-shirt, her back to the camera, plays badminton at a net on a red court.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The rally, both players and the camera motion stay as filmed.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The picture shows the white metal water bottle of {image}.",
+     "weight": "core",
+     "ref": "white_metal_water_bottle"
+    },
+    {
+     "id": "cut",
+     "kind": "cutout",
+     "text": "The picture shows the bottle without the background of the reference image.",
+     "weight": "detail",
+     "when": "visible"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the bottle picture, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-Idempotence-12",
+   "task": "RVE",
+   "law": "Idempotence",
+   "prompt_sha256": "4187b3e48d82445e9c6fcc4d2cc7e11e1ad0b897c3be7226867c33192bd87549",
+   "slots": [
+    {
+     "id": "insets",
+     "question": "How many waving-man insets are shown at the top right of the frame?",
+     "values": [
+      "none",
+      "one",
+      "two or more"
+     ],
+     "count": true
+    }
+   ],
+   "start": {
+    "insets": "none"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "The whole reference image is shown as a screen-fixed inset at the top right of the frame.",
+       "sets": {
+        "insets": "one"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The inset is roughly one fourth of the frame width."
+        }
+       ]
+      },
+      {
+       "id": "repeat",
+       "text": "The same inset is placed at the top right once more.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "insets": "one"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A woman in a yellow T-shirt walks through an open white door and hands paper bags to a blonde woman in a beige top, while the camera moves a little.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The two women and the bag handover stay as filmed.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The inset shows the whole of {image}.",
+     "weight": "core",
+     "ref": "man_waving_hello_with_one_raised_hand"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the inset, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-Idempotence-13",
+   "task": "RVE",
+   "law": "Idempotence",
+   "prompt_sha256": "01f288c925766bae4e03f9c2ffac4c46727b6932f0a0969e074fc010fed34c9b",
+   "slots": [
+    {
+     "id": "bowls",
+     "question": "How many wooden bowls of strawberries sit on the fruits of the front green basket?",
+     "values": [
+      "none",
+      "one",
+      "two or more"
+     ],
+     "count": true
+    }
+   ],
+   "start": {
+    "bowls": "none"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "The wooden bowl of strawberries is set on top of the fruits in the centre of the front green basket.",
+       "sets": {
+        "bowls": "one"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The bowl is about a fifth of the frame wide."
+        }
+       ]
+      },
+      {
+       "id": "repeat",
+       "text": "The same bowl is set on that same spot once more.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "bowls": "one"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A full green plastic basket of small yellow-green citrus fruits fills the foreground, with red and orange baskets behind it and gloved workers sorting fruit in the background, seen by a fixed camera.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The workers' sorting stays as filmed.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The bowl looks like the wooden bowl full of strawberries in {image}.",
+     "weight": "core",
+     "ref": "wooden_bowl_of_strawberries"
+    },
+    {
+     "id": "cut",
+     "kind": "cutout",
+     "text": "No loose strawberry or patterned cloth from the reference image appears.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the bowl of strawberries, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-Idempotence-14",
+   "task": "RVE",
+   "law": "Idempotence",
+   "prompt_sha256": "1aa782fa6e13bab30236c86a3934e4818311e60a882f2119b1673565287e1297",
+   "slots": [
+    {
+     "id": "insets",
+     "question": "How many ribbed wave insets are pinned to the top-left of the screen?",
+     "values": [
+      "none",
+      "one",
+      "two or more"
+     ],
+     "count": true
+    }
+   ],
+   "start": {
+    "insets": "none"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "The complete ribbed wave picture is pinned to the top-left of the screen as an inset.",
+       "sets": {
+        "insets": "one"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The inset is about one quarter of the frame width."
+        }
+       ]
+      },
+      {
+       "id": "repeat",
+       "text": "The same inset is pinned to the top-left once more.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "insets": "one"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A tunnel of white pins turns and bends around a dark centre.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The inset shows the whole of {image}.",
+     "weight": "core",
+     "ref": "white_ribbed_wave_cgi_render"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the inset, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-Idempotence-15",
+   "task": "RVE",
+   "law": "Idempotence",
+   "prompt_sha256": "b6218eef7d65b4107925823c1c8837f7922ddff7eff75f8db7167e764e4cb69a",
+   "slots": [
+    {
+     "id": "lids",
+     "question": "How many lid pictures are in the bottom-left corner of the frame?",
+     "values": [
+      "none",
+      "one",
+      "two or more"
+     ],
+     "count": true
+    }
+   ],
+   "start": {
+    "lids": "none"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "A large opaque picture of the larger woven lid is pinned to the bottom-left corner of the frame.",
+       "sets": {
+        "lids": "one"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The picture is as wide as a quarter of the frame."
+        }
+       ]
+      },
+      {
+       "id": "repeat",
+       "text": "The same lid picture is shown once more in the same place.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "lids": "one"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A black wok of brown sauce is seen from a camera that does not move.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The wok, the food and the camera stay as in the source.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The picture shows the larger round bamboo lid of {image}.",
+     "weight": "core",
+     "ref": "round_bamboo_steamer_lid"
+    },
+    {
+     "id": "cut",
+     "kind": "cutout",
+     "text": "No smaller lid or table from the reference image appears.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the lid picture, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-Idempotence-16",
+   "task": "RVE",
+   "law": "Idempotence",
+   "prompt_sha256": "fad69989d465861a57960c2f0e09d368c81fa068d7f74f14ed4a6bc67a7b9993",
+   "slots": [
+    {
+     "id": "panels",
+     "question": "How many tennis player panels are at the top left of the screen?",
+     "values": [
+      "none",
+      "one",
+      "two or more"
+     ],
+     "count": true
+    }
+   ],
+   "start": {
+    "panels": "none"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "The entire tennis player photo is placed as a fixed panel at the top left of the screen.",
+       "sets": {
+        "panels": "one"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The panel is about a quarter as wide as the frame."
+        }
+       ]
+      },
+      {
+       "id": "repeat",
+       "text": "The same panel is placed at the top left once more.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "panels": "one"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Seen from below, a person in a lilac sports top stands against a pale sky with the arms down.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The person's stretch stays as filmed.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The panel shows the whole of {image}.",
+     "weight": "core",
+     "ref": "tennis_player_with_a_white_wristband"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the panel, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-Idempotence-17",
+   "task": "RVE",
+   "law": "Idempotence",
+   "prompt_sha256": "6f49725453c5fb628a74db09f9f7c4948eb252ae7da39be33f2269efa31d1cff",
+   "slots": [
+    {
+     "id": "balloons",
+     "question": "How many yellow balloons float in the upper-right part of the sky?",
+     "values": [
+      "none",
+      "one",
+      "two or more"
+     ],
+     "count": true
+    }
+   ],
+   "start": {
+    "balloons": "none"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "The yellow balloon with its string is placed floating still in the upper-right part of the sky.",
+       "sets": {
+        "balloons": "one"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "The yellow balloon is placed at that same spot once more.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "balloons": "one"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A fixed time-lapse shows storm clouds: a dark cloud mass moves in from the upper right and spreads over the upper half of the sky, above lighter clouds near the horizon.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "size",
+     "kind": "scene",
+     "text": "The balloon is a third of the frame high and keeps its size.",
+     "weight": "detail",
+     "when": "end"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The balloon looks like the yellow balloon with its string in {image}.",
+     "weight": "core",
+     "ref": "red_pink_and_yellow_party_balloons"
+    },
+    {
+     "id": "cut",
+     "kind": "cutout",
+     "text": "No red or pink balloon and no blurred hills from the reference image appear.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the yellow balloon, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-Idempotence-18",
+   "task": "RVE",
+   "law": "Idempotence",
+   "prompt_sha256": "cc28316e3061c9c8eb34cd76b1d19b0f2349ef2a4de1d394805a28562f60426b",
+   "slots": [
+    {
+     "id": "spoons",
+     "question": "How many slotted spoons lie on the bare marble in the upper-right part of the frame?",
+     "values": [
+      "none",
+      "one",
+      "two or more"
+     ],
+     "count": true
+    }
+   ],
+   "start": {
+    "spoons": "none"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "The slotted spoon is laid flat on the bare marble in the upper-right part of the frame.",
+       "sets": {
+        "spoons": "one"
+       },
+       "details": []
+      },
+      {
+       "id": "repeat",
+       "text": "The spoon is laid down at that spot once more.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "spoons": "one"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Seen from above, hands hold a glass bottle of milk tipped above chocolate flakes in a metal bowl on a white marble counter, with strawberries to the right of the bowl.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The hands, the pouring milk, the bowl and the strawberries stay as in the source.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The spoon looks like the slotted spoon with holes in {image}.",
+     "weight": "core",
+     "ref": "cutlery_tray_with_a_slotted_spoon"
+    },
+    {
+     "id": "cut",
+     "kind": "cutout",
+     "text": "No tray and no other cutlery from the reference image appear.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the slotted spoon, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-Idempotence-19",
+   "task": "RVE",
+   "law": "Idempotence",
+   "prompt_sha256": "05eb4752046d6478e9b8fc67913103a4bf7ad9dd8dfce6f905832b874e8c8401",
+   "slots": [
+    {
+     "id": "panels",
+     "question": "How many boulder panels are in the upper-right corner of the frame?",
+     "values": [
+      "none",
+      "one",
+      "two or more"
+     ],
+     "count": true
+    }
+   ],
+   "start": {
+    "panels": "none"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "The whole reference image is set as a large opaque panel in the upper-right corner of the frame, over the deep blue sea.",
+       "sets": {
+        "panels": "one"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The panel is a quarter of the frame in width."
+        }
+       ]
+      },
+      {
+       "id": "repeat",
+       "text": "The same panel is set in that same corner once more.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "panels": "one"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A drone view from above shows dark coastal rocks with waves breaking and white foam surging over them, with deep blue sea along the top of the frame.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The waves and the foam stay as filmed.",
+     "weight": "detail"
+    },
+    {
+     "id": "size",
+     "kind": "scene",
+     "text": "The panel keeps the same size to the end.",
+     "weight": "detail",
+     "when": "end"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The panel shows the whole of {image}.",
+     "weight": "core",
+     "ref": "lichen_covered_granite_boulders_with_rain_pool"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the panel, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-Idempotence-20",
+   "task": "RVE",
+   "law": "Idempotence",
+   "prompt_sha256": "0b3daf6e0d07885345b7f4439fe4d34931c5e91a4b9e0a481dd25ea6decb6f45",
+   "slots": [
+    {
+     "id": "boxes",
+     "question": "How many tuna photos are in the top-left corner?",
+     "values": [
+      "none",
+      "one",
+      "two or more"
+     ],
+     "count": true
+    }
+   ],
+   "start": {
+    "boxes": "none"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "do",
+       "text": "The complete tuna photo is set as a still box in the top-left corner.",
+       "sets": {
+        "boxes": "one"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The box is one fourth of the frame across."
+        }
+       ]
+      },
+      {
+       "id": "repeat",
+       "text": "That panel is shown there once more.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "boxes": "one"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A pale unicornfish with a long horn and silver jacks swim past in dark water.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The swimming fish stay as filmed.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The box shows the whole of {image}.",
+     "weight": "core",
+     "ref": "tuna_among_fish_in_sun_rays"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the tuna photo, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-Identity-11",
+   "task": "RVE",
+   "law": "Identity",
+   "prompt_sha256": "edd9c7175a75153e70f652aeaad8fd825af32fdf555af7a13e4a0c27a5bd5c48",
+   "slots": [
+    {
+     "id": "tl",
+     "question": "What is shown at the top-left of the screen?",
+     "values": [
+      "a picture of a gold medal on a red ribbon",
+      "only the judo scene",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "tl": "a picture of a gold medal on a red ribbon"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "tl": "a picture of a gold medal on a red ribbon"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Apart from the motion of the source video, nothing appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "ins",
+     "kind": "insertion",
+     "text": "The full medal photo, with its red ribbon, is pinned to the top-left of the screen as an inset roughly one fourth of the screen's width.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A woman in a blue judo suit grips a man in a white judo suit on a yellow and blue mat.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The picture stays in its corner, and the throw, the mat and the camera stay as filmed.",
+     "weight": "core"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The inset shows the whole of {image}.",
+     "weight": "core",
+     "ref": "single_gold_medal_on_a_red_ribbon"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the medal photo, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-Identity-12",
+   "task": "RVE",
+   "law": "Identity",
+   "prompt_sha256": "393a9a45e8000a987b828301cbadd547542eeb37fcefe70e7b22ac33f4429c90",
+   "slots": [
+    {
+     "id": "wall",
+     "question": "What hangs on the wooden wall between the two women, just above the table?",
+     "values": [
+      "a framed photo of a smiling woman in a pink T-shirt",
+      "nothing",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "wall": "a framed photo of a smiling woman in a pink T-shirt"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "wall": "a framed photo of a smiling woman in a pink T-shirt"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Apart from the motion of the source video, nothing appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "ins",
+     "kind": "insertion",
+     "text": "A large framed photo of the woman in the pink T-shirt holding an orange cup hangs on the wooden wall, centred between the two women just above the table.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Two women talk across a table with a yellow-and-blue patterned cloth and two white cups on saucers, one in a dark green sweater and one in a blue denim jacket, in front of a wooden plank wall, while the camera stays almost still.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The photo stays fixed to its spot and unchanged, and both women, their gestures, the table and the camera stay as in the source.",
+     "weight": "core"
+    },
+    {
+     "id": "size",
+     "kind": "scene",
+     "text": "The framed photo is about a fifth of the frame wide.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The photo shows the woman in the pink T-shirt of {image}.",
+     "weight": "core",
+     "ref": "woman_smiling_while_listening_to_a_friend"
+    },
+    {
+     "id": "cut",
+     "kind": "cutout",
+     "text": "The photo does not show the friend from the reference image.",
+     "weight": "detail",
+     "when": "visible"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the framed photo, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-Identity-13",
+   "task": "RVE",
+   "law": "Identity",
+   "prompt_sha256": "c98a8f3dfa99dd4e523695c6d8bd90099cd1b3046051ecd75c46a355b0ce694f",
+   "slots": [
+    {
+     "id": "ul",
+     "question": "What is shown at the upper-left of the screen?",
+     "values": [
+      "a photo of a woman measuring a tree trunk with tape",
+      "only the chainsaw scene",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "ul": "a photo of a woman measuring a tree trunk with tape"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "ul": "a photo of a woman measuring a tree trunk with tape"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Apart from the motion of the source video, nothing appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "ins",
+     "kind": "insertion",
+     "text": "The complete measuring photo is pinned to the upper-left of the screen, one fourth as wide as the frame.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A close view shows a chainsaw cutting into a birch log on the grass, with legs in yellow trousers beside it and sawdust flying.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The picture stays in its place, and the cutting, the sawdust and the camera stay as filmed.",
+     "weight": "core"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The picture shows the whole of {image}.",
+     "weight": "core",
+     "ref": "woman_measuring_a_tree_trunk_with_tape"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the measuring photo, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-Identity-14",
+   "task": "RVE",
+   "law": "Identity",
+   "prompt_sha256": "8687abe892edfae193d3208c601a4bac6cb743d83af11fee3a0aa8ba7013366b",
+   "slots": [
+    {
+     "id": "band",
+     "question": "What covers the lower third of the frame?",
+     "values": [
+      "an opaque navy band with pale blue wavy stripes",
+      "the blue smoke background",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "band": "an opaque navy band with pale blue wavy stripes"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "band": "an opaque navy band with pale blue wavy stripes"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Apart from the motion of the source video, nothing appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "ins",
+     "kind": "insertion",
+     "text": "An opaque band with the navy pattern with pale blue wavy stripes covers the full width of the lower third of the frame, fixed to the frame.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Dark blue smoke wisps drift over a bright blue background.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The band and its stripes stay unchanged, and the smoke wisps in the upper two thirds, the lighting and the camera stay as in the source.",
+     "weight": "core"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The band shows the pattern of {image}.",
+     "weight": "core",
+     "ref": "blue_flowing_line_pattern"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the band, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-Identity-15",
+   "task": "RVE",
+   "law": "Identity",
+   "prompt_sha256": "3623733068d2b0700102da93d674a6331382a61618ee4b7d632f2ec51985d6d6",
+   "slots": [
+    {
+     "id": "ur",
+     "question": "What is shown over the upper-right part of the picture?",
+     "values": [
+      "a photo of metal tongs lifting spaghetti from a pot",
+      "only the boiling pot",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "ur": "a photo of metal tongs lifting spaghetti from a pot"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "ur": "a photo of metal tongs lifting spaghetti from a pot"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Apart from the motion of the source video, nothing appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "ins",
+     "kind": "insertion",
+     "text": "The entire tongs photo lies over the upper-right part of the picture as a still panel a quarter as wide as the video.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A close view shows spaghetti boiling in a steel pot while a wooden spoon stirs it.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The panel stays where it is, and the boiling, the stirring and the camera stay as filmed.",
+     "weight": "core"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The panel shows the whole of {image}.",
+     "weight": "core",
+     "ref": "tongs_lifting_spaghetti_from_a_pot"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the tongs photo, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-Identity-16",
+   "task": "RVE",
+   "law": "Identity",
+   "prompt_sha256": "c4782b317189516bcbe505702e04ed67f11f3c711990ff3aee9752b69558f827",
+   "slots": [
+    {
+     "id": "tr",
+     "question": "What is shown in the top-right corner of the screen?",
+     "values": [
+      "a picture of two gold rings and a blue gift box",
+      "only the keyboard scene",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "tr": "a picture of two gold rings and a blue gift box"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "tr": "a picture of two gold rings and a blue gift box"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Apart from the motion of the source video, nothing appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "ins",
+     "kind": "insertion",
+     "text": "The whole reference image, with its two gold rings on a round mirror tray and its blue gift box with a purple ribbon, sits as one big opaque picture in the top-right corner of the screen and takes up a quarter of its width.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A dim, low side view shows a hand typing on a desktop keyboard with a pale frame, with a dark out-of-focus shape in the lower-left foreground and a pale wall behind, seen by a fixed camera.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The picture, the typing hand, the keyboard, the dim light and the camera stay unchanged.",
+     "weight": "core"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The picture shows the whole of {image}.",
+     "weight": "core",
+     "ref": "two_gold_diamond_rings_with_gift_box"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the rings picture, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-Identity-17",
+   "task": "RVE",
+   "law": "Identity",
+   "prompt_sha256": "688006cb612aa99fe7d891cf0e28e3cb07eafe1923ea8163bd8425e364e84a4f",
+   "slots": [
+    {
+     "id": "ll",
+     "question": "What is shown in the lower-left part of the frame?",
+     "values": [
+      "a photo of a round steel dial thermometer",
+      "only the rainy window",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "ll": "a photo of a round steel dial thermometer"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "ll": "a photo of a round steel dial thermometer"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Apart from the motion of the source video, nothing appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "ins",
+     "kind": "insertion",
+     "text": "The whole thermometer photo is shown as a fixed panel in the lower-left part of the frame, about a quarter as wide as the frame, as if hanging inside the window.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Rain drops run down a window, with blurred dark trees and a pale sky behind.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The panel stays in its place, and the running rain drops stay as filmed.",
+     "weight": "core"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The panel shows the whole of {image}.",
+     "weight": "core",
+     "ref": "round_steel_oven_thermometer"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the thermometer photo, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-Identity-18",
+   "task": "RVE",
+   "law": "Identity",
+   "prompt_sha256": "abffe4bbf73b431fc7f1d2e03e0bbf8ed36f2c35916d5cb709acc7f15b711bbf",
+   "slots": [
+    {
+     "id": "ur",
+     "question": "What is shown at the upper right of the screen?",
+     "values": [
+      "a picture of a watchmaker with a head-worn magnifier",
+      "only the black background",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "ur": "a picture of a watchmaker with a head-worn magnifier"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "ur": "a picture of a watchmaker with a head-worn magnifier"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Apart from the motion of the source video, nothing appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "ins",
+     "kind": "insertion",
+     "text": "The whole reference image is shown as a solid inset fixed at the upper right of the screen, on the black background, a fifth of the screen wide.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A close-up shows a wristwatch face with a diamond-set gold bezel, a grey dial, gold numerals and small dark sub-dials, where the gold hands keep moving and the camera is almost still.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The inset stays in its place, and the watch face with its moving hands and the camera stay unchanged.",
+     "weight": "core"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The inset shows the whole of {image}.",
+     "weight": "core",
+     "ref": "head_worn_magnifier_and_pocket_watch"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the inset, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-Identity-19",
+   "task": "RVE",
+   "law": "Identity",
+   "prompt_sha256": "50177b7d6f121faa30bfc3936a3ae0abd8aadfc36e45d09b50058bb88e32f403",
+   "slots": [
+    {
+     "id": "ul",
+     "question": "What is shown in the upper-left region of the frame?",
+     "values": [
+      "a photo of a tall red sandstone cliff",
+      "only the river view",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "ul": "a photo of a tall red sandstone cliff"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "ul": "a photo of a tall red sandstone cliff"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Apart from the motion of the source video, nothing appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "ins",
+     "kind": "insertion",
+     "text": "The whole cliff photo is set into the upper-left region as a still box one fourth as wide as the frame.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "An aerial view slowly drifts over a dark river that curves around a large red rock bend.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The panel stays in its place, and the river bend and the drift stay as filmed.",
+     "weight": "core"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The box shows the whole of {image}.",
+     "weight": "core",
+     "ref": "red_sandstone_cliff_with_dark_streaks"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the cliff photo, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-Identity-20",
+   "task": "RVE",
+   "law": "Identity",
+   "prompt_sha256": "c6190d189035f5d4b2925a81da5cb0ace0fd33abd8f2275e2fe7ffaa0b72b1ac",
+   "slots": [
+    {
+     "id": "tr",
+     "question": "What is shown in the top-right part of the picture, over the blue water?",
+     "values": [
+      "a photo card of a yellow-and-blue wrasse",
+      "only the blue water",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "tr": "a photo card of a yellow-and-blue wrasse"
+   },
+   "paths": {
+    "single": {
+     "events": [],
+     "final": {
+      "tr": "a photo card of a yellow-and-blue wrasse"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "still",
+     "kind": "no_change",
+     "text": "Apart from the motion of the source video, nothing appears, disappears or changes during the video.",
+     "weight": "core"
+    },
+    {
+     "id": "ins",
+     "kind": "insertion",
+     "text": "The whole wrasse reference image is placed as one opaque photo card in the top-right part of the picture, over the blue water, one quarter of the picture in width.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A large rock covered with algae lies on a sandy reef slope, with blue water at the upper right, where a white-spotted moray eel peeks out from under the rock at the lower centre and moves its head up and down, while the camera drifts slightly.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The photo card, the moray eel that moves its head under the rock and the slight camera drift stay unchanged.",
+     "weight": "core"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The photo card shows the whole of {image}.",
+     "weight": "core",
+     "ref": "yellow_and_blue_wrasse_in_profile"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the photo card, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-Inverse-11",
+   "task": "RVE",
+   "law": "Inverse",
+   "prompt_sha256": "1a19e76839a4175ace02f5457f3c8c5096a138398840402f8eecbdbd7c6b8b8d",
+   "slots": [
+    {
+     "id": "ul",
+     "question": "What is shown at the upper left of the frame?",
+     "values": [
+      "only the river scene",
+      "a photo of a coiled red rope on a black grate",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "ul": "only the river scene"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "go",
+       "text": "The complete rope photo, the coiled red rope on its black grate, is shown as a screen-fixed inset at the upper left.",
+       "sets": {
+        "ul": "a photo of a coiled red rope on a black grate"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The inset takes up about a fourth of the frame's width."
+        }
+       ]
+      },
+      {
+       "id": "back",
+       "text": "The picture is removed, so the top-left corner shows only the river scene.",
+       "sets": {
+        "ul": "only the river scene"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "ul": "only the river scene"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A grey raft with people in orange life vests and red helmets paddles through turquoise rapids, filmed past green branches on the near bank.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The inset shows the whole of {image}.",
+     "weight": "core",
+     "ref": "coiled_rope_resting_on_a_black_grill"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the rope photo, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-Inverse-12",
+   "task": "RVE",
+   "law": "Inverse",
+   "prompt_sha256": "d561d8ca969cd9b398213bfd5cea5478cf4c507ad16d1e144a0037336e54db2a",
+   "slots": [
+    {
+     "id": "tl",
+     "question": "What is shown in the top-left corner of the frame, over the sofa?",
+     "values": [
+      "only the sofa",
+      "a framed print of a close handshake",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "tl": "only the sofa"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "go",
+       "text": "The handshake is shown in the top-left corner of the frame as a big framed print over the sofa, fixed to the screen.",
+       "sets": {
+        "tl": "a framed print of a close handshake"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The print is one quarter of the frame across."
+        }
+       ]
+      },
+      {
+       "id": "back",
+       "text": "The handshake picture is removed completely, so the top-left corner shows the sofa as in the source until the end.",
+       "sets": {
+        "tl": "only the sofa"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "tl": "only the sofa"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Two women sit on the floor in front of a grey sofa, one in a purple shirt and one in a white shirt, passing a white gift box with a dark ribbon between them, with a round wooden side table beside them.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The women, the gift box and the camera motion stay as filmed.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The print shows the handshake of {image}.",
+     "weight": "core",
+     "ref": "two_hands_meeting_in_a_close_handshake"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the handshake print, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-Inverse-13",
+   "task": "RVE",
+   "law": "Inverse",
+   "prompt_sha256": "115648a1941323ae79c6b519bf77b19a763184371d63db9fdafc752188e9af88",
+   "slots": [
+    {
+     "id": "bl",
+     "question": "What is shown at the bottom left of the frame?",
+     "values": [
+      "only the concrete yard",
+      "a picture of two coiled tan ropes on a wooden deck",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "bl": "only the concrete yard"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "go",
+       "text": "The whole reference image is shown as a screen-fixed inset at the bottom left of the frame.",
+       "sets": {
+        "bl": "a picture of two coiled tan ropes on a wooden deck"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The inset is roughly a quarter of the frame width."
+        }
+       ]
+      },
+      {
+       "id": "back",
+       "text": "The inset is removed, so the bottom left shows only the concrete yard.",
+       "sets": {
+        "bl": "only the concrete yard"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "bl": "only the concrete yard"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "People crouch on a concrete yard, opening oysters beside a large metal tray of shells.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The inset shows the whole of {image}.",
+     "weight": "core",
+     "ref": "two_coiled_tan_ropes_on_a_wooden_deck"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the rope inset, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-Inverse-14",
+   "task": "RVE",
+   "law": "Inverse",
+   "prompt_sha256": "059b63adc4ccaa4bdc5e4f45a73479272a531b9f4f41bec70996d16ce65ec6b7",
+   "slots": [
+    {
+     "id": "pic",
+     "question": "Where is the coral sculpture picture?",
+     "values": [
+      "in the upper-left corner",
+      "in the upper-right corner",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "pic": "in the upper-left corner"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "go",
+       "text": "The picture is moved straight across to the upper-right corner of the frame.",
+       "sets": {
+        "pic": "in the upper-right corner"
+       },
+       "details": []
+      },
+      {
+       "id": "back",
+       "text": "The picture is moved back to its exact starting place in the upper-left corner.",
+       "sets": {
+        "pic": "in the upper-left corner"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "pic": "in the upper-left corner"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A pink wireframe mound turns and changes shape on a dark background.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "start",
+     "kind": "scene",
+     "text": "A large opaque picture of a coral loop sculpture, about a quarter of the frame width, is fixed in the upper-left corner.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The mound keeps turning and changing shape as in the source.",
+     "weight": "detail"
+    },
+    {
+     "id": "size",
+     "kind": "scene",
+     "text": "The picture has the same size as at the start, and no picture is in the upper-right corner.",
+     "weight": "detail",
+     "when": "end"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The picture shows the whole of {image}.",
+     "weight": "core",
+     "ref": "coral_loop_sculpture_cgi_render"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the coral picture, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-Inverse-15",
+   "task": "RVE",
+   "law": "Inverse",
+   "prompt_sha256": "5580942848567fa97089f32e85834542e23f017879546afb7fbc41307c2bcdfc",
+   "slots": [
+    {
+     "id": "tl",
+     "question": "What is shown in the top-left corner?",
+     "values": [
+      "no photo box, only the table and what stands on it",
+      "a photo of a hand spreading melted chocolate with a scraper",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "tl": "no photo box, only the table and what stands on it"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "go",
+       "text": "The full scraper photo is dropped into the top-left corner as a fixed box.",
+       "sets": {
+        "tl": "a photo of a hand spreading melted chocolate with a scraper"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The box is about one quarter as wide as the screen."
+        }
+       ]
+      },
+      {
+       "id": "back",
+       "text": "That box is taken away, so the top-left corner looks as it did at the start.",
+       "sets": {
+        "tl": "no photo box, only the table and what stands on it"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "tl": "no photo box, only the table and what stands on it"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Hands knead a sticky yellow dough on a floured grey table, with a yellow bowl and two patterned paper cake cases behind.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The box shows the whole of {image}.",
+     "weight": "core",
+     "ref": "scraper_spreading_melted_chocolate"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the scraper photo, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged | fix 2026-10-28T17:08Z (ops_d286_review.json, claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-Inverse-16",
+   "task": "RVE",
+   "law": "Inverse",
+   "prompt_sha256": "b72e15cc5a790ceb348217f845aa0ff775492dcea8dbc9efc0f643dea47eff6a",
+   "slots": [
+    {
+     "id": "tl",
+     "question": "What is shown at the top left of the frame?",
+     "values": [
+      "no picture",
+      "a picture of a rolled beige towel on striped grey fabric",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "tr",
+     "question": "What is shown at the top right of the frame?",
+     "values": [
+      "no picture",
+      "a picture of a pink plastic bottle with a dark green flip cap",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "tl": "no picture",
+    "tr": "no picture"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "go",
+       "text": "The whole reference image is put on the screen as a large solid picture held still at the top left, and a solid picture of the same size, a pink plastic bottle with a dark green flip cap on a plain dark grey background, is put at the top right.",
+       "sets": {
+        "tl": "a picture of a rolled beige towel on striped grey fabric",
+        "tr": "a picture of a pink plastic bottle with a dark green flip cap"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "Each picture is a quarter of the frame wide."
+        }
+       ]
+      },
+      {
+       "id": "back",
+       "text": "Both pictures are taken away, so the frame shows only the rubbing hands.",
+       "sets": {
+        "tl": "no picture",
+        "tr": "no picture"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "tl": "no picture",
+      "tr": "no picture"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Two hands with pink-and-white manicured nails keep rubbing together in front of a person in a white crinkled protective suit, filmed close up with a slightly moving camera.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The hands keep rubbing, and the suit and the camera stay as in the source.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The top-left picture shows the whole of {image}.",
+     "weight": "core",
+     "ref": "soft_cotton_hand_drying_cloth"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the two pictures, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-Inverse-17",
+   "task": "RVE",
+   "law": "Inverse",
+   "prompt_sha256": "c7eff34ba841dfac690d2b1a7f0561f991202b273de2951d2c7c55cf88b469f2",
+   "slots": [
+    {
+     "id": "ur",
+     "question": "What is shown in the upper right of the frame?",
+     "values": [
+      "nothing added; the source scene shows there",
+      "a photo of boulders and a small waterfall in a forest stream",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "ur": "nothing added; the source scene shows there"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "go",
+       "text": "The whole forest stream photo is put as a fixed box pinned in the upper right.",
+       "sets": {
+        "ur": "a photo of boulders and a small waterfall in a forest stream"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The box is one fourth of the frame across."
+        }
+       ]
+      },
+      {
+       "id": "back",
+       "text": "The box is taken away, so the top-right corner shows only the source.",
+       "sets": {
+        "ur": "nothing added; the source scene shows there"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "ur": "nothing added; the source scene shows there"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "The camera moves over white water rushing among large brown boulders.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The box shows the whole of {image}.",
+     "weight": "core",
+     "ref": "boulders_and_small_waterfall_in_a_forest_stream"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the stream photo, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-Inverse-18",
+   "task": "RVE",
+   "law": "Inverse",
+   "prompt_sha256": "027025eca916a62601fa64b937393a609ba27f0bdb24680bc37179eaf9af6221",
+   "slots": [
+    {
+     "id": "tr",
+     "question": "What is shown in the top-right corner of the screen?",
+     "values": [
+      "only the plain background",
+      "a warm-coloured picture of two rolled white towels with gold bows",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "tr": "only the plain background"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "go",
+       "text": "The whole reference image, in its warm colours, is added as one opaque picture pinned to the top-right corner of the screen, over the plain background.",
+       "sets": {
+        "tr": "a warm-coloured picture of two rolled white towels with gold bows"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The picture is a quarter of the screen wide."
+        }
+       ]
+      },
+      {
+       "id": "back",
+       "text": "That picture is taken away, so only the man under the shower spray is left in the frame.",
+       "sets": {
+        "tr": "only the plain background"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "tr": "only the plain background"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A black-and-white close-up shows a bearded man with closed eyes under a strong shower spray, who turns his face up into the water, in front of a plain light background.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The picture shows the whole of {image}.",
+     "weight": "core",
+     "ref": "two_rolled_white_towels_with_gold_bows"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the towel picture, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-Inverse-19",
+   "task": "RVE",
+   "law": "Inverse",
+   "prompt_sha256": "32d8f5e54c5e53d3d8bc10f87a33617cc3a25ec7fc7dfa1fa73e7f9582f62604",
+   "slots": [
+    {
+     "id": "ur",
+     "question": "What is shown in the upper-right part of the frame?",
+     "values": [
+      "only the sky and the ice",
+      "a photo of white cotton grass below a dark mountain",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "ur": "only the sky and the ice"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "go",
+       "text": "The full cotton grass photo is placed as a fixed panel in the upper-right part of the frame.",
+       "sets": {
+        "ur": "a photo of white cotton grass below a dark mountain"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The panel is about a third of the frame width."
+        }
+       ]
+      },
+      {
+       "id": "back",
+       "text": "The panel is taken away, so the upper right shows only the sky and the ice.",
+       "sets": {
+        "ur": "only the sky and the ice"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "ur": "only the sky and the ice"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "An aerial view drifts over cracked white ice on a frozen lake, with distant hills on the horizon.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The panel shows the whole of {image}.",
+     "weight": "core",
+     "ref": "cotton_grass_field_below_a_mountain"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the cotton grass photo, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-Inverse-20",
+   "task": "RVE",
+   "law": "Inverse",
+   "prompt_sha256": "a6887ebeaabf762aad57fe5493204d8fc43fea2fd7f639470757de684ca382ed",
+   "slots": [
+    {
+     "id": "ll",
+     "question": "What is shown in the lower-left corner of the frame?",
+     "values": [
+      "the anemone tentacles",
+      "a photo of spotted shrimps on a fire urchin",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "ll": "the anemone tentacles"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "go",
+       "text": "The whole reference image is laid over the lower-left corner of the frame as an opaque photo.",
+       "sets": {
+        "ll": "a photo of spotted shrimps on a fire urchin"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The photo is a quarter of the frame in width."
+        }
+       ]
+      },
+      {
+       "id": "back",
+       "text": "That photo is deleted, so the lower-left corner shows the anemone tentacles.",
+       "sets": {
+        "ll": "the anemone tentacles"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "ll": "the anemone tentacles"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A close-up shows two yellow clownfish with white bands among long pale anemone tentacles.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The photo shows the whole of {image}.",
+     "weight": "core",
+     "ref": "coleman_shrimp_on_fire_urchin"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the shrimp photo, no other object, person, animal or text appears.",
+     "weight": "core"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "weight": "detail",
+     "text": "The camera moves as in the source."
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again | D284 fix 2026-10-28T11:40Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-LWW-11",
+   "task": "RVE",
+   "law": "Last-write-wins",
+   "prompt_sha256": "2fa90e5d267734e92efcd3c444d7ff1a7311dd8f5c855068d05ef45238fbf170",
+   "slots": [
+    {
+     "id": "ul",
+     "question": "What is shown in the upper-left corner of the frame, over the sky?",
+     "values": [
+      "only the sky",
+      "a picture of a white bowling pin with two red stripes, with no gold medal picture",
+      "a picture of a gold medal on a red ribbon, with no bowling pin picture",
+      "both pictures",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "ul": "only the sky"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "A large picture of a white bowling pin with two red stripes on its neck appears in the upper-left corner of the frame, over the sky.",
+       "sets": {
+        "ul": "a picture of a white bowling pin with two red stripes, with no gold medal picture"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The picture is as wide as a quarter of the frame."
+        }
+       ]
+      },
+      {
+       "id": "two",
+       "text": "Once the leading horse has jumped the fence, the bowling pin picture is replaced by a picture of the gold medal on its red ribbon, of the same size and in the same place, which stays to the end.",
+       "sets": {
+        "ul": "a picture of a gold medal on a red ribbon, with no bowling pin picture"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "ul": "a picture of a gold medal on a red ribbon, with no bowling pin picture"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "An almost still camera shows a dark brush fence between two white slatted wings on a racecourse, under a cloudy sky.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The horses, the fence and the camera stay as filmed.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The medal picture shows the gold medal on its red ribbon of {image}.",
+     "weight": "core",
+     "ref": "gold_medal_on_red_ribbon"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the two pictures, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-LWW-12",
+   "task": "RVE",
+   "law": "Last-write-wins",
+   "prompt_sha256": "a9b168e783ba65b5408133ce072dd942b01307c84cf9d858c1e8df5bd506bb00",
+   "slots": [
+    {
+     "id": "case",
+     "question": "What covers the front of the grey suitcase?",
+     "values": [
+      "nothing, the grey hard shell",
+      "a solid red panel, with no smiling man picture",
+      "a picture of a smiling man waving, with no red panel",
+      "partly red and partly the picture",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "case": "nothing, the grey hard shell"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "The front of the grey suitcase is covered with a solid red panel.",
+       "sets": {
+        "case": "a solid red panel, with no smiling man picture"
+       },
+       "details": []
+      },
+      {
+       "id": "two",
+       "text": "The red panel is replaced by the whole reference image, fitted to the same front of the suitcase.",
+       "sets": {
+        "case": "a picture of a smiling man waving, with no red panel"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "case": "a picture of a smiling man waving, with no red panel"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A masked woman and a masked man in hats sit and talk in a hotel lobby, with a grey hard-shell suitcase and a brown bag standing at the right.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The picture on the suitcase shows the whole of {image}.",
+     "weight": "core",
+     "ref": "man_smiling_and_waving_toward_the_camera"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the panel and the picture, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-LWW-13",
+   "task": "RVE",
+   "law": "Last-write-wins",
+   "prompt_sha256": "64c3d3dad922cca60dc0086de17b5054c33c74c4bbecaba8e9ebc5164e969b51",
+   "slots": [
+    {
+     "id": "ur",
+     "question": "What is shown in the upper-right corner of the frame, over the tree trunk?",
+     "values": [
+      "only the tree trunk",
+      "only a picture of three green punnets of red raspberries",
+      "only a picture of creeping wood sorrel leaves",
+      "both pictures",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "ur": "only the tree trunk"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "A large picture of three green paper punnets full of red raspberries appears in the upper-right corner of the frame, over the tree trunk.",
+       "sets": {
+        "ur": "only a picture of three green punnets of red raspberries"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The picture is one quarter of the frame wide."
+        }
+       ]
+      },
+      {
+       "id": "two",
+       "text": "That picture is swapped for a picture of the wood sorrel leaves, equally large and in that same corner, which stays there to the end.",
+       "sets": {
+        "ur": "only a picture of creeping wood sorrel leaves"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "ur": "only a picture of creeping wood sorrel leaves"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A produce seller in a black hat and vest tosses a watermelon from hand to hand under a large tree, beside a market stand with a wicker basket of vegetables at the lower right.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "His tossing and the steady camera stay as filmed.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The sorrel picture shows the wood sorrel leaves of {image}.",
+     "weight": "core",
+     "ref": "patch_of_creeping_wood_sorrel_leaves"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the two pictures, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-LWW-14",
+   "task": "RVE",
+   "law": "Last-write-wins",
+   "prompt_sha256": "0f08de1d69ae94eb6e3e944bcacc9014fca7422eab350710e46025571188ba4d",
+   "slots": [
+    {
+     "id": "mid",
+     "question": "What is fixed in the middle of the screen?",
+     "values": [
+      "no square",
+      "a solid cyan square",
+      "a square of crimson marbled texture",
+      "partly cyan and partly crimson",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "mid": "no square"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "A solid cyan square is put fixed in the middle of the screen.",
+       "sets": {
+        "mid": "a solid cyan square"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The square is about one third of the frame height."
+        }
+       ]
+      },
+      {
+       "id": "two",
+       "text": "The cyan square is replaced by the reference image in the same square place.",
+       "sets": {
+        "mid": "a square of crimson marbled texture"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "mid": "a square of crimson marbled texture"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "The camera flies through a tunnel of glowing yellow rectangular frames on a dark background.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The square shows the texture of {image}.",
+     "weight": "core",
+     "ref": "crimson_marbled_digital_texture"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the squares, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-LWW-15",
+   "task": "RVE",
+   "law": "Last-write-wins",
+   "prompt_sha256": "f7940ddf6e4e5ae0bcc474133c7d6406c43dae80efbea1be5ed6e727f3514ff8",
+   "slots": [
+    {
+     "id": "tr",
+     "question": "What is pinned at the top right of the frame?",
+     "values": [
+      "nothing added",
+      "a picture of a ball of cookie dough with chocolate chips, with no dough spiral picture",
+      "a picture of one raw rolled dough spiral, with no cookie dough picture",
+      "both pictures",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "tr": "nothing added"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "A large opaque picture of a round ball of pale yellow chocolate chip cookie dough with small dark chocolate chips is pinned at the top right of the frame.",
+       "sets": {
+        "tr": "a picture of a ball of cookie dough with chocolate chips, with no dough spiral picture"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The picture is a fifth of the frame wide."
+        }
+       ]
+      },
+      {
+       "id": "two",
+       "text": "That picture is replaced, in the same place and at the same size, by the picture of the rolled dough spiral.",
+       "sets": {
+        "tr": "a picture of one raw rolled dough spiral, with no cookie dough picture"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "tr": "a picture of one raw rolled dough spiral, with no cookie dough picture"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Seen from above, a woman in a mauve top shapes a dough ball between her hands over a glass bowl; on the table are a baking tray lined with parchment, with two columns of small flat dough rounds on it, a wooden rolling pin and a steel bowl.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The woman, her hands and the tray stay as filmed.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The spiral picture shows one rolled dough spiral of {image}.",
+     "weight": "core",
+     "ref": "raw_cinnamon_roll_spiral"
+    },
+    {
+     "id": "cut",
+     "kind": "cutout",
+     "text": "The spiral picture shows one spiral only, with no dough strips, rolling pin, cutter, sifter, bowls, eggs, nuts, flour or table.",
+     "weight": "detail",
+     "when": "visible"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the two pictures, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-LWW-16",
+   "task": "RVE",
+   "law": "Last-write-wins",
+   "prompt_sha256": "7d5e7765bdb20c3f0a8d2314518a5900f94a25dea69a2fd189256cc854f918cb",
+   "slots": [
+    {
+     "id": "hand",
+     "question": "What is on the back of the hand with yellow nails?",
+     "values": [
+      "nothing, bare skin",
+      "a round red sticker, with no flower pattern",
+      "a black flower pattern, with no red sticker",
+      "both the red sticker and the flower pattern",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "hand": "nothing, bare skin"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "A large round red sticker is put on the back of the hand with yellow nails.",
+       "sets": {
+        "hand": "a round red sticker, with no flower pattern"
+       },
+       "details": []
+      },
+      {
+       "id": "two",
+       "text": "The sticker is removed, and the black flower pattern is drawn on the same spot.",
+       "sets": {
+        "hand": "a black flower pattern, with no red sticker"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "hand": "a black flower pattern, with no red sticker"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A close view shows a hand with yellow nails resting over another wrist on a white rail.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The pattern looks like the black flower pattern in {image}.",
+     "weight": "core",
+     "ref": "black_henna_flower_design_on_a_hand"
+    },
+    {
+     "id": "cut",
+     "kind": "cutout",
+     "text": "No other hand, ring or cloth from the reference image appears.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the sticker and the pattern, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-LWW-17",
+   "task": "RVE",
+   "law": "Last-write-wins",
+   "prompt_sha256": "ceb4ff06797b624f9fdf82755a9c8b5227bb1e4eeea9f18d5a1ca43b2ac7d078",
+   "slots": [
+    {
+     "id": "ll",
+     "question": "What is shown at the lower left of the screen?",
+     "values": [
+      "only the stormy sea",
+      "a picture of one yellow dome tent on brown grass, with no green and red tent picture",
+      "a picture of a green tent and a red tent on snow, with no yellow dome tent picture",
+      "both pictures",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "ll": "only the stormy sea"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "A picture of one bright yellow dome tent on brown grass is shown as a large solid box at the lower left of the screen.",
+       "sets": {
+        "ll": "a picture of one yellow dome tent on brown grass, with no green and red tent picture"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The box is a quarter of the screen wide."
+        }
+       ]
+      },
+      {
+       "id": "two",
+       "text": "That box is swapped for the whole reference image, at the same spot and with the same width, which stays there to the end.",
+       "sets": {
+        "ll": "a picture of a green tent and a red tent on snow, with no yellow dome tent picture"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "ll": "a picture of a green tent and a red tent on snow, with no yellow dome tent picture"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A fixed time-lapse shows dark storm clouds over the sea, with a green island at the right on the horizon, growing darker as rain moves in.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The storm clouds, the sea and the island stay as filmed.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The picture of the two tents shows the whole of {image}.",
+     "weight": "core",
+     "ref": "green_and_red_dome_tents_in_snow"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the two pictures, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-LWW-18",
+   "task": "RVE",
+   "law": "Last-write-wins",
+   "prompt_sha256": "b24bcbfcfad11fc5faa1158215bbcc16159eeff14fefc4fab4fed0dd5d5a6351",
+   "slots": [
+    {
+     "id": "door",
+     "question": "What is on the leftmost frosted upper cabinet door?",
+     "values": [
+      "its frosted surface",
+      "solid red paint, with no toaster picture",
+      "a picture of a navy two-slice toaster, with no red paint",
+      "partly red and partly the toaster picture",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "door": "its frosted surface"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "The leftmost frosted upper cabinet door is painted solid red.",
+       "sets": {
+        "door": "solid red paint, with no toaster picture"
+       },
+       "details": []
+      },
+      {
+       "id": "two",
+       "text": "That red door surface is swapped for a picture of the toaster fitted to the same door.",
+       "sets": {
+        "door": "a picture of a navy two-slice toaster, with no red paint"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "door": "a picture of a navy two-slice toaster, with no red paint"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "In a bright kitchen, a woman in a dotted dress holds a glass of juice at a dark wooden island, with a girl at the island.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The toaster picture shows the navy two-slice toaster with chrome front and copper levers of {image}.",
+     "weight": "core",
+     "ref": "navy_toaster_beside_a_kettle"
+    },
+    {
+     "id": "cut",
+     "kind": "cutout",
+     "text": "No kettle from the reference image appears.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the paint and the picture, no other object, person, animal or text appears.",
+     "weight": "core"
+    },
+    {
+     "id": "cam",
+     "kind": "camera",
+     "weight": "detail",
+     "text": "The camera moves as in the source."
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again | D284 fix 2026-10-28T11:40Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-LWW-19",
+   "task": "RVE",
+   "law": "Last-write-wins",
+   "prompt_sha256": "aafd6f50f3d8b50bb5c85b7b561e38471fced9a764ec0034d109cef0b376ae9a",
+   "slots": [
+    {
+     "id": "tr",
+     "question": "What is shown in the top-right part of the sky?",
+     "values": [
+      "only the sky",
+      "a picture of a blue diamond marker with a yellow border on a tree trunk, with no chevron sign picture",
+      "a picture of a white sign with a red chevron on a post, with no blue diamond marker picture",
+      "both pictures",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "tr": "only the sky"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "A picture of a blue diamond-shaped marker with a yellow border on a brown tree trunk is shown as a wide solid tile in the top-right part of the sky.",
+       "sets": {
+        "tr": "a picture of a blue diamond marker with a yellow border on a tree trunk, with no chevron sign picture"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The tile is a quarter of the screen across."
+        }
+       ]
+      },
+      {
+       "id": "two",
+       "text": "That tile is swapped for the whole reference image, in the same place and at the same size, which stays there to the end.",
+       "sets": {
+        "tr": "a picture of a white sign with a red chevron on a post, with no blue diamond marker picture"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "tr": "a picture of a white sign with a red chevron on a post, with no blue diamond marker picture"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A nearly still view looks across a dark desert plain toward hazy mountains, with the low sun at the upper left, two distant quad bikes raising dust at the centre left, and the white hood of a car in the lower-right corner.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The chevron picture shows the whole of {image}.",
+     "weight": "core",
+     "ref": "red_chevron_road_sign_on_post"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the two pictures, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-LWW-20",
+   "task": "RVE",
+   "law": "Last-write-wins",
+   "prompt_sha256": "45663e3c237750d405b80bd25901a05e9cae373d494e82fc9e6f3da813be3069",
+   "slots": [
+    {
+     "id": "ur",
+     "question": "What is shown in the upper-right part of the frame?",
+     "values": [
+      "no square and no photo",
+      "a solid red square, with no beacon photo",
+      "a photo of a white beacon mast with an orange lamp, with no red square",
+      "partly red and partly the beacon photo",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "ur": "no square and no photo"
+   },
+   "paths": {
+    "single": {
+     "events": [
+      {
+       "id": "one",
+       "text": "A solid red square is put in the upper-right part of the frame.",
+       "sets": {
+        "ur": "a solid red square, with no beacon photo"
+       },
+       "details": [
+        {
+         "id": "d1",
+         "text": "The square is about a quarter of the frame width."
+        }
+       ]
+      },
+      {
+       "id": "two",
+       "text": "The red square is replaced by the full beacon photo of the same size in that same place.",
+       "sets": {
+        "ur": "a photo of a white beacon mast with an orange lamp, with no red square"
+       },
+       "details": []
+      }
+     ],
+     "final": {
+      "ur": "a photo of a white beacon mast with an orange lamp, with no red square"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A brown octopus moves over sandy rocks in clear shallow water.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The photo shows the whole of {image}.",
+     "weight": "core",
+     "ref": "white_beacon_mast_with_a_ring"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the square and the photo, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": null,
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again | fix 2026-10-28T17:08Z (ops_d286_review.json, claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-NonCommutativity-11",
+   "task": "RVE",
+   "law": "Non-commutativity",
+   "prompt_sha256": "186a7868425160852435caeba90536d146b903fb16abfd7ca31281c56444594b",
+   "slots": [
+    {
+     "id": "wall",
+     "question": "What is seen on top on the upper right of the white front wall?",
+     "values": [
+      "the bare white wall",
+      "only a red square panel",
+      "the silver stopwatch on a red panel",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "wall": "the bare white wall"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "watch",
+       "text": "The silver stopwatch is mounted flat on the upper right of the white front wall, over anything already there, fixed to the wall.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "panel",
+       "text": "A solid red square panel, larger than the stopwatch, is mounted flat on the upper right of the white front wall, over anything already there, fixed to the wall.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "wall": "only a red square panel"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "panel",
+       "text": "A solid red square panel, larger than the stopwatch, is mounted flat on the upper right of the white front wall, over anything already there, fixed to the wall.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "watch",
+       "text": "The silver stopwatch is mounted flat on the upper right of the white front wall, over anything already there, fixed to the wall.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "wall": "the silver stopwatch on a red panel"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A man in a blue shirt and a woman in white play squash on a wooden court in front of a large white front wall, while the camera moves with them.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The stopwatch looks like the mechanical stopwatch in {image}.",
+     "weight": "core",
+     "ref": "single_mechanical_stopwatch_in_close_up"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the stopwatch and the red panel, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "wall"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-NonCommutativity-12",
+   "task": "RVE",
+   "law": "Non-commutativity",
+   "prompt_sha256": "7c507ad94a78b55e92bce47d214a12a723623edd8debbd1da67cccb18b2a5c08",
+   "slots": [
+    {
+     "id": "br",
+     "question": "What is seen on top in the bottom-right corner of the frame?",
+     "values": [
+      "nothing added",
+      "a yellow star over the middle of the surprised-woman photo",
+      "only the surprised-woman photo",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "br": "nothing added"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "photo",
+       "text": "The surprised woman is placed as a large photo picture with a thin black border, a quarter of the frame wide, in the bottom-right corner, fixed to the screen.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "star",
+       "text": "A solid yellow star, half as wide as that picture, is placed in the centre of the bottom-right corner area, fixed to the screen.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "br": "a yellow star over the middle of the surprised-woman photo"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "star",
+       "text": "A solid yellow star, half as wide as that picture, is placed in the centre of the bottom-right corner area, fixed to the screen.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "photo",
+       "text": "The surprised woman is placed as a large photo picture with a thin black border, a quarter of the frame wide, in the bottom-right corner, fixed to the screen.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "br": "only the surprised-woman photo"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Against a white wall, a woman with long wavy hair whispers into the ear of a smiling woman with yellow eye make-up.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "Both women and their motion stay as filmed.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The photo shows the surprised woman of {image}.",
+     "weight": "core",
+     "ref": "woman_reacting_with_a_surprised_expression"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the photo and the star, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "br"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-NonCommutativity-13",
+   "task": "RVE",
+   "law": "Non-commutativity",
+   "prompt_sha256": "074af7bd97c5652456bd3f3575f9da9f4b17232af5b32a0806e54b71c821439c",
+   "slots": [
+    {
+     "id": "tl",
+     "question": "What is seen on top at the upper left of the screen?",
+     "values": [
+      "nothing added; the source scene shows there",
+      "only a red square",
+      "the watering can photo on a red square",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "tl": "nothing added; the source scene shows there"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "photo",
+       "text": "The complete watering can photo is pinned to the upper-left of the screen, about a quarter of the frame width, over anything there.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "square",
+       "text": "An opaque solid red square, a little larger than that inset, is shown at the top left, over anything there.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "tl": "only a red square"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "square",
+       "text": "An opaque solid red square, a little larger than that inset, is shown at the top left, over anything there.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "photo",
+       "text": "The complete watering can photo is pinned to the upper-left of the screen, about a quarter of the frame width, over anything there.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "tl": "the watering can photo on a red square"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A smiling man in a white shirt and dark apron prunes a potted plant with scissors in a bright greenhouse.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The photo shows the whole of {image}.",
+     "weight": "core",
+     "ref": "white_metal_watering_can_on_a_black_background"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the photo and the red square, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "tl"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-NonCommutativity-14",
+   "task": "RVE",
+   "law": "Non-commutativity",
+   "prompt_sha256": "d15a7de86c7dc2eb7eac0ba296a0c3690aa6ffeddb4ed706e06aa1f1fc9bc3c4",
+   "slots": [
+    {
+     "id": "sphere",
+     "question": "What colour is the sphere?",
+     "values": [
+      "silver",
+      "pale blue",
+      "glossy copper brown",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "bg",
+     "question": "Is the background dark or pale?",
+     "values": [
+      "dark",
+      "pale",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "sphere": "silver",
+    "bg": "dark"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "copper",
+       "text": "The whole sphere is covered with the glossy brown copper texture of the reference image, and the texture follows the sphere as it turns.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "negative",
+       "text": "The entire frame is turned into its photo negative.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "sphere": "pale blue",
+      "bg": "pale"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "negative",
+       "text": "The entire frame is turned into its photo negative.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "copper",
+       "text": "The whole sphere is covered with the glossy brown copper texture of the reference image, and the texture follows the sphere as it turns.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "sphere": "glossy copper brown",
+      "bg": "pale"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A silver sphere turns at the centre of the frame, with its cells bulging and shifting, on a dark background.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The sphere keeps turning, with its cells bulging and shifting.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The copper surface looks like the glossy brown copper texture of {image}.",
+     "weight": "core",
+     "ref": "copper_procedural_texture_render"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the copper texture, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "sphere"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-NonCommutativity-15",
+   "task": "RVE",
+   "law": "Non-commutativity",
+   "prompt_sha256": "7cc56b274beccd802f870ba4f7d040a2cd78ed8dd17088887785c53642974df9",
+   "slots": [
+    {
+     "id": "ur",
+     "question": "What is seen on top in the upper-right part of the video?",
+     "values": [
+      "only the waffle scene",
+      "only a plain blue square",
+      "the sifter photo on a blue square",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "ur": "only the waffle scene"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "photo",
+       "text": "The full sifter photo is placed as a non-moving panel in the upper-right part of the video, a quarter of its width, above whatever is there.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "square",
+       "text": "A plain opaque blue square, slightly bigger than that panel, is placed in the upper-right part of the video, above whatever is there.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "ur": "only a plain blue square"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "square",
+       "text": "A plain opaque blue square, slightly bigger than that panel, is placed in the upper-right part of the video, above whatever is there.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "photo",
+       "text": "The full sifter photo is placed as a non-moving panel in the upper-right part of the video, a quarter of its width, above whatever is there.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "ur": "the sifter photo on a blue square"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A waffle with a strawberry on top and another strawberry beside it lies on a white plate.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The panel shows the whole of {image}.",
+     "weight": "core",
+     "ref": "sifter_dusting_sugar_over_fruit_toast"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the photo and the blue square, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "ur"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-NonCommutativity-16",
+   "task": "RVE",
+   "law": "Non-commutativity",
+   "prompt_sha256": "d14b24b849be22e4f703caafec4fecc790d58441cbb92f968d61f5870e44aa45",
+   "slots": [
+    {
+     "id": "box",
+     "question": "Where is the picture of the bright powder heaps?",
+     "values": [
+      "no picture",
+      "at the lower right",
+      "at the lower left",
+      "something else"
+     ],
+     "count": false
+    },
+    {
+     "id": "woman",
+     "question": "On which side of the frame is the woman?",
+     "values": [
+      "at the right",
+      "at the left",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "box": "no picture",
+    "woman": "at the right"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "box",
+       "text": "The whole reference image of the bright powder heaps is added as a solid picture box fixed at the lower left of the screen, as wide as a quarter of the screen.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "mirror",
+       "text": "The whole frame is mirrored left to right, together with everything already added to it.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "box": "at the lower right",
+      "woman": "at the left"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "mirror",
+       "text": "The whole frame is mirrored left to right, together with everything already added to it.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "box",
+       "text": "The whole reference image of the bright powder heaps is added as a solid picture box fixed at the lower left of the screen, as wide as a quarter of the screen.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "box": "at the lower left",
+      "woman": "at the left"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A woman with long blond hair in a brown jacket crouches at the right of the frame beside a rocky mountain stream; a large dark wet rock lies in the stream at the left.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "Her movements and the camera stay as filmed.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The picture box shows the whole of {image}.",
+     "weight": "core",
+     "ref": "holi_powder_heaps_at_market_stall"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the picture box, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "box"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-NonCommutativity-17",
+   "task": "RVE",
+   "law": "Non-commutativity",
+   "prompt_sha256": "76b7a38a529a6083e630293c1f31346bcb060f17269f5d16a1a5ca8629f4b374",
+   "slots": [
+    {
+     "id": "mid",
+     "question": "What is seen on top in the middle of the frame?",
+     "values": [
+      "only the sand",
+      "only a black square",
+      "the tents photo on a black square",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "mid": "only the sand"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "photo",
+       "text": "The whole tents photo is placed as a fixed panel in the middle of the frame, about half the frame width, over anything there.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "square",
+       "text": "A solid black square, a little larger than that panel, is placed in the middle of the frame, over anything there.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "mid": "only a black square"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "square",
+       "text": "A solid black square, a little larger than that panel, is placed in the middle of the frame, over anything there.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "photo",
+       "text": "The whole tents photo is placed as a fixed panel in the middle of the frame, about half the frame width, over anything there.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "mid": "the tents photo on a black square"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A close view shows wind ripples on pale sand, with the camera moving slowly.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The panel shows the whole of {image}.",
+     "weight": "core",
+     "ref": "canvas_tents_and_motorcycles_on_sand"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the photo and the black square, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "mid"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-NonCommutativity-18",
+   "task": "RVE",
+   "law": "Non-commutativity",
+   "prompt_sha256": "b19f873d52f03d7de36524b4b1d02094c3e05b0077c8877a525d001caa6d3450",
+   "slots": [
+    {
+     "id": "top",
+     "question": "What is on top at the centre of the steak?",
+     "values": [
+      "the bare steak",
+      "the white ramekin of yellow sauce, standing on the toast",
+      "the garlic toast, lying across the ramekin",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "top": "the bare steak"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "toast",
+       "text": "The garlic toast slice, as long as the steak is wide, is laid flat on the centre of the steak.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "ramekin",
+       "text": "The white ramekin of yellow sauce, two thirds as wide as the steak, is set on the centre of the steak.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "top": "the white ramekin of yellow sauce, standing on the toast"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "ramekin",
+       "text": "The white ramekin of yellow sauce, two thirds as wide as the steak, is set on the centre of the steak.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "toast",
+       "text": "The garlic toast slice, as long as the steak is wide, is laid flat on the centre of the steak.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "top": "the garlic toast, lying across the ramekin"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "Seen from above, a dark grilled steak is on the left part of a large white plate with grilled vegetables at its right, among slates of raw meat, spice jars and herbs.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The hands and the plating stay as filmed.",
+     "weight": "detail"
+    },
+    {
+     "id": "tongs",
+     "kind": "scene",
+     "text": "The toast and the ramekin appear on the steak only once the tongs have left it.",
+     "weight": "detail"
+    },
+    {
+     "id": "sauce",
+     "kind": "scene",
+     "text": "The round yellow sauce is in full view, with the ends of the toast at both sides of the ramekin.",
+     "weight": "detail",
+     "when": "end",
+     "paths": [
+      "path_a"
+     ]
+    },
+    {
+     "id": "hid",
+     "kind": "scene",
+     "text": "The toast hides most of the yellow sauce.",
+     "weight": "detail",
+     "when": "end",
+     "paths": [
+      "path_b"
+     ]
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The ramekin and the toast look like the white ramekin of yellow sauce and the garlic toast in {image}.",
+     "weight": "core",
+     "ref": "white_ramekin_of_yellow_sauce_with_garlic_toast"
+    },
+    {
+     "id": "cut",
+     "kind": "cutout",
+     "text": "No sausages, slate or grey table from the reference image appear.",
+     "weight": "detail"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the toast and the ramekin, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "top"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-NonCommutativity-19",
+   "task": "RVE",
+   "law": "Non-commutativity",
+   "prompt_sha256": "1dcdba73730e0a8598707875285eef7cb372a8039f996489ba7a684ba109612e",
+   "slots": [
+    {
+     "id": "mid",
+     "question": "What is seen on top in the middle of the frame?",
+     "values": [
+      "nothing added; the source scene shows there",
+      "only an orange rectangle",
+      "the fungus photo on an orange rectangle",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "mid": "nothing added; the source scene shows there"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "photo",
+       "text": "The full bracket fungus photo is fixed as a panel in the middle of the frame, half the frame width, over anything there.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "rect",
+       "text": "A plain opaque orange rectangle, a little larger than that photo panel, is fixed in the middle of the frame, over anything there.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "mid": "only an orange rectangle"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "rect",
+       "text": "A plain opaque orange rectangle, a little larger than that photo panel, is fixed in the middle of the frame, over anything there.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "photo",
+       "text": "The full bracket fungus photo is fixed as a panel in the middle of the frame, half the frame width, over anything there.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "mid": "the fungus photo on an orange rectangle"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "A view looks straight up into a swaying leafy tree canopy against a grey sky, while the camera turns slowly.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The panel shows the whole of {image}.",
+     "weight": "core",
+     "ref": "bracket_fungus_on_a_birch_stump"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the photo and the orange rectangle, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "mid"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  },
+  {
+   "schema_version": 2,
+   "item_id": "RVE-NonCommutativity-20",
+   "task": "RVE",
+   "law": "Non-commutativity",
+   "prompt_sha256": "ef2d89ffb80ecec1decdacb318c24fc75be5f9db3824ed8f92a59359fd907e6b",
+   "slots": [
+    {
+     "id": "bl",
+     "question": "What is seen on top in the bottom-left corner of the frame?",
+     "values": [
+      "nothing added; the source scene shows there",
+      "only a plain yellow panel",
+      "the sponge picture on a yellow panel",
+      "something else"
+     ],
+     "count": false
+    }
+   ],
+   "start": {
+    "bl": "nothing added; the source scene shows there"
+   },
+   "paths": {
+    "path_a": {
+     "events": [
+      {
+       "id": "photo",
+       "text": "The whole reference image is put in the bottom-left corner of the frame as an opaque picture, a fifth of the frame wide.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "panel",
+       "text": "A plain solid yellow panel, a third of the frame wide, is put in the bottom-left corner of the frame, in front of anything already there.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "bl": "only a plain yellow panel"
+     }
+    },
+    "path_b": {
+     "events": [
+      {
+       "id": "panel",
+       "text": "A plain solid yellow panel, a third of the frame wide, is put in the bottom-left corner of the frame, in front of anything already there.",
+       "sets": {},
+       "details": []
+      },
+      {
+       "id": "photo",
+       "text": "The whole reference image is put in the bottom-left corner of the frame as an opaque picture, a fifth of the frame wide.",
+       "sets": {},
+       "details": []
+      }
+     ],
+     "final": {
+      "bl": "the sponge picture on a yellow panel"
+     }
+    }
+   },
+   "statements": [
+    {
+     "id": "src",
+     "kind": "source",
+     "text": "In a dark underwater cave lit by divers' torches, a whitetip reef shark swims over pale rocks toward the camera.",
+     "weight": "core",
+     "when": "start"
+    },
+    {
+     "id": "keep",
+     "kind": "keep",
+     "text": "The shark, the divers and the camera stay as filmed.",
+     "weight": "detail"
+    },
+    {
+     "id": "ref",
+     "kind": "reference",
+     "text": "The picture shows the whole of {image}.",
+     "weight": "core",
+     "ref": "barrel_sponge_and_butterflyfish_on_reef_slope"
+    },
+    {
+     "id": "extra",
+     "kind": "nothing_extra",
+     "text": "Apart from what the source video shows and the picture and the yellow panel, no other object, person, animal or text appears.",
+     "weight": "core"
+    }
+   ],
+   "relation": {
+    "kind": "differ",
+    "slots": [
+     "bl"
+    ]
+   },
+   "review": {
+    "drafted_by": "claude-opus-5-5, 2026-10-25, from the input-only packet (prompt, expected_success, asset names)",
+    "inventory_by": "gpt-6.1-sol (low), 2026-10-25, inventory/R13_B_RVE.json, packets only",
+    "reviewed_by": "claude-opus-5-5, 2026-10-25, links/R13_B_RVE.json (luna max proposal, Claude review), 0 problems",
+    "owner_review": null,
+    "notes": "Tier B (R13_B_RVE); prompts unchanged | D284 fix 2026-10-28T11:38Z (claude-opus-5-5): see audit/applied_d284.jsonl; owner review again"
+   }
+  }
+ ]
+}
