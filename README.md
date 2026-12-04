@@ -45,9 +45,6 @@ pip install -U huggingface_hub
 
 # the benchmark media (2.5 GB), into data/batches/
 hf download GAASH-Lab/VideoGEAR --repo-type dataset --local-dir . --include "data/*"
-
-# optional: the evaluated models' outputs (28.1 GB), into outputs/
-hf download GAASH-Lab/VideoGEAR --repo-type dataset --local-dir . --include "outputs/*"
 ```
 
 Check the media against their recorded SHA-256 (files that are present and exact need no download):
@@ -150,7 +147,7 @@ closed model, judge checks), the judge setup, how to run the evaluated generator
 | Code | [Apache License 2.0](LICENSE) |
 | Our data: prompts, rule records, labels, human ratings, judge answers, scores | [CC BY 4.0](LICENSE-DATA.md) |
 | Media (Hugging Face dataset) | each file keeps its provider licence (`assets.jsonl`; [NOTICE.md](NOTICE.md)) |
-| Model outputs (Hugging Face dataset, `sample/`) | **machine generated** by the evaluated models, each under its model's terms ([NOTICE.md](NOTICE.md)) |
+| Model outputs (`sample/`) | **machine generated** by the evaluated models, each under its model's terms ([NOTICE.md](NOTICE.md)) |
 
 The benchmark is for evaluation; do not use it to train models. To have something removed or to report a problem,
 please [open an issue](https://github.com/gaash-lab/VideoGEAR/issues); we remove items on request.

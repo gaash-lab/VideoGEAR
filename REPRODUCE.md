@@ -184,8 +184,8 @@ python -X utf8 pipeline/judge/judgecheck_compare.py
 python -X utf8 pipeline/judge/known_pass_score.py --score
 ```
 
-**Static edits** (SSIM of TVE and TAE outputs against their source; needs the media and the model outputs from the
-Hugging Face dataset): rewrites `a6_ssim.json`.
+**Static edits** (SSIM of TVE and TAE outputs against their source; needs the media and the model outputs; the
+model outputs are not part of the release): rewrites `a6_ssim.json`.
 
 ```bash
 python -X utf8 pipeline/judge/a6_ssim.py
@@ -231,10 +231,6 @@ The closed model runs through the Gemini API (paid; `pip install -r pipeline/mod
 the key is read from `GEMINI_API_KEY` and never written). Its plan is `pipeline/configs/closed_20261107/gemini.jsonl`
 (rows with `rank` ≤ 2 are the 72 items of the paper), and `run_call.py --model gemini_omni_1_2_flash` sends one call.
 The service may change or retire the model; the stored judge answers keep the paper's numbers checkable.
-
-The outputs of every model, as the judge of record scored them, are in the Hugging Face dataset under
-`outputs/<study>/<model>/<call id>.mp4` (`main`, `ablation_d290`, `ablation_d328`, `gemini_s2`), listed with their
-SHA-256 in `outputs/index.jsonl`.
 
 ## Curation records and validation
 
