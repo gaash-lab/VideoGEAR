@@ -17,7 +17,7 @@ export const hero = {
   title: 'Do Video Generation and Editing Models Obey the Algebra of Their Instructions?',
   authors: [ // url: each author's own website (Iram, 2026-12-05); an author without one shows plain text
     { name: 'Malik Tafheem Ul Islam', marks: '1*', url: 'https://maliktafheem.github.io/' },
-    { name: 'Iram Naseer', marks: '1*' },
+    { name: 'Iram Naseer', marks: '1*', url: 'https://iramna.github.io/' },
     { name: 'Tajamul Ashraf', marks: '1,2', url: 'https://www.tajamulashraf.com/' },
     { name: 'Janibul Bashir', marks: '1', url: 'https://janibbashir.nitsri.ac.in/' },
   ],
