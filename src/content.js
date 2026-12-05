@@ -91,19 +91,20 @@ export const tasks = [
 ];
 
 export const stats = [
+  { value: '540', label: 'source videos' },
+  { value: '834', label: 'reference images' },
   { value: '36', label: 'task–law cells of 30 items' },
   { value: '1,440', label: 'calls for a model that covers every task' },
-  { value: '1,374', label: 'media files: 540 source videos, 834 reference images' },
 ];
 
 export const curation = [
-  { stage: 'Collect', text: 'For each asset slot, the curators search four open providers (Pexels, Pixabay, ' +
+  { stage: 'Collect', short: 'Assets from four open providers, picked by hand.', text: 'For each asset slot, the curators search four open providers (Pexels, Pixabay, ' +
       'Openverse, Wikimedia Commons) and pick one of six candidates on a board, or reject the board.' },
-  { stage: 'Construct', text: 'A curator writes the prompt of each path, the expected success and the asset roles: ' +
+  { stage: 'Construct', short: 'Prompts, expected success and asset roles for every path.', text: 'A curator writes the prompt of each path, the expected success and the asset roles: ' +
       'about 12 curator hours for each batch of 36 items.' },
-  { stage: 'Verify', text: 'Both curators check each item against its media for six defects, then a second pass ' +
+  { stage: 'Verify', short: 'Both curators check every item against its media.', text: 'Both curators check each item against its media for six defects, then a second pass ' +
       'under eight rules; each curator confirms every final item, bound to the SHA-256 hashes of prompt and media.' },
-  { stage: 'Validate', text: 'Curation code checks the whole set: 36 cells × 30 items, no asset used twice, every ' +
+  { stage: 'Validate', short: 'Code checks the whole set: counts, frames and hashes.', text: 'Curation code checks the whole set: 36 cells × 30 items, no asset used twice, every ' +
       'video 81 frames at 16 fps, every hash matches. An item that fails goes back to the start.' },
 ];
 
@@ -120,25 +121,148 @@ export const judge = [
 ];
 
 export const findings = [
-  { value: '10.8%', text: 'of a weighted sample passes by human raters; no law beyond Identity exceeds 6.4%.' },
-  { value: 'Visual quality is high (0.713)', text: 'while operation accuracy is low (0.252).' },
-  { value: '~94%', text: 'of rated two-step paths fail first at the start or the first step, before the law is tested.' },
-  { value: '44%', text: 'of a 72-item subset passes for the closed Gemini Omni 1.2 Flash by the judge (95% CI: 33–56%).' },
+  { big: '10.8%', title: 'Few outputs pass',
+    text: 'of a weighted sample passes by human raters; no law beyond Identity exceeds 6.4%.' },
+  { big: '0.713 vs. 0.252', title: 'Good-looking video, wrong operation',
+    text: 'Visual quality is high (0.713) while operation accuracy is low (0.252).' },
+  { big: '~94%', title: 'Most fail before the law is tested', chart: true,
+    text: 'of rated two-step paths fail first at the start or the first step, before the law is tested.' },
+  { big: '44%', title: 'A closed model does better, but still fails most',
+    text: 'of a 72-item subset passes for the closed Gemini Omni 1.2 Flash by the judge (95% CI: 33–56%).' },
+  { big: null, title: 'Static edits',
+    text: 'Editors often show the target state from the first frame without making the change.' },
 ];
 
-export const figures = {
-  statistics: {
-    src: 'figures/statistics.webp',
-    alt: 'Statistics of VideoGEAR: structure, operation kinds and batch themes',
-    caption: '(a) Structure: each task family is crossed with all six laws, giving 36 task–law pairs of 30 items. ' +
-      '(b) Share of each kind of requested operation among the 300 operations of a task family (Identity items ' +
-      'request none), for generation (top) and editing (bottom). (c) The 30 batch themes in five groups; each theme ' +
-      'gives one item per task–law cell.',
-  },
-  chain: {
-    src: 'figures/chain_breaks.webp',
-    alt: 'Where the chain breaks: two-step paths by the first question that fails',
-    caption: 'Where the chain breaks, by the judge: each task’s two-step paths by the first question that ' +
-      'fails (Passes: none fails), in percent; the right column counts the paths.',
-  },
+// One label, a title and a one-line takeaway at the head of each section (Iram, 2026-12-05: less like the paper).
+export const heads = {
+  live: { kicker: 'Live examples', title: 'What the models actually produce',
+    lede: 'One item per task, each under a different law: the model’s video, the prompt and the judge’s verdict. ' +
+      'Examples, not a random sample.' },
+  comparison: { kicker: 'Comparison', title: 'What other benchmarks leave out',
+    lede: 'The only benchmark that covers all six task families and tests operation laws on matched A/B paths.' },
+  benchmark: { kicker: 'Benchmark', title: 'Six laws across six tasks',
+    lede: 'Each law fixes how an output must relate to its input. Every task is crossed with every law: 36 cells of ' +
+      '30 items.' },
+  data: { kicker: 'Dataset', title: 'Built by hand, checked by code',
+    lede: '1,374 assets (540 source videos, 834 reference images), each chosen by hand and used once; two curators ' +
+      'built and checked every item.' },
+  judge: { kicker: 'Evaluation', title: 'Questions first, then the law in code',
+    lede: 'A model answers neutral questions about each video; code then applies the law to its answers.' },
+  leaderboard: { kicker: 'Results', title: 'Leaderboard',
+    lede: 'The judge’s scores for the 10 open models, by task and by law, and for the closed Gemini Omni 1.2 Flash on ' +
+      'a 72-item subset. Models are compared only within a task.' },
+  findings: { kicker: 'Findings', title: 'No model follows these instructions reliably',
+    lede: 'Most failures happen before the law is even tested.' },
+  ablations: { kicker: 'Ablations', title: 'What changes the outcome, and what does not',
+    lede: 'Four changes on 1,538 calls with four models; the analysis rules were fixed before any output existed.' },
+  citation: { kicker: 'Citation', title: 'BibTeX', lede: '' },
 };
+
+// The item that the curation walkthrough follows: values copied from VideoGen data/intake/index.jsonl
+// (dataset v2026-10-28); the six defects and the code checks from the supplement, Sec. A, and Fig. 2.
+export const curationItem = {
+  "item": "TVE-Commutativity-17",
+  "law": "Commutativity",
+  "video": "videos/tve-commutativity-17_source.mp4",
+  "boardSlot": 2,
+  "provider": "Pexels",
+  "providerId": "8865223",
+  "creator": "MART PRODUCTION",
+  "assetName": "Rippled sand dune slope under a pale sky",
+  "window": "2.00–7.06 s of the clip",
+  "format": "81 frames at 16 fps, 1280 × 720, silent",
+  "promptShort": "First, recolour the pale sky above the dune solid yellow. Then, recolour the sand dune solid purple.",
+  "prompt": "Edit the source video. Use the source: one large rippled sand dune slope fills the lower part of the frame under a pale white sky, as the camera moves slowly. First, recolour the pale sky above the dune solid yellow. Then, recolour the sand dune solid purple.",
+  "expected": [
+    {
+      "k": "Start",
+      "v": "A rippled sand dune fills the lower part of the frame under a pale sky."
+    },
+    {
+      "k": "Path A",
+      "v": "The sky turns yellow. Then the dune turns purple."
+    },
+    {
+      "k": "Path B",
+      "v": "The dune turns purple. Then the sky turns yellow."
+    },
+    {
+      "k": "Consistency",
+      "v": "In both final frames the sky is yellow and the dune purple. The two final frames are the same."
+    }
+  ],
+  "defects": [
+    "Prompt matches the media",
+    "Asset name describes the asset",
+    "Target is unambiguous",
+    "No law defect",
+    "Every step is physically possible",
+    "Media quality is good"
+  ],
+  "fixStatus": "Prompt fixed",
+  "checks": [
+    "36 cells × 30 items",
+    "No asset used twice",
+    "Every video 81 frames at 16 fps",
+    "Every hash matches"
+  ],
+  "promptSha": "b98e1dc9973d3152d1ee5363a137f99e2f9afa1667aa7da41e237598cd6718d0",
+  "videoSha": "5fcb4b8c5d50d15b6239737746232634a35b789ea14e9957a1fdfad40be8c4d5"
+};
+
+// The judge example of the Evaluation section: one real path of the item the curation walkthrough follows
+// (TVE-Commutativity-17, JoyAI-Video-Edit, Path A). Each q is a question the judge answered for this output
+// (src/liveExamples.js); `at` says which frames it is about; `code` is the check Stage 2 makes.
+export const judgeExample = {
+  "item": "TVE-Commutativity-17",
+  "path": "Path A",
+  "rows": [
+    {
+      "q": "At the start of the video: What colour is the sky above the dune?",
+      "at": "first",
+      "code": "start: sky is pale white"
+    },
+    {
+      "q": "Does this happen in the video? The pale sky above the dune is recoloured solid yellow.",
+      "at": "all",
+      "code": "step 1: sky turns yellow"
+    },
+    {
+      "q": "Does this happen in the video? The sand dune is recoloured solid purple.",
+      "at": "all",
+      "code": "step 2: dune turns purple"
+    },
+    {
+      "q": "Which of these happens earlier in the video?",
+      "at": "all",
+      "code": "order: sky before dune"
+    },
+    {
+      "q": "At the end of the video: What colour is the sky above the dune?",
+      "at": "last",
+      "code": "end: sky is solid yellow"
+    },
+    {
+      "q": "At the end of the video: What colour is the sand dune?",
+      "at": "last",
+      "code": "end: dune is solid purple"
+    }
+  ],
+  "insight": "The last frame alone would pass the yellow sky. But the judge also sees the first frame: the sky is yellow from the start, and no recolouring happens in between, so the chain fails at the start state. This is a static edit. Path B fails the same way: both colours are there from the first frame."
+};
+
+// Ablation results as cards; the full table stays behind "More" (numbers from tables/ablations.tex and Sec. 5).
+export const ablationCards = [
+  { name: 'Other seeds', big: '+0.022', note: 'finals right · CI includes 0',
+    text: 'Seeds 1 and 2 leave the pooled rate unchanged, but a single path keeps its outcome between two seeds in ' +
+      'only 82 to 85% of cases.' },
+  { name: 'First step alone', big: '+0.118', note: 'end state · p < .001',
+    text: 'Combining two steps costs something, but missing skill costs more: 136 of 289 paths get the end state ' +
+      'wrong even alone.' },
+  { name: 'Plain time words', big: '−0.017', note: 'end state · p = .516',
+    text: '“In the first half of the video, …” changes neither the end state nor how often the step is seen ' +
+      '(+0.014), so rewording the order does not remove the static edits.' },
+  { name: 'Chained calls', big: '+0.051', note: 'second reading · p = .330',
+    text: 'A second call on the first call’s output changes the second reading little, and only JoyAI-Video-Edit ' +
+      'gains.' },
+];

@@ -6,6 +6,8 @@ import '@fontsource/noto-sans/400.css'
 import '@fontsource/noto-sans/400-italic.css'
 import '@fontsource/noto-sans/600.css'
 import '@fontsource/noto-sans/700.css'
+import '@fontsource/sora/400.css'
+import '@fontsource/sora/600.css'
 import '@fontsource/stix-two-text/400.css'
 import '@fontsource/stix-two-text/400-italic.css'
 

@@ -1,9 +1,12 @@
-import { useLayoutEffect, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import {
-  links, moreResearch, hero, features, abstract, laws, tasks, stats, curation, judge, findings, figures,
+  links, moreResearch, hero, features, abstract, laws, tasks, stats, curation, judge, findings, heads,
+  ablationCards, judgeExample, curationItem,
 } from './content';
 import { leaderboard } from './leaderboard';
+import { paperTables } from './paperTables';
 import { liveExamples } from './liveExamples';
+import { judgeFrames } from './judgeFrames';
 
 const ext = { target: '_blank', rel: 'noopener noreferrer' };
 
@@ -26,6 +29,7 @@ function Header() {
           <a href="#live">Live Examples</a>
           <a href="#benchmark">Benchmark</a>
           <a href="#leaderboard">Leaderboard</a>
+          <a href="#findings">Findings</a>
           <details className="more">
             <summary>More Research</summary>
             <div className="more-menu">
@@ -54,6 +58,10 @@ function Hero() {
         {hero.affiliations.map(a => <span key={a.mark}><sup>{a.mark}</sup>{a.label}</span>)}
       </p>
       <p className="affil note">{hero.notes.map(n => <span key={n.mark}><sup>{n.mark}</sup>{n.label}</span>)}</p>
+      <a className="lab-logo" href={links.lab} {...ext}>
+        <img src="icon.png" alt="" width="46" height="46" />
+        <span><b>Gaash Research Lab</b><small>National Institute of Technology Srinagar</small></span>
+      </a>
       <div className="buttons">
         <span className="btn off" title="Added when the paper is public">{icons.paper}Paper (coming soon)</span>
         <a className="btn" href={links.github} {...ext}>{icons.github}Code</a>
@@ -78,27 +86,38 @@ function Overview() {
           </div>
         ))}
       </div>
+      <More label="Read the abstract" className="abstract">
+        {abstract.map(p => <p key={p.slice(0, 24)}>{p}</p>)}
+      </More>
     </section>
   );
 }
 
-function Section({ id, title, band, children }) {
+// Details that the reader opens on demand, so the page does not read like the paper (Iram, 2026-12-05).
+function More({ label = 'More', className, children }) {
+  return (
+    <details className={`reveal${className ? ` ${className}` : ''}`}>
+      <summary>{label}<span aria-hidden="true"> ›</span></summary>
+      <div className="reveal-body">{children}</div>
+    </details>
+  );
+}
+
+// Section head: a small label and the title on the left, a one-line takeaway on the right.
+function Section({ id, head, band, children }) {
   return (
     <section id={id} className={`section${band ? ' band' : ''}`}>
       <div className="container">
-        <h2>{title}</h2>
+        <div className="sec-head">
+          <div>
+            <p className="kicker">{head.kicker}</p>
+            <h2>{head.title}</h2>
+          </div>
+          {head.lede && <p className="lede">{head.lede}</p>}
+        </div>
         {children}
       </div>
     </section>
-  );
-}
-
-function Figure({ fig, narrow }) {
-  return (
-    <figure className={`fig${narrow ? ' narrow' : ''}`}>
-      <a href={fig.src} {...ext}><img src={fig.src} alt={fig.alt} loading="lazy" /></a>
-      <figcaption>{fig.caption}</figcaption>
-    </figure>
   );
 }
 
@@ -127,22 +146,24 @@ function Leaderboard() {
             {task.rows.map(r => (
               <tr key={r.model}>
                 <td className="model">{r.model}</td>
-                <td>{r.rank}</td>
-                <td><Num c={r.law} /></td>
-                <td><Num c={r.operation} /></td>
-                <td><Num c={r.overall} /></td>
-                <td><Num c={r.success} /></td>
+                <td className="num">{r.rank}</td>
+                <td className="num"><Num c={r.law} /></td>
+                <td className="num"><Num c={r.operation} /></td>
+                <td className="num"><Num c={r.overall} /></td>
+                <td className="num"><Num c={r.success} /></td>
               </tr>
             ))}
           </tbody>
         </table>
       </div>
+      <More label="About this table">
       <p className="small">
         The judge&rsquo;s ranking within each task by Overall (180 items per task). ± is half the width of the 95%
         item-bootstrap interval; Rank is the 95% bootstrap interval of the rank; bold marks the best value in a column.
         Models are compared only within a task: a model runs a task only if its official interface accepts the
         task&rsquo;s inputs unchanged. Overall = ¼ [Law + Operation + min(Scene, Operation) + min(Visual, Operation)].
       </p>
+      </More>
     </>
   );
 }
@@ -303,6 +324,580 @@ function LiveCarousel() {
   );
 }
 
+// Content on the left, a small figure panel on the right, both below the subsection heading; the panel drops under
+// the content on phones (Iram, 2026-12-05).
+function Split({ aside, children }) {
+  return (
+    <div className="split">
+      <div className="split-main">{children}</div>
+      <aside className="split-aside">{aside}</aside>
+    </div>
+  );
+}
+
+const MARK = { yes: ['✓', 'Supported'], partly: ['◐', 'Partly'], no: ['✗', 'Not supported'] };
+
+function Comparison() {
+  const t = paperTables.related;
+  return (
+    <>
+      <div className="table-wrap">
+        <table className="compare">
+          <thead>
+            <tr><th />{t.benchmarks.map((b, k) => <th key={b} className={k === 0 ? 'ours' : undefined}>{b}</th>)}</tr>
+          </thead>
+          <tbody>
+            {t.groups.map(g => [
+              <tr key={g.group} className="group"><td colSpan={t.benchmarks.length + 1}>{g.group}</td></tr>,
+              ...g.rows.map(r => (
+                <tr key={r.feature}>
+                  <td className="feature">{r.feature}</td>
+                  {r.marks.map((m, k) => (
+                    <td key={t.benchmarks[k]} className={`mark ${m}${k === 0 ? ' ours' : ''}`} title={MARK[m][1]}>
+                      {MARK[m][0]}
+                    </td>
+                  ))}
+                </tr>
+              )),
+            ])}
+          </tbody>
+        </table>
+      </div>
+      <p className="legend">✓ supported · ◐ partly · ✗ not supported, under our task definitions.</p>
+      <More>
+        <p className="small">{t.note.replace('◐ partly: ', '◐ marks ')}</p>
+      </More>
+    </>
+  );
+}
+
+function ByLaw() {
+  const t = paperTables.byLaw;
+  const row = (r, cls) => (
+    <tr key={r.model} className={cls}>
+      <td className="model">{r.model}</td>
+      {r.values.map((v, k) => <td key={t.laws[k]} className="num">{v.best ? <b>{v.v}</b> : v.v}</td>)}
+    </tr>
+  );
+  return (
+    <>
+      <div className="table-wrap">
+        <table className="bylaw">
+          <thead><tr><th>Model</th>{t.laws.map(l => <th key={l} className="num">{l}</th>)}</tr></thead>
+          <tbody>
+            {t.rows.map(r => row(r))}
+            {t.refs.map((r, k) => row(r, k === 0 ? 'ref first' : 'ref'))}
+          </tbody>
+        </table>
+      </div>
+      <More label="About this table">
+        <p className="small">
+          Law Adherence by model and law, on the [0, 1] scale, from the judge on all items of each model&rsquo;s
+          tasks; bold marks the best per law. Human sample: mean of the reference label on the 228 human-check units
+          (38 per law), weighted to the sampling frame; Judge, same units: the judge&rsquo;s mean on these units,
+          weighted the same way. Nothing happens: the score of a video in which nothing happens, by our scoring rules;
+          on Identity this is the right output.
+        </p>
+      </More>
+    </>
+  );
+}
+
+function Ablations() {
+  return (
+    <>
+      <div className="cards four">
+        {ablationCards.map(a => (
+          <div key={a.name} className="card">
+            <p className="card-label">{a.name}</p>
+            <p className="big">{a.big}</p>
+            <p className="card-note">{a.note}</p>
+            <p className="card-text">{a.text}</p>
+          </div>
+        ))}
+      </div>
+      <More label="Show the table">
+        <div className="table-wrap">
+          <table className="ablations">
+            <thead>
+              <tr><th>Change</th><th>Outcome</th><th className="num">Paths</th><th className="num">With change</th>
+                <th className="num">Base</th><th>Difference (95% CI)</th><th className="num">p<sub>Holm</sub></th></tr>
+            </thead>
+            <tbody>
+              {paperTables.ablations.map((r, k, all) => (
+                <tr key={`${r.change}-${r.outcome}`} className={k > 0 && all[k - 1].change !== r.change ? 'first' : undefined}>
+                  <td className="model">{k > 0 && all[k - 1].change === r.change ? '' : r.change}</td>
+                  <td>{r.outcome}</td><td className="num">{r.paths}</td><td className="num">{r.abl}</td>
+                  <td className="num">{r.base}</td><td className="num">{r.diff}</td><td className="num">{r.p}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="small">
+          Calls with JoyAI-Video-Edit, SANA-Streaming, LoomVideo and LTX-2.5 on a seeded draw of paths outside
+          Identity. Rates on the same paths with the change and with the seed 0 call (Base). Seeds: seeds 1 and 2.
+          Step 1: the first step alone. Temporal: plain time words. Chain: a second call on the first call&rsquo;s
+          output, against the second reading of one call. Paired, item-clustered bootstrap; Holm correction across
+          changes that share an outcome. Judge answers.
+        </p>
+      </More>
+    </>
+  );
+}
+
+const SUBSET_COLS = [['items', 'Items'], ['success', 'Success'], ['law', 'Law'], ['operation', 'Operation'],
+  ['overall', 'Overall'], ['gSuccess', 'Gemini Success'], ['diff', 'Difference'], ['ci', '95% interval']];
+
+function GeminiSubset() {
+  const tasks = ['T2V', 'SRVG', 'MRVG', 'TVE', 'RVE', 'TAE'];
+  return (
+    <>
+      <p className="table-title">The 72-item subset of the closed model (two items per task–law cell)</p>
+      <div className="table-wrap">
+        <table className="subset">
+          <thead><tr><th>Model</th>{SUBSET_COLS.map(([k, l]) => <th key={k} className="num">{l}</th>)}</tr></thead>
+          <tbody>
+            {paperTables.closedModels.map((r, k) => (
+              <tr key={r.model} className={k === 0 ? 'closed' : undefined}>
+                <td className="model">{r.model}</td>
+                {SUBSET_COLS.map(([c]) => <td key={c} className="num">{r[c]}</td>)}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <More label="About this table">
+        <p className="small">
+          Every model on the 72-item subset of the closed model. Items: subset items of the tasks the model takes.
+          Success, Law, Operation and Overall: the model&rsquo;s judge scores on these items. Gemini&rsquo;s Success
+          counts its one item with no video as a failure; *: over the 71 items with a video. Gemini Success:
+          Gemini&rsquo;s Success on the same items as the row; Difference: Gemini&rsquo;s Success minus the
+          model&rsquo;s, with a 95% item-bootstrap interval (2,000 draws).
+        </p>
+      </More>
+      <h3>Success by task on the subset</h3>
+      <div className="table-wrap">
+        <table className="subset-tasks">
+          <thead><tr><th>Model</th>{tasks.map(t => <th key={t} className="num">{t}</th>)}</tr></thead>
+          <tbody>
+            {paperTables.closedTasks.map((r, k) => (
+              <tr key={r.model} className={k === 0 ? 'closed' : k === 1 ? 'raters' : undefined}>
+                <td className="model">{r.model}</td>
+                {r.values.map((v, j) => <td key={tasks[j]} className="num">{v}</td>)}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <More label="About this table">
+        <p className="small">
+          Number of the 12 subset items of each task that the model passes, by the judge. By the raters: Gemini&rsquo;s
+          passes by the raters&rsquo; agreed label. –: the model does not take the task. Gemini&rsquo;s item with no
+          video is a TVE item and counts as a failure.
+        </p>
+      </More>
+    </>
+  );
+}
+
+function Results() {
+  const [view, setView] = useState('open');
+  return (
+    <>
+      <div className="switch" role="tablist" aria-label="Which models">
+        <button role="tab" aria-selected={view === 'open'} className={view === 'open' ? 'on' : ''}
+          onClick={() => setView('open')}>10 open models · all 1,080 items</button>
+        <button role="tab" aria-selected={view === 'gemini'} className={view === 'gemini' ? 'on' : ''}
+          onClick={() => setView('gemini')}>Gemini Omni 1.2 Flash · 72-item subset</button>
+      </div>
+      {view === 'open' ? (
+        <>
+          <h3 className="first">By task</h3>
+          <Leaderboard />
+          <h3>By law</h3>
+          <ByLaw />
+        </>
+      ) : <GeminiSubset />}
+    </>
+  );
+}
+
+// ---- Illustrations of the page itself (Iram, 2026-12-05): they replace the paper's figure panels ----
+const LAW_COLOURS = [['Identity', '#3D434C'], ['Idempotence', '#4A96E2'], ['Inverse', '#17936F'],
+  ['Commutativity', '#D19A1C'], ['Non-commutativity', '#C2412F'], ['Last-write-wins', '#5B3FB0']];
+const TASK_CODES = ['T2V', 'SRVG', 'MRVG', 'TVE', 'RVE', 'TAE'];
+
+function useInView() {
+  const ref = useRef(null);
+  const [seen, setSeen] = useState(() => typeof window !== 'undefined' && !('IntersectionObserver' in window));
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || seen) return undefined;
+    const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) { setSeen(true); io.disconnect(); } },
+      { threshold: 0.25 });
+    io.observe(el);
+    return () => io.disconnect();
+  }, [seen]);
+  return [ref, seen];
+}
+
+// Six tasks crossed with six laws: 36 cells that fill in, a wave per law.
+function LawGrid() {
+  const [ref, seen] = useInView();
+  return (
+    <figure className={`illus grid36${seen ? ' go' : ''}`} ref={ref}>
+      <div className="g36" style={{ '--n': 6 }}>
+        <span />
+        {LAW_COLOURS.map(([l, c]) => <span key={l} className="g36-law" style={{ '--c': c }} title={l}>{l.replace('Non-commutativity', 'Non-comm.').replace('Last-write-wins', 'LWW').replace('Commutativity', 'Comm.').replace('Idempotence', 'Idem.')}</span>)}
+        {TASK_CODES.map((t, r) => [
+          <span key={t} className={`g36-task ${r < 3 ? 'gen' : 'edit'}`}>{t}</span>,
+          ...LAW_COLOURS.map(([l, c], k) => (
+            <span key={t + l} className="g36-cell" style={{ '--c': c, animationDelay: `${0.05 * (r + k)}s` }}>30</span>
+          )),
+        ])}
+      </div>
+      <figcaption><b>36 cells × 30 items = 1,080.</b> Every task meets every law.</figcaption>
+    </figure>
+  );
+}
+
+// What each task family takes in and gives back.
+const IO = [
+  { t: 'T2V', in: ['text'] }, { t: 'SRVG', in: ['text', 'img'] }, { t: 'MRVG', in: ['text', 'img', 'img'] },
+  { t: 'TVE', in: ['vid', 'text'] }, { t: 'RVE', in: ['vid', 'text', 'img'] }, { t: 'TAE', in: ['vid', 'text'] },
+];
+const GLYPH = { text: ['T', 'Text'], img: ['▣', 'Reference image'], vid: ['▶', 'Source video'] };
+
+function TaskInputs() {
+  const [ref, seen] = useInView();
+  return (
+    <figure className={`illus io${seen ? ' go' : ''}`} ref={ref}>
+      {[['Generation', 0, 'new video'], ['Editing', 3, 'edited video']].map(([g, from, out]) => (
+        <div key={g} className={`io-group ${g === 'Generation' ? 'gen' : 'edit'}`}>
+          <p className="io-title">{g}</p>
+          {IO.slice(from, from + 3).map((r, k) => (
+            <div key={r.t} className="io-row" style={{ animationDelay: `${0.15 * (from + k)}s` }}>
+              <span className="io-code">{r.t}</span>
+              <span className="io-in">{r.in.map((x, j) => <i key={j} className={`gl ${x}`} title={GLYPH[x][1]}>{GLYPH[x][0]}</i>)}</span>
+              <span className="io-arrow" aria-hidden="true" />
+              <i className="gl out" title={out}>▶</i>
+            </div>
+          ))}
+        </div>
+      ))}
+      <figcaption>
+        <i className="gl text">T</i> text · <i className="gl img">▣</i> reference image · <i className="gl vid">▶</i> source
+        video. TAE changes what happens, not how things look.
+      </figcaption>
+    </figure>
+  );
+}
+
+// The 30 batch themes in their five groups.
+function ThemeCloud() {
+  const [ref, seen] = useInView();
+  const offset = paperTables.themes.map((g, k, all) => all.slice(0, k).reduce((n, x) => n + x.themes.length, 0));
+  return (
+    <figure className={`illus themes${seen ? ' go' : ''}`} ref={ref}>
+      {paperTables.themes.map((g, gi) => (
+        <div key={g.group} className="th-group">
+          <p className="th-title">{g.group}</p>
+          <div className="th-chips">
+            {g.themes.map((t, k) => (
+              <span key={t} className="th-chip" style={{ animationDelay: `${0.04 * (offset[gi] + k)}s` }}>{t}</span>
+            ))}
+          </div>
+        </div>
+      ))}
+      <figcaption><b>30 batch themes</b> in five groups; each batch gives one item to every task–law cell.</figcaption>
+    </figure>
+  );
+}
+
+// Where two-step paths first fail, as bars that grow when they come into view.
+const CHAIN_STAGES = [['Start state', '#c97b9b'], ['First step', '#dca2ba'], ['Second step', '#e9c3d3'],
+  ['Order', '#f3dde7'], ['Final state', '#f9eef3'], ['Passes', '#ffffff']];
+
+function ChainBars() {
+  const [ref, seen] = useInView();
+  return (
+    <figure className={`illus chain${seen ? ' go' : ''}`} ref={ref}>
+      <p className="ch-legend">
+        First failure, in prompt order →{' '}
+        {CHAIN_STAGES.map(([s, c]) => <span key={s}><i style={{ background: c }} />{s}</span>)}
+      </p>
+      {paperTables.chain.map((r, k) => (
+        <div key={r.label} className={`ch-row${k === 0 ? ' all' : ''}${k === 4 ? ' gap' : ''}`}>
+          <span className="ch-label">{r.label}</span>
+          <span className="ch-bar">
+            {r.shares.map((w, j) => (
+              <span key={CHAIN_STAGES[j][0]} className="ch-seg" title={`${CHAIN_STAGES[j][0]}: ${(100 * w).toFixed(1)}%`}
+                style={{ '--w': `${100 * w}%`, background: CHAIN_STAGES[j][1], transitionDelay: `${0.1 * k + 0.12 * j}s` }}>
+                {r.labels[j]}
+              </span>
+            ))}
+          </span>
+          <span className="ch-n">{r.n.toLocaleString('en-US')}</span>
+        </div>
+      ))}
+      <figcaption>
+        Each task&rsquo;s two-step paths by the first question that fails, in percent, by the judge; the right
+        column counts the paths.
+      </figcaption>
+    </figure>
+  );
+}
+
+// ---- Curation: the item's video goes through the stages, scene by scene (Iram, 2026-12-05) ----
+// Phases in order; each belongs to one of the four stages. The video is one element that moves between places.
+const PHASES = [
+  { key: 'board', stage: 0, ms: 1700 }, { key: 'browse', stage: 0, ms: 2300 }, { key: 'pick', stage: 0, ms: 3400 },
+  { key: 'construct', stage: 1, ms: 7600 }, { key: 'verify', stage: 2, ms: 6200 },
+  { key: 'validate', stage: 3, ms: 2600 }, { key: 'filed', stage: 3, ms: 4600 },
+];
+const STAGE_NAMES = [['Collect', 'Curators'], ['Construct', 'Curator'], ['Verify', 'Both curators'],
+  ['Validate', 'Curation code']];
+// Places of the video in the scene, [left, top, width, height] in % of the scene (16:10).
+const TILE = k => [(k % 3) * 34.5, 18 + Math.floor(k / 3) * 32, 31, 27.9];
+const PICK_SLOT = 4;
+const GRID = { left: 30.62, top: 19, w: 6.46, h: 10.33 };
+const CELL = (r, c) => [GRID.left + c * GRID.w, GRID.top + r * GRID.h, GRID.w, GRID.h];
+const PLACE = {
+  board: TILE(PICK_SLOT), browse: TILE(PICK_SLOT), pick: [10, 6, 80, 72], construct: [10, 6, 80, 72],
+  verify: [10, 6, 80, 72], validate: [27, 12, 46, 41.4], filed: CELL(3, 3),
+};
+
+function useReducedMotion() {
+  const [reduced] = useState(() => typeof window !== 'undefined'
+    && window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  return reduced;
+}
+
+function useTyping(text, run, cps = 70) {
+  const [n, setN] = useState(0);
+  useEffect(() => {
+    if (!run) return undefined;
+    const t = setInterval(() => setN(k => (k >= text.length ? k : k + 2)), 1000 / cps * 2);
+    return () => clearInterval(t);
+  }, [run, text, cps]);
+  return run ? text.slice(0, n) : text;
+}
+
+function CurationJourney() {
+  const it = curationItem;
+  const reduced = useReducedMotion();
+  const [ref, seen] = useInView();
+  const [phase, setPhase] = useState(reduced ? 3 : 0);
+  const [paused, setPaused] = useState(reduced);
+  const [cycle, setCycle] = useState(0);
+  const p = PHASES[phase];
+  useEffect(() => {
+    if (paused || !seen) return undefined;
+    const t = setTimeout(() => {
+      if (phase === PHASES.length - 1) setCycle(c => c + 1);
+      setPhase(k => (k + 1) % PHASES.length);
+    }, p.ms);
+    return () => clearTimeout(t);
+  }, [phase, paused, seen, p.ms]);
+  const jump = s => { setPhase(PHASES.findIndex(x => x.stage === s)); setCycle(c => c + 1); };
+  const typed = useTyping(it.prompt, p.key === 'construct' && !reduced);
+  const [l, tp, w, h] = PLACE[p.key];
+  const onBoard = ['board', 'browse'].includes(p.key);
+  const showGrid = ['validate', 'filed'].includes(p.key);
+  return (
+    <div className="cs" ref={ref} onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(reduced)}>
+      <div className="cs-steps" role="tablist" aria-label="Curation stages">
+        {STAGE_NAMES.map(([name, who], s) => (
+          <button key={name} role="tab" aria-selected={p.stage === s}
+            className={`cs-step${p.stage === s ? ' on' : ''}${p.stage > s ? ' done' : ''}`} onClick={() => jump(s)}>
+            <span className="cs-n">{s + 1}</span><span className="cs-name">{name}</span><span className="cs-who">{who}</span>
+            {p.stage === s && !paused && <span className="cs-bar" key={`${cycle}-${phase}`} style={{ animationDuration: `${PHASES.filter(x => x.stage === s).reduce((a, x) => a + x.ms, 0)}ms` }} />}
+          </button>
+        ))}
+      </div>
+      <div className="cs-body">
+        <div className={`cs-scene ph-${p.key}`}>
+          {/* the board of six candidates; one is the real clip, the others are placeholders */}
+          {[0, 1, 2, 3, 4, 5].map(k => k !== PICK_SLOT && (
+            <div key={k} className={`cs-cand${onBoard ? ' in' : ''}`}
+              style={{ left: `${TILE(k)[0]}%`, top: `${TILE(k)[1]}%`, width: `${TILE(k)[2]}%`, height: `${TILE(k)[3]}%`, transitionDelay: `${0.07 * k}s` }}>
+              <span>candidate</span>
+            </div>
+          ))}
+          {onBoard && <p className="cs-boardlabel">Board: six candidates for this asset slot</p>}
+          {p.key === 'browse' && <span className="cs-cursor" aria-hidden="true" />}
+          {/* the 36 task-law cells, where the item is filed */}
+          {showGrid && (
+            <div className="cs-grid" aria-hidden="true">
+              {TASK_CODES.map((t, r) => LAW_COLOURS.map(([law, c], k) => (
+                <span key={t + law} className={`cs-cell${r === 3 && k === 3 ? ' target' : ''}`}
+                  style={{ left: `${CELL(r, k)[0]}%`, top: `${CELL(r, k)[1]}%`, width: `${GRID.w}%`, height: `${GRID.h}%`, '--c': c }} />
+              )))}
+              {TASK_CODES.map((t, r) => <span key={t} className="cs-rowlab" style={{ top: `${CELL(r, 0)[1]}%` }}>{t}</span>)}
+              <span className="cs-collab" style={{ left: `${CELL(0, 3)[0]}%` }}>Comm.</span>
+            </div>
+          )}
+          <div className={`cs-video${p.key === 'pick' ? ' picked' : ''}${p.key === 'filed' ? ' filed' : ''}`}
+            style={{ left: `${l}%`, top: `${tp}%`, width: `${w}%`, height: `${h}%` }}>
+            <video src={it.video} autoPlay loop muted playsInline preload="metadata" aria-label="Source video" />
+            {p.key === 'pick' && <span className="cs-tag">picked · {it.provider} {it.providerId}</span>}
+            {p.key === 'construct' && <span className="cs-tag soft">source video · TVE</span>}
+            {p.key === 'verify' && <span className="cs-scan" aria-hidden="true" />}
+            {p.key === 'validate' && <span className="cs-lock" aria-hidden="true">🔒</span>}
+          </div>
+        </div>
+        <div className="cs-panel" key={p.stage}>
+          {p.stage === 0 && (
+            <>
+              <p className="cs-h">Collect</p>
+              <p className="cs-t">For each asset slot, the curators search four open providers and pick one of six
+                candidates on a board.</p>
+              <p className="cs-chips">{['Pexels', 'Pixabay', 'Openverse', 'Wikimedia Commons'].map((x, k) => (
+                <span key={x} className={`cs-chip${p.key === 'pick' && x === it.provider ? ' on' : ''}`}
+                  style={{ animationDelay: `${0.25 * k}s` }}>{x}</span>))}</p>
+              {p.key === 'pick' && (
+                <div className="cs-reveal">
+                  <p className="cs-asset">{it.assetName}</p>
+                  <p className="cs-t">{it.provider} clip {it.providerId} by {it.creator}</p>
+                  <p className="cs-t">Cut to one window, {it.window}: {it.format}</p>
+                </div>
+              )}
+            </>
+          )}
+          {p.stage === 1 && (
+            <>
+              <p className="cs-h">Construct</p>
+              <p className="cs-label">Prompt, Path A</p>
+              <p className="cs-prompt">{typed}<span className="cs-caret" aria-hidden="true" /></p>
+              <p className="cs-label">Expected success</p>
+              <ul className="cs-list">{it.expected.slice(0, 3).map((e, k) => (
+                <li key={e.k} className="cs-pop" style={{ animationDelay: `${3.6 + 0.6 * k}s` }}><b>{e.k}:</b> {e.v}</li>))}</ul>
+            </>
+          )}
+          {p.stage === 2 && (
+            <>
+              <p className="cs-h">Verify</p>
+              <p className="cs-t">Each curator reviews their own items, then the other&rsquo;s, against the media.</p>
+              <ul className="cs-ticks">{it.defects.map((d, k) => (
+                <li key={d} style={{ animationDelay: `${0.5 + 0.45 * k}s` }}>{d}</li>))}</ul>
+              <p className="cs-badge cs-pop" style={{ animationDelay: '3.6s' }}>Rules E1–E8 ✓ · this item: {it.fixStatus.toLowerCase()}</p>
+            </>
+          )}
+          {p.stage === 3 && (
+            <>
+              <p className="cs-h">Validate</p>
+              <ul className="cs-ticks">{it.checks.map((d, k) => (
+                <li key={d} style={{ animationDelay: `${0.3 * k}s` }}>{d}</li>))}</ul>
+              <p className="cs-hash cs-pop" style={{ animationDelay: '1.2s' }}><span>prompt</span>{it.promptSha.slice(0, 24)}…</p>
+              <p className="cs-hash cs-pop" style={{ animationDelay: '1.5s' }}><span>video</span>{it.videoSha.slice(0, 24)}…</p>
+              {p.key === 'filed' && <p className="cs-stamp">Confirmed by both curators ✓</p>}
+              {p.key === 'filed' && <p className="cs-t cs-pop" style={{ animationDelay: '0.6s' }}>Filed in TVE × Commutativity: one of 1,080 items.</p>}
+            </>
+          )}
+        </div>
+      </div>
+      <p className="cs-caption">
+        One real item, <b>{it.item}</b>, on its way into the benchmark. The five other board tiles are placeholders.
+        Hover to pause; click a stage.
+      </p>
+    </div>
+  );
+}
+
+// ---- The judge, step by step, on one real path (Iram, 2026-12-05) ----
+function JudgeExample() {
+  const ex = liveExamples.find(e => e.item === judgeExample.item);
+  const out = ex.outputs.find(o => o.label === judgeExample.path);
+  const rows = judgeExample.rows.map(r => {
+    const c = out.checks.find(k => k.q === r.q);
+    if (!c) throw new Error(`judge example: no question "${r.q}"`);
+    return { ...r, c };
+  });
+  const reduced = useReducedMotion();
+  const [ref, seen] = useInView();
+  const [step, setStep] = useState(reduced ? rows.length + 1 : 0);
+  const [open, setOpen] = useState(false);
+  const done = step > rows.length;
+  useEffect(() => {
+    if (!seen || done) return undefined;
+    const t = setTimeout(() => setStep(s => s + 1), step === 0 ? 1600 : 2300);
+    return () => clearTimeout(t);
+  }, [seen, step, done]);
+  const cur = step >= 1 && step <= rows.length ? rows[step - 1] : null;
+  const n = judgeFrames.output.length;
+  const lit = k => !cur || cur.at === 'all' || (cur.at === 'first' ? k === 0 : k === n - 1);
+  const strip = (frames, label) => (
+    <div className="js-strip">
+      <span className="js-striplab">{label}</span>
+      <div className="js-frames" style={{ '--n': frames.length }}>
+        {frames.map((f, k) => (
+          <img key={f.src} src={f.src} alt="" className={lit(k) ? 'lit' : 'dim'} title={`${f.t.toFixed(2)} s`} />
+        ))}
+        {step === 0 && seen && !reduced && <span className="js-playhead" aria-hidden="true" />}
+      </div>
+    </div>
+  );
+  const total = ex.outputs.reduce((a, o) => a + o.checks.length, 0);
+  return (
+    <div className="js" ref={ref}>
+      <div className="js-see">
+        <p className="js-k"><span className="jx-step">0</span>What the judge is given: frames every 0.25 s
+          ({judgeFrames.output.length} per video), never the prompt, the law or the expected answers</p>
+        {strip(judgeFrames.source, 'Source')}
+        {strip(judgeFrames.output, `${ex.model}, ${judgeExample.path}`)}
+        <p className="js-ticks"><span>0 s</span><span>{(judgeFrames.output[n - 1].t).toFixed(2)} s</span></p>
+      </div>
+      <div className="js-stages">
+        <div>
+          <p className="js-k"><span className="jx-step">1</span>Stage 1 · Qwen3.8-27B answers neutral questions</p>
+          <ol className="js-chat">
+            {rows.map((r, k) => (
+              <li key={r.q} className={`${k < step ? 'shown' : ''}${cur === r ? ' cur' : ''}`}
+                onClick={() => setStep(k + 1)}>
+                <p className="js-q">{r.c.q}</p>
+                <p className="js-a">{r.c.answer}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
+        <div>
+          <p className="js-k"><span className="jx-step">2</span>Stage 2 · code applies the law to the answers</p>
+          <ol className="js-code">
+            {rows.map((r, k) => (
+              <li key={r.q} className={`${k < step ? (r.c.yes ? 'ok' : 'no') : ''}${cur === r ? ' cur' : ''}`}>
+                <code>{r.code}</code>
+                <span className="js-got">{k < step ? (r.c.yes ? '✓' : `✗ ${r.c.answer}`) : '…'}</span>
+              </li>
+            ))}
+          </ol>
+          <div className={`js-verdict${done ? ' show' : ''}`}>
+            <p><b>{ex.law}</b> · {ex.reasons.map(r => `${r.check}: ${r.finding}`).join(' · ')}</p>
+            <span className="chip fail">Fail ✗</span>
+          </div>
+        </div>
+      </div>
+      <p className={`js-insight${done ? ' show' : ''}`}>{judgeExample.insight}</p>
+      <div className="js-foot">
+        <button className="checks-toggle" onClick={() => setStep(0)}>↻ Replay</button>
+        <button className="checks-toggle" onClick={() => setOpen(!open)} aria-expanded={open}>
+          {open ? '▾' : '▸'} All {total} questions the judge answered (Path A and Path B)
+        </button>
+      </div>
+      {open && (
+        <div className="all-checks-body jx-body">
+          {ex.outputs.map(o => (
+            <div key={o.label}>
+              <p className="path-title">{o.label}</p>
+              <ul className="checks">{o.checks.map(c => <Check key={c.q} c={c} />)}</ul>
+            </div>
+          ))}
+        </div>
+      )}
+    </div>
+  );
+}
+
 function App() {
   return (
     <>
@@ -310,100 +905,109 @@ function App() {
       <main>
         <Hero />
 
-        <Section id="live" title="Live Examples" band>
-          <p className="text">
-            One item per task family, each under a different law, with the actual output of an evaluated model (seed 0).
-            Each slide shows what the model was given, its video, the verbatim prompt and the judge&rsquo;s verdict
-            with every question the judge answered. These are the items of the paper&rsquo;s examples figure, chosen
-            by hand: examples, not a random sample.
-          </p>
+        <Section id="live" head={heads.live} band>
           <LiveCarousel />
         </Section>
 
         <Overview />
 
-        <Section id="abstract" title="Abstract" band>
-          <div className="text">{abstract.map(p => <p key={p.slice(0, 24)}>{p}</p>)}</div>
+        <Section id="comparison" head={heads.comparison}>
+          <Comparison />
         </Section>
 
-        <Section id="benchmark" title="Benchmark">
-          <p className="text">
-            Let <i className="m">x</i> be the scene&rsquo;s state (the described initial scene for generation, the source
-            video for editing), <i className="m">f</i> and <i className="m">g</i> operations,
-            and <i className="m">w<sub>a</sub></i>, <i className="m">w<sub>b</sub></i> two writes to the same property.
-            {' '}<i className="m">u</i> ≈ <i className="m">v</i> means the two agree on the item&rsquo;s declared visible
-            attributes; pixel equality is not required.
-          </p>
-          <h3>Six algebraic laws</h3>
-          <div className="table-wrap">
-            <table className="laws">
-              <thead><tr><th>Law</th><th>Form</th><th>What is checked</th><th>Model calls</th></tr></thead>
-              <tbody>
-                {laws.map(l => (
-                  <tr key={l.name}>
-                    <td className="model">{l.name}</td>
-                    <td className="form" dangerouslySetInnerHTML={{ __html: l.form }} />
-                    <td>{l.check}</td>
-                    <td>{l.paths === 2 ? 'Two (Path A, Path B)' : 'One'}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-          <p className="text small-gap">
-            Every operation must keep what the item declares as preserved, and every required intermediate event must be
-            visible: a correct final frame does not excuse a missing step. Commutativity and Non-commutativity items use
-            two independent calls: Path A asks for <i className="m">f</i> then <i className="m">g</i>, Path B
-            for <i className="m">g</i> then <i className="m">f</i>, with the same model, settings, inputs and seed.
-            Neither prompt mentions the other path, the law or the answer key.
-          </p>
+        <Section id="benchmark" head={heads.benchmark} band>
+          <h3 className="first">Six algebraic laws</h3>
+          <Split aside={<LawGrid />}>
+            <div className="cards three">
+              {laws.map(l => (
+                <div key={l.name} className="card law">
+                  <p className="card-label">{l.paths === 2 ? 'Two calls · Path A, Path B' : 'One call'}</p>
+                  <h4>{l.name}</h4>
+                  <p className="law-form" dangerouslySetInnerHTML={{ __html: l.form }} />
+                  <p className="card-text">{l.check}</p>
+                </div>
+              ))}
+            </div>
+            <More label="How the laws are checked">
+              <p className="small">
+                Let <i className="m">x</i> be the scene&rsquo;s state (the described initial scene for generation, the
+                source video for editing), <i className="m">f</i> and <i className="m">g</i> operations,
+                and <i className="m">w<sub>a</sub></i>, <i className="m">w<sub>b</sub></i> two writes to the same
+                property. <i className="m">u</i> ≈ <i className="m">v</i> means the two agree on the item&rsquo;s
+                declared visible attributes; pixel equality is not required. Every operation must keep what the item
+                declares as preserved, and every required intermediate event must be visible: a correct final frame
+                does not excuse a missing step. Commutativity and Non-commutativity items use two independent calls:
+                Path A asks for <i className="m">f</i> then <i className="m">g</i>, Path B for <i className="m">g</i> then
+                {' '}<i className="m">f</i>, with the same model, settings, inputs and seed. Neither prompt mentions the
+                other path, the law or the answer key.
+              </p>
+            </More>
+          </Split>
           <h3>Six task families</h3>
-          <div className="table-wrap">
-            <table>
-              <thead><tr><th>Group</th><th>Task</th><th>Inputs</th></tr></thead>
-              <tbody>
-                {tasks.map(t => (
-                  <tr key={t.code}>
-                    <td>{t.group}</td>
-                    <td className="model">{t.name} ({t.code})</td>
-                    <td>{t.inputs}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
+          <Split aside={<TaskInputs />}>
+            <div className="cards three">
+              {tasks.map(t => (
+                <div key={t.code} className="card task">
+                  <p className="card-label">{t.group}</p>
+                  <p className="task-code">{t.code}</p>
+                  <h4>{t.name}</h4>
+                  <p className="card-text">{t.inputs.charAt(0).toUpperCase() + t.inputs.slice(1)}.</p>
+                </div>
+              ))}
+            </div>
+          </Split>
         </Section>
 
-        <Section id="data" title="Dataset" band>
+        <Section id="data" head={heads.data}>
           <div className="stats">
             {stats.map(s => <div key={s.label}><strong>{s.value}</strong><span>{s.label}</span></div>)}
           </div>
           <h3>Curation</h3>
-          <ol className="steps">
-            {curation.map(c => <li key={c.stage}><b>{c.stage}.</b> {c.text}</li>)}
+          <Split aside={<ThemeCloud />}>
+            <CurationJourney />
+            <More label="How each stage works">
+              {curation.map(c => <p key={c.stage} className="small"><b>{c.stage}.</b> {c.text}</p>)}
+            </More>
+          </Split>
+        </Section>
+
+        <Section id="judge" head={heads.judge} band>
+          <ol className="cards three steps-cards">
+            {judge.map(j => (
+              <li key={j.step} className="card">
+                <p className="card-label">{j.step}</p>
+                <h4>{j.title}</h4>
+                <p className="card-text">{j.text}</p>
+              </li>
+            ))}
           </ol>
-          <Figure fig={figures.statistics} />
+          <h3>One actual example</h3>
+          <JudgeExample />
         </Section>
 
-        <Section id="judge" title="Evaluation">
-          <ol className="steps">
-            {judge.map(j => <li key={j.step}><b>{j.step}: {j.title}.</b> {j.text}</li>)}
-          </ol>
+        <Section id="leaderboard" head={heads.leaderboard}>
+          <Results />
         </Section>
 
-        <Section id="leaderboard" title="Leaderboard" band>
-          <Leaderboard />
+        <Section id="findings" head={heads.findings} band>
+          <div className="cards two findings-cards">
+            {findings.map((f, k) => (
+              <div key={f.title} className={`card${f.chart ? ' with-chart' : ''}`}>
+                <p className="card-label">{String(k + 1).padStart(2, '0')}</p>
+                <h4>{f.title}</h4>
+                {f.big ? <p className="big-line"><span className="big">{f.big}</span> <span>{f.text}</span></p>
+                  : <p className="card-text">{f.text}</p>}
+                {f.chart && <ChainBars />}
+              </div>
+            ))}
+          </div>
         </Section>
 
-        <Section id="findings" title="Main Findings">
-          <ul className="findings">
-            {findings.map(f => <li key={f.value}><b>{f.value}</b> {f.text}</li>)}
-            <li>Editors often show the target state from the first frame without making the change.</li>
-          </ul>
-          <Figure fig={figures.chain} narrow />
+        <Section id="ablations" head={heads.ablations}>
+          <Ablations />
         </Section>
 
-        <Section id="citation" title="BibTeX" band>
+        <Section id="citation" head={heads.citation} band>
           <pre className="bib">The BibTeX entry will be added when the paper is public.</pre>
         </Section>
       </main>
