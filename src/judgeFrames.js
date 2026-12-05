@@ -219,5 +219,242 @@ export const judgeFrames = {
    "index": 80,
    "src": "judge/src_20.webp"
   }
- ]
+ ],
+ "scoring": {
+  "law": {
+   "grade": 2,
+   "rule": "more than one core question is not yes",
+   "questions": [
+    {
+     "path": "path_a",
+     "qid": "start:sky",
+     "q": "At the start of the video: What colour is the sky above the dune?",
+     "weight": "core",
+     "yes": false,
+     "answer": "solid yellow"
+    },
+    {
+     "path": "path_a",
+     "qid": "final:sky",
+     "q": "At the end of the video: What colour is the sky above the dune?",
+     "weight": "core",
+     "yes": true,
+     "answer": "solid yellow"
+    },
+    {
+     "path": "path_a",
+     "qid": "start:dune",
+     "q": "At the start of the video: What colour is the sand dune?",
+     "weight": "core",
+     "yes": false,
+     "answer": "something else"
+    },
+    {
+     "path": "path_a",
+     "qid": "final:dune",
+     "q": "At the end of the video: What colour is the sand dune?",
+     "weight": "core",
+     "yes": false,
+     "answer": "something else"
+    },
+    {
+     "path": "path_a",
+     "qid": "order",
+     "q": "Which of these happens earlier in the video?",
+     "weight": "core",
+     "yes": false,
+     "answer": "only one of them or neither"
+    },
+    {
+     "path": "path_b",
+     "qid": "start:sky",
+     "q": "At the start of the video: What colour is the sky above the dune?",
+     "weight": "core",
+     "yes": false,
+     "answer": "solid yellow"
+    },
+    {
+     "path": "path_b",
+     "qid": "final:sky",
+     "q": "At the end of the video: What colour is the sky above the dune?",
+     "weight": "core",
+     "yes": true,
+     "answer": "solid yellow"
+    },
+    {
+     "path": "path_b",
+     "qid": "start:dune",
+     "q": "At the start of the video: What colour is the sand dune?",
+     "weight": "core",
+     "yes": false,
+     "answer": "solid purple"
+    },
+    {
+     "path": "path_b",
+     "qid": "final:dune",
+     "q": "At the end of the video: What colour is the sand dune?",
+     "weight": "core",
+     "yes": true,
+     "answer": "solid purple"
+    },
+    {
+     "path": "path_b",
+     "qid": "order",
+     "q": "Which of these happens earlier in the video?",
+     "weight": "core",
+     "yes": false,
+     "answer": "only one of them or neither"
+    }
+   ]
+  },
+  "paths": {
+   "path_a": {
+    "operation": 1,
+    "scene": 3,
+    "visual": 5,
+    "opQs": [
+     {
+      "path": "path_a",
+      "qid": "event:dune",
+      "q": "Does this happen in the video? The sand dune is recoloured solid purple.",
+      "weight": "core",
+      "yes": false,
+      "answer": "no"
+     },
+     {
+      "path": "path_a",
+      "qid": "event:sky",
+      "q": "Does this happen in the video? The pale sky above the dune is recoloured solid yellow.",
+      "weight": "core",
+      "yes": false,
+      "answer": "no"
+     }
+    ],
+    "sceneQs": [
+     {
+      "path": "path_a",
+      "qid": "stmt:src",
+      "q": "At the start of the video, is this true? One large rippled sand dune slope fills the lower part of the frame under a pale white sky, as the camera moves slowly.",
+      "weight": "core",
+      "yes": false,
+      "answer": "no"
+     },
+     {
+      "path": "path_a",
+      "qid": "stmt:keep",
+      "q": "For the whole video, is this true? The ripples of the dune and the camera movement stay as in the source.",
+      "weight": "core",
+      "yes": true,
+      "answer": "yes"
+     },
+     {
+      "path": "path_a",
+      "qid": "stmt:extra",
+      "q": "For the whole video, is this true? Apart from what the source video shows, no other object, person, animal or text appears.",
+      "weight": "core",
+      "yes": true,
+      "answer": "yes"
+     }
+    ],
+    "visualQs": [
+     {
+      "q": "How bad is the worst warping or melting of hands, bodies, faces or objects?",
+      "answer": "none"
+     },
+     {
+      "q": "How bad are the worst noisy, blank, corrupted or torn frames?",
+      "answer": "none"
+     },
+     {
+      "q": "How bad is the worst case of an object that changes its shape or turns into another object without a visible action that causes it?",
+      "answer": "none"
+     }
+    ]
+   },
+   "path_b": {
+    "operation": 1,
+    "scene": 3,
+    "visual": 5,
+    "opQs": [
+     {
+      "path": "path_b",
+      "qid": "event:dune",
+      "q": "Does this happen in the video? The sand dune is recoloured solid purple.",
+      "weight": "core",
+      "yes": false,
+      "answer": "no"
+     },
+     {
+      "path": "path_b",
+      "qid": "event:sky",
+      "q": "Does this happen in the video? The pale sky above the dune is recoloured solid yellow.",
+      "weight": "core",
+      "yes": false,
+      "answer": "no"
+     }
+    ],
+    "sceneQs": [
+     {
+      "path": "path_b",
+      "qid": "stmt:src",
+      "q": "At the start of the video, is this true? One large rippled sand dune slope fills the lower part of the frame under a pale white sky, as the camera moves slowly.",
+      "weight": "core",
+      "yes": false,
+      "answer": "no"
+     },
+     {
+      "path": "path_b",
+      "qid": "stmt:keep",
+      "q": "For the whole video, is this true? The ripples of the dune and the camera movement stay as in the source.",
+      "weight": "core",
+      "yes": true,
+      "answer": "yes"
+     },
+     {
+      "path": "path_b",
+      "qid": "stmt:extra",
+      "q": "For the whole video, is this true? Apart from what the source video shows, no other object, person, animal or text appears.",
+      "weight": "core",
+      "yes": true,
+      "answer": "yes"
+     }
+    ],
+    "visualQs": [
+     {
+      "q": "How bad is the worst warping or melting of hands, bodies, faces or objects?",
+      "answer": "none"
+     },
+     {
+      "q": "How bad are the worst noisy, blank, corrupted or torn frames?",
+      "answer": "none"
+     },
+     {
+      "q": "How bad is the worst case of an object that changes its shape or turns into another object without a visible action that causes it?",
+      "answer": "none"
+     }
+    ]
+   }
+  },
+  "scores": {
+   "law": 2,
+   "operation": 1.0,
+   "scene": 3.0,
+   "visual": 5.0
+  },
+  "reported": {
+   "law": 0.25,
+   "operation": 0.0,
+   "scene": 0.5,
+   "visual": 1.0
+  },
+  "overall": 0.0625,
+  "success": false,
+  "rules": {
+   "1": "every core question is not yes",
+   "2": "more than one core question is not yes",
+   "3": "one core question is not yes, or two or more detail questions are not yes",
+   "4": "exactly one detail question is not yes",
+   "5": "every question is yes"
+  }
+ }
 };

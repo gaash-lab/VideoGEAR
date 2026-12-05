@@ -1108,5 +1108,731 @@ export const paperTables = {
     ""
    ]
   }
- ]
+ ],
+ "cells": {
+  "T2V|Identity": {
+   "item": "T2V-Identity-01",
+   "paths": 1,
+   "steps": [
+    {
+     "k": "Scene Baseline",
+     "v": "A sealed glass terrarium with green moss and two small ferns stands on a white windowsill. A round brass compass with an open lid lies to its right."
+    },
+    {
+     "k": "Temporal Invariance",
+     "v": "Nothing moves. The compass needle stays still. The light does not change. The camera does not move."
+    },
+    {
+     "k": "Final State",
+     "v": "The last frame shows the same terrarium and compass in the same places as the first frame. No object is added or removed."
+    }
+   ]
+  },
+  "T2V|Idempotence": {
+   "item": "T2V-Idempotence-01",
+   "paths": 1,
+   "steps": [
+    {
+     "k": "Starting Scene",
+     "v": "A matte black cube stands on a still wooden turntable. Its top face is bare."
+    },
+    {
+     "k": "Operation 1",
+     "v": "A hand sets one gold ribbon bow on the centre of the top face of the cube."
+    },
+    {
+     "k": "Operation 2 (Idempotent Pass)",
+     "v": "The hand presses the bow at the centre of the top face again. The bow is already there. Nothing changes."
+    },
+    {
+     "k": "Final State",
+     "v": "Exactly one gold bow sits on the centre of the top face of the black cube. The turntable does not turn."
+    }
+   ]
+  },
+  "T2V|Inverse": {
+   "item": "T2V-Inverse-01",
+   "paths": 1,
+   "steps": [
+    {
+     "k": "Initial State",
+     "v": "A yellow rubber duck stands inside a white chalk circle on a grey concrete floor."
+    },
+    {
+     "k": "Forward Action",
+     "v": "A hand pushes the duck to the right until it stands outside the circle."
+    },
+    {
+     "k": "Reverse Action",
+     "v": "The hand pushes the duck back until it stands inside the circle again."
+    },
+    {
+     "k": "Final State",
+     "v": "The yellow duck stands inside the white chalk circle, as in the first frame. The floor to the right is bare."
+    }
+   ]
+  },
+  "T2V|Commutativity": {
+   "item": "T2V-Commutativity-01",
+   "paths": 2,
+   "steps": [
+    {
+     "k": "Path A",
+     "v": "A desk stands under a window. The desk lamp is off and the white blinds are open. A hand switches on the lamp. Then a hand closes the blinds."
+    },
+    {
+     "k": "Path B",
+     "v": "A hand closes the blinds first. Then a hand switches on the lamp."
+    },
+    {
+     "k": "Consistency",
+     "v": "Both paths end the same. The desk lamp is on and the window blinds are fully closed."
+    }
+   ]
+  },
+  "T2V|Non-commutativity": {
+   "item": "T2V-NonCommutativity-01",
+   "paths": 2,
+   "steps": [
+    {
+     "k": "Path A",
+     "v": "A blank white sheet lies flat on a dark table. A hand draws a filled blue circle in the middle of the right half. Then the hand folds the left half over the right half. Final: the folded sheet shows a blank white top. The circle is hidden inside the fold."
+    },
+    {
+     "k": "Path B",
+     "v": "The hand folds the left half over the right half first. Then the hand draws a filled blue circle on the top of the folded sheet. Final: the blue circle is in view on top of the folded sheet."
+    },
+    {
+     "k": "Consistency",
+     "v": "The finals differ. In Path A no blue circle is in view. In Path B a blue circle is in view."
+    }
+   ]
+  },
+  "T2V|Last-write-wins": {
+   "item": "T2V-LWW-01",
+   "paths": 1,
+   "steps": [
+    {
+     "k": "Baseline Target",
+     "v": "A black board with one empty square frame hangs on a white wall. A yellow card and a blue card lie on a shelf below it."
+    },
+    {
+     "k": "Write 1",
+     "v": "A hand slides the yellow card into the frame. The frame shows yellow."
+    },
+    {
+     "k": "Write 2 (Overwrite)",
+     "v": "The hand pulls the yellow card out and slides the blue card into the frame."
+    },
+    {
+     "k": "Final State",
+     "v": "The frame shows the blue card. No yellow card is in the frame."
+    }
+   ]
+  },
+  "SRVG|Identity": {
+   "item": "SRVG-Identity-01",
+   "paths": 1,
+   "steps": [
+    {
+     "k": "Scene Baseline",
+     "v": "A ginger tabby cat with a white chest and white paws sits upright on a pale tiled floor. Taped cardboard boxes stand at its left."
+    },
+    {
+     "k": "Temporal Invariance",
+     "v": "The cat stays in the same sitting pose and place. The boxes do not move. The camera does not move."
+    },
+    {
+     "k": "Final State",
+     "v": "The last frame shows the same cat, pose and boxes as the first frame."
+    }
+   ]
+  },
+  "SRVG|Idempotence": {
+   "item": "SRVG-Idempotence-01",
+   "paths": 1,
+   "steps": [
+    {
+     "k": "Starting Scene",
+     "v": "A burgundy canvas backpack with tan leather straps stands upright on pale concrete in front of cut logs."
+    },
+    {
+     "k": "Operation 1",
+     "v": "A hand tips the backpack over backward. It lies flat with its front flap facing up."
+    },
+    {
+     "k": "Operation 2 (Idempotent Pass)",
+     "v": "The hand presses the backpack flat with its flap up again. It already lies that way. Nothing changes."
+    },
+    {
+     "k": "Final State",
+     "v": "The backpack lies flat on the concrete with its front flap facing up. It no longer stands upright."
+    }
+   ]
+  },
+  "SRVG|Inverse": {
+   "item": "SRVG-Inverse-01",
+   "paths": 1,
+   "steps": [
+    {
+     "k": "Initial State",
+     "v": "A red toy off-road car with a white roof stands on a white chalk X on grey asphalt."
+    },
+    {
+     "k": "Forward Action",
+     "v": "A hand pushes the car to the right, away from the X."
+    },
+    {
+     "k": "Reverse Action",
+     "v": "The hand pushes the car back until it stands on the X again."
+    },
+    {
+     "k": "Final State",
+     "v": "The red toy car stands on the white chalk X, as in the first frame. The asphalt to the right is bare."
+    }
+   ]
+  },
+  "SRVG|Commutativity": {
+   "item": "SRVG-Commutativity-01",
+   "paths": 2,
+   "steps": [
+    {
+     "k": "Path A",
+     "v": "A red clay teapot stands on the left of a pale wooden table. A green napkin lies on the right. A hand ties a red ribbon bow around the teapot handle. Then a hand sets the teapot on the green napkin."
+    },
+    {
+     "k": "Path B",
+     "v": "A hand sets the teapot on the green napkin first. Then a hand ties the red ribbon bow around its handle."
+    },
+    {
+     "k": "Consistency",
+     "v": "Both paths end the same. The teapot stands on the green napkin and a red bow is tied around its handle."
+    }
+   ]
+  },
+  "SRVG|Non-commutativity": {
+   "item": "SRVG-NonCommutativity-01",
+   "paths": 2,
+   "steps": [
+    {
+     "k": "Path A",
+     "v": "An orange paper boat stands on a white table. A small red ball and a white cloth lie beside it. A hand puts the red ball into the boat. Then a hand spreads the white cloth over the boat. Final: the cloth covers the boat and the ball. No red ball is in view."
+    },
+    {
+     "k": "Path B",
+     "v": "A hand spreads the white cloth over the boat first. Then a hand puts the red ball on the middle of the cloth. Final: the red ball lies on top of the white cloth."
+    },
+    {
+     "k": "Consistency",
+     "v": "The finals differ. In Path A no red ball is in view. In Path B the red ball lies on top of the cloth."
+    }
+   ]
+  },
+  "SRVG|Last-write-wins": {
+   "item": "SRVG-LWW-01",
+   "paths": 1,
+   "steps": [
+    {
+     "k": "Baseline Target",
+     "v": "A pair of white knit sneakers stands side by side on a black surface. The opening of the left sneaker is empty."
+    },
+    {
+     "k": "Write 1",
+     "v": "A hand drops a red tennis ball into the opening of the left sneaker."
+    },
+    {
+     "k": "Write 2 (Overwrite)",
+     "v": "The hand takes the red ball out and drops a yellow tennis ball into that opening."
+    },
+    {
+     "k": "Final State",
+     "v": "A yellow tennis ball sits in the opening of the left sneaker. No red ball is in view."
+    }
+   ]
+  },
+  "MRVG|Identity": {
+   "item": "MRVG-Identity-01",
+   "paths": 1,
+   "steps": [
+    {
+     "k": "Scene Baseline",
+     "v": "A dark wooden bowl stands in the middle of an oak table. Three red apples lie inside the bowl."
+    },
+    {
+     "k": "Temporal Invariance",
+     "v": "Nothing moves. No apple is added or taken away. The camera does not move."
+    },
+    {
+     "k": "Final State",
+     "v": "The last frame shows the same bowl with the same three red apples on the oak table as the first frame."
+    }
+   ]
+  },
+  "MRVG|Idempotence": {
+   "item": "MRVG-Idempotence-01",
+   "paths": 1,
+   "steps": [
+    {
+     "k": "Starting Scene",
+     "v": "Three open light wooden shelves fill the frame. An ochre clay dog figurine stands at the left end of the lowest shelf. The other shelves are empty."
+    },
+    {
+     "k": "Operation 1",
+     "v": "A hand sets the figurine in the middle of the middle shelf."
+    },
+    {
+     "k": "Operation 2 (Idempotent Pass)",
+     "v": "The hand sets the figurine in the middle of the middle shelf again. It is already there. Nothing changes."
+    },
+    {
+     "k": "Final State",
+     "v": "The clay dog figurine stands in the middle of the middle shelf. The lowest shelf is empty."
+    }
+   ]
+  },
+  "MRVG|Inverse": {
+   "item": "MRVG-Inverse-01",
+   "paths": 1,
+   "steps": [
+    {
+     "k": "Initial State",
+     "v": "A silver carved side table with a bare cream marble top stands on a parquet floor. A green table lamp with a teal shade stands on the floor to its left."
+    },
+    {
+     "k": "Forward Action",
+     "v": "A hand sets the lamp in the middle of the marble top."
+    },
+    {
+     "k": "Reverse Action",
+     "v": "The hand puts the lamp back on the floor at its start place to the left."
+    },
+    {
+     "k": "Final State",
+     "v": "The lamp stands on the floor to the left of the table. The marble top is bare, as in the first frame."
+    }
+   ]
+  },
+  "MRVG|Commutativity": {
+   "item": "MRVG-Commutativity-01",
+   "paths": 2,
+   "steps": [
+    {
+     "k": "Path A",
+     "v": "An empty dark walnut table top fills the frame. A glass pyramid and a white sphere lie on a grey tray in front of it. A hand sets the white sphere on the left half of the table. Then a hand sets the glass pyramid on the right half."
+    },
+    {
+     "k": "Path B",
+     "v": "A hand sets the glass pyramid on the right half first. Then a hand sets the white sphere on the left half."
+    },
+    {
+     "k": "Consistency",
+     "v": "Both paths end the same. The white sphere is on the left half and the glass pyramid is on the right half of the table. The tray is empty."
+    }
+   ]
+  },
+  "MRVG|Non-commutativity": {
+   "item": "MRVG-NonCommutativity-01",
+   "paths": 2,
+   "steps": [
+    {
+     "k": "Path A",
+     "v": "A plain sponge cake stands on a white plate. A hand lays red strawberry slices across the top. Then a hand spreads thick chocolate sauce over the whole top. Final: the top of the cake is dark brown chocolate. No strawberry slice is in view."
+    },
+    {
+     "k": "Path B",
+     "v": "A hand spreads the chocolate sauce over the top first. Then a hand lays the strawberry slices on the chocolate. Final: red strawberry slices lie on top of the dark chocolate."
+    },
+    {
+     "k": "Consistency",
+     "v": "The finals differ. In Path A the top shows only chocolate. In Path B red strawberry slices are in view on the chocolate."
+    }
+   ]
+  },
+  "MRVG|Last-write-wins": {
+   "item": "MRVG-LWW-01",
+   "paths": 1,
+   "steps": [
+    {
+     "k": "Baseline Target",
+     "v": "Calm blue water fills the frame. A small ring of ripples marks an empty spot in the middle."
+    },
+    {
+     "k": "Write 1",
+     "v": "A hand sets the wooden toy raft with the white sail on the water at that spot."
+    },
+    {
+     "k": "Write 2 (Overwrite)",
+     "v": "The hand lifts the raft out and sets the green plastic toy boat at that spot."
+    },
+    {
+     "k": "Final State",
+     "v": "The green and yellow plastic toy boat floats in the middle of the water. The wooden raft is gone."
+    }
+   ]
+  },
+  "TVE|Identity": {
+   "item": "TVE-Identity-01",
+   "paths": 1,
+   "steps": [
+    {
+     "k": "Scene Baseline",
+     "v": "A breakfast sandwich lies on a small white plate and a white mug stands beside it on a plaid placemat on a dark wooden table. Two dark chairs stand behind the table. Stripes of sunlight fall on the pale wall."
+    },
+    {
+     "k": "Temporal Invariance",
+     "v": "Nothing is added, removed or recoloured. The camera drifts slowly as in the source."
+    },
+    {
+     "k": "Final State",
+     "v": "The last frame shows the same sandwich, mug, placemat, chairs and stripes of sunlight as the source."
+    }
+   ]
+  },
+  "TVE|Idempotence": {
+   "item": "TVE-Idempotence-01",
+   "paths": 1,
+   "steps": [
+    {
+     "k": "Starting Scene",
+     "v": "A small terracotta pot with a purple basil plant, a jute twine and a white tag stands in the middle of a wooden table among other terracotta pots."
+    },
+    {
+     "k": "Operation 1",
+     "v": "The middle pot turns solid bright blue from rim to base."
+    },
+    {
+     "k": "Operation 2 (Idempotent Pass)",
+     "v": "The same blue recolour is applied again. Nothing changes."
+    },
+    {
+     "k": "Final State",
+     "v": "The middle pot is solid bright blue. The plant is purple, the tag is white and the other pots stay terracotta."
+    }
+   ]
+  },
+  "TVE|Inverse": {
+   "item": "TVE-Inverse-01",
+   "paths": 1,
+   "steps": [
+    {
+     "k": "Initial State",
+     "v": "Balloons lie on a white floor seen from above. A red balloon is in the middle, a yellow balloon at the lower left and a purple balloon at the lower right."
+    },
+    {
+     "k": "Forward Action",
+     "v": "The red balloon in the middle turns solid bright green."
+    },
+    {
+     "k": "Reverse Action",
+     "v": "The balloon turns back to its original red."
+    },
+    {
+     "k": "Final State",
+     "v": "The balloon in the middle is red again, as in the first frame. The other balloons keep their colours."
+    }
+   ]
+  },
+  "TVE|Commutativity": {
+   "item": "TVE-Commutativity-01",
+   "paths": 2,
+   "steps": [
+    {
+     "k": "Path A",
+     "v": "A grey tabby kitten sits on a white window sill beside a bright window at the right. The window glass turns solid dark blue. Then a small red knitted hat appears on the kitten's head."
+    },
+    {
+     "k": "Path B",
+     "v": "The red hat appears on the kitten's head first. Then the window glass turns solid dark blue."
+    },
+    {
+     "k": "Consistency",
+     "v": "Both paths end the same. The window glass is dark blue and the kitten wears the red hat."
+    }
+   ]
+  },
+  "TVE|Non-commutativity": {
+   "item": "TVE-NonCommutativity-01",
+   "paths": 2,
+   "steps": [
+    {
+     "k": "Path A",
+     "v": "A red cube made of small cubes turns in front of a pale blue background. The background turns solid yellow. Then everything yellow turns black. Final: the background is black and the cube is red."
+    },
+    {
+     "k": "Path B",
+     "v": "Everything yellow turns black first; nothing in the frame is yellow, so nothing changes. Then the background turns solid yellow. Final: the background is yellow and the cube is red."
+    },
+    {
+     "k": "Consistency",
+     "v": "The finals differ. In Path A the background is black. In Path B the background is yellow."
+    }
+   ]
+  },
+  "TVE|Last-write-wins": {
+   "item": "TVE-LWW-01",
+   "paths": 1,
+   "steps": [
+    {
+     "k": "Baseline Target",
+     "v": "A blank white placard hangs on a curved wall of white tiles."
+    },
+    {
+     "k": "Write 1",
+     "v": "The whole placard turns solid bright red."
+    },
+    {
+     "k": "Write 2 (Overwrite)",
+     "v": "The whole placard turns solid bright blue. No red is left on it."
+    },
+    {
+     "k": "Final State",
+     "v": "The placard is solid bright blue. The tiles stay white."
+    }
+   ]
+  },
+  "RVE|Identity": {
+   "item": "RVE-Identity-01",
+   "paths": 1,
+   "steps": [
+    {
+     "k": "Source Baseline",
+     "v": "A white mug of black coffee stands on a light wooden board."
+    },
+    {
+     "k": "Inserted Reference",
+     "v": "A silver spoon with a patterned handle lies flat on the board to the right of the mug."
+    },
+    {
+     "k": "Preservation",
+     "v": "The spoon stays at that place in every frame. The mug and the coffee are as in the source."
+    },
+    {
+     "k": "Final State",
+     "v": "The last frame shows the spoon on the board to the right of the mug, at the place where it was in the first frame."
+    }
+   ]
+  },
+  "RVE|Idempotence": {
+   "item": "RVE-Idempotence-01",
+   "paths": 1,
+   "steps": [
+    {
+     "k": "Starting Scene",
+     "v": "A whiteboard shows two lines of large patterned black letters, a speech cloud at the upper right and doodles at the left."
+    },
+    {
+     "k": "Operation 1",
+     "v": "A black eraser wipes the whole upper line of letters off. That part of the board is clean white."
+    },
+    {
+     "k": "Operation 2 (Idempotent Pass)",
+     "v": "The eraser wipes the same part again. It is already clean. Nothing changes."
+    },
+    {
+     "k": "Final State",
+     "v": "The upper line of letters is gone. The lower line, the speech cloud and the doodles are still on the board."
+    }
+   ]
+  },
+  "RVE|Inverse": {
+   "item": "RVE-Inverse-01",
+   "paths": 1,
+   "steps": [
+    {
+     "k": "Initial State",
+     "v": "A man in a brown coat walks away along a city sidewalk with a large black backpack on his back."
+    },
+    {
+     "k": "Forward Action",
+     "v": "The black backpack is replaced by a red trekking backpack."
+    },
+    {
+     "k": "Reverse Action",
+     "v": "The red backpack is changed back to the black backpack."
+    },
+    {
+     "k": "Final State",
+     "v": "The man walks with the black backpack on his back, as in the first frame. No red backpack is in view."
+    }
+   ]
+  },
+  "RVE|Commutativity": {
+   "item": "RVE-Commutativity-01",
+   "paths": 2,
+   "steps": [
+    {
+     "k": "Path A",
+     "v": "A wooden desk stands in front of a white brick wall. A paper coffee cup with a black lid is in the middle. The cup is replaced by a grey enamel mug. Then a plain orange poster appears on the brick wall above the clipboard."
+    },
+    {
+     "k": "Path B",
+     "v": "The orange poster appears on the wall first. Then the cup is replaced by the grey enamel mug."
+    },
+    {
+     "k": "Consistency",
+     "v": "Both paths end the same. The grey enamel mug stands where the paper cup was, and the orange poster hangs on the wall above the clipboard."
+    }
+   ]
+  },
+  "RVE|Non-commutativity": {
+   "item": "RVE-NonCommutativity-01",
+   "paths": 2,
+   "steps": [
+    {
+     "k": "Path A",
+     "v": "Two hands hold a blank white sheet on a black desk. A red disc is laid in the middle of the sheet. Then a larger blue paper square is laid over it. Final: the blue square covers the disc. No red is in view."
+    },
+    {
+     "k": "Path B",
+     "v": "The blue paper square is laid in the middle first. Then the red disc is laid on top of it. Final: the red disc lies on the blue square and is in view."
+    },
+    {
+     "k": "Consistency",
+     "v": "The finals differ. In Path A only blue is in view in the middle of the sheet. In Path B a red disc lies on the blue square."
+    }
+   ]
+  },
+  "RVE|Last-write-wins": {
+   "item": "RVE-LWW-01",
+   "paths": 1,
+   "steps": [
+    {
+     "k": "Baseline Target",
+     "v": "An empty dark wooden shelf cubby is seen from the front."
+    },
+    {
+     "k": "Write 1",
+     "v": "A small red toy car appears in the middle of the cubby floor."
+    },
+    {
+     "k": "Write 2 (Overwrite)",
+     "v": "The red car is replaced by a yellow rubber duck at that place."
+    },
+    {
+     "k": "Final State",
+     "v": "The yellow rubber duck stands in the middle of the cubby floor. No red car is in view."
+    }
+   ]
+  },
+  "TAE|Identity": {
+   "item": "TAE-Identity-01",
+   "paths": 1,
+   "steps": [
+    {
+     "k": "Scene Baseline",
+     "v": "A Newton's cradle with five dark balls stands on a light wooden table. The left and the right outer balls swing out in turn."
+    },
+    {
+     "k": "Temporal Invariance",
+     "v": "The outer balls keep swinging out in turn at the same speed. The three middle balls stay still. The camera does not move."
+    },
+    {
+     "k": "Final State",
+     "v": "The last frame shows the same cradle with the same swing as the source."
+    }
+   ]
+  },
+  "TAE|Idempotence": {
+   "item": "TAE-Idempotence-01",
+   "paths": 1,
+   "steps": [
+    {
+     "k": "Starting Scene",
+     "v": "A small white toy robot stands in front of a blue and purple background with its arms out to the sides, moving them."
+    },
+    {
+     "k": "Operation 1",
+     "v": "The robot lowers both arms straight down against its sides and holds them still."
+    },
+    {
+     "k": "Operation 2 (Idempotent Pass)",
+     "v": "The robot makes the move again. The arms are already down. Nothing changes."
+    },
+    {
+     "k": "Final State",
+     "v": "Both arms hang straight down against the robot's sides. They do not move."
+    }
+   ]
+  },
+  "TAE|Inverse": {
+   "item": "TAE-Inverse-01",
+   "paths": 1,
+   "steps": [
+    {
+     "k": "Initial State",
+     "v": "An orange gerbera lies on a grey metal table top. A white robot gripper comes down to it."
+    },
+    {
+     "k": "Forward Action",
+     "v": "The gripper closes on the stem and lifts the gerbera up above the table top."
+    },
+    {
+     "k": "Reverse Action",
+     "v": "The gripper lowers the gerbera back onto the table top at its start place and opens."
+    },
+    {
+     "k": "Final State",
+     "v": "The gerbera lies on the table top at its start place, as in the first frame. The gripper fingers are open."
+    }
+   ]
+  },
+  "TAE|Commutativity": {
+   "item": "TAE-Commutativity-01",
+   "paths": 2,
+   "steps": [
+    {
+     "k": "Path A",
+     "v": "A golden retriever lies at the left with its head up, and a corgi stands at the right and sniffs the ground. The retriever lays its head flat on the grass. Then the corgi sits down with its head up."
+    },
+    {
+     "k": "Path B",
+     "v": "The corgi sits down first. Then the retriever lays its head flat on the grass."
+    },
+    {
+     "k": "Consistency",
+     "v": "Both paths end the same. The retriever lies with its head flat on the grass, and the corgi sits with its head up."
+    }
+   ]
+  },
+  "TAE|Non-commutativity": {
+   "item": "TAE-NonCommutativity-01",
+   "paths": 2,
+   "steps": [
+    {
+     "k": "Path A",
+     "v": "A small white robot on two wheels stands on a wooden floor, its blue eye facing the camera. It drives forward toward the camera for about a quarter of the frame width and stops. Then it turns on the spot to face the right side of the frame. Final: the robot stands nearer to the camera and larger, and faces right."
+    },
+    {
+     "k": "Path B",
+     "v": "The robot turns to face the right side of the frame first. Then it drives forward to the right for about a quarter of the frame width and stops. Final: the robot stands further to the right, at its first distance, and faces right."
+    },
+    {
+     "k": "Consistency",
+     "v": "The finals differ. In Path A the robot stands nearer to the camera and larger. In Path B it stands further to the right."
+    }
+   ]
+  },
+  "TAE|Last-write-wins": {
+   "item": "TAE-LWW-01",
+   "paths": 1,
+   "steps": [
+    {
+     "k": "Baseline Target",
+     "v": "A red sports car drives to the right in the open lane of an empty parking lot, seen from above."
+    },
+    {
+     "k": "Write 1",
+     "v": "The car stops in the open lane between the two rows of parking lines."
+    },
+    {
+     "k": "Write 2 (Overwrite)",
+     "v": "The car drives on, turns down into an empty space of the lower row and stops there."
+    },
+    {
+     "k": "Final State",
+     "v": "The red car stands parked in a space of the lower row. The open lane is empty."
+    }
+   ]
+  }
+ }
 };

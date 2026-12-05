@@ -326,9 +326,9 @@ function LiveCarousel() {
 
 // Content on the left, a small figure panel on the right, both below the subsection heading; the panel drops under
 // the content on phones (Iram, 2026-12-05).
-function Split({ aside, children }) {
+function Split({ aside, wide, children }) {
   return (
-    <div className="split">
+    <div className={`split${wide ? ' wide' : ''}`}>
       <div className="split-main">{children}</div>
       <aside className="split-aside">{aside}</aside>
     </div>
@@ -542,53 +542,94 @@ function useInView() {
   return [ref, seen];
 }
 
-// Six tasks crossed with six laws: 36 cells that fill in, a wave per law.
+// Six tasks crossed with six laws: each cell is its 30 items as dots; one cell at a time opens a real item of it
+// (its expected success, verbatim). Cycles by itself; hover or tap a cell to read it (Iram, 2026-12-05).
+const LAW_SHORT = { Identity: 'Identity', Idempotence: 'Idem.', Inverse: 'Inverse', Commutativity: 'Comm.',
+  'Non-commutativity': 'Non-comm.', 'Last-write-wins': 'LWW' };
+const SWEEP = TASK_CODES.flatMap((t, r) => LAW_COLOURS.map((_, k) => [r, (r % 2 ? 5 - k : k)]));
+
 function LawGrid() {
   const [ref, seen] = useInView();
+  const [pos, setPos] = useState(21); // starts at TVE x Commutativity, the page's running example
+  const [hold, setHold] = useState(false);
+  useEffect(() => {
+    if (!seen || hold) return undefined;
+    const t = setTimeout(() => setPos(p => (p + 1) % SWEEP.length), 3200);
+    return () => clearTimeout(t);
+  }, [seen, hold, pos]);
+  const [r, c] = SWEEP[pos];
+  const task = TASK_CODES[r];
+  const [law, colour] = LAW_COLOURS[c];
+  const ex = paperTables.cells[`${task}|${law}`];
+  const pick = (rr, cc) => { setPos(SWEEP.findIndex(([a, b]) => a === rr && b === cc)); setHold(true); };
   return (
-    <figure className={`illus grid36${seen ? ' go' : ''}`} ref={ref}>
-      <div className="g36" style={{ '--n': 6 }}>
-        <span />
-        {LAW_COLOURS.map(([l, c]) => <span key={l} className="g36-law" style={{ '--c': c }} title={l}>{l.replace('Non-commutativity', 'Non-comm.').replace('Last-write-wins', 'LWW').replace('Commutativity', 'Comm.').replace('Idempotence', 'Idem.')}</span>)}
-        {TASK_CODES.map((t, r) => [
-          <span key={t} className={`g36-task ${r < 3 ? 'gen' : 'edit'}`}>{t}</span>,
-          ...LAW_COLOURS.map(([l, c], k) => (
-            <span key={t + l} className="g36-cell" style={{ '--c': c, animationDelay: `${0.05 * (r + k)}s` }}>30</span>
+    <figure className={`illus grid36${seen ? ' go' : ''}`} ref={ref} onMouseLeave={() => setHold(false)}>
+      <div className="g36">
+        <span className="g36-corner">1,080 items</span>
+        {LAW_COLOURS.map(([l, col], k) => (
+          <span key={l} className={`g36-law${k === c ? ' on' : ''}`} style={{ '--c': col }}>{LAW_SHORT[l]}</span>
+        ))}
+        {TASK_CODES.map((t, rr) => [
+          <span key={t} className={`g36-task ${rr < 3 ? 'gen' : 'edit'}${rr === r ? ' on' : ''}`}>{t}</span>,
+          ...LAW_COLOURS.map(([l, col], cc) => (
+            <button key={t + l} type="button" className={`g36-cell${rr === r && cc === c ? ' on' : ''}`}
+              style={{ '--c': col, animationDelay: `${0.04 * (rr + cc)}s` }}
+              onMouseEnter={() => pick(rr, cc)} onFocus={() => pick(rr, cc)} onClick={() => pick(rr, cc)}
+              aria-label={`${t} × ${l}: 30 items`}>
+              {Array.from({ length: 30 }, (_, k) => <i key={k} />)}
+            </button>
           )),
         ])}
       </div>
-      <figcaption><b>36 cells × 30 items = 1,080.</b> Every task meets every law.</figcaption>
+      <div className="g36-card" key={`${task}|${law}`} style={{ '--c': colour }}>
+        <p className="g36-cardhead">
+          <b>{task} × {law}</b>
+          <span>{ex.paths === 2 ? 'two calls · Path A, Path B' : 'one call'}</span>
+        </p>
+        <p className="g36-item">Example item {ex.item} · expected success</p>
+        <ol className="g36-steps">
+          {ex.steps.map(s => <li key={s.k}><b>{s.k}.</b> {s.v}</li>)}
+        </ol>
+      </div>
+      <figcaption>
+        <b>36 cells × 30 items.</b> Each dot is one item. Hover a cell to read one of its items.
+      </figcaption>
     </figure>
   );
 }
 
-// What each task family takes in and gives back.
-const IO = [
-  { t: 'T2V', in: ['text'] }, { t: 'SRVG', in: ['text', 'img'] }, { t: 'MRVG', in: ['text', 'img', 'img'] },
-  { t: 'TVE', in: ['vid', 'text'] }, { t: 'RVE', in: ['vid', 'text', 'img'] }, { t: 'TAE', in: ['vid', 'text'] },
-];
-const GLYPH = { text: ['T', 'Text'], img: ['▣', 'Reference image'], vid: ['▶', 'Source video'] };
-
+// What each task family takes in and gives back, with the real inputs and output of the page's live examples.
 function TaskInputs() {
   const [ref, seen] = useInView();
+  const rows = TASK_CODES.map(t => liveExamples.find(e => e.task === t));
+  const thumb = (m, key) => (m.kind === 'video'
+    ? <span key={key} className="io-th vid" title={m.label}>{seen && <video src={m.src} autoPlay loop muted playsInline />}<em>▶</em></span>
+    : <span key={key} className="io-th img" title={m.label}><img src={m.src} alt="" loading="lazy" /></span>);
   return (
     <figure className={`illus io${seen ? ' go' : ''}`} ref={ref}>
-      {[['Generation', 0, 'new video'], ['Editing', 3, 'edited video']].map(([g, from, out]) => (
+      {[['Generation', 0], ['Editing', 3]].map(([g, from]) => (
         <div key={g} className={`io-group ${g === 'Generation' ? 'gen' : 'edit'}`}>
           <p className="io-title">{g}</p>
-          {IO.slice(from, from + 3).map((r, k) => (
-            <div key={r.t} className="io-row" style={{ animationDelay: `${0.15 * (from + k)}s` }}>
-              <span className="io-code">{r.t}</span>
-              <span className="io-in">{r.in.map((x, j) => <i key={j} className={`gl ${x}`} title={GLYPH[x][1]}>{GLYPH[x][0]}</i>)}</span>
-              <span className="io-arrow" aria-hidden="true" />
-              <i className="gl out" title={out}>▶</i>
+          {rows.slice(from, from + 3).map((ex, k) => (
+            <div key={ex.task} className="io-row" style={{ animationDelay: `${0.15 * (from + k)}s` }}>
+              <span className="io-code">{ex.task}</span>
+              <span className="io-in">
+                {ex.inputs.filter(m => m.kind === 'video').map((m, j) => thumb(m, `v${j}`))}
+                <span className="io-th txt" title={ex.outputs[0].prompt}>T</span>
+                {ex.inputs.filter(m => m.kind === 'image').map((m, j) => thumb(m, `i${j}`))}
+              </span>
+              <span className="io-arrow" aria-hidden="true"><i /><i /><i /></span>
+              <span className="io-th out" title="Model output">
+                {seen && <video src={ex.outputs[0].src} autoPlay loop muted playsInline />}
+              </span>
             </div>
           ))}
         </div>
       ))}
       <figcaption>
-        <i className="gl text">T</i> text · <i className="gl img">▣</i> reference image · <i className="gl vid">▶</i> source
-        video. TAE changes what happens, not how things look.
+        Real inputs and outputs of the live examples: <span className="io-key vid">source video</span>
+        {' '}<span className="io-key txt">T</span> prompt <span className="io-key img">reference image</span> → the
+        model&rsquo;s video. TAE changes what happens, not how things look.
       </figcaption>
     </figure>
   );
@@ -706,7 +747,7 @@ function CurationJourney() {
   const onBoard = ['board', 'browse'].includes(p.key);
   const showGrid = ['validate', 'filed'].includes(p.key);
   return (
-    <div className="cs" ref={ref} onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(reduced)}>
+    <div className="cs" ref={ref}>
       <div className="cs-steps" role="tablist" aria-label="Curation stages">
         {STAGE_NAMES.map(([name, who], s) => (
           <button key={name} role="tab" aria-selected={p.stage === s}
@@ -746,6 +787,9 @@ function CurationJourney() {
             {p.key === 'verify' && <span className="cs-scan" aria-hidden="true" />}
             {p.key === 'validate' && <span className="cs-lock" aria-hidden="true">🔒</span>}
           </div>
+          {p.key === 'filed' && (
+            <span className="cs-plus" style={{ left: `${CELL(3, 3)[0] + GRID.w / 2}%`, top: `${CELL(3, 3)[1]}%` }}>+1 item</span>
+          )}
         </div>
         <div className="cs-panel" key={p.stage}>
           {p.stage === 0 && (
@@ -799,8 +843,72 @@ function CurationJourney() {
       </div>
       <p className="cs-caption">
         One real item, <b>{it.item}</b>, on its way into the benchmark. The five other board tiles are placeholders.
-        Hover to pause; click a stage.
+        Click a stage to play it again{reduced ? '' : <>, or <button type="button" className="cs-pause" onClick={() => setPaused(x => !x)}>{paused ? 'play ▶' : 'pause ❚❚'}</button></>}.
       </p>
+    </div>
+  );
+}
+
+// From the same answers to the scores (Stage 2, stage2_v2): which questions count for each score, the rule that
+// grades them 1-5, the reported (s - 1) / 4, Overall and Success; values of record (judgeFrames.scoring).
+function qLabel(q) {
+  const [kind, what] = q.qid.split(':');
+  const name = { start: 'start', final: 'end', event: 'changes', order: 'order', stmt: 'scene' }[kind] || kind;
+  return what ? `${name} · ${what}` : name;
+}
+
+function Chips({ qs, paths }) {
+  return (
+    <span className="sb-chips">
+      {qs.map(q => (
+        <span key={`${q.path}${q.qid}`} className={`sb-chip ${q.yes ? 'ok' : 'no'}`} title={`${q.q} Judge: ${q.answer}`}>
+          {paths && <b>{q.path === 'path_a' ? 'A' : 'B'}</b>}{qLabel(q)} {q.yes ? '✓' : '✗'}
+        </span>
+      ))}
+    </span>
+  );
+}
+
+function ScoreBreakdown() {
+  const s = judgeFrames.scoring;
+  const a = s.paths.path_a;
+  const f = v => v.toFixed(2);
+  const rows = [
+    { name: 'Law Adherence', note: 'both paths together', chips: <Chips qs={s.law.questions} paths />,
+      grade: s.law.grade, rule: s.law.rule, rep: s.reported.law },
+    { name: 'Operation Accuracy', note: 'per path; A and B alike', chips: <Chips qs={a.opQs} />,
+      grade: a.operation, rule: s.rules[a.operation], rep: s.reported.operation },
+    { name: 'Scene Fidelity', note: 'per path; A and B alike', chips: <Chips qs={a.sceneQs} />,
+      grade: a.scene, rule: s.rules[a.scene], rep: s.reported.scene },
+    { name: 'Visual Quality', note: 'per path; A and B alike',
+      chips: <span className="sb-chips">{a.visualQs.map(q => <span key={q.q} className="sb-chip ok" title={q.q}>worst defect: {q.answer} ✓</span>)}</span>,
+      grade: a.visual, rule: 'the worst of the three defect answers (none = 5)', rep: s.reported.visual },
+  ];
+  const op = s.reported.operation;
+  return (
+    <div className="sb">
+      {rows.map((r, k) => (
+        <div key={r.name} className="sb-row" style={{ animationDelay: `${0.15 * k}s` }}>
+          <p className="sb-name">{r.name}<span>{r.note}</span></p>
+          {r.chips}
+          <p className="sb-math">
+            <span className="sb-rule">{r.rule}</span>
+            <span className="sb-eq">→ <b>{r.grade}</b>/5 → ({r.grade} − 1) / 4 = <b>{f(r.rep)}</b></span>
+          </p>
+        </div>
+      ))}
+      <div className="sb-row total" style={{ animationDelay: '0.6s' }}>
+        <p className="sb-name">Overall<span>scene and visual count only up to the operation score</span></p>
+        <p className="sb-math"><span className="sb-eq">
+          ¼ [ {f(s.reported.law)} + {f(op)} + min({f(s.reported.scene)}, {f(op)}) + min({f(s.reported.visual)}, {f(op)}) ] = <b>{s.overall.toFixed(4)}</b>
+        </span></p>
+      </div>
+      <div className="sb-row total" style={{ animationDelay: '0.75s' }}>
+        <p className="sb-name">Success<span>every Law and Operation question of both paths is yes</span></p>
+        <p className="sb-math"><span className="sb-eq">{s.success ? 'yes' : 'no'} → <span className={`chip ${s.success ? 'pass' : 'fail'}`}>{s.success ? 'Pass ✓' : 'Fail ✗'}</span></span></p>
+      </div>
+      <p className="sb-foot">The video looks clean (Visual 1.00) and keeps its scene in part (0.50), but it makes neither
+        change, so Overall gives that no credit.</p>
     </div>
   );
 }
@@ -818,6 +926,7 @@ function JudgeExample() {
   const [ref, seen] = useInView();
   const [step, setStep] = useState(reduced ? rows.length + 1 : 0);
   const [open, setOpen] = useState(false);
+  const [view, setView] = useState('law');
   const done = step > rows.length;
   useEffect(() => {
     if (!seen || done) return undefined;
@@ -862,7 +971,13 @@ function JudgeExample() {
           </ol>
         </div>
         <div>
-          <p className="js-k"><span className="jx-step">2</span>Stage 2 · code applies the law to the answers</p>
+          <div className="js-k js-k2"><span><span className="jx-step">2</span>Stage 2 · code turns the answers into</span>
+            <span className="js-tabs" role="tablist" aria-label="Stage 2 view">
+              <button role="tab" aria-selected={view === 'law'} className={view === 'law' ? 'on' : ''} onClick={() => setView('law')}>the law check</button>
+              <button role="tab" aria-selected={view === 'score'} className={view === 'score' ? 'on' : ''} onClick={() => setView('score')}>the scores</button>
+            </span>
+          </div>
+          {view === 'score' ? <ScoreBreakdown /> : (<>
           <ol className="js-code">
             {rows.map((r, k) => (
               <li key={r.q} className={`${k < step ? (r.c.yes ? 'ok' : 'no') : ''}${cur === r ? ' cur' : ''}`}>
@@ -875,6 +990,7 @@ function JudgeExample() {
             <p><b>{ex.law}</b> · {ex.reasons.map(r => `${r.check}: ${r.finding}`).join(' · ')}</p>
             <span className="chip fail">Fail ✗</span>
           </div>
+          </>)}
         </div>
       </div>
       <p className={`js-insight${done ? ' show' : ''}`}>{judgeExample.insight}</p>
@@ -917,7 +1033,7 @@ function App() {
 
         <Section id="benchmark" head={heads.benchmark} band>
           <h3 className="first">Six algebraic laws</h3>
-          <Split aside={<LawGrid />}>
+          <Split wide aside={<LawGrid />}>
             <div className="cards three">
               {laws.map(l => (
                 <div key={l.name} className="card law">
@@ -944,7 +1060,7 @@ function App() {
             </More>
           </Split>
           <h3>Six task families</h3>
-          <Split aside={<TaskInputs />}>
+          <Split wide aside={<TaskInputs />}>
             <div className="cards three">
               {tasks.map(t => (
                 <div key={t.code} className="card task">

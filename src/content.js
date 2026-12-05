@@ -146,7 +146,7 @@ export const heads = {
   data: { kicker: 'Dataset', title: 'Built by hand, checked by code',
     lede: '1,374 assets (540 source videos, 834 reference images), each chosen by hand and used once; two curators ' +
       'built and checked every item.' },
-  judge: { kicker: 'Evaluation', title: 'Questions first, then the law in code',
+  judge: { kicker: 'Evaluation', title: 'How the judge scores a video',
     lede: 'A model answers neutral questions about each video; code then applies the law to its answers.' },
   leaderboard: { kicker: 'Results', title: 'Leaderboard',
     lede: 'The judge’s scores for the 10 open models, by task and by law, and for the closed Gemini Omni 1.2 Flash on ' +
