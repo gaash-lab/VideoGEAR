@@ -1,12 +1,26 @@
-/* Theme tokens (lab colours from the Gaash website template). */
+/* Theme tokens: the paper's colours (paper/01_overleaf/preamble.tex; Iram, 2026-12-05: pastels only, colour coding as
+   in the paper). Navy = generation, teal = editing; the six law colours are set where they are used. */
 :root {
-  --primary: #2a2f6c;
-  --text: #363636;
-  --heading: #1f2335;
-  --muted: #6b7280;
-  --line: #e5e7eb;
-  --band: #f7f8fa;
-  --link: #2a5db0;
+  --navy: #1B365D;        /* rvnavy */
+  --teal: #0D7680;        /* rvteal */
+  --navy-bg: #F3F6FB;     /* rvnavybg */
+  --teal-bg: #ECF7F7;     /* rvtealbg */
+  --navy-soft: #DCE5F2;   /* a deeper navy pastel for active controls */
+  --teal-soft: #D3EDEE;
+  --p-blue: #EBF3FD;      /* rvblue */
+  --p-mint: #E7F6F0;      /* rvmint */
+  --p-lilac: #F2EDFA;     /* rvlilac */
+  --p-cream: #FFF6E5;     /* rvcream */
+  --primary: var(--navy);
+  --text: #1E293B;        /* rvtext */
+  --heading: #16233A;
+  --muted: #64748B;       /* rvmuted */
+  --line: #DCE3EC;
+  --border: #CBD5E1;      /* rvborder */
+  --band: transparent;
+  --link: #24518A;
+  --paper: #FCFBF7;       /* notebook page */
+  --grid: rgba(27, 54, 93, .055);
   --font-body: "Noto Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-math: "STIX Two Text", "Cambria Math", "Times New Roman", serif;
 }

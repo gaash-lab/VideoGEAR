@@ -15,11 +15,11 @@ export const moreResearch = [
 export const hero = {
   name: 'VideoGEAR',
   title: 'Do Video Generation and Editing Models Obey the Algebra of Their Instructions?',
-  authors: [
-    { name: 'Malik Tafheem Ul Islam', marks: '1*' },
+  authors: [ // url: each author's own website (Iram, 2026-12-05); an author without one shows plain text
+    { name: 'Malik Tafheem Ul Islam', marks: '1*', url: 'https://maliktafheem.github.io/' },
     { name: 'Iram Naseer', marks: '1*' },
-    { name: 'Tajamul Ashraf', marks: '1,2' },
-    { name: 'Janibul Bashir', marks: '1' },
+    { name: 'Tajamul Ashraf', marks: '1,2', url: 'https://www.tajamulashraf.com/' },
+    { name: 'Janibul Bashir', marks: '1', url: 'https://janibbashir.nitsri.ac.in/' },
   ],
   notes: [{ mark: '*', label: 'Equal contribution' }],
   affiliations: [
@@ -134,28 +134,30 @@ export const findings = [
 ];
 
 // One label, a title and a one-line takeaway at the head of each section (Iram, 2026-12-05: less like the paper).
+// Section headings: a plain name and, below it, one or two sentences that say what the section holds (Iram, 2026-12-05).
 export const heads = {
-  live: { kicker: 'Live examples', title: 'What the models actually produce',
-    lede: 'One item per task, each under a different law: the model’s video, the prompt and the judge’s verdict. ' +
-      'Examples, not a random sample.' },
-  comparison: { kicker: 'Comparison', title: 'What other benchmarks leave out',
-    lede: 'The only benchmark that covers all six task families and tests operation laws on matched A/B paths.' },
-  benchmark: { kicker: 'Benchmark', title: 'Six laws across six tasks',
-    lede: 'Each law fixes how an output must relate to its input. Every task is crossed with every law: 36 cells of ' +
-      '30 items.' },
-  data: { kicker: 'Dataset', title: 'Built by hand, checked by code',
-    lede: '1,374 assets (540 source videos, 834 reference images), each chosen by hand and used once; two curators ' +
+  live: { title: 'Live examples',
+    lede: 'One item per task, each under a different law, with the model’s video, the prompt and the judge’s verdict. ' +
+      'These are examples, not a random sample.' },
+  comparison: { title: 'Comparison with other benchmarks',
+    lede: 'VideoGEAR is the only benchmark that covers all six task families and tests operation laws on matched ' +
+      'A/B paths.' },
+  benchmark: { title: 'Benchmark',
+    lede: 'Six task families crossed with six algebraic laws: 36 task–law cells of 30 items each, 1,080 items in all.' },
+  data: { title: 'Dataset',
+    lede: '1,374 assets: 540 source videos and 834 reference images, each chosen by hand and used once. Two curators ' +
       'built and checked every item.' },
-  judge: { kicker: 'Evaluation', title: 'How the judge scores a video',
-    lede: 'A model answers neutral questions about each video; code then applies the law to its answers.' },
-  leaderboard: { kicker: 'Results', title: 'Leaderboard',
+  judge: { title: 'Evaluation',
+    lede: 'A judge model answers neutral questions about each video. Code then applies the law to its answers and ' +
+      'computes the scores.' },
+  leaderboard: { title: 'Leaderboard',
     lede: 'The judge’s scores for the 10 open models, by task and by law, and for the closed Gemini Omni 1.2 Flash on ' +
       'a 72-item subset. Models are compared only within a task.' },
-  findings: { kicker: 'Findings', title: 'No model follows these instructions reliably',
-    lede: 'Most failures happen before the law is even tested.' },
-  ablations: { kicker: 'Ablations', title: 'What changes the outcome, and what does not',
-    lede: 'Four changes on 1,538 calls with four models; the analysis rules were fixed before any output existed.' },
-  citation: { kicker: 'Citation', title: 'BibTeX', lede: '' },
+  findings: { title: 'Findings',
+    lede: 'No model follows these instructions reliably. Most failures happen before the law is tested.' },
+  ablations: { title: 'Ablations',
+    lede: 'Four changes tested on 1,538 calls with four models. The analysis rules were fixed before any output existed.' },
+  citation: { title: 'Citation', lede: '' },
 };
 
 // The item that the curation walkthrough follows: values copied from VideoGen data/intake/index.jsonl
