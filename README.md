@@ -47,6 +47,13 @@ pip install -U huggingface_hub
 hf download GAASH-Lab/VideoGEAR --repo-type dataset --local-dir . --include "data/*"
 ```
 
+On Windows, turn on long paths first (once, in an administrator PowerShell, then open a new terminal): the
+download's temporary file names make some paths longer than the default limit of 260 characters.
+
+```powershell
+New-ItemProperty -Path HKLM:\SYSTEM\CurrentControlSet\Control\FileSystem -Name LongPathsEnabled -Value 1 -PropertyType DWORD -Force
+```
+
 Check the media against their recorded SHA-256 (files that are present and exact need no download):
 
 ```bash
