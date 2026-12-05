@@ -1,8 +1,9 @@
-import { useState } from 'react';
+import { useLayoutEffect, useRef, useState } from 'react';
 import {
-  links, moreResearch, hero, abstract, laws, tasks, stats, curation, judge, findings, figures,
+  links, moreResearch, hero, features, abstract, laws, tasks, stats, curation, judge, findings, figures,
 } from './content';
 import { leaderboard } from './leaderboard';
+import { liveExamples } from './liveExamples';
 
 const ext = { target: '_blank', rel: 'noopener noreferrer' };
 
@@ -22,9 +23,9 @@ function Header() {
           <span>Gaash Research Lab</span>
         </a>
         <nav aria-label="Sections">
+          <a href="#live">Live Examples</a>
           <a href="#benchmark">Benchmark</a>
           <a href="#leaderboard">Leaderboard</a>
-          <a href="#examples">Examples</a>
           <details className="more">
             <summary>More Research</summary>
             <div className="more-menu">
@@ -40,8 +41,10 @@ function Header() {
 
 function Hero() {
   return (
-    <section className="hero">
-      <h1><span className="name">{hero.name}</span>: {hero.title}</h1>
+    <>
+    <section className="hero-band">
+     <div className="hero">
+      <h1><span className="gear" aria-hidden="true">⚙️</span><span className="name">{hero.name}</span>: {hero.title}</h1>
       <p className="authors">
         {hero.authors.map((a, k) => (
           <span key={a.name}>{a.name}<sup>{a.marks}</sup>{k < hero.authors.length - 1 ? ', ' : ''}</span>
@@ -57,10 +60,24 @@ function Hero() {
         <a className="btn" href={links.dataset} {...ext}>{icons.data}Dataset</a>
         <a className="btn" href="#leaderboard">{icons.board}Leaderboard</a>
       </div>
-      <figure className="fig teaser">
-        <img src="figures/teaser.webp" alt="One example item for each task family" />
-        <figcaption><b>Overview of VideoGEAR.</b> {hero.teaserCaption}</figcaption>
-      </figure>
+     </div>
+    </section>
+    </>
+  );
+}
+
+function Overview() {
+  return (
+    <section className="hero-after">
+      <div className="feature-cards">
+        {features.map(f => (
+          <div key={f.title} className={`feature-card ${f.tone}`}>
+            <span className="card-icon" aria-hidden="true">{f.icon}</span>
+            <h3>{f.title}</h3>
+            <p>{f.text}</p>
+          </div>
+        ))}
+      </div>
     </section>
   );
 }
@@ -130,12 +147,180 @@ function Leaderboard() {
   );
 }
 
+function Clip({ m }) {
+  return m.kind === 'image'
+    ? <img src={m.src} alt={m.label} loading="lazy" />
+    : <video key={m.src} src={m.src} autoPlay loop muted playsInline preload="auto" aria-label={m.label} />;
+}
+
+// One tile: a label strip that says what the viewer is looking at, then the media.
+function Tile({ m }) {
+  return (
+    <figure className={`tile ${m.role}${m.kind === 'video' && m.role === 'in' ? ' film' : ''}`}>
+      <figcaption className="tile-label">{m.label}</figcaption>
+      <div className="tile-media"><Clip m={m} /></div>
+    </figure>
+  );
+}
+
+// The prompt with its order words in bold and the item's key phrases marked (the text stays verbatim).
+function Prompt({ text, keywords, only }) {
+  const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const order = ['Path A.', 'Path B.', 'First,', 'Then,'];
+  const parts = text.split(new RegExp(`(${[...order, ...keywords].map(esc).join('|')})`, 'g'));
+  const box = useRef(null);
+  const [more, setMore] = useState(false);
+  useLayoutEffect(() => {
+    const el = box.current;
+    const check = () => setMore(el.scrollHeight - el.scrollTop - el.clientHeight > 2);
+    check();
+    el.addEventListener('scroll', check);
+    window.addEventListener('resize', check);
+    return () => { el.removeEventListener('scroll', check); window.removeEventListener('resize', check); };
+  }, [text]);
+  return (
+    <div className={`edit-caption${more ? ' more' : ''}`}>
+      <p ref={box} tabIndex={0} aria-label="Prompt">
+        <span className="prompt-label">{only ? 'Prompt (the only input)' : 'Prompt'}</span>
+        {parts.map((p, k) => order.includes(p) ? <b key={k} className="step">{p}</b>
+          : keywords.includes(p) ? <mark key={k}>{p}</mark> : p)}
+      </p>
+      {more && <span className="more-hint" aria-hidden="true">scroll for the full prompt ↓</span>}
+    </div>
+  );
+}
+
+const SCORE_LABEL = { law: 'Law', operation: 'Operation', scene: 'Scene', visual: 'Visual' };
+const counts = (n, total) => `${n} of ${total}`;
+
+function Check({ c }) {
+  return (
+    <li className={c.yes ? 'yes' : 'no'}>
+      <span className="mark" aria-label={c.yes ? 'met' : 'not met'}>{c.yes ? '✓' : '✗'}</span>
+      <span className="tag">{SCORE_LABEL[c.score]}</span>
+      <span>{c.q} <span className="ans">Expected: <i>{c.expected}</i>. Judge saw: <i>{c.answer}</i>.</span></span>
+    </li>
+  );
+}
+
+function LiveCard({ ex, onPrev, onNext, dir }) {
+  const kind = ex.editing ? 'Edited video' : 'Generated video';
+  const inputs = ex.inputs.map(m => ({ ...m, role: 'in',
+    label: m.kind === 'video' ? 'Source video (input)' : `${m.label} (input)` }));
+  const outputs = ex.outputs.map(o => ({ kind: 'video', src: o.src, role: 'out',
+    label: o.label === 'Output' ? `${kind} (output)` : `${kind}, ${o.label} (output)` }));
+  const paired = ex.outputs.length > 1;
+  // Column widths: a source video as wide as an output; reference images narrower; a source video with a reference
+  // image stacked in one half-width column (RVE), so the outputs stay the largest.
+  const hasVideo = inputs.some(m => m.kind === 'video');
+  const inFr = hasVideo ? (inputs.length > 1 ? 0.55 : 1) : (inputs.length > 1 ? 0.8 : 0.62);
+  const columns = [...(inputs.length ? [`minmax(0, ${inFr}fr)`] : []), ...outputs.map(() => 'minmax(0, 1fr)')].join(' ');
+  // Success needs every Law and Operation question met (in both paths of a paired law)
+  const core = ex.outputs.flatMap(o => o.checks.filter(c => c.score === 'law' || c.score === 'operation'));
+  const met = core.filter(c => c.yes).length;
+  const [open, setOpen] = useState(false);
+  return (
+    <article className="live-card">
+      <div className="card-head">
+        <span><b>{ex.task}</b> · {ex.taskName}</span>
+        <span className="badges">
+          <span className="law-badge">Law: {ex.law}</span>
+          <span className="model-badge">Model: {ex.model}</span>
+        </span>
+      </div>
+      <div className="media-wrap">
+        <button className="nav prev" onClick={onPrev} aria-label="Previous example">‹</button>
+        <div key={ex.item}
+          className={`media-grid${paired ? ' paired' : ''}${inputs.length ? '' : ' solo'} ${dir > 0 ? 'from-right' : 'from-left'}`}
+          style={{ '--cols': columns }}>
+          {inputs.length > 0 && <div className={`in-col n${inputs.length}`}>{inputs.map(m => <Tile key={m.src} m={m} />)}</div>}
+          {outputs.map(m => <Tile key={m.src} m={m} />)}
+        </div>
+        <button className="nav next" onClick={onNext} aria-label="Next example">›</button>
+      </div>
+      <Prompt text={ex.prompt} keywords={ex.keywords} only={!inputs.length} />
+      <div className={`verdict-strip ${ex.pass ? 'pass' : 'fail'}`}>
+        <p className="verdict">
+          <span className={`chip ${ex.pass ? 'pass' : 'fail'}`}>Judge: {ex.pass ? 'Pass ✓' : 'Fail ✗'}</span>
+          <span>{counts(met, core.length)} Law and Operation checks met</span>
+          {ex.reasons.map(r => <span key={r.check} className="reason"><b>{r.check}:</b> {r.finding}</span>)}
+          <button className="checks-toggle" onClick={() => setOpen(!open)} aria-expanded={open}>
+            {open ? '▾' : '▸'} All questions the judge answered ({ex.outputs.reduce((n, o) => n + o.checks.length, 0)})
+          </button>
+        </p>
+        {open && (
+          <div className="all-checks-body">
+            {ex.outputs.map(o => (
+              <div key={o.label}>
+                {paired && <p className="path-title">{o.label}</p>}
+                <ul className="checks">{o.checks.map(c => <Check key={c.q} c={c} />)}</ul>
+              </div>
+            ))}
+          </div>
+        )}
+      </div>
+    </article>
+  );
+}
+
+function LiveCarousel() {
+  const [idx, setIdx] = useState(0);
+  const [dir, setDir] = useState(1);
+  const [touchX, setTouchX] = useState(null);
+  const n = liveExamples.length;
+  const step = d => { setDir(d); setIdx((idx + d + n) % n); };
+  const go = k => { setDir(k >= idx ? 1 : -1); setIdx(k); };
+  return (
+    <div className="carousel" role="region" aria-roledescription="carousel" aria-label="Live examples"
+      tabIndex={0}
+      onKeyDown={e => { if (e.key === 'ArrowRight') step(1); if (e.key === 'ArrowLeft') step(-1); }}
+      onTouchStart={e => setTouchX(e.touches[0].clientX)}
+      onTouchEnd={e => {
+        if (touchX === null) return;
+        const dx = e.changedTouches[0].clientX - touchX;
+        if (Math.abs(dx) > 50) step(dx < 0 ? 1 : -1);
+        setTouchX(null);
+      }}>
+      <div className="slide-tabs" role="tablist" aria-label="Example">
+        {liveExamples.map((x, k) => (
+          <button key={x.item} role="tab" aria-selected={k === idx} className={k === idx ? 'on' : ''}
+            onClick={() => go(k)}>
+            <span className={`dot ${x.pass ? 'pass' : 'fail'}`} aria-hidden="true" />
+            {x.task} · {x.law}
+          </button>
+        ))}
+      </div>
+      <LiveCard ex={liveExamples[idx]} dir={dir} onPrev={() => step(-1)} onNext={() => step(1)} />
+      <div className="slide-dots">
+        <button className="nav mini" onClick={() => step(-1)} aria-label="Previous example">‹</button>
+        {liveExamples.map((x, k) => (
+          <button key={x.item} className={`dot-btn${k === idx ? ' on' : ''}`} onClick={() => go(k)}
+            aria-label={`Example ${k + 1}: ${x.task} ${x.law}`} />
+        ))}
+        <button className="nav mini" onClick={() => step(1)} aria-label="Next example">›</button>
+      </div>
+    </div>
+  );
+}
+
 function App() {
   return (
     <>
       <Header />
       <main>
         <Hero />
+
+        <Section id="live" title="Live Examples" band>
+          <p className="text">
+            One item per task family, each under a different law, with the actual output of an evaluated model (seed 0).
+            Each slide shows what the model was given, its video, the verbatim prompt and the judge&rsquo;s verdict
+            with every question the judge answered. These are the items of the paper&rsquo;s examples figure, chosen
+            by hand: examples, not a random sample.
+          </p>
+          <LiveCarousel />
+        </Section>
+
+        <Overview />
 
         <Section id="abstract" title="Abstract" band>
           <div className="text">{abstract.map(p => <p key={p.slice(0, 24)}>{p}</p>)}</div>
@@ -218,11 +403,7 @@ function App() {
           <Figure fig={figures.chain} narrow />
         </Section>
 
-        <Section id="examples" title="Examples" band>
-          <Figure fig={figures.examples} />
-        </Section>
-
-        <Section id="citation" title="BibTeX">
+        <Section id="citation" title="BibTeX" band>
           <pre className="bib">The BibTeX entry will be added when the paper is public.</pre>
         </Section>
       </main>

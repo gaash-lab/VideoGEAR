@@ -26,12 +26,21 @@ export const hero = {
     { mark: '1', label: 'Gaash Research Lab, National Institute of Technology Srinagar, India' },
     { mark: '2', label: 'Johns Hopkins University, USA' },
   ],
-  teaserCaption:
-    'One item for each of the six task families, each under a different law. Each card shows the inputs (film border: ' +
-    'source video; plain frame: reference image), the prompt and the expected result. Commutativity and ' +
-    'Non-commutativity items run as two independent calls, Path A and Path B, that differ only in the order of the ' +
-    'operations; the other four laws use a single call with the whole request. Quotes are verbatim.',
 };
+
+// Feature cards under the title block (Kiwi-Edit style; Iram, 2026-12-05).
+export const features = [
+  { icon: '🧮', tone: 'grad-purple', title: 'Six Algebraic Laws',
+    text: 'Identity, Idempotence, Inverse, Commutativity, Non-commutativity and Last-write-wins, each tested in all ' +
+      'six task families.' },
+  { icon: '🎬', tone: 'grad-blue', title: '1,080 Human-Curated Items',
+    text: 'Every task–law cell holds 30 items; 360 items pair two calls that differ only in operation order.' },
+  { icon: '⚖️', tone: 'grad-green', title: 'Validated Two-Stage Judge',
+    text: 'Neutral per-video questions, then the law in code; against blinded human ratings it outperforms a ' +
+      'direct-question baseline.' },
+  { icon: '🔓', tone: 'grad-orange', title: 'Open Release',
+    text: 'Evaluation code on GitHub; items and media on Hugging Face.' },
+];
 
 export const abstract = [
   'Video generation and editing models now take text, reference images, and source videos as input, yet benchmarks ' +
@@ -82,7 +91,6 @@ export const tasks = [
 ];
 
 export const stats = [
-  { value: '1,080', label: 'human-curated items' },
   { value: '36', label: 'task–law cells of 30 items' },
   { value: '1,440', label: 'calls for a model that covers every task' },
   { value: '1,374', label: 'media files: 540 source videos, 834 reference images' },
@@ -132,13 +140,5 @@ export const figures = {
     alt: 'Where the chain breaks: two-step paths by the first question that fails',
     caption: 'Where the chain breaks, by the judge: each task’s two-step paths by the first question that ' +
       'fails (Passes: none fails), in percent; the right column counts the paths.',
-  },
-  examples: {
-    src: 'figures/examples.webp',
-    alt: 'One item per task, run by two models, with the judge’s verdict',
-    caption: 'One item per task, run by two models, with the judge’s verdict: the first, middle and last frame ' +
-      'of each model’s video and the checks behind the verdict. All videos are the models’ actual outputs ' +
-      'and all verdicts come from the judge’s actual answers; we chose the items and models by hand, so they are ' +
-      'examples, not a random sample.',
   },
 };
